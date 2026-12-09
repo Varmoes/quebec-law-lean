@@ -56,4 +56,9 @@ roots = [
   "QuebecLaw.Obligations.SaleWarrantiesExamples",
   "QuebecLaw.Obligations.SaleRemediesAndInstalmentsExamples",
   "QuebecLaw.Obligations.RepossessionRedemptionAndAuctionsExamples",
+  "QuebecLaw.Obligations.AuctionAndImmovableSalesExamples",
+  "QuebecLaw.Obligations.ResidentialSalesAndRecourseExamples",
+  "QuebecLaw.Obligations.ResidentialSaleContractsExamples",
+  "QuebecLaw.Obligations.SpecialSalesExchangeAndDationExamples",
+  "QuebecLaw.Obligations.GiftCapacityAndValidityExamples",
 ]

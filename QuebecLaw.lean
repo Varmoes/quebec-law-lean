@@ -71,3 +71,8 @@ import QuebecLaw.Obligations.SaleDeliveryAndTitle
 import QuebecLaw.Obligations.SaleWarranties
 import QuebecLaw.Obligations.SaleRemediesAndInstalments
 import QuebecLaw.Obligations.RepossessionRedemptionAndAuctions
+import QuebecLaw.Obligations.AuctionAndImmovableSales
+import QuebecLaw.Obligations.ResidentialSalesAndRecourse
+import QuebecLaw.Obligations.ResidentialSaleContracts
+import QuebecLaw.Obligations.SpecialSalesExchangeAndDation
+import QuebecLaw.Obligations.GiftCapacityAndValidity
