@@ -534,4 +534,11 @@ roots = [
   "QuebecLaw.ConstructionLabour.ConstructionScopeAndKahnawakeExamples",
   "QuebecLaw.ConstructionLabour.TribunalVisitsAndAssociationElectionsExamples",
   "QuebecLaw.ConstructionLabour.RepealSchedulesExamples",
+  "QuebecLaw.ConstructionLabour.UnionChoiceDuesAndBargainingExamples",
+  "QuebecLaw.ConstructionLabour.BargainingMediationAndAgreementApprovalExamples",
+  "QuebecLaw.ConstructionLabour.ArbitrationAndCollectiveAgreementsExamples",
+  "QuebecLaw.ConstructionLabour.IndustrialActionAndGrievancesExamples",
+  "QuebecLaw.ConstructionLabour.GrievanceDecisionsAndEnforcementExamples",
+  "QuebecLaw.ConstructionLabour.ConstructionTrainingStewardsAndBenefitsExamples",
+  "QuebecLaw.ConstructionLabour.SocialBenefitsAndAssociationFinanceExamples",
 ]
