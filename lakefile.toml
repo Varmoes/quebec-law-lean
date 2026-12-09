@@ -173,4 +173,11 @@ roots = [
   "QuebecLaw.PrivateInternationalLaw.PersonalStatusAndUnionsExamples",
   "QuebecLaw.PrivateInternationalLaw.FiliationAndSupportExamples",
   "QuebecLaw.PrivateInternationalLaw.PropertySuccessionAndSecurityExamples",
+  "QuebecLaw.PrivateInternationalLaw.TrustSecuritiesAndFormExamples",
+  "QuebecLaw.PrivateInternationalLaw.JuridicalActsAndContractsExamples",
+  "QuebecLaw.PrivateInternationalLaw.RegimesLiabilityAndProcedureExamples",
+  "QuebecLaw.PrivateInternationalLaw.GeneralAndPersonalJurisdictionExamples",
+  "QuebecLaw.PrivateInternationalLaw.PatrimonialJurisdictionExamples",
+  "QuebecLaw.PrivateInternationalLaw.ForeignDecisionRecognitionExamples",
+  "QuebecLaw.PrivateInternationalLaw.ForeignJurisdictionExamples",
 ]
