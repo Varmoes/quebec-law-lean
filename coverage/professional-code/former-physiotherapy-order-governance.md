@@ -1,0 +1,79 @@
+# Former physiotherapy Order governance and elections
+
+[Recovery register](../recovery.md)
+
+Both archived editions are dated November 2, 2026 and carry an implicit replacement marker despite their document-level in-force attribute. The marker points to a replacement on the Order website and says it was unpublished in the Gazette officielle du Québec. The English body is empty. All modeled predicates require independent confirmation of historical applicability. Electronic election models cover legal duties and assurances.
+
+| Provision | Status and scope | Publisher dates FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| C-26, r. 203.1, s. 1 | Historical partial Lean model. Subject matter of the regulation. `governanceScope`. | `20180404` / — | `208217` / — (`se:1`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 2 | Historical partial Lean model. Replacement of secretary. `secretaryReplacement`. | `20180404` / — | `208218` / — (`se:2`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 3 | Historical partial Lean model. Impartiality, restraint and oath. `electionOfficerConduct`. | `20180404` / — | `208219` / — (`se:3`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 4 | Historical partial Lean model. Trigger for next working day. `dateDeferral`. | `20180404` / — | `208220` / — (`se:4`) | Compute the following working day under the applicable statutory calendar. |
+| C-26, r. 203.1, s. 5 | Historical partial Lean model. Board size by method of electing president. `boardSize`. | `20180404` / — | `208221` / — (`se:5`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 6 | Historical partial Lean model. Ordinary three-year term. `ordinaryTerm`. | `20180404` / — | `208222` / — (`se:6`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 7 | Historical partial Lean model. Sector-specific region assignment. `representationRegion`. | `20200924` / — | `208223` / — (`se:7`) | Verify administrative boundary membership under D-11, r. 1. |
+| C-26, r. 203.1, s. 8 | Historical partial Lean model. Ordinary poll closing. `ordinaryPollClosing`. | `20180404` / — | `208224` / — (`se:8`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 9 | Historical partial Lean model. Election date for directors and universally elected president. `memberVoteElectionDate`. | `20180404` / — | `208225` / — (`se:9`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 10 | Historical partial Lean model. Sector registration and permit. `directorSectorEligibility`. | `20200924` / — | `208226` / — (`se:10`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 11 | Historical partial Lean model. Nomination materials window. `nominationDocuments`. | `20210722` / — | `208227` / — (`se:11`) | Expand recipient, notice and word-limit requirements. Track paragraph 3 as replaced. |
+| C-26, r. 203.1, s. 12 | Historical partial Lean model. Required endorsement counts. `nominationSignatures`. | `20210722` / — | `208228` / — (`se:12`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 13 | Historical partial Lean model. Cap on signatures before cancellation. `endorsementCap`. | `20180404` / — | `208229` / — (`se:13`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 14 | Historical partial Lean model. Completed nomination receipt deadline. `nominationDeadline`. | `20180404` / — | `208230` / — (`se:14`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 15 | Historical partial Lean model. Grounds for final refusal. `rejectNomination`. | `20180404` / — | `208231` / — (`se:15`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 16 | Historical partial Lean model. Candidate conduct checks. `candidateConduct`. | `20210722` / — | `208232` / — (`se:16`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 16.1 | Historical partial Lean model. Permitted campaign message timing. `campaignWindow`. | `20210722` / — | `227724` / — (`se:16_1`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 16.2 | Historical partial Lean model. Campaign message content. `campaignContent`. | `20210722` / — | `227725` / — (`se:16_2`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 16.3 | Historical partial Lean model. Publication by the Order. `orderPublication`. | `20210722` / — | `227726` / — (`se:16_3`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 16.4 | Historical partial Lean model. Candidate account rule. `candidateSocialMedia`. | `20210722` / — | `227727` / — (`se:16_4`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 16.5 | Historical partial Lean model. Written warning for communication breach. `warningRule`. | `20210722` / — | `227728` / — (`se:16_5`) | Model correction, retraction, publication and optional public reprimand. |
+| C-26, r. 203.1, s. 17 | Historical partial Lean model. Board selects authorized voting method. `votingMethod`. | `20180404` / — | `208233` / — (`se:17`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 18 | Historical partial Lean model. Notice and candidate information. `voterMaterials`. | `20180404` / — | `208234` / — (`se:18`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 19 | Historical partial Lean model. Certified ballot particulars. `ballotContents`. | `20180404` / — | `208235` / — (`se:19`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 20 | Historical partial Lean model. Vote record retention. `votingDocumentRetention`. | `20180404` / — | `208236` / — (`se:20`) | Verify reporting and secure disposal. |
+| C-26, r. 203.1, s. 21 | Historical partial Lean model. Transmission and tabling. `electionStatement`. | `20180404` / — | `208237` / — (`se:21`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 22 | Historical partial Lean model. Board-appointed scrutineer eligibility. `scrutineerEligibility`. | `20180404` / — | `208238` / — (`se:22`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 23 | Historical partial Lean model. Fresh ballot or envelope eligibility. `replacementVotingMaterials`. | `20180404` / — | `208239` / — (`se:23`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 24 | Historical partial Lean model. Sealing when postal count delayed. `delayedCountSealing`. | `20180404` / — | `208240` / — (`se:24`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 25 | Historical partial Lean model. Postal count deadline, presence and location. `postalCount`. | `20180404` / — | `208241` / — (`se:25`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 26 | Historical partial Lean model. Finality of ballot validity decision. `ballotDecision`. | `20180404` / — | `208242` / — (`se:26`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 27 | Historical partial Lean model. Highest vote counts under postal route. `postalResults`. | `20180404` / — | `208243` / — (`se:27`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 28 | Historical partial Lean model. Post-declaration sealing. `postalSealing`. | `20180404` / — | `208244` / — (`se:28`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 29 | Historical partial Lean model. Website access rule. `electronicVotingService`. | `20180404` / — | `208245` / — (`se:29`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 30 | Historical partial Lean model. Credential distribution deadline. `credentialNotice`. | `20180404` / — | `208246` / — (`se:30`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 31 | Historical partial Lean model. Expert qualifications. `independentExpert`. | `20180404` / — | `208247` / — (`se:31`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 32 | Historical partial Lean model. Expert’s legal duties. `expertOversight`. | `20180404` / — | `208248` / — (`se:32`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 33 | Historical partial Lean model. Reporting, traceability and privacy duties. `expertReportAndPrivacy`. | `20180404` / — | `208249` / — (`se:33`) | Verify the statutory report fields and assurances. |
+| C-26, r. 203.1, s. 34 | Historical partial Lean model. Statutory system assurances. `systemAssurances`. | `20180404` / — | `208250` / — (`se:34`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 35 | Historical partial Lean model. Pre-poll lists and checks. `rollVerification`. | `20180404` / — | `208251` / — (`se:35`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 36 | Historical partial Lean model. Electronic poll opening. `electronicOpening`. | `20180404` / — | `208252` / — (`se:36`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 37 | Historical partial Lean model. Eligibility gate. `votingEligibilityCheck`. | `20180404` / — | `208253` / — (`se:37`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 38 | Historical partial Lean model. Vote deposit, confirmation and uniqueness. `ballotRecording`. | `20180404` / — | `208254` / — (`se:38`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 39 | Historical partial Lean model. Turnout information guarantees. `turnoutStatistics`. | `20180404` / — | `208255` / — (`se:39`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 40 | Historical partial Lean model. Expert report and secretary decision. `irregularityReview`. | `20180404` / — | `208256` / — (`se:40`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 41 | Historical partial Lean model. Integrity control after closing. `closingControl`. | `20180404` / — | `208257` / — (`se:41`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 42 | Historical partial Lean model. Counting window and witnesses. `electronicCount`. | `20180404` / — | `208258` / — (`se:42`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 43 | Historical partial Lean model. Results attestation record. `resultsReport`. | `20180404` / — | `208259` / — (`se:43`) | Expand attestation contents and member access. |
+| C-26, r. 203.1, s. 44 | Historical partial Lean model. Highest vote counts under electronic route. `electronicResults`. | `20180404` / — | `208260` / — (`se:44`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 45 | Historical partial Lean model. Election by directors. `boardPresidentialElection`. | `20180404` / — | `208261` / — (`se:45`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 46 | Historical partial Lean model. Notice of presidential election by directors. `boardElectionNotice`. | `20180404` / — | `208262` / — (`se:46`) | Model candidacy, ballots, successive rounds, elimination and declaration. |
+| C-26, r. 203.1, s. 47 | Historical partial Lean model. Entry into office by election method. `entryIntoOffice`. | `20180404` / — | `208263` / — (`se:47`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 48 | Historical partial Lean model. Vacancy and remaining term. `presidentialVacancy`. | `20180404` / — | `208264` / — (`se:48`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 49 | Historical partial Lean model. Eligibility for attendance token. `attendanceAllowance`. | `20180404` / — | `208265` / — (`se:49`) | Compute Board-set allowance and attendance mode. |
+| C-26, r. 203.1, s. 50 | Historical partial Lean model. President’s annual remuneration. `presidentRemuneration`. | `20180404` / — | `208266` / — (`se:50`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 51 | Historical partial Lean model. President’s housing allowance gate. `housingAllowance`. | `20180404` / — | `208267` / — (`se:51`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 52 | Historical partial Lean model. General meeting notice particulars. `generalMeetingNoticeContents`. | `20180404` / — | `208268` / — (`se:52`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 53 | Historical partial Lean model. Notice period and recipients. `generalMeetingNoticePeriod`. | `20180404` / — | `208269` / — (`se:53`) | Verify transmission of accompanying material to appointed directors. |
+| C-26, r. 203.1, s. 54 | Historical partial Lean model. Quorum of 50. `generalMeetingQuorum`. | `20180404` / — | `208270` / — (`se:54`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 55 | Historical partial Lean model. Location of head office. `orderHeadOffice`. | `20180404` / — | `208271` / — (`se:55`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 56 | Historical partial Lean model. 2018 transitional presidential mandate. `presidentTerm2018`. | `20180404` / — | `208272` / — (`se:56`) | Verify the underlying facts, any applicable exception, and statutory timing. |
+| C-26, r. 203.1, s. 57 | Historical partial Lean model. 2018 transitional closing date. `pollClosing2018`. | `20180404` / — | `208273` / — (`se:57`) | Compute the full statutory date and apply the transitional rule. |
+| C-26, r. 203.1, s. 58 | Historical replacement clause for C-26, r. 201.1. | `20180404` / — | `208274` / — (`se:58`) | Verify the temporal reach of the replacement. |
+| C-26, r. 203.1, s. 59 | Omitted in the French archive. | `20180404` / — | `208275` / — (`se:59`) | Retrieve historical enacted text if needed. |
+
+## Sources and checks
+
+- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20203.1) · [English replacement marker](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%20203.1)
+- [Lean model](../../QuebecLaw/ProfessionalCode/FormerPhysiotherapyOrderGovernance.lean) · [Examples](../../QuebecLaw/ProfessionalCode/FormerPhysiotherapyOrderGovernanceExamples.lean) · [Provision inventory](../../inventory/2026-12-08/c-26-r.203.1-articles.csv)
+
+Legal review pending.

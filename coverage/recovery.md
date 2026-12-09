@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 1,564 numbered archive entries and 62 schedules across 61 regulations. Of these, 1,464 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 100 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 1,758 numbered archive entries and 62 schedules across 74 regulations. Of these, 1,644 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 114 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -73,3 +73,16 @@ The restored topics below account for 1,564 numbered archive entries and 62 sche
 | Respiratory therapist company and partnership practice | [Coverage details](professional-code/respiratory-therapist-company-practice.md) |
 | Letters patent constituting the criminologists’ order | [Coverage details](professional-code/criminologist-order-letters-patent.md) |
 | Historical criminologist director remuneration | [Coverage details](professional-code/historical-criminologist-director-remuneration.md) |
+| Dietitian permit attestations | [Coverage details](professional-code/dietitian-permit-attestations.md) |
+| Historical dietitian electoral regions | [Coverage details](professional-code/historical-dietitian-electoral-regions.md) |
+| Historical urban planner electoral regions | [Coverage details](professional-code/historical-urban-planner-electoral-regions.md) |
+| Dental hygiene permit for Canadian authorization holders | [Coverage details](professional-code/dental-hygiene-canadian-permit.md) |
+| Historical dental hygiene permit requirements | [Coverage details](professional-code/historical-dental-hygiene-permit.md) |
+| Physiotherapy permit categories | [Coverage details](professional-code/physiotherapy-permit-categories.md) |
+| Former physiotherapy Order governance and elections | [Coverage details](professional-code/former-physiotherapy-order-governance.md) |
+| Psychologists’ training committee | [Coverage details](professional-code/psychologists-training-committee.md) |
+| Professional technologists’ training committee | [Coverage details](professional-code/professional-technologists-training-committee.md) |
+| Historical dental technologist equivalence | [Coverage details](professional-code/historical-dental-technologist-equivalence.md) |
+| Historical dental technologist governance | [Coverage details](professional-code/historical-dental-technologist-governance.md) |
+| Out-of-Québec medical technologist permits | [Coverage details](professional-code/out-of-quebec-medical-technologist-permits.md) |
+| Out-of-Québec professional technologist permits | [Coverage details](professional-code/out-of-quebec-professional-technologist-permits.md) |

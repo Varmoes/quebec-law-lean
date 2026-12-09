@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Recovery register](../recovery.md)
 
-The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Fifty-four have numbered coverage, 16 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Sixty-seven have numbered coverage, three are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -79,3 +79,19 @@ The [regulation inventory](regulation-inventory.md) lists all 71 Professional Co
 - [Respiratory therapist company and partnership practice](respiratory-therapist-company-practice.md)
 - [Letters patent constituting the criminologists’ order](criminologist-order-letters-patent.md)
 - [Historical criminologist director remuneration](historical-criminologist-director-remuneration.md)
+
+## Permits, governance and training committees
+
+- [Dietitian permit attestations](dietitian-permit-attestations.md)
+- [Historical dietitian electoral regions](historical-dietitian-electoral-regions.md)
+- [Historical urban planner electoral regions](historical-urban-planner-electoral-regions.md)
+- [Dental hygiene permit for Canadian authorization holders](dental-hygiene-canadian-permit.md)
+- [Historical dental hygiene permit requirements](historical-dental-hygiene-permit.md)
+- [Physiotherapy permit categories](physiotherapy-permit-categories.md)
+- [Former physiotherapy Order governance and elections](former-physiotherapy-order-governance.md)
+- [Psychologists’ training committee](psychologists-training-committee.md)
+- [Professional technologists’ training committee](professional-technologists-training-committee.md)
+- [Historical dental technologist equivalence](historical-dental-technologist-equivalence.md)
+- [Historical dental technologist governance](historical-dental-technologist-governance.md)
+- [Out-of-Québec medical technologist permits](out-of-quebec-medical-technologist-permits.md)
+- [Out-of-Québec professional technologist permits](out-of-quebec-professional-technologist-permits.md)
