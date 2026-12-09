@@ -2,10 +2,26 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The 26 articles on general insurance rules (2389–2414) have partial, mechanically checked Lean models. Version applicability and legal review remain open.
+The wiki records 93 articles (2389–2479.1). The 92 operative provisions have partial, mechanically checked Lean models. Article 2441.1 is indexed as repealed. Version applicability and legal review remain open.
+
+## General insurance rules
 
 - [Insurance classification](classification.md) (articles 2389–2397)
 - [Formation and contract documents](contract-documents.md) (articles 2398–2407)
 - [Representations and mandatory rights](representations.md) (articles 2408–2414)
+
+## Insurance of persons
+
+- [Policies, insurable interest and statements of risk](persons-policy-and-risk.md) (articles 2415–2424)
+- [Effect, premiums and reinstatement](persons-effect-and-premiums.md) (articles 2425–2434)
+- [Claims, benefits and exclusions](persons-claims.md) (articles 2435–2444, including article 2441.1)
+- [Beneficiary designation and payment](beneficiary-designation.md) (articles 2445–2454)
+- [Beneficiary rights and assignment](beneficiary-rights.md) (articles 2455–2462)
+
+## General rules for damage insurance
+
+- [Coverage, changes in risk and premium](damage-coverage.md) (articles 2463–2469)
+- [Claims and subrogation](damage-claims.md) (articles 2470–2474)
+- [Transfer and cancellation](damage-transfer-and-cancellation.md) (articles 2475–2479.1)
 
 The later insurance provisions are indexed in the [Civil Code article inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).
