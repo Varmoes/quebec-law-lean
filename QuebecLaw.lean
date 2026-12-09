@@ -82,3 +82,9 @@ import QuebecLaw.Obligations.GiftAndLeasing
 import QuebecLaw.Obligations.AffreightmentBasics
 import QuebecLaw.Obligations.BareboatAndTimeCharters
 import QuebecLaw.Obligations.VoyageCharters
+import QuebecLaw.Obligations.CarriageAndPassengers
+import QuebecLaw.Obligations.CarriageOfProperty
+import QuebecLaw.Obligations.CarriageDeliveryAndLiability
+import QuebecLaw.Obligations.MaritimeCargoCarriage
+import QuebecLaw.Obligations.MaritimeCarriageLiability
+import QuebecLaw.Obligations.MaritimeHandling

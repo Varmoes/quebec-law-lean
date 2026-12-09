@@ -67,4 +67,10 @@ roots = [
   "QuebecLaw.Obligations.AffreightmentBasicsExamples",
   "QuebecLaw.Obligations.BareboatAndTimeChartersExamples",
   "QuebecLaw.Obligations.VoyageChartersExamples",
+  "QuebecLaw.Obligations.CarriageAndPassengersExamples",
+  "QuebecLaw.Obligations.CarriageOfPropertyExamples",
+  "QuebecLaw.Obligations.CarriageDeliveryAndLiabilityExamples",
+  "QuebecLaw.Obligations.MaritimeCargoCarriageExamples",
+  "QuebecLaw.Obligations.MaritimeCarriageLiabilityExamples",
+  "QuebecLaw.Obligations.MaritimeHandlingExamples",
 ]
