@@ -1,6 +1,6 @@
 # Judicial pension partition and assignment
 
-[Courts of Justice Act coverage](README.md)
+[Recovery register](../recovery.md)
 
 These partial models cover statements, valuation, payment and benefit reductions. They use externally determined actuarial inputs and legal eligibility.
 
