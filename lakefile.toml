@@ -466,4 +466,11 @@ roots = [
   "QuebecLaw.OccupationalHealthAndSafety.LegacyRegulationsAndCommitteesExamples",
   "QuebecLaw.OccupationalHealthAndSafety.FinalTransitionsAndSectorRulesExamples",
   "QuebecLaw.IndustrialAccidents.PurposeAndScopeExamples",
+  "QuebecLaw.IndustrialAccidents.DeemedWorkersAndRegistrationExamples",
+  "QuebecLaw.IndustrialAccidents.KahnawakeAgreementAndGeneralCompensationExamples",
+  "QuebecLaw.IndustrialAccidents.InjuryPresumptionsAndRecordAccessExamples",
+  "QuebecLaw.IndustrialAccidents.RecordAccessAndIncomeIndemnityExamples",
+  "QuebecLaw.IndustrialAccidents.IncomeReplacementAdjustmentsExamples",
+  "QuebecLaw.IndustrialAccidents.GrossIncomeAndSpecialIndemnitiesExamples",
+  "QuebecLaw.IndustrialAccidents.BodilyInjuryAndDeathBenefitsExamples",
 ]
