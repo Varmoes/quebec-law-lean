@@ -22,3 +22,7 @@ covers all ten books in the December 8, 2026 export.
 - [Suretyship](suretyship/README.md)
 - [Annuities](annuities/README.md)
 - [Insurance](insurance/README.md)
+- [Gaming and wagering](gaming-and-wagering/README.md)
+- [Transaction](transaction/README.md)
+- [Arbitration agreement](arbitration/README.md)
+- [Prior claims and hypothecs](prior-claims-and-hypothecs/README.md)
