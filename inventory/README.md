@@ -135,3 +135,18 @@ cmp /tmp/c-11-articles.csv inventory/2026-12-08/c-11-articles.csv
 
 See the [French language Charter coverage wiki](../coverage/french-language/README.md)
 for modeled provisions and remaining work.
+
+## Interpretation Act section inventory
+
+The [bilingual section index](2026-12-08/i-16-articles.csv) lists all 73
+numbered entries in the December 2026 export, including sections outside
+the Act's numbered parts. The extractor records those sections with
+`book=0` and preserves source order.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-16 > /tmp/i-16-articles.csv
+cmp /tmp/i-16-articles.csv inventory/2026-12-08/i-16-articles.csv
+```
+
+See the [Interpretation Act coverage wiki](../coverage/interpretation-act/README.md)
+for modeled provisions and remaining work.

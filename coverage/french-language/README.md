@@ -2,11 +2,11 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-11-articles.csv)
 
-The wiki accounts for the first 379 of 482 numbered section entries in the
-December 2026 export, through section 165.19. It records 331 mechanically
-checked partial models, 41 repealed entries and seven replaced entries. This
-covers Titles I, II, II.1, II.2 and III and the first five entries of Title III.1.
-The [preamble](preamble.md) has a separate partial model.
+The wiki accounts for all 482 numbered section entries in the December 2026
+export. It records 428 mechanically checked partial models, 42 repealed
+entries and 11 replaced entries. Section 208.6 is recorded separately because
+the publisher reports its commencement as suspended. The [preamble](preamble.md) and
+[three schedules](final-provisions-and-schedules.md) have separate partial models.
 
 | Title | Indexed sections | Partial Lean models |
 |---|---:|---:|
@@ -15,10 +15,10 @@ The [preamble](preamble.md) has a separate partial model.
 | II.1. Minister of the French Language and Ministère de la Langue française | 29 | 25 |
 | II.2. Francisation Québec | 4 | 4 |
 | III. Office québécois de la langue française | 25 | 25 |
-| III.1. Complaints, disclosures, protection measures, inspections, investigations and remedial measures | 31 | 5 |
-| IV. French Language Commissioner | 36 | 0 |
-| V. Penal provisions and other sanctions | 34 | 0 |
-| VI. Transitional and miscellaneous provisions | 7 | 0 |
+| III.1. Complaints, disclosures, protection measures, inspections, investigations and remedial measures | 31 | 28 |
+| IV. French Language Commissioner | 36 | 35 |
+| V. Penal provisions and other sanctions | 34 | 32 |
+| VI. Transitional and miscellaneous provisions | 7 | 7 |
 
 ## Topic pages
 
@@ -42,6 +42,11 @@ The [preamble](preamble.md) has a separate partial model.
 - [Departmental authority, linguistic heritage and Francisation Québec](department-heritage-and-francisation.md) (sections 156.11–156.26)
 - [Office québécois de la langue française governance and reporting](office-governance-and-reporting.md) (sections 157–165.14)
 - [Language complaint intake and referral](complaint-intake-and-referral.md) (sections 165.15–165.19)
+- [Disclosures, inspections and orders](disclosures-inspections-and-orders.md) (sections 165.20–184)
+- [French Language Commissioner](commissioner.md) (sections 185–203)
+- [French Language Commissioner powers and administration](commissioner-powers-and-administration.md) (sections 204–204.15)
+- [Charter remedies, administrative measures and penalties](charter-remedies-and-penalties.md) (sections 204.16–207)
+- [Penal liability, school disqualifications and sentencing](penal-liability-and-sentencing.md) (sections 208–208.6)
+- [Final provisions and schedules of the Charter of the French Language](final-provisions-and-schedules.md) (sections 209–214)
 
-Later sections are indexed. The three schedules, historical versions,
-version applicability and legal review remain open.
+Historical versions, version applicability and legal review remain open.

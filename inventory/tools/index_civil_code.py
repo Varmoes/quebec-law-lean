@@ -21,13 +21,25 @@ def articles(archive, instrument, language):
         raise ValueError(f"Missing statute body in {member}")
 
     result = {}
-    for book, group in enumerate(body.findall("./Group1-Part"), start=1):
-        for section in group.findall(".//Section"):
+    book = 0
+    for group in body:
+        if group.tag == "Group1-Part":
+            book += 1
+            sections = group.findall(".//Section")
+            section_book = book
+        elif group.tag == "Section":
+            sections = [group]
+            section_book = 0
+        else:
+            continue
+        for section in sections:
             code = section.attrib["Code"]
             label = section.findtext("Label")
             if code in result or not code.startswith("se:") or not label:
                 raise ValueError(f"Invalid or duplicate article {code} in {member}")
-            result[code] = (book, label.strip(), section.attrib["full-id"], section.attrib["date-eev"])
+            result[code] = (
+                section_book, label.strip(), section.attrib["full-id"], section.attrib["date-eev"]
+            )
 
     if len(result) != len(body.findall(".//Section")) or not result:
         raise ValueError(f"Some articles were skipped in {member}")

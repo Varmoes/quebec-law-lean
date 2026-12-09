@@ -384,4 +384,11 @@ roots = [
   "QuebecLaw.FrenchLanguage.DepartmentHeritageAndFrancisationExamples",
   "QuebecLaw.FrenchLanguage.OfficeGovernanceAndReportingExamples",
   "QuebecLaw.FrenchLanguage.ComplaintIntakeAndReferralExamples",
+  "QuebecLaw.FrenchLanguage.DisclosuresInspectionsAndOrdersExamples",
+  "QuebecLaw.FrenchLanguage.CommissionerExamples",
+  "QuebecLaw.FrenchLanguage.CommissionerPowersAndAdministrationExamples",
+  "QuebecLaw.FrenchLanguage.CharterRemediesAndPenaltiesExamples",
+  "QuebecLaw.FrenchLanguage.PenalLiabilityAndSentencingExamples",
+  "QuebecLaw.FrenchLanguage.FinalProvisionsAndSchedulesExamples",
+  "QuebecLaw.Interpretation.ApplicationAndCommencementExamples",
 ]
