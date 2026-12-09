@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Recovery register](../recovery.md)
 
-These topics record the Professional Code regulations restored on this branch.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Twenty-four have numbered coverage, 46 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -25,3 +25,15 @@ These topics record the Professional Code regulations restored on this branch.
 - [Dental technologist diploma and training equivalence](dental-technologist-equivalence.md)
 - [Historical authorization and training for criminology graduates](historical-criminology-practice.md)
 - [Professional activities of social work technicians](social-work-technician-reserved-activity.md)
+
+## Historical governance, elections and refresher training
+
+- [Historical governance of the human resources and industrial relations counsellors’ order](historical-human-resources-order-governance.md)
+- [Historical practical nurse elections](historical-practical-nurse-elections.md)
+- [Historical psychologist governance](historical-psychologist-governance.md)
+- [Historical psychologist electoral regions](historical-psychologist-electoral-regions.md)
+- [Historical medical technologist elections](historical-medical-technologist-elections.md)
+- [Historical practical nurse and medical technologist election forms](historical-order-election-schedules.md)
+- [Historical refresher training for professional technologists](historical-technologist-refresher-training.md)
+- [Historical translator refresher training](historical-translator-refresher-training.md)
+- [Certified general accountant permit regulation renumbering](cga-france-permit-renumbering.md)

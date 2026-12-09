@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 491 numbered archive entries and 25 schedules across 24 regulations. Of these, 442 numbered entries and 25 schedules have partial Lean models. The pages give the disposition of the remaining 49 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 656 numbered archive entries and 44 schedules across 31 regulations. Of these, 593 numbered entries and 44 schedules have partial Lean models. The pages give the disposition of the remaining 63 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -31,3 +31,12 @@ The restored topics below account for 491 numbered archive entries and 25 schedu
 | Dental technologist diploma and training equivalence | [Provision and schedule details](professional-code/dental-technologist-equivalence.md) |
 | Historical authorization and training for criminology graduates | [Provision and schedule details](professional-code/historical-criminology-practice.md) |
 | Professional activities of social work technicians | [Provision and schedule details](professional-code/social-work-technician-reserved-activity.md) |
+| Historical governance of the human resources and industrial relations counsellors’ order | [Coverage details](professional-code/historical-human-resources-order-governance.md) |
+| Historical practical nurse elections | [Coverage details](professional-code/historical-practical-nurse-elections.md) |
+| Historical psychologist governance | [Coverage details](professional-code/historical-psychologist-governance.md) |
+| Historical psychologist electoral regions | [Coverage details](professional-code/historical-psychologist-electoral-regions.md) |
+| Historical medical technologist elections | [Coverage details](professional-code/historical-medical-technologist-elections.md) |
+| Historical practical nurse and medical technologist election forms | [Coverage details](professional-code/historical-order-election-schedules.md) |
+| Historical refresher training for professional technologists | [Coverage details](professional-code/historical-technologist-refresher-training.md) |
+| Historical translator refresher training | [Coverage details](professional-code/historical-translator-refresher-training.md) |
+| Certified general accountant permit regulation renumbering | [Coverage details](professional-code/cga-france-permit-renumbering.md) |

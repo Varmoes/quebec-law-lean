@@ -634,4 +634,12 @@ roots = [
   "QuebecLaw.ProfessionalCode.PhysiotherapistTrainingAttestationExamples",
   "QuebecLaw.ProfessionalCode.RadiologyPermitsExamples",
   "QuebecLaw.ProfessionalCode.SocialWorkTechnicianReservedActivityExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalHumanResourcesOrderGovernanceExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalMedicalTechnologistElectionsExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalOrderElectionSchedulesExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalPracticalNurseElectionsExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalPsychologistElectoralRegionsExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalPsychologistGovernanceExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalTechnologistRefresherTrainingExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalTranslatorRefresherTrainingExamples",
 ]
