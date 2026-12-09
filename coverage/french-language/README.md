@@ -2,14 +2,15 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-11-articles.csv)
 
-The wiki accounts for the first 97 of 482 numbered section entries in the
-December 2026 export, through section 40 and its inserted sections.
-It records 93 mechanically checked partial models and four repealed entries.
-The [preamble](preamble.md) has a separate partial model.
+The wiki accounts for the first 233 of 482 numbered section entries in the
+December 2026 export, through section 109. It records 205 mechanically
+checked partial models, 27 repealed entries and one replaced entry. This covers
+all of Title I and the first 12 entries of Title II. The
+[preamble](preamble.md) has a separate partial model.
 
 | Title | Indexed sections | Partial Lean models |
 |---|---:|---:|
-| I. Status of the French language | 221 | 93 |
+| I. Status of the French language | 221 | 205 |
 | II. Linguistic officialization, toponymy, civil administration compliance and francization | 95 | 0 |
 | II.1. Minister of the French Language and Ministère de la Langue française | 29 | 0 |
 | II.2. Francisation Québec | 4 | 0 |
@@ -27,6 +28,13 @@ The [preamble](preamble.md) has a separate partial model.
 - [Administrative language exceptions and recognized bodies](administrative-language-exceptions.md) (sections 22–25)
 - [Recognized bodies, francophone mobility and State language policy](recognition-and-state-language-policy.md) (sections 26–29.24)
 - [French in professional services and permits](professional-services-and-permits.md) (sections 30–40.3)
+- [Workplace language rights, recourse and related duties](workplace-rights-and-recourse.md) (sections 41–50.2)
+- [Language of commerce and business](commerce-and-business-language.md) (sections 51–60)
+- [Enterprise names and language of instruction](enterprise-names-and-instruction.md) (sections 61–73.1)
+- [Instruction eligibility, college enrolment and language policy adoption](instruction-eligibility-and-college-enrolment.md) (sections 74–88.1.1)
+- [Education language policies, integration and statutory priority](education-policies-and-common-language.md) (sections 88.2–88.16)
+- [Bilingual texts, publication and interpretation](bilingual-texts-and-interpretation.md) (sections 89–92)
+- [General rules and Indigenous exemptions](general-rules-and-indigenous-exemptions.md) (sections 93–109)
 
 Later sections are indexed. The three schedules, historical versions,
 version applicability and legal review remain open.

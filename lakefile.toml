@@ -368,4 +368,13 @@ roots = [
   "QuebecLaw.FrenchLanguage.AdministrativeLanguageExceptionsExamples",
   "QuebecLaw.FrenchLanguage.RecognitionAndStateLanguagePolicyExamples",
   "QuebecLaw.FrenchLanguage.ProfessionalServicesAndPermitsExamples",
+  "QuebecLaw.FrenchLanguage.WorkplaceRightsAndRecourseExamples",
+  "QuebecLaw.FrenchLanguage.CommerceAndBusinessLanguageExamples",
+  "QuebecLaw.FrenchLanguage.EnterpriseNamesAndInstructionExamples",
+  "QuebecLaw.FrenchLanguage.SchoolInstructionEligibilityExamples",
+  "QuebecLaw.FrenchLanguage.CollegeInstructionAndEnrolmentExamples",
+  "QuebecLaw.FrenchLanguage.EducationPolicyAdoptionExamples",
+  "QuebecLaw.FrenchLanguage.EducationPoliciesAndCommonLanguageExamples",
+  "QuebecLaw.FrenchLanguage.BilingualTextsAndInterpretationExamples",
+  "QuebecLaw.FrenchLanguage.GeneralRulesAndIndigenousExemptionsExamples",
 ]
