@@ -31,6 +31,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Police Act](police/README.md)
 - [Act respecting administrative justice](administrative-justice/README.md)
 - [Courts of Justice Act](courts-of-justice/README.md)
+- [Court of Appeal Reference Act](court-of-appeal-references/README.md)
+- [Act respecting payment of certain witnesses](witness-payments/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -60,6 +62,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Police Act | 514 | 30 | 458 |
 | Act respecting administrative justice | 220 | 5 | 211 |
 | Courts of Justice Act | 527 | 44 | 255 |
+| Court of Appeal Reference Act | 7 | 0 | 6 |
+| Act respecting payment of certain witnesses | 4 | 0 | 3 |
 | **9,299** | **714** | **7,997** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
@@ -88,6 +92,8 @@ The [Professional Code statute inventory](professional-code/code-inventory.md) r
 
 The [Courts of Justice Act](courts-of-justice/README.md) has seven checked partial schedule models.
 
-The project has **10,814** partial models in total.
+The Court of Appeal Reference Act and the Act respecting payment of certain witnesses each have a checked partial Repeal Schedule model. Both statutes have one provision that ceased to have effect.
+
+The project has **10,825** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

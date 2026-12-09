@@ -750,3 +750,5 @@ import QuebecLaw.CourtsOfJustice.OathsCourtRecordsAndPensionEligibility
 import QuebecLaw.CourtsOfJustice.JudicialPensionBenefitsAndTransfers
 import QuebecLaw.CourtsOfJustice.AdministrativePeaceJusticePowers
 import QuebecLaw.CourtsOfJustice.PresidingJusticePowers
+import QuebecLaw.CourtOfAppealReferences.ReferencesAndOpinions
+import QuebecLaw.WitnessPayments.AllowancesAndFees
