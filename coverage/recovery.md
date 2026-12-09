@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 2,017 numbered archive entries and 62 schedules across 77 regulations. Of these, 1,899 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 118 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [Professional Code statute inventory](professional-code/code-inventory.md) also records 211 checked partial statute models through section 95.1 and three checked partial schedule models. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 2,017 numbered archive entries and 62 schedules across 77 regulations. Of these, 1,899 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 118 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [Professional Code statute inventory](professional-code/code-inventory.md) also records 395 checked partial statute models across Chapters I–IV and VIII–IX and three checked partial schedule models. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |

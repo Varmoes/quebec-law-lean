@@ -699,4 +699,11 @@ roots = [
   "QuebecLaw.ProfessionalCode.ProfessionalStatusAndBoardElectionsExamples",
   "QuebecLaw.ProfessionalCode.StatutorySchedulesExamples",
   "QuebecLaw.ProfessionalCode.TrainingCoordinationAndOrderScopeExamples",
+  "QuebecLaw.ProfessionalCode.DisciplinaryComplaintsAndCaseManagementExamples",
+  "QuebecLaw.ProfessionalCode.DisciplinaryHearingsAndAppealsExamples",
+  "QuebecLaw.ProfessionalCode.DisciplinePanelAndSyndicInquiryExamples",
+  "QuebecLaw.ProfessionalCode.OrderRegulationGovernanceAndDisclosureExamples",
+  "QuebecLaw.ProfessionalCode.ProfessionalInspectionAndDisciplinaryCouncilsExamples",
+  "QuebecLaw.ProfessionalCode.StatutoryProtectionsFundingAndFinalRulesExamples",
+  "QuebecLaw.ProfessionalCode.TribunalAppealsAndDisciplinaryNoticesExamples",
 ]
