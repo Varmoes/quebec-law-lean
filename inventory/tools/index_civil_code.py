@@ -10,15 +10,15 @@ from zipfile import ZipFile
 LANGUAGES = ("FR", "EN")
 
 
-def articles(archive, language):
-    member = f"Statutes/CCQ-1991/{language}/CCQ-1991_{language}.xml"
+def articles(archive, instrument, language):
+    member = f"Statutes/{instrument}/{language}/{instrument}_{language}.xml"
     candidates = [name for name in archive.namelist() if name.replace("\\", "/") == member]
     if len(candidates) != 1:
         raise ValueError(f"Expected one XML member for {member}")
 
     body = ET.fromstring(archive.read(candidates[0])).find("./Statute/Body")
     if body is None:
-        raise ValueError(f"Missing Civil Code body in {member}")
+        raise ValueError(f"Missing statute body in {member}")
 
     result = {}
     for book, group in enumerate(body.findall("./Group1-Part"), start=1):
@@ -37,9 +37,10 @@ def articles(archive, language):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("archive", help="official statutes ZIP file")
+    parser.add_argument("--instrument", default="CCQ-1991", help="publisher instrument code")
     args = parser.parse_args()
     with ZipFile(args.archive) as archive:
-        french, english = [articles(archive, language) for language in LANGUAGES]
+        french, english = [articles(archive, args.instrument, language) for language in LANGUAGES]
 
     if french.keys() != english.keys():
         raise ValueError("The French and English article codes differ")
@@ -56,9 +57,9 @@ def main():
             raise ValueError(f"Book mismatch for {code}")
         anchor = quote(code, safe=":_")
         writer.writerow([
-            "CCQ-1991", code, book, label_fr, label_en, id_fr, id_en, date_fr, date_en,
-            f"https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#{anchor}",
-            f"https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#{anchor}",
+            args.instrument, code, book, label_fr, label_en, id_fr, id_en, date_fr, date_en,
+            f"https://www.legisquebec.gouv.qc.ca/fr/document/lc/{quote(args.instrument)}#{anchor}",
+            f"https://www.legisquebec.gouv.qc.ca/en/document/cs/{quote(args.instrument)}#{anchor}",
         ])
 
 

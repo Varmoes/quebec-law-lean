@@ -291,4 +291,11 @@ roots = [
   "QuebecLaw.Property.AdministrationInventoryAndDelegationExamples",
   "QuebecLaw.Property.AdministrationInvestmentsAndAccountsExamples",
   "QuebecLaw.Property.AdministrationTerminationAndAccountingExamples",
+  "QuebecLaw.CivilProcedure.PrivateDisputeResolutionExamples",
+  "QuebecLaw.CivilProcedure.CourtsAndPublicAccessExamples",
+  "QuebecLaw.CivilProcedure.ConductAndCommonRulesExamples",
+  "QuebecLaw.CivilProcedure.AppealsAndSubjectMatterJurisdictionExamples",
+  "QuebecLaw.CivilProcedure.VenueAndAbuseOfProcedureExamples",
+  "QuebecLaw.CivilProcedure.ContemptAndCourtAdministrationExamples",
+  "QuebecLaw.CivilProcedure.ClerksAndAttorneyGeneralExamples",
 ]

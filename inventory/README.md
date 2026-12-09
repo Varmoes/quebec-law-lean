@@ -89,3 +89,19 @@ Expected archive SHA-256
 The bilingual article index contains metadata only. To inspect the official
 text for this edition, read the `CCQ-1991_FR.xml` and `CCQ-1991_EN.xml`
 members of the statutes archive. The links in the CSV point to the live Code.
+
+## Code of Civil Procedure article inventory
+
+The [bilingual article index](2026-12-08/c-25.01-articles.csv) lists all 876
+article entries across eight books in the December 2026 export. It uses the
+same columns and publisher metadata as the Civil Code inventory. The index
+includes inserted and repealed article entries present in the archive and
+excludes the preliminary provision and historical versions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-25.01 > /tmp/c-25.01-articles.csv
+cmp /tmp/c-25.01-articles.csv inventory/2026-12-08/c-25.01-articles.csv
+```
+
+See the [Code of Civil Procedure coverage wiki](../coverage/civil-procedure/README.md)
+for modeled provisions and remaining work.

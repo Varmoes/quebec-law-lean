@@ -7,17 +7,16 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 ## Browse coverage
 
 - [Civil Code of Québec](civil-code/README.md)
+- [Code of Civil Procedure](civil-procedure/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
 ## Current counts
 
-| Measure | Count |
-|---|---:|
-| Civil Code article entries indexed individually | 3,524 |
-| Repealed article entries recorded | 68 |
-| Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 3,456 |
-| Provisions with a mechanically verified partial model | 3,456 |
-| Provisions with recorded legal review | 0 |
-| Provisions complete for declared scope | 0 |
+| Instrument | Article entries indexed | Repealed entries recorded | Mechanically checked partial models |
+|---|---:|---:|---:|
+| Civil Code of Québec | 3,524 | 68 | 3,456 |
+| Code of Civil Procedure | 876 | 0 | 80 |
+| **Total** | **4,400** | **68** | **3,536** |
+
+No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
