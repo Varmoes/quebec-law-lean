@@ -36,4 +36,9 @@ roots = [
   "QuebecLaw.Obligations.UnjustEnrichmentAndConditionsExamples",
   "QuebecLaw.Obligations.EffectsOfConditionsAndTermsExamples",
   "QuebecLaw.Obligations.TermsAndJointObligationsExamples",
+  "QuebecLaw.Obligations.SolidaryDebtorsExamples",
+  "QuebecLaw.Obligations.SolidaryContributionAndCreditorsExamples",
+  "QuebecLaw.Obligations.AlternativeAndFacultativeObligationsExamples",
+  "QuebecLaw.Obligations.GeneralPaymentExamples",
+  "QuebecLaw.Obligations.PaymentImputationAndTenderExamples",
 ]

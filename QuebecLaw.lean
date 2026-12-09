@@ -51,3 +51,8 @@ import QuebecLaw.Obligations.ManagementAndUnduePayment
 import QuebecLaw.Obligations.UnjustEnrichmentAndConditions
 import QuebecLaw.Obligations.EffectsOfConditionsAndTerms
 import QuebecLaw.Obligations.TermsAndJointObligations
+import QuebecLaw.Obligations.SolidaryDebtors
+import QuebecLaw.Obligations.SolidaryContributionAndCreditors
+import QuebecLaw.Obligations.AlternativeAndFacultativeObligations
+import QuebecLaw.Obligations.GeneralPayment
+import QuebecLaw.Obligations.PaymentImputationAndTender

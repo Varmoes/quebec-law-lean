@@ -2,10 +2,10 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The 150 articles in the current scope (1371–1520) are indexed and have
+The 210 articles in the current scope (1371–1580) are indexed and have
 partial, mechanically checked Lean models. This covers the general provisions,
 contract classification and formation, interpretation, effects, civil liability, management of another’s affairs, unjust enrichment,
-and the initial rules on conditional, term, joint, and indivisible obligations.
+obligation modalities, and payment through tender and creditor default.
 
 ## Topics
 
@@ -24,7 +24,12 @@ and the initial rules on conditional, term, joint, and indivisible obligations.
 - [Unjust enrichment and conditions](enrichment-and-conditions.md) (articles 1493–1502)
 - [Effects of conditions and suspensive terms](effects-of-conditions-and-terms.md) (articles 1503–1512)
 - [Terms, joint obligations, and divisibility](terms-and-joint-obligations.md) (articles 1513–1520)
+- [Solidary debtors](solidary-debtors.md) (articles 1521–1532)
+- [Solidary contribution and creditors](solidary-contribution-and-creditors.md) (articles 1533–1544)
+- [Alternative and facultative obligations and payment basics](alternative-and-facultative.md) (articles 1545–1556)
+- [General payment rules](general-payment.md) (articles 1557–1568)
+- [Payment imputation, tender, and creditor default](payment-imputation-and-tender.md) (articles 1569–1580)
 
-Further obligation modalities, applicability across versions, and legal review
-remain open. See [general leases](../general-leases/README.md)
+The remaining performance provisions, applicability across versions, and legal
+review remain open. See [general leases](../general-leases/README.md)
 for rules specific to lease contracts.
