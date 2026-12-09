@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 43 |
-| Provisions with a mechanically verified partial model | 43 |
+| Provisions with a partial Lean model | 57 |
+| Provisions with a mechanically verified partial model | 57 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -80,6 +80,72 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1975 | Effect of abandonment with belongings or abandonment of an uninhabitable dwelling without notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1976 | Resiliation and prior notice under an employment-related lease. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1977 | Renewal after a late refusal of resiliation and resulting rent application period. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1978 | Duty to clear movable effects and referral to forgotten-property rules. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1978.1 | Date required in a dwelling lease assignment notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1979 | Student occupancy eligibility and the summer-only exclusion. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1980 | Student renewal notice periods and relocation requirements. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1981 | Student sublease and assignment restrictions. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1982 | Student-housing resiliation eligibility and relative notice and contest periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1983 | Automatic termination when studies end or enrollment ceases. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1984 | Low-rental housing classification and the register and list exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1985 | Application register, eligibility list and vacancy duties. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1986 | Review of applications and eligibility listings. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1987 | Review of misallocation and potential housing orders. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1988 | Allocation following a misrepresentation. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1989 | Re-entry on the eligibility list and contest reference event. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1990 | Relocation to an appropriate unit and review of notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1978–1978.1 departure and assignment notices
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1978 | Distinguishes the duty to clear non-lessor-owned movable effects and referral to the Book on Property when effects remain after lease end or abandonment. | Assess ownership and classify effects. Determine how the forgotten-property procedures in articles 944–946 apply. |
+| 1978.1 | A dwelling lease assignment notice must state the assignment date fixed by the lessee. | Check the other article 1870 requirements, effective notice, and consequences of deficiencies. |
+
+Both languages record publisher dates `19990401` for article 1978 and
+`20240221` for article 1978.1.
+[Articles 1978–1978.1](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1978)
+· [Model](QuebecLaw/ResidentialLease/DepartureAfterLease.lean)
+· [Examples](QuebecLaw/ResidentialLease/DepartureAfterLeaseExamples.lean)
+
+### Articles 1979–1983 student housing
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1979 | Full-time study at the leasing institution, or full-time study at an institution for leases from recognized owners. Excludes summer-only leases. | Verify regulatory recognition, enrollment and lease classification. |
+| 1980 | Selects the one-month or three-to-six-month renewal notice period. Checks serious reasons, comparable dwelling type, neighbourhood and rent for relocation. | Determine actual deadline and evidence of comparable relocation. |
+| 1981 | Institution leases cannot be subleased or assigned. Recognized-owner leases require owner consent. | Assess consent and other applicable assignment rules. |
+| 1982 | Provider resiliation when full-time study ends, reciprocal route for a person studying who leases from an institution, and relative one-month notice and contest periods. | Verify effective notice, exact dates, whether additional requirements carry over to the reciprocal route, and the merits of a contest. |
+| 1983 | An institution lease ends by operation of law when studies finish or enrollment at that institution ceases. | Verify triggering dates and interaction with article 1982. |
+
+Both languages record publisher date `20240221` for articles 1979–1983.
+[Articles 1979–1983](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1979)
+· [Model](QuebecLaw/ResidentialLease/StudentHousing.lean)
+· [Examples](QuebecLaw/ResidentialLease/StudentHousingExamples.lean)
+
+### Articles 1984–1990 low-rental housing allocation
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1984 | Checks the three paths to low-rental status and the exception to application register and list rules for a qualifying association selection where SHQ contributes to rent. | Derive qualifying ownership, subsidy, bylaw rent, and association status. |
+| 1985 | Checks current registers and lists and the obligation to offer vacant units to eligible listed people in line with the bylaws. | Formalize the relevant allocation bylaws and their interaction with local bylaws. |
+| 1986 | Selects the one-month reference event and potential corrective order for denial, removal or misclassification. | Determine bylaw compliance, evidence and actual dates. |
+| 1987 | Checks one-month review eligibility, ordinary and urgent housing orders, and excess rent on equivalent housing. | Establish entitlement, urgency, equivalent housing and the court order. |
+| 1988 | Checks a timely application within two months of learning of the misrepresentation, and whether it changed the allocation or terms. | Establish the causal counterfactual, discovery and filing dates. |
+| 1989 | Checks right to seek re-entry and selects the reference event for a one-month challenge. | Verify how receipt of notice applies to a wrong-category allocation and compute the dates. |
+| 1990 | Checks appropriate relocation on three months' notice and one-month review from receipt. | Verify the unit and actual service and review dates. |
+
+French publisher metadata is `19990401` throughout articles 1984–1990.
+English metadata is `20151101` for articles 1984 and 1988, `20140501` for
+articles 1985–1987 and 1989, and `20160406` for article 1990.
+Version applicability and Québec jurist review remain pending for the
+departure, student-housing and low-rental models above.
+[Articles 1984–1990](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1984)
+· [Eligibility model](QuebecLaw/ResidentialLease/LowRentalEligibility.lean)
+· [Eligibility examples](QuebecLaw/ResidentialLease/LowRentalEligibilityExamples.lean)
+· [Continuation model](QuebecLaw/ResidentialLease/LowRentalContinuation.lean)
+· [Continuation examples](QuebecLaw/ResidentialLease/LowRentalContinuationExamples.lean)
 
 ### Articles 1975–1977 further lease resiliation coverage
 

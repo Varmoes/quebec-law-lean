@@ -13,6 +13,10 @@ import QuebecLaw.ResidentialLease.RepossessionProcedure
 import QuebecLaw.ResidentialLease.RepossessionConsequences
 import QuebecLaw.ResidentialLease.LeaseResiliation
 import QuebecLaw.ResidentialLease.AdditionalResiliationExamples
+import QuebecLaw.ResidentialLease.DepartureAfterLeaseExamples
+import QuebecLaw.ResidentialLease.StudentHousingExamples
+import QuebecLaw.ResidentialLease.LowRentalEligibilityExamples
+import QuebecLaw.ResidentialLease.LowRentalContinuationExamples
 
 namespace QuebecLaw.ResidentialLease
 

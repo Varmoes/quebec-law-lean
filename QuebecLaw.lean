@@ -14,3 +14,7 @@ import QuebecLaw.ResidentialLease.RepossessionProcedure
 import QuebecLaw.ResidentialLease.RepossessionConsequences
 import QuebecLaw.ResidentialLease.LeaseResiliation
 import QuebecLaw.ResidentialLease.AdditionalResiliation
+import QuebecLaw.ResidentialLease.DepartureAfterLease
+import QuebecLaw.ResidentialLease.StudentHousing
+import QuebecLaw.ResidentialLease.LowRentalEligibility
+import QuebecLaw.ResidentialLease.LowRentalContinuation
