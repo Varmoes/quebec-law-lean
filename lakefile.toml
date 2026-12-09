@@ -438,4 +438,11 @@ roots = [
   "QuebecLaw.LabourStandards.ProhibitedPracticesAndHarassmentComplaintsExamples",
   "QuebecLaw.LabourStandards.HarassmentAndDismissalRemediesExamples",
   "QuebecLaw.LabourStandards.PenalRecordsAndObstructionExamples",
+  "QuebecLaw.LabourStandards.PenalLiabilityAndFinalProvisionsExamples",
+  "QuebecLaw.LabourStandards.TransitionalAndFinalProvisionsExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.DefinitionsAndApplicationExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.WorkerRightsAndRefusalExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.WorkRefusalFollowupExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.ProtectiveReassignmentAndEmployerClaimsExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.WorkerAndEmployerDutiesExamples",
 ]

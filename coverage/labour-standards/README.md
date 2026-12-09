@@ -2,9 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/n-1.1-articles.csv)
 
-The wiki accounts for the first 313 of 353 numbered entries in the December
-2026 export, through section 140.1. It records 255 mechanically checked
-partial Lean models, 54 repealed entries and four replaced entries.
+The wiki accounts for all 353 numbered entries in the December 2026 export. It records 278 mechanically checked partial models, 57 repeals, seven integrated amendments, six omissions, four replacements and one section that ceased to have effect.
 
 - [Definitions and scope of labour standards](definitions-and-scope.md) (sections 1–4)
 - [Commission functions and repealed institutional provisions](commission-functions.md) (sections 5–20)
@@ -25,5 +23,7 @@ partial Lean models, 54 repealed entries and four replaced entries.
 - [Prohibited practices and psychological harassment complaints](prohibited-practices-and-harassment-complaints.md) (sections 122–123.14)
 - [Psychological harassment and dismissal remedies](harassment-and-dismissal-remedies.md) (sections 123.15–135)
 - [Penal provisions on records, interference and specified standards](penal-records-and-obstruction.md) (sections 136–140.1)
+- [Penal liability, limitation and final provisions](penal-liability-and-final-provisions.md) (sections 141–150)
+- [Transitional and final provisions](transitional-and-final-provisions.md) (sections 151–172)
 
-Later sections are indexed. Version applicability and legal review remain open.
+The transitional and final provisions page also records both unnumbered schedules. Schedule I was repealed. The Repeal Schedules have a partial Lean model. Historical applicability, version pinning and legal review remain open.

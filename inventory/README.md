@@ -178,3 +178,17 @@ cmp /tmp/n-1.1-articles.csv inventory/2026-12-08/n-1.1-articles.csv
 
 See the [labour standards coverage wiki](../coverage/labour-standards/README.md)
 for modeled provisions and remaining work.
+
+## Act respecting occupational health and safety section inventory
+
+The [bilingual section index](2026-12-08/s-2.1-articles.csv) lists all 522
+numbered entries in the December 2026 export, in source order, with publisher
+metadata and links for both language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-2.1 > /tmp/s-2.1-articles.csv
+cmp /tmp/s-2.1-articles.csv inventory/2026-12-08/s-2.1-articles.csv
+```
+
+See the [occupational health and safety coverage wiki](../coverage/occupational-health-and-safety/README.md)
+for modeled provisions and remaining work.
