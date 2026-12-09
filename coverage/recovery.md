@@ -15,5 +15,7 @@ The entries below are draft restorations. The current workspace has no Lean tool
 | Sheriff’s juror summons forms | [Provision and schedule details](jurors/sheriff-summons-forms.md) |
 | Québec–France social worker permits | [Provision and schedule details](professional-code/france-social-worker-permits.md) |
 | Guidance counsellor training attestation | [Provision and schedule details](professional-code/guidance-counsellor-training-attestation.md) |
+| Historical dental hygienists’ order governance | [Provision and schedule details](professional-code/historical-dental-hygienist-governance.md) |
+| Historical professional inspection of dietitians and nutritionists | [Provision and schedule details](professional-code/historical-dietitian-inspection.md) |
 | Historical occupational therapist elections | [Provision and schedule details](professional-code/historical-occupational-therapist-elections.md) |
 | Historical translator order elections | [Provision and schedule details](professional-code/historical-translator-order-elections.md) |
