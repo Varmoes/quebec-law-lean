@@ -243,4 +243,11 @@ roots = [
   "QuebecLaw.Successions.OpeningAndQualificationsExamples",
   "QuebecLaw.Successions.SeisinAndOptionExamples",
   "QuebecLaw.Successions.AcceptanceExamples",
+  "QuebecLaw.Successions.RenunciationExamples",
+  "QuebecLaw.Successions.IntestateDevolutionAndKinshipExamples",
+  "QuebecLaw.Successions.RepresentationAndDescendantsExamples",
+  "QuebecLaw.Successions.AscendantsAndCollateralsExamples",
+  "QuebecLaw.Successions.CollateralDevolutionAndSupportExamples",
+  "QuebecLaw.Successions.DevolutionToStateAndWillsExamples",
+  "QuebecLaw.Successions.TestamentaryCapacityAndFormExamples",
 ]

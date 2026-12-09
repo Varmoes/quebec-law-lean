@@ -258,3 +258,10 @@ import QuebecLaw.Family.ParentalAuthority
 import QuebecLaw.Successions.OpeningAndQualifications
 import QuebecLaw.Successions.SeisinAndOption
 import QuebecLaw.Successions.Acceptance
+import QuebecLaw.Successions.Renunciation
+import QuebecLaw.Successions.IntestateDevolutionAndKinship
+import QuebecLaw.Successions.RepresentationAndDescendants
+import QuebecLaw.Successions.AscendantsAndCollaterals
+import QuebecLaw.Successions.CollateralDevolutionAndSupport
+import QuebecLaw.Successions.DevolutionToStateAndWills
+import QuebecLaw.Successions.TestamentaryCapacityAndForm
