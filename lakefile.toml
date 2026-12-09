@@ -145,4 +145,11 @@ roots = [
   "QuebecLaw.Obligations.HypothecSurrenderAndPossessionExamples",
   "QuebecLaw.Obligations.HypothecTakingInPaymentAndSaleExamples",
   "QuebecLaw.Obligations.HypothecJudicialSaleAndExtinctionExamples",
+  "QuebecLaw.Evidence.EvidenceBurdenAndNoticeExamples",
+  "QuebecLaw.Evidence.AuthenticEvidenceExamples",
+  "QuebecLaw.Evidence.PrivateAndTechnologicalWritingsExamples",
+  "QuebecLaw.Evidence.TestimonyPresumptionsAndAdmissionsExamples",
+  "QuebecLaw.Evidence.EvidenceAdmissibilityExamples",
+  "QuebecLaw.Evidence.EvidencePriorStatementsExamples",
+  "QuebecLaw.Prescription.GeneralRulesExamples",
 ]

@@ -160,3 +160,10 @@ import QuebecLaw.Obligations.HypothecExerciseAndNotice
 import QuebecLaw.Obligations.HypothecSurrenderAndPossession
 import QuebecLaw.Obligations.HypothecTakingInPaymentAndSale
 import QuebecLaw.Obligations.HypothecJudicialSaleAndExtinction
+import QuebecLaw.Evidence.EvidenceBurdenAndNotice
+import QuebecLaw.Evidence.AuthenticEvidence
+import QuebecLaw.Evidence.PrivateAndTechnologicalWritings
+import QuebecLaw.Evidence.TestimonyPresumptionsAndAdmissions
+import QuebecLaw.Evidence.EvidenceAdmissibility
+import QuebecLaw.Evidence.EvidencePriorStatements
+import QuebecLaw.Prescription.GeneralRules
