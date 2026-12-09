@@ -174,3 +174,10 @@ import QuebecLaw.Prescription.AcquisitivePrescription
 import QuebecLaw.Prescription.ExtinctivePrescription
 import QuebecLaw.PublicationOfRights.PublicationAndEffect
 import QuebecLaw.PublicationOfRights.Rank
+import QuebecLaw.PublicationOfRights.AdvanceRegistration
+import QuebecLaw.PublicationOfRights.RegistryOrganization
+import QuebecLaw.PublicationOfRights.RegistrationPapers
+import QuebecLaw.PublicationOfRights.VerificationAndSuccession
+import QuebecLaw.PublicationOfRights.SpecialRegistrationApplications
+import QuebecLaw.PublicationOfRights.RegistrarDuties
+import QuebecLaw.PublicationOfRights.CadastreAndDescriptions

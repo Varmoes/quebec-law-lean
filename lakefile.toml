@@ -159,4 +159,11 @@ roots = [
   "QuebecLaw.Prescription.ExtinctivePrescriptionExamples",
   "QuebecLaw.PublicationOfRights.PublicationAndEffectExamples",
   "QuebecLaw.PublicationOfRights.RankExamples",
+  "QuebecLaw.PublicationOfRights.AdvanceRegistrationExamples",
+  "QuebecLaw.PublicationOfRights.RegistryOrganizationExamples",
+  "QuebecLaw.PublicationOfRights.RegistrationPapersExamples",
+  "QuebecLaw.PublicationOfRights.VerificationAndSuccessionExamples",
+  "QuebecLaw.PublicationOfRights.SpecialRegistrationApplicationsExamples",
+  "QuebecLaw.PublicationOfRights.RegistrarDutiesExamples",
+  "QuebecLaw.PublicationOfRights.CadastreAndDescriptionsExamples",
 ]
