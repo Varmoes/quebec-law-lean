@@ -2,9 +2,9 @@
 
 [Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
-The first 651 of the 876 article entries in the December 2026 export have
+The first 768 of the 876 article entries in the December 2026 export have
 partial, mechanically checked Lean models. This covers every entry in Books
-One through Six and the first eight entries in Book Seven, through article 611.
+One through Seven and the first 73 entries in Book Eight, through article 728.
 Version applicability and legal review remain open.
 
 | Book | Indexed article entries | Partial Lean models |
@@ -15,8 +15,8 @@ Version applicability and legal review remain open.
 | 4. Judgment, application for revocation and appeal | 70 | 70 |
 | 5. Rules applicable to certain civil matters | 132 | 132 |
 | 6. Special procedures | 118 | 118 |
-| 7. Private dispute prevention and resolution processes | 52 | 8 |
-| 8. Execution of judgments | 181 | 0 |
+| 7. Private dispute prevention and resolution processes | 52 | 52 |
+| 8. Execution of judgments | 181 | 73 |
 
 ## Topic pages
 
@@ -62,6 +62,13 @@ Version applicability and legal review remain open.
 - [Class action notices, conduct and judgments](class-action-notices-and-judgments.md) (articles 579–592)
 - [Class action recovery and appeal](class-action-recovery-and-appeal.md) (articles 593–604)
 - [Mediation process](mediation-process.md) (articles 605–611)
+- [Mediation settlement and arbitrator appointment](mediation-settlement-and-arbitrator-appointment.md) (articles 612–630)
+- [Arbitration procedure, awards, and homologation](arbitration-procedure-and-awards.md) (articles 631–650)
+- [Foreign arbitration and voluntary execution](foreign-arbitration-and-voluntary-execution.md) (articles 651–668)
+- [Execution duties and notices](execution-duties-and-notices.md) (articles 669–686)
+- [Enforcement, seizure and exemptions](enforcement-and-seizure-exemptions.md) (articles 687–704)
+- [Property seizure and garnishment](property-seizure-and-garnishment.md) (articles 705–722)
+- [Seizure of securities and technological media](securities-and-technological-media.md) (articles 723–728)
 
 Later articles are indexed in the inventory. The preliminary provision and
 historical versions remain open.

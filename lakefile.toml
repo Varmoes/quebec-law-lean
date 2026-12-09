@@ -333,4 +333,11 @@ roots = [
   "QuebecLaw.CivilProcedure.ClassActionNoticesAndJudgmentsExamples",
   "QuebecLaw.CivilProcedure.ClassActionRecoveryAndAppealExamples",
   "QuebecLaw.CivilProcedure.MediationProcessExamples",
+  "QuebecLaw.CivilProcedure.MediationSettlementAndArbitratorAppointmentExamples",
+  "QuebecLaw.CivilProcedure.ArbitrationProcedureAndAwardsExamples",
+  "QuebecLaw.CivilProcedure.ForeignArbitrationAndVoluntaryExecutionExamples",
+  "QuebecLaw.CivilProcedure.ExecutionDutiesAndNoticesExamples",
+  "QuebecLaw.CivilProcedure.EnforcementAndSeizureExemptionsExamples",
+  "QuebecLaw.CivilProcedure.PropertySeizureAndGarnishmentExamples",
+  "QuebecLaw.CivilProcedure.SecuritiesAndTechnologicalMediaExamples",
 ]
