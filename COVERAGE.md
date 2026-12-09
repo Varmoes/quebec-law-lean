@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 57 |
-| Provisions with a mechanically verified partial model | 57 |
+| Provisions with a partial Lean model | 67 |
+| Provisions with a mechanically verified partial model | 67 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -95,6 +95,50 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1988 | Allocation following a misrepresentation. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1989 | Re-entry on the eligibility list and contest reference event. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1990 | Relocation to an appropriate unit and review of notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1991 | Loss of automatic renewal when low-rental allocation eligibility ceases. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1992 | Rent-increase notice and review of rent fixed contrary to the bylaws. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1993 | Contest and deemed acceptance of modification or resiliation. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1994 | Rent reduction after a change and restoration of prior rent. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1995 | Assignment and subletting restrictions and lessee resiliation notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1996 | Delivery and maintenance of a mobile-home site. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1997 | Prohibition on requiring the lessor to move the mobile home. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1998 | Prohibited restrictions and alienation notice for a mobile home. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1999 | Transaction charges and the mandate exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 2000 | Site lease effect when a mobile home is acquired. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1991–1995 low-rental lease changes
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1991 | Loss of automatic renewal after cohabitation ceases or the lessee dies, when a protected occupant no longer meets allocation conditions. The lessor's route calls for three months' notice before expiry. | Establish occupancy rights and regulatory allocation eligibility. Compute actual notice dates. |
+| 1992 | No amount disclosure or lessee response duty for an increase notice. Two-month review after rent is fixed when it conflicts with SHQ bylaws. | Formalize those bylaws and measure the review period. |
+| 1993 | Distinguishes modification and resiliation notices, challenges within a month of receipt, and the corresponding deemed acceptance if the recipient fails to file. | Establish notice validity, receipt and occupancy status. |
+| 1994 | Tests reduction eligibility given a request and qualifying income or household change, court application if the lessor refuses or neglects, restoration when income reaches the former level, and one-month review. | Determine rent under the bylaws and verify comparable income and household facts. |
+| 1995 | A low-rental lessee cannot assign or sublet. Lessee resiliation requires three months' notice. | Determine service and actual resiliation date. |
+
+French XML metadata is `19990401` for articles 1991–1995. English metadata
+is `20140501` for article 1991 and `19990401` for articles 1992–1995.
+[Articles 1991–1995](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1991)
+· [Model](QuebecLaw/ResidentialLease/LowRentalLeaseChanges.lean)
+· [Examples](QuebecLaw/ResidentialLease/LowRentalLeaseChangesExamples.lean)
+
+### Articles 1996–2000 mobile-home site leases
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1996 | Both delivery and maintenance must conform to applicable land-use standards. | Formalize the relevant statutory standards and assess evidence. |
+| 1997 | A lessor cannot require that the lessor perform a move. | Assess the actual lease terms or demands. |
+| 1998 | Prohibits restricting home replacement, alienation or leasing and requiring the lessor to act as or select a mandatary. Alienation requires immediate notice. | Assess contract terms and whether notice was immediate. |
+| 1999 | A transaction-based demand for money is barred unless the lessor is the lessee's mandatary for that transaction. | Establish the mandate and reason for the demand. |
+| 2000 | The acquirer becomes lessee of the site unless timely notice of intent to leave is given within a month after acquisition. | Establish acquisition and actual notice dates. |
+
+French XML metadata is `19990401` for all five articles. English metadata
+is `20140501` for articles 1996–1997 and `19990401` for articles 1998–2000.
+Historical applicability and Québec jurist review remain pending for both groups.
+[Articles 1996–2000](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1996)
+· [Model](QuebecLaw/ResidentialLease/MobileHomeSiteLease.lean)
+· [Examples](QuebecLaw/ResidentialLease/MobileHomeSiteLeaseExamples.lean)
 
 ### Articles 1978–1978.1 departure and assignment notices
 
