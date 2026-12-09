@@ -2,7 +2,7 @@
 
 [Municipal courts](README.md) · [Coverage home](../README.md)
 
-The December 2026 instrument lists mark chapter C-72.01 repealed. This page records the older snapshot for historical use. See the [chapter status and sources](README.md).
+This page models the archived chapter snapshot. Current applicability remains unverified. See the [chapter status and sources](README.md).
 
 Archive positions 136–178 include 20 sections with partial models, 16 integrated amendments, four repealed sections, two inoperative entries and one omission. The operative transfer and execution rules are modeled as transitions triggered by an effective order.
 

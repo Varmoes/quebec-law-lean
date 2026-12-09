@@ -105,7 +105,7 @@ The municipal courts batch has two checked partial schedule models. The Court Ba
 
 The former Municipal Courts Act and Jurors Act each have a checked partial repeal schedule model. Each archive records one provision that ceased to have effect.
 
-The December 2026 instrument lists mark C-72.01 and J-2 repealed. Their counts include historical models of older archived wording.
+The instrument lists and chapter XML leave current applicability unresolved for C-72.01 and J-2. The counts reflect models of the archived wording.
 
 The project has **11,207** partial models in total.
 

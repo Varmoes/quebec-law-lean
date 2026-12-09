@@ -2,7 +2,7 @@
 
 [Municipal courts coverage](README.md)
 
-The December 2026 instrument lists mark chapter C-72.01 repealed. This page records the older snapshot for historical use. See the [chapter status and sources](README.md).
+This page models the archived chapter snapshot. Current applicability remains unverified. See the [chapter status and sources](README.md).
 
 The bilingual December 8, 2026 Données Québec archive supplies the publisher identifiers and version dates below. The [Lean model](../../QuebecLaw/MunicipalCourts/Transition.lean) and [checked examples](../../QuebecLaw/MunicipalCourts/TransitionExamples.lean) use the archived transition snapshot. Independent legal review, historical charter boundaries and appointments, calendar anniversary calculation, tariff instruments and commencement orders remain open.
 

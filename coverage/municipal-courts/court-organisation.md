@@ -2,7 +2,7 @@
 
 [Municipal courts coverage](README.md)
 
-The December 2026 instrument lists mark chapter C-72.01 repealed. This page records the older snapshot for historical use. See the [chapter status and sources](README.md).
+This page models the archived chapter snapshot. Current applicability remains unverified. See the [chapter status and sources](README.md).
 
 This topic covers archive positions 46–90 in the French and English consolidations dated 2024-07-01. Ten provisions have partial Lean models. Twenty-six entries carry replacement markers and nine are repealed in both editions. The archive markers give no direct section-by-section destinations. The earlier replacement date on section 47 is preserved separately from the 2024 replacement dates.
 
