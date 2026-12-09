@@ -277,3 +277,33 @@ cmp /tmp/p-39.3-articles.csv inventory/2026-12-08/p-39.3-articles.csv
 
 See the [workplace trainees coverage wiki](../coverage/workplace-trainees/README.md)
 for modeled provisions and remaining work.
+
+## Disclosure and reprisal protection section inventories
+
+The bilingual indexes list all [31 reprisal protection entries](2026-12-08/p-33.01-articles.csv)
+and [76 public-body disclosure entries](2026-12-08/d-11.1-articles.csv),
+with source order, publisher metadata and links for both languages.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-33.01 > /tmp/p-33.01-articles.csv
+cmp /tmp/p-33.01-articles.csv inventory/2026-12-08/p-33.01-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-11.1 > /tmp/d-11.1-articles.csv
+cmp /tmp/d-11.1-articles.csv inventory/2026-12-08/d-11.1-articles.csv
+```
+
+See the [reprisal protection wiki](../coverage/disclosure-reprisals/README.md)
+and [public-body disclosure wiki](../coverage/disclosure-of-wrongdoings/README.md).
+
+## National Holiday Act section inventory
+
+The [bilingual section index](2026-12-08/f-1.1-articles.csv) lists all 21
+numbered entries in source order, with publisher metadata and links for both
+language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-1.1 > /tmp/f-1.1-articles.csv
+cmp /tmp/f-1.1-articles.csv inventory/2026-12-08/f-1.1-articles.csv
+```
+
+See the [National Holiday Act coverage wiki](../coverage/national-holiday/README.md)
+for modeled provisions and the Repeal Schedule.

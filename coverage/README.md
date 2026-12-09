@@ -20,6 +20,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting collective agreement decrees](collective-agreement-decrees/README.md)
 - [Construction labour relations Act](construction-labour/README.md)
 - [Act to ensure the protection of trainees in the workplace](workplace-trainees/README.md)
+- [Act to facilitate the disclosure of wrongdoings relating to public bodies](disclosure-of-wrongdoings/README.md)
+- [Act respecting protection against reprisals related to the disclosure of wrongdoings](disclosure-reprisals/README.md)
+- [National Holiday Act](national-holiday/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -41,7 +44,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting collective agreement decrees | 93 | 3 | 89 |
 | Construction labour relations Act | 415 | 43 | 341 |
 | Act to ensure the protection of trainees in the workplace | 43 | 0 | 39 |
-| **8,255** | **672** | **7,152** |
+| Act to facilitate the disclosure of wrongdoings relating to public bodies | 76 | 4 | 53 |
+| Act respecting protection against reprisals related to the disclosure of wrongdoings | 31 | 0 | 31 |
+| National Holiday Act | 21 | 2 | 11 |
+| **8,383** | **678** | **7,247** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -53,11 +59,12 @@ The Tribunal inventory also records 111 integrated amendments, 14 omissions and 
 The Pay Equity Act inventory also records three integrated amendments and one omission.
 One collective agreement decrees provision ceased to have effect.
 The construction labour relations inventory also records 30 replacements and one provision that ceased to have effect. The workplace trainees inventory also records three integrated amendments and one omission.
-Fifty-nine additional partial models cover the two codes’ preliminary
+The public-body disclosure inventory also records 17 integrated amendments, one replacement and one omission. The National Holiday Act inventory also records five integrated amendments, two omissions and one provision that ceased to have effect.
+Sixty additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
-both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees and the construction labour relations Act.
-The project has **7,211** partial models in total.
+both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act.
+The project has **7,307** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

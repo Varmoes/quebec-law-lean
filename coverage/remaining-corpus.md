@@ -39,6 +39,9 @@
 | Act respecting collective agreement decrees | Partial Lean models | The [collective agreement decrees wiki](collective-agreement-decrees/README.md) accounts for all 93 numbered entries and the Repeal Schedule. |
 | Construction labour relations Act | Partial Lean models | The [construction labour wiki](construction-labour/README.md) accounts for the 415 numbered entries and the Repeal Schedules. |
 | Act to ensure the protection of trainees in the workplace | Partial Lean models | The [workplace trainees wiki](workplace-trainees/README.md) accounts for all 43 numbered entries. |
+| Act to facilitate the disclosure of wrongdoings relating to public bodies | Partial Lean models | The [disclosure wiki](disclosure-of-wrongdoings/README.md) accounts for all 76 numbered entries. |
+| Act respecting protection against reprisals related to the disclosure of wrongdoings | Partial Lean models | The [reprisal protection wiki](disclosure-reprisals/README.md) accounts for all 31 numbered entries. |
+| National Holiday Act | Partial Lean models | The [national holiday wiki](national-holiday/README.md) accounts for all 21 numbered entries and the Repeal Schedule. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
