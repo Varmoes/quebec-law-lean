@@ -152,4 +152,11 @@ roots = [
   "QuebecLaw.Evidence.EvidenceAdmissibilityExamples",
   "QuebecLaw.Evidence.EvidencePriorStatementsExamples",
   "QuebecLaw.Prescription.GeneralRulesExamples",
+  "QuebecLaw.Prescription.RenunciationAndNaturalInterruptionExamples",
+  "QuebecLaw.Prescription.CivilInterruptionExamples",
+  "QuebecLaw.Prescription.SuspensionExamples",
+  "QuebecLaw.Prescription.AcquisitivePrescriptionExamples",
+  "QuebecLaw.Prescription.ExtinctivePrescriptionExamples",
+  "QuebecLaw.PublicationOfRights.PublicationAndEffectExamples",
+  "QuebecLaw.PublicationOfRights.RankExamples",
 ]

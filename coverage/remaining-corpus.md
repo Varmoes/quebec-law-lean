@@ -19,6 +19,7 @@
 | Civil Code of Québec, gaming and wagering, transaction and arbitration | Partial Lean models | See [gaming and wagering](civil-code/gaming-and-wagering/README.md), [transaction](civil-code/transaction/README.md) and [arbitration](civil-code/arbitration/README.md). |
 | Civil Code of Québec, prior claims and hypothecs | Partial Lean models | See [prior claims and hypothecs](civil-code/prior-claims-and-hypothecs/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, evidence and prescription | Partial Lean models | See [evidence](civil-code/evidence/README.md) and [prescription](civil-code/prescription/README.md) for modeled scope and remaining work. |
+| Civil Code of Québec, publication of rights | Partial Lean models | See [publication of rights](civil-code/publication-of-rights/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

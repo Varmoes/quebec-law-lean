@@ -167,3 +167,10 @@ import QuebecLaw.Evidence.TestimonyPresumptionsAndAdmissions
 import QuebecLaw.Evidence.EvidenceAdmissibility
 import QuebecLaw.Evidence.EvidencePriorStatements
 import QuebecLaw.Prescription.GeneralRules
+import QuebecLaw.Prescription.RenunciationAndNaturalInterruption
+import QuebecLaw.Prescription.CivilInterruption
+import QuebecLaw.Prescription.Suspension
+import QuebecLaw.Prescription.AcquisitivePrescription
+import QuebecLaw.Prescription.ExtinctivePrescription
+import QuebecLaw.PublicationOfRights.PublicationAndEffect
+import QuebecLaw.PublicationOfRights.Rank

@@ -28,3 +28,4 @@ covers all ten books in the December 8, 2026 export.
 - [Prior claims and hypothecs](prior-claims-and-hypothecs/README.md)
 - [Evidence](evidence/README.md)
 - [Prescription](prescription/README.md)
+- [Publication of rights](publication-of-rights/README.md)
