@@ -770,3 +770,7 @@ import QuebecLaw.CivilProcedure.HistoricalSmallClaimsEnforcementFees
 import QuebecLaw.CourtBailiffs.HistoricalBailiffProfessionalInspection
 import QuebecLaw.CourtBailiffs.BailiffTrustAccountsAndIndemnity
 import QuebecLaw.PenalProcedure.Schedules
+import QuebecLaw.PenalProcedure.ScopeAndService
+import QuebecLaw.PenalProcedure.ServiceAndWitnesses
+import QuebecLaw.PenalProcedure.Evidence
+import QuebecLaw.PenalProcedure.PenalAppealInitiation
