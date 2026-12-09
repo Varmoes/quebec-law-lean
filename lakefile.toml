@@ -473,4 +473,11 @@ roots = [
   "QuebecLaw.IndustrialAccidents.IncomeReplacementAdjustmentsExamples",
   "QuebecLaw.IndustrialAccidents.GrossIncomeAndSpecialIndemnitiesExamples",
   "QuebecLaw.IndustrialAccidents.BodilyInjuryAndDeathBenefitsExamples",
+  "QuebecLaw.IndustrialAccidents.DependantsExpensesAndRevalorizationExamples",
+  "QuebecLaw.IndustrialAccidents.RevalorizationAndIndemnityPaymentsExamples",
+  "QuebecLaw.IndustrialAccidents.IndemnityPaymentsAndEarlyRehabilitationExamples",
+  "QuebecLaw.IndustrialAccidents.RehabilitationAndAdaptationsExamples",
+  "QuebecLaw.IndustrialAccidents.HomeAssistanceAndVocationalRehabilitationExamples",
+  "QuebecLaw.IndustrialAccidents.VocationalRehabilitationAndTemporaryAssignmentExamples",
+  "QuebecLaw.IndustrialAccidents.RehabilitationAndHealthServicesExamples",
 ]

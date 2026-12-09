@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/a-3.001-articles.csv)
 
-The December 2026 export contains 800 numbered entries. The wiki tracks the first 134 through section 101.1, including 126 mechanically checked partial models, one repeal and seven replacements.
+The December 2026 export contains 800 numbered entries. The wiki tracks the first 243 through section 195, including 230 mechanically checked partial models, six repeals and seven replacements.
 
 - [Purpose, definitions and territorial scope](purpose-and-scope.md) (sections 1–8.4)
 - [Deemed workers and voluntary registration](deemed-workers-and-registration.md) (sections 9–24)
@@ -12,5 +12,12 @@ The December 2026 export contains 800 numbered entries. The wiki tracks the firs
 - [Income replacement adjustments, deductions and insurable earnings](income-replacement-adjustments.md) (sections 52–66)
 - [Gross income and special income replacement indemnities](gross-income-and-special-indemnities.md) (sections 67–82)
 - [Bodily injury and death benefits](bodily-injury-and-death-benefits.md) (sections 83–101.1)
+- [Dependants’ indemnities, expenses and revalorization](dependants-expenses-and-revalorization.md) (sections 102–117)
+- [Revalorization and indemnity payments](revalorization-and-indemnity-payments.md) (sections 118–131)
+- [Indemnity payments and early rehabilitation](indemnity-payments-and-early-rehabilitation.md) (sections 132–145.5)
+- [Rehabilitation plans and adaptations](rehabilitation-and-adaptations.md) (sections 146–155.1)
+- [Home assistance, vocational rehabilitation and return to work](home-assistance-and-vocational-rehabilitation.md) (sections 156–170.4)
+- [Vocational rehabilitation and temporary assignment](vocational-rehabilitation-and-temporary-assignment.md) (sections 171–183)
+- [Rehabilitation measures and health services](rehabilitation-and-health-services.md) (sections 184–195)
 
 Later sections are indexed. The Act’s schedules, version applicability and legal review remain open.
