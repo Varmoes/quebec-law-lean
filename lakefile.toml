@@ -585,4 +585,13 @@ roots = [
   "QuebecLaw.Police.PoliceEthicsIntakeAndConciliationExamples",
   "QuebecLaw.Police.EthicsConciliationAndInvestigationsExamples",
   "QuebecLaw.Police.OathsAndRepealScheduleExamples",
+  "QuebecLaw.Police.EthicsInvestigationsAndReviewExamples",
+  "QuebecLaw.Police.InterprovincialComplaintsAndEthicsTribunalExamples",
+  "QuebecLaw.Police.PoliceEthicsHearingsExamples",
+  "QuebecLaw.Police.EthicsDecisionsAndAppealsExamples",
+  "QuebecLaw.Police.EthicsAppealsAndRemissionExamples",
+  "QuebecLaw.Police.PoliceInternalDisciplineAndDutiesExamples",
+  "QuebecLaw.Police.MinisterialReportingAndInspectionExamples",
+  "QuebecLaw.Police.SureteScheduleServicesExamples",
+  "QuebecLaw.Police.CensusAreasExamples",
 ]

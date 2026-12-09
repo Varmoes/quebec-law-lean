@@ -600,3 +600,12 @@ import QuebecLaw.Police.ConstablesAndProfessionalDuties
 import QuebecLaw.Police.PoliceEthicsIntakeAndConciliation
 import QuebecLaw.Police.EthicsConciliationAndInvestigations
 import QuebecLaw.Police.OathsAndRepealSchedule
+import QuebecLaw.Police.EthicsInvestigationsAndReview
+import QuebecLaw.Police.InterprovincialComplaintsAndEthicsTribunal
+import QuebecLaw.Police.PoliceEthicsHearings
+import QuebecLaw.Police.EthicsDecisionsAndAppeals
+import QuebecLaw.Police.EthicsAppealsAndRemission
+import QuebecLaw.Police.PoliceInternalDisciplineAndDuties
+import QuebecLaw.Police.MinisterialReportingAndInspection
+import QuebecLaw.Police.SureteScheduleServices
+import QuebecLaw.Police.CensusAreas

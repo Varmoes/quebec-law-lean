@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/p-13.1-articles.csv)
 
-The wiki accounts for the first 239 of 514 numbered entries in the December 2026 export, through section 168. It records 228 mechanically checked partial models and 11 repeals. Later numbered entries are indexed. The wiki also records all eight schedules, with partial models for Schedules A, B and D and the Repeal Schedule.
+The wiki accounts for the first 373 of 514 numbered entries in the December 2026 export, through section 275. It records 359 mechanically checked partial models and 14 repeals. Later numbered entries are indexed. The wiki also records all eight schedules, with partial models for seven schedules. Schedule G is indexed.
 
 - [Professional training and the police school](professional-training-and-police-school.md) (sections 1–20)
 - [Police school governance and training commission](school-governance-and-training.md) (sections 21–40)
@@ -15,7 +15,14 @@ The wiki accounts for the first 239 of 514 numbered entries in the December 2026
 - [Special constables and professional duties](constables-and-professional-duties.md) (sections 105–126)
 - [Police ethics intake and conciliation](ethics-intake-and-conciliation.md) (sections 127–147.1)
 - [Ethics conciliation and investigations](ethics-conciliation-and-investigations.md) (sections 148–168)
-- [Oaths and Repeal Schedule](oaths-and-repeal-schedule.md)
+- [Police ethics investigations and review](ethics-investigations-and-review.md) (sections 169–193)
+- [Interprovincial police complaints and the police ethics tribunal](interprovincial-complaints-and-ethics-tribunal.md) (sections 193.1–209)
+- [Police ethics hearings](police-ethics-hearings.md) (sections 210–230)
+- [Police ethics decisions, penalties and appeals](ethics-decisions-and-appeals.md) (sections 231–244.1)
+- [Police ethics appeals and remission](ethics-appeals-and-remission.md) (sections 245–255.11)
+- [Police internal discipline and duties](internal-discipline-and-duties.md) (sections 256–263.5)
+- [Ministerial reporting and inspection](ministerial-reporting-and-inspection.md) (sections 264–275)
+- [Schedules](oaths-and-repeal-schedule.md)
 
 The catalog title carries a repealed suffix. Both XML files carry an October 1, 2026 document date, and both statute status files say updated to October 15, 2026. The wiki tracks the provision-level XML markers. [English catalog](../../inventory/2026-12-08/liste_lois_regs_en_2026-12-08.csv) · [French status file](../../inventory/2026-12-08/Statutes_FR_Status.txt) · [English status file](../../inventory/2026-12-08/Statutes_EN_Status.txt)
 
