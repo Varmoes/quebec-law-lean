@@ -4,7 +4,7 @@
 
 Both editions of the December 8, 2026 statute archive contain 527 numbered entries and seven schedules. The statute's [schedule coverage](statutory-schedules.md) records checked partial Lean models for all seven schedules.
 
-The topic pages account for the first 360 numbered entries, through section 224.34. They record 255 checked partial models, 44 repeals, 57 replacements, three renumberings and one provision marked not in force. Another 167 numbered entries are indexed for modeling.
+The topic pages account for all 527 numbered entries through section 283. They record 407 checked partial models, 54 repeals, 61 replacements, three renumberings, one provision marked not in force and one that ceased to have effect.
 
 - [Court organization and Court of Appeal sittings](court-organization-and-appeal-sittings.md) (sections 1–20)
 - [Superior Court leadership and districts](superior-court-leadership-and-districts.md) (sections 21–48)
@@ -18,5 +18,11 @@ The topic pages account for the first 360 numbered entries, through section 224.
 - [Municipal judges and coordinating regions](municipal-judges-and-coordinating-regions.md) (sections 181–209)
 - [Oaths, court records and pension eligibility](oaths-court-records-and-pension-eligibility.md) (sections 210–224.5)
 - [Judicial pension benefits and transfers](judicial-pension-benefits-and-transfers.md) (sections 224.6–224.34)
+- [Part VI pension eligibility and survivor benefits](part-vi-pension-eligibility-and-survivors.md) (sections 224.35–244)
+- [Judicial pension refunds and legacy plan](judicial-pension-refunds-and-legacy-plan.md) (sections 244.1–246.12)
+- [Judicial pension indexing, administration and transfers](judicial-pension-indexing-and-transfers.md) (sections 246.13–246.28)
+- [Remuneration committee and Judicial Council](remuneration-committee-and-judicial-council.md) (sections 246.29–255.2)
+- [Judicial council ethics and inquiries](judicial-council-ethics-and-inquiries.md) (sections 255.3–274)
+- [Judicial inquiries, reporting and final provisions](inquiry-reporting-and-final-provisions.md) (sections 275–283)
 
 The [judicial pension partition regulation](judicial-pension-partition.md) is tracked separately. Version applicability and legal review remain open.

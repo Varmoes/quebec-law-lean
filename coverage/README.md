@@ -61,7 +61,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Anti-Corruption Act | 124 | 0 | 93 |
 | Police Act | 514 | 30 | 458 |
 | Act respecting administrative justice | 220 | 5 | 211 |
-| Courts of Justice Act | 527 | 44 | 255 |
+| Courts of Justice Act | 527 | 54 | 407 |
 | Court of Appeal Reference Act | 7 | 0 | 6 |
 | Act respecting payment of certain witnesses | 4 | 0 | 3 |
 | **9,299** | **714** | **7,997** |
@@ -94,6 +94,6 @@ The [Courts of Justice Act](courts-of-justice/README.md) has seven checked parti
 
 The Court of Appeal Reference Act and the Act respecting payment of certain witnesses each have a checked partial Repeal Schedule model. Both statutes have one provision that ceased to have effect.
 
-The project has **10,825** partial models in total.
+The project has **10,977** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

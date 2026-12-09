@@ -737,4 +737,10 @@ roots = [
   "QuebecLaw.CourtsOfJustice.PresidingJusticePowersExamples",
   "QuebecLaw.CourtOfAppealReferences.ReferencesAndOpinionsExamples",
   "QuebecLaw.WitnessPayments.AllowancesAndFeesExamples",
+  "QuebecLaw.CourtsOfJustice.InquiryReportingAndFinalProvisionsExamples",
+  "QuebecLaw.CourtsOfJustice.JudicialCouncilEthicsAndInquiriesExamples",
+  "QuebecLaw.CourtsOfJustice.JudicialPensionIndexingAndTransfersExamples",
+  "QuebecLaw.CourtsOfJustice.JudicialPensionRefundsAndLegacyPlanExamples",
+  "QuebecLaw.CourtsOfJustice.PartVIPensionEligibilityAndSurvivorsExamples",
+  "QuebecLaw.CourtsOfJustice.RemunerationCommitteeAndJudicialCouncilExamples",
 ]
