@@ -34,7 +34,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Court of Appeal Reference Act](court-of-appeal-references/README.md)
 - [Act respecting payment of certain witnesses](witness-payments/README.md)
 - [Act respecting municipal courts](municipal-courts/README.md)
-- [Court Bailiffs Act](court-bailiffs/court-bailiffs-act.md)
+- [Court Bailiffs Act](court-bailiffs/README.md)
 - [Jurors Act](jurors/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
@@ -109,6 +109,8 @@ The instrument lists and chapter XML leave current applicability unresolved for 
 
 One checked historical model covers [former small claims enforcement fees](civil-procedure/historical-small-claims-enforcement-fees.md). The [former Québec district practice rules](civil-procedure/historical-quebec-district-civil-practice-c25-r12.md) are tracked through their archive redirect.
 
-The project has **11,208** partial models in total.
+The court bailiff regulations add 80 checked numbered partial models and six checked partial schedule models. Two numbered entries are omitted. [Court bailiffs coverage](court-bailiffs/README.md)
+
+The project has **11,294** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

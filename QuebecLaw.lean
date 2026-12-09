@@ -767,3 +767,5 @@ import QuebecLaw.MunicipalCourts.Amendments
 import QuebecLaw.MunicipalCourts.Predecessor
 import QuebecLaw.Jurors.Act
 import QuebecLaw.CivilProcedure.HistoricalSmallClaimsEnforcementFees
+import QuebecLaw.CourtBailiffs.HistoricalBailiffProfessionalInspection
+import QuebecLaw.CourtBailiffs.BailiffTrustAccountsAndIndemnity
