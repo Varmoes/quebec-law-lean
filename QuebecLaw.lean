@@ -286,3 +286,10 @@ import QuebecLaw.Property.ImmovableAccession
 import QuebecLaw.Property.MovableAccessionAndNeighbourhood
 import QuebecLaw.Property.NeighbourAccessAndPassage
 import QuebecLaw.Property.CommonWallsAndOwnershipModalities
+import QuebecLaw.Property.SuperficiesAndIndivision
+import QuebecLaw.Property.IndivisionPartitionAndDividedCoownership
+import QuebecLaw.Property.CoownershipFractionsAndDeclaration
+import QuebecLaw.Property.CoOwnershipSyndicate
+import QuebecLaw.Property.CoownershipGovernance
+import QuebecLaw.Property.CoownershipTerminationAndSuperficies
+import QuebecLaw.Property.UsufructCreationAndEnjoyment

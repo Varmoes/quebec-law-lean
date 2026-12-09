@@ -271,4 +271,11 @@ roots = [
   "QuebecLaw.Property.MovableAccessionAndNeighbourhoodExamples",
   "QuebecLaw.Property.NeighbourAccessAndPassageExamples",
   "QuebecLaw.Property.CommonWallsAndOwnershipModalitiesExamples",
+  "QuebecLaw.Property.SuperficiesAndIndivisionExamples",
+  "QuebecLaw.Property.IndivisionPartitionAndDividedCoownershipExamples",
+  "QuebecLaw.Property.CoownershipFractionsAndDeclarationExamples",
+  "QuebecLaw.Property.CoOwnershipSyndicateExamples",
+  "QuebecLaw.Property.CoownershipGovernanceExamples",
+  "QuebecLaw.Property.CoownershipTerminationAndSuperficiesExamples",
+  "QuebecLaw.Property.UsufructCreationAndEnjoymentExamples",
 ]

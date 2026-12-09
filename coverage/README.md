@@ -16,7 +16,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 3,072 |
-| Provisions with a mechanically verified partial model | 3,072 |
+| Provisions with a partial Lean model | 3,213 |
+| Provisions with a mechanically verified partial model | 3,213 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
