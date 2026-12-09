@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 889 numbered archive entries and 44 schedules across 36 regulations. Of these, 811 numbered entries and 44 schedules have partial Lean models. The pages give the disposition of the remaining 78 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 1,138 numbered archive entries and 48 schedules across 43 regulations. Of these, 1,054 numbered entries and 48 schedules have partial Lean models. The pages give the disposition of the remaining 84 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -48,3 +48,10 @@ The restored topics below account for 889 numbered archive entries and 44 schedu
 | Chartered administrator fees and public duties | [Coverage details](professional-code/chartered-administrator-fees-and-public-duties.md) |
 | Translator, terminologist and interpreter duties to clients | [Coverage details](professional-code/translator-client-duties.md) |
 | Translator ethics, secrecy and advertising | [Coverage details](professional-code/translator-ethics-secrecy-and-advertising.md) |
+| Historical professional inspection of chartered administrators | [Coverage details](professional-code/historical-chartered-administrator-inspection.md) |
+| Historical certified general accountant records on cessation | [Coverage details](professional-code/historical-accountant-cessation-records.md) |
+| Historical guidance counsellor professional inspection | [Coverage details](professional-code/historical-guidance-counsellor-inspection.md) |
+| Former guidance counselling and psychoeducation records | [Coverage details](professional-code/former-guidance-psychoeducation-records.md) |
+| Historical criminologist inspection | [Coverage details](professional-code/historical-criminologist-inspection.md) |
+| Historical occupational therapist inspections | [Coverage details](professional-code/historical-occupational-therapist-inspections.md) |
+| Revised occupational therapist inspection regulation | [Coverage details](professional-code/revised-occupational-therapist-inspection.md) |

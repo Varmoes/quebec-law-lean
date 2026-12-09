@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Recovery register](../recovery.md)
 
-The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Twenty-nine have numbered coverage, 41 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Thirty-six have numbered coverage, 34 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -48,3 +48,13 @@ The [regulation inventory](regulation-inventory.md) lists all 71 Professional Co
 - [Chartered administrator fees and public duties](chartered-administrator-fees-and-public-duties.md)
 - [Translator, terminologist and interpreter duties to clients](translator-client-duties.md)
 - [Translator ethics, secrecy and advertising](translator-ethics-secrecy-and-advertising.md)
+
+## Inspection and recordkeeping
+
+- [Historical professional inspection of chartered administrators](historical-chartered-administrator-inspection.md)
+- [Historical certified general accountant records on cessation](historical-accountant-cessation-records.md)
+- [Historical guidance counsellor professional inspection](historical-guidance-counsellor-inspection.md)
+- [Former guidance counselling and psychoeducation records](former-guidance-psychoeducation-records.md)
+- [Historical criminologist inspection](historical-criminologist-inspection.md)
+- [Historical occupational therapist inspections](historical-occupational-therapist-inspections.md)
+- [Revised occupational therapist inspection regulation](revised-occupational-therapist-inspection.md)

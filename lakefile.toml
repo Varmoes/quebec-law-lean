@@ -649,4 +649,11 @@ roots = [
   "QuebecLaw.ProfessionalCode.OrderContributionAndHistoricalDirectorAllowancesExamples",
   "QuebecLaw.ProfessionalCode.TranslatorClientDutiesExamples",
   "QuebecLaw.ProfessionalCode.TranslatorEthicsSecrecyAndAdvertisingExamples",
+  "QuebecLaw.ProfessionalCode.FormerGuidancePsychoeducationRecordsExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalAccountantCessationRecordsExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalCharteredAdministratorInspectionExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalCriminologistInspectionExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalGuidanceCounsellorInspectionExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalOccupationalTherapistInspectionsExamples",
+  "QuebecLaw.ProfessionalCode.RevisedOccupationalTherapistInspectionExamples",
 ]
