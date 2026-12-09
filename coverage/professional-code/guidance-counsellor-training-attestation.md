@@ -1,6 +1,6 @@
 # Guidance counsellor training attestation
 
-[Professional Code coverage](README.md) · [Coverage home](../README.md)
+[Recovery register](../recovery.md)
 
 Ten numbered sections and two schedules. Nine sections and both schedules have partial models. Section 10 is omitted. The English-labeled archive is a placeholder containing earlier French text. This model follows the later French version. The placeholder points to section 37.1 paragraph 1.3.1(b) while the French text points to 1.3(b). Section 3 and the schedules update some uses of assessment terminology to diagnosis in French.
 
@@ -21,7 +21,7 @@ Ten numbered sections and two schedules. Nine sections and both schedules have p
 
 ## Sources and checks
 
-- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%2065.1) · [English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%2065.1) · [Provision inventory](../../inventory/2026-12-08/c-26-r.65.1-articles.csv)
+- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%2065.1) · [English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%2065.1)
 - [Lean model](../../QuebecLaw/ProfessionalCode/GuidanceCounsellorTrainingAttestation.lean) · [Examples](../../QuebecLaw/ProfessionalCode/GuidanceCounsellorTrainingAttestationExamples.lean)
 
 Legal review pending.
