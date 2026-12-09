@@ -110,3 +110,10 @@ import QuebecLaw.Obligations.UndeclaredPartnershipBasics
 import QuebecLaw.Obligations.UndeclaredPartnershipTermination
 import QuebecLaw.Obligations.AssociationGovernance
 import QuebecLaw.Obligations.AssociationLiabilityAndLiquidation
+import QuebecLaw.Obligations.DepositCustody
+import QuebecLaw.Obligations.DepositLiability
+import QuebecLaw.Obligations.InnkeeperDeposit
+import QuebecLaw.Obligations.Sequestration
+import QuebecLaw.Obligations.LoanFormationAndUse
+import QuebecLaw.Obligations.LoanLossAndRepayment
+import QuebecLaw.Obligations.SuretyshipFormation

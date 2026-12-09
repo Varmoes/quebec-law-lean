@@ -17,3 +17,6 @@ covers all ten books in the December 8, 2026 export.
 - [Contracts of enterprise or for services](enterprise-and-services/README.md)
 - [Mandate](mandate/README.md)
 - [Partnerships and associations](partnerships/README.md)
+- [Deposit](deposit/README.md)
+- [Loan](loan/README.md)
+- [Suretyship](suretyship/README.md)

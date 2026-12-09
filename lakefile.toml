@@ -95,4 +95,11 @@ roots = [
   "QuebecLaw.Obligations.UndeclaredPartnershipTerminationExamples",
   "QuebecLaw.Obligations.AssociationGovernanceExamples",
   "QuebecLaw.Obligations.AssociationLiabilityAndLiquidationExamples",
+  "QuebecLaw.Obligations.DepositCustodyExamples",
+  "QuebecLaw.Obligations.DepositLiabilityExamples",
+  "QuebecLaw.Obligations.InnkeeperDepositExamples",
+  "QuebecLaw.Obligations.SequestrationExamples",
+  "QuebecLaw.Obligations.LoanFormationAndUseExamples",
+  "QuebecLaw.Obligations.LoanLossAndRepaymentExamples",
+  "QuebecLaw.Obligations.SuretyshipFormationExamples",
 ]
