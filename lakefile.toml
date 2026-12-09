@@ -1,0 +1,9 @@
+name = "quebec-law-lean"
+defaultTargets = ["QuebecLaw", "NoticeExamples"]
+
+[[lean_lib]]
+name = "QuebecLaw"
+
+[[lean_lib]]
+name = "NoticeExamples"
+roots = ["QuebecLaw.ResidentialLease.NoticeExamples"]

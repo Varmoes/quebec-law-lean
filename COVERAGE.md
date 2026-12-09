@@ -1,0 +1,74 @@
+# Québec law formalization coverage
+
+Updated December 9, 2026. This register reports the work recorded in this repository. The province-wide inventory is pending, so a province-wide completion percentage is unavailable.
+
+## Status criteria
+
+| Milestone | Evidence required |
+|---|---|
+| Indexed | Stable provision identifier and primary source link. |
+| Version pinned | Official text for the applicable version is archived or reproducibly identified, with effective dates and any transition rules that affect the model. |
+| Modeled | Lean definitions encode the stated scope and document inputs, assumptions, and gaps. |
+| Mechanically verified | The pinned Lean toolchain compiles the model, checks theorems for the stated properties, and checks examples for applicable branches and boundaries. |
+| Legally reviewed | A Québec jurist reviews the encoded interpretation, edge cases, and version applicability, with the review recorded. |
+| Complete for scope | All preceding milestones are met for the declared scope. Any residual scope is tracked separately. |
+
+## Current counts
+
+| Measure | Count |
+|---|---:|
+| Provisions indexed individually | 1 |
+| Provisions with a pinned official version | 0 |
+| Provisions with a partial Lean model | 1 |
+| Provisions with a mechanically verified partial model | 1 |
+| Provisions with recorded legal review | 0 |
+| Provisions complete for declared scope | 0 |
+
+## Civil Code of Québec
+
+| Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
+|---|---|---|---|---|---|---|---|
+| CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window and checking a supplied lead time. | Indexed | Pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Article 1942 branch coverage
+
+| Lease classification | Reference event | Inclusive lead time | Lean evidence |
+|---|---|---|---|
+| Fixed term of at least 12 months, other than a room | Lease expiry | 3–6 calendar months | Selector example |
+| Fixed term under 12 months, other than a room | Lease expiry | 1–2 calendar months | Selector example |
+| Indeterminate term, other than a room | Proposed modification | 1–2 calendar months | Selector example |
+| Room lease with a fixed term | Lease expiry | 10–20 days | Selector examples on both sides of the 12-month cutoff |
+| Room lease with an indeterminate term | Proposed modification | 10–20 days | Selector example |
+| Room classification missing | Pending fact | — | Missing-fact example |
+| Lease term classification missing | Pending fact | — | Missing-fact example |
+
+The model accepts an already classified lease for which article 1942 applies. The Boolean lead-time check is proved equivalent to the inclusive interval proposition for every window. Sample checks cover 9, 10, 20, and 21 days and a negative lead time. `lake build` compiles the model, theorem, and examples with Lean 4.19.0. [Model](QuebecLaw/ResidentialLease/Notice.lean) · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+The Tribunal administratif du logement's table confirmed the windows and reference events on December 9, 2026. LégisQuébec returned HTTP 502 when retrieving the Code, so the official text, amendment history, and version applicability still need verification. [Civil Code, art. 1942](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1942) · [Tribunal notice periods](https://www.tal.gouv.qc.ca/en/renewal-of-the-lease-and-fixing-of-rent/changing-a-condition-of-the-lease#table)
+
+### Open work in the pilot
+
+| Item | Status | Evidence required to close |
+|---|---|---|
+| Official text and version | Pending | Record the French and English text, effective interval, retrieval evidence, and applicable amendments or transitional provisions. |
+| Applicability and lease classification | Pending | Identify governing provisions and encode when the input lease and proposed modification fall under the rule. Check the 12-month classification boundary from concrete lease dates. |
+| Date calculation | Pending | Define how to derive the earliest and latest permissible notice dates, with calendar-month, leap-year, month-end, and year-crossing examples. |
+| Notice delivery and validity | Pending | Inventory related provisions and identify which date counts, what constitutes delivery, and which validity questions belong to the query. |
+| Historical rules | Pending | Record available versions and applicability. Add a version-sensitive example if the sourced rules differ in a way that changes the result. |
+| Legal review | Pending | Record a Québec jurist's review of the statutory interpretation, applicability, and examples. |
+
+## Remaining corpus
+
+| Source area | Inventory status | Known coverage |
+|---|---|---|
+| Civil Code of Québec, residential leases | Partial | Article 1942 is the sole provision currently indexed. Related provisions on renewal, notice content, and remedies await inventory. |
+| Civil Code of Québec, other provisions | Pending | No provisions recorded. |
+| Other Québec statutes | Pending | No instruments recorded. |
+| Québec regulations | Pending | No instruments recorded. |
+| Municipal bylaws | Pending | No municipalities or instruments recorded. |
+| Applicable federal and constitutional rules | Pending | No provisions recorded. |
+| Case law | Pending | No decisions or interpretive propositions recorded. |
+
+## Maintaining this register
+
+Update this file in the same change as an added or revised rule. Record the provision, version, modeled scope, Lean module, proof and example coverage, and review status. Record the source date and effective interval separately. Add residual work if only part of a provision is implemented, and reconcile the counts when a provision reaches a milestone.
