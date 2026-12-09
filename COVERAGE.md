@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 24 |
-| Provisions with a mechanically verified partial model | 24 |
+| Provisions with a partial Lean model | 29 |
+| Provisions with a mechanically verified partial model | 29 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -56,6 +56,30 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1958 | Restriction on repossession by an undivided co-owner. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1959 | Classification of the three statutory eviction grounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1959.1 | Senior tenant or spouse protection and repossession exceptions. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1960 | Relative repossession and eviction notice periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1961 | Required content for repossession and eviction notices, and later effective dates. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1962 | Lessee response and deemed refusal after one month without an effective response. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1963 | Application conditions and court authorization after refusal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1964 | Comparable alternative dwelling as a bar to repossession absent lessee consent. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1960–1964 repossession and eviction procedure
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1960 | One month before fixed-lease expiry for a term of at most six months. Six months before expiry for a longer fixed term, or six months before the proposed action in an indeterminate lease. | Establish the term and notice receipt dates, and compute calendar deadlines. |
+| 1961 | Checks date, beneficiary and applicable relationship for repossession, and date and reason for eviction. Both notices must reproduce article 1959.1. A qualifying seniors' facility eviction notice must also reproduce articles 1955.1 and 1959.2. Requires both lessee application and court authorization for a later date. | Assess text and service of the notice, classify the facility, and model the separate article 1959.2 conditions. |
+| 1962 | Distinguishes timely acceptance, timely refusal, a response window still open, and deemed refusal upon expiry without an effective response. | Compute the month from receipt and determine whether the response was effective. |
+| 1963 | Tests refusal, an application within one month, proof of the genuine purpose stated in the notice, and lawful works or change of destination for eviction. Requires court authorization before proceeding under this provision. | Verify receipt and refusal dates, evidence and procedural requirements, including the separate eviction moratorium. |
+| 1964 | Without consent, a qualifying available dwelling owned by the lessor bars repossession if it is of the same type, in the same neighbourhood, and at equivalent rent. | Assess ownership, availability, comparability and consent from evidence. |
+
+Publisher XML metadata is `19990401` for articles 1960 and 1964,
+`20220610` for article 1961, and `20240221` for articles 1962 and 1963,
+in both languages. The model relies on classified facts and relative periods.
+Version applicability and Québec jurist review remain pending.
+[Articles 1960–1964](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1960)
+· [Model](QuebecLaw/ResidentialLease/RepossessionProcedure.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1956–1959.1 low-rental housing, repossession, and eviction coverage
 
@@ -255,7 +279,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1959 and articles 1955.1 and 1959.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1964 and articles 1955.1 and 1959.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

@@ -9,6 +9,7 @@ import QuebecLaw.ResidentialLease.SubleaseOccupancy
 import QuebecLaw.ResidentialLease.RentFixingApplications
 import QuebecLaw.ResidentialLease.RentDetermination
 import QuebecLaw.ResidentialLease.RepossessionGrounds
+import QuebecLaw.ResidentialLease.RepossessionProcedure
 
 namespace QuebecLaw.ResidentialLease
 
@@ -357,5 +358,48 @@ example : article1959_1Bars (.repossessForBeneficiary 64 65 true) seniorAtThresh
     false := by decide
 example : article1959_1Bars (.repossessForBeneficiary 64 65 false) seniorAtThreshold none =
     true := by decide
+
+example : article1960NoticePeriod .fixedUpToSixMonths = ⟨.leaseExpiry, 1⟩ := rfl
+example : article1960NoticePeriod .fixedOverSixMonths = ⟨.leaseExpiry, 6⟩ := rfl
+example : article1960NoticePeriod .indeterminate = ⟨.proposedRepossessionOrEviction, 6⟩ := rfl
+
+example : (Article1961NoticeFacts.mk true true (.repossession true true)).checkContent =
+    true := by decide
+example : (Article1961NoticeFacts.mk true false (.repossession true true)).checkContent =
+    false := by decide
+example : (Article1961NoticeFacts.mk true true (.eviction true false false false)).checkContent =
+    true := by decide
+example : (Article1961NoticeFacts.mk true true (.eviction true true true false)).checkContent =
+    false := by decide
+example : (Article1961NoticeFacts.mk true true (.eviction true true true true)).checkContent =
+    true := by decide
+example : article1961MayPostpone true false = false := rfl
+example : article1961MayPostpone true true = true := rfl
+
+example : article1962Effect .accepts true = .accepted := rfl
+example : article1962Effect .refuses false = .refused := rfl
+example : article1962Effect .none false = .awaitingResponse := rfl
+example : article1962Effect .none true = .deemedRefusal := rfl
+
+private def genuineTimelyApplication : Article1963ApplicationFacts := ⟨true, true, true⟩
+
+example : genuineTimelyApplication.checkConditions .repossession = true := by decide
+example : genuineTimelyApplication.checkConditions (.eviction false) = false := by decide
+example : genuineTimelyApplication.checkConditions (.eviction true) = true := by decide
+example : Article1963ApplicationFacts.checkConditions
+    { genuineTimelyApplication with applicationWithinOneMonthOfRefusal := false } .repossession =
+    false := by decide
+example : genuineTimelyApplication.mayProceedAfterRefusal .repossession false =
+    false := by decide
+example : genuineTimelyApplication.mayProceedAfterRefusal .repossession true =
+    true := by decide
+
+private def qualifyingAlternativeDwelling : AlternativeDwellingFacts :=
+  ⟨true, true, true, true, true⟩
+
+example : article1964BarsRepossession false [qualifyingAlternativeDwelling] = true := by decide
+example : article1964BarsRepossession true [qualifyingAlternativeDwelling] = false := by decide
+example : article1964BarsRepossession false
+    [{ qualifyingAlternativeDwelling with equivalentRent := false }] = false := by decide
 
 end QuebecLaw.ResidentialLease
