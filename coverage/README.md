@@ -33,6 +33,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Courts of Justice Act](courts-of-justice/README.md)
 - [Court of Appeal Reference Act](court-of-appeal-references/README.md)
 - [Act respecting payment of certain witnesses](witness-payments/README.md)
+- [Act respecting municipal courts](municipal-courts/README.md)
+- [Court Bailiffs Act](court-bailiffs/court-bailiffs-act.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -49,7 +51,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting labour standards | 353 | 57 | 278 |
 | Act respecting occupational health and safety | 522 | 69 | 365 |
 | Act respecting industrial accidents and occupational diseases | 800 | 166 | 552 |
-| **Total** | Act to establish the Administrative Labour Tribunal | 284 | 1 | 155 |
+| Act to establish the Administrative Labour Tribunal | 284 | 1 | 155 |
 | Pay Equity Act | 177 | 24 | 149 |
 | Act respecting collective agreement decrees | 93 | 3 | 89 |
 | Construction labour relations Act | 415 | 43 | 341 |
@@ -64,7 +66,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Courts of Justice Act | 527 | 54 | 407 |
 | Court of Appeal Reference Act | 7 | 0 | 6 |
 | Act respecting payment of certain witnesses | 4 | 0 | 3 |
-| **9,299** | **714** | **7,997** |
+| Act respecting municipal courts | 258 | 15 | 63 |
+| Court Bailiffs Act | 38 | 0 | 29 |
+| **Total** | **9,595** | **729** | **8,089** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -94,6 +98,8 @@ The [Courts of Justice Act](courts-of-justice/README.md) has seven checked parti
 
 The Court of Appeal Reference Act and the Act respecting payment of certain witnesses each have a checked partial Repeal Schedule model. Both statutes have one provision that ceased to have effect.
 
-The project has **10,977** partial models in total.
+The municipal courts batch has two checked partial schedule models. The Court Bailiffs Act has one checked partial repeal schedule model.
+
+The project has **11,072** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

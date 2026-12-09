@@ -758,3 +758,7 @@ import QuebecLaw.CourtsOfJustice.JudicialPensionIndexingAndTransfers
 import QuebecLaw.CourtsOfJustice.JudicialPensionRefundsAndLegacyPlan
 import QuebecLaw.CourtsOfJustice.PartVIPensionEligibilityAndSurvivors
 import QuebecLaw.CourtsOfJustice.RemunerationCommitteeAndJudicialCouncil
+import QuebecLaw.MunicipalCourts.CourtOrganisation
+import QuebecLaw.MunicipalCourts.Proceedings
+import QuebecLaw.MunicipalCourts.Transition
+import QuebecLaw.CourtBailiffs.CourtBailiffsAct

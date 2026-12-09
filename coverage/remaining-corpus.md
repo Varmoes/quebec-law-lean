@@ -50,6 +50,8 @@
 | Courts of Justice Act | Partial Lean models | The [coverage wiki](courts-of-justice/README.md) accounts for the all 527 numbered entries and has checked partial models for all seven schedules. |
 | Court of Appeal Reference Act | Partial Lean models | The [coverage page](court-of-appeal-references/README.md) accounts for all seven numbered entries and the Repeal Schedule. |
 | Act respecting payment of certain witnesses | Partial Lean models | The [coverage page](witness-payments/README.md) accounts for all four numbered entries and the Repeal Schedule. |
+| Act respecting municipal courts | Partial Lean models | The [municipal courts wiki](municipal-courts/README.md) tracks provision batches and both schedules. |
+| Court Bailiffs Act | Partial Lean models | The [court bailiffs page](court-bailiffs/court-bailiffs-act.md) accounts for all 38 numbered entries and the Repeal Schedule. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
