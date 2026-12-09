@@ -39,3 +39,5 @@ eligibility and legal determinations.
 · [Code of Civil Procedure, English, articles 480–494](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-25.01#se:480)
 · [Model](../../QuebecLaw/CivilProcedure/SecurityRecordsAndInternationalProcedure.lean)
 · [Examples](../../QuebecLaw/CivilProcedure/SecurityRecordsAndInternationalProcedureExamples.lean)
+
+See the [Schedule I coverage](hague-service-convention.md) for the Hague Service Convention.

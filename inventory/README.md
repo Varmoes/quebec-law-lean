@@ -105,3 +105,18 @@ cmp /tmp/c-25.01-articles.csv inventory/2026-12-08/c-25.01-articles.csv
 
 See the [Code of Civil Procedure coverage wiki](../coverage/civil-procedure/README.md)
 for modeled provisions and remaining work.
+
+## Charter of human rights and freedoms section inventory
+
+The [bilingual section index](2026-12-08/c-12-articles.csv) lists all 162
+section entries in the December 2026 export. The shared extractor uses the
+`book` column for the ordinal of the Charter's seven source parts. The
+Charter's preamble is outside that numbered inventory.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-12 > /tmp/c-12-articles.csv
+cmp /tmp/c-12-articles.csv inventory/2026-12-08/c-12-articles.csv
+```
+
+See the [Charter coverage wiki](../coverage/charter-rights/README.md) for
+modeled provisions and remaining work.

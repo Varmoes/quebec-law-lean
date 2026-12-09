@@ -361,3 +361,11 @@ import QuebecLaw.CivilProcedure.CollocationAndTransitionalReferences
 import QuebecLaw.CivilProcedure.CompilationUpdate
 import QuebecLaw.CivilProcedure.TransitionalAndTerminologyRules
 import QuebecLaw.PreliminaryProvisions
+import QuebecLaw.CivilProcedure.HagueServiceRequest
+import QuebecLaw.CivilProcedure.HagueServiceChannelsAndDefault
+import QuebecLaw.CivilProcedure.HagueServiceGeneralClauses
+import QuebecLaw.CharterRights.FundamentalRights
+import QuebecLaw.CharterRights.EqualityAndDiscrimination
+import QuebecLaw.CharterRights.PoliticalRightsAndHearings
+import QuebecLaw.CharterRights.DetentionAndTrialRights
+import QuebecLaw.FinalProvisions

@@ -7,8 +7,8 @@ export. It records 823 mechanically checked partial Lean models, 50 integrated
 amendment entries, one repealed entry and two omitted entries.
 
 The [preliminary provision](preliminary-provision.md) has a separate partial
-model. Schedule I, the Hague Service Convention referred to in article 494,
-historical versions and legal review remain open.
+model. [Schedule I](hague-service-convention.md) tracks all 31 Hague Service
+Convention articles separately. Historical versions and legal review remain open.
 
 | Book | Indexed article entries | Partial Lean models |
 |---|---:|---:|

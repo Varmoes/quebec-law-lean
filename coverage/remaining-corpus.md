@@ -25,8 +25,9 @@
 | Civil Code of Québec, family | Partial Lean models | See [family](civil-code/family/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, successions | Partial Lean models | See [successions](civil-code/successions/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, property | Partial Lean models | See [property](civil-code/property/README.md) for modeled scope and remaining work. |
-| Civil Code of Québec, preliminary and final provisions and historical versions | Partial Lean model | The wiki covers the 3,524 article entries across the ten books in the December 2026 export. The [preliminary provision](civil-code/preliminary-provision.md) has a partial model. Final provisions, historical text, transition rules and provision-level version applicability remain open. |
-| Code of Civil Procedure | Partial Lean models | The [procedure wiki](civil-procedure/README.md) accounts for all 876 numbered article entries and has a separate partial model for the preliminary provision. Schedule I, historical versions and legal review remain open. |
+| Civil Code of Québec, preliminary and final provisions and historical versions | Partial Lean models | The wiki covers the 3,524 article entries across the ten books in the December 2026 export. It also records partial models for the preliminary and final provisions. Historical text, transition rules and provision-level version applicability remain open. |
+| Code of Civil Procedure | Partial Lean models | The [procedure wiki](civil-procedure/README.md) accounts for all 876 numbered article entries and has a separate partial model for the preliminary provision. It also tracks all 31 articles of Schedule I. Treaty implementation, historical versions and legal review remain open. |
+| Charter of human rights and freedoms | Partial Lean models | The [Charter wiki](charter-rights/README.md) tracks 45 of 162 indexed sections. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

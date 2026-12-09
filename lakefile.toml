@@ -346,4 +346,12 @@ roots = [
   "QuebecLaw.CivilProcedure.CompilationUpdateExamples",
   "QuebecLaw.CivilProcedure.TransitionalAndTerminologyRulesExamples",
   "QuebecLaw.PreliminaryProvisionsExamples",
+  "QuebecLaw.CivilProcedure.HagueServiceRequestExamples",
+  "QuebecLaw.CivilProcedure.HagueServiceChannelsAndDefaultExamples",
+  "QuebecLaw.CivilProcedure.HagueServiceGeneralClausesExamples",
+  "QuebecLaw.CharterRights.FundamentalRightsExamples",
+  "QuebecLaw.CharterRights.EqualityAndDiscriminationExamples",
+  "QuebecLaw.CharterRights.PoliticalRightsAndHearingsExamples",
+  "QuebecLaw.CharterRights.DetentionAndTrialRightsExamples",
+  "QuebecLaw.FinalProvisionsExamples",
 ]
