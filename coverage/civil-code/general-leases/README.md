@@ -25,3 +25,5 @@ When a lease concerns a dwelling, consult the
 [residential lease provisions](../residential-leases/README.md) for specific
 rules and exceptions. The models in this section check the general provisions
 within their stated assumptions.
+
+See also the [general obligations and contract rules](../obligations/README.md) for formation, interpretation and effects.

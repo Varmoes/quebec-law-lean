@@ -36,3 +36,12 @@ import QuebecLaw.GeneralLease.GeneralLeaseObligations
 import QuebecLaw.GeneralLease.GeneralLeaseRemediesAndTransfer
 import QuebecLaw.GeneralLease.GeneralLeaseTermination
 import QuebecLaw.GeneralLease.GeneralLeaseEndEffects
+import QuebecLaw.Obligations.ObligationAndContractBasics
+import QuebecLaw.Obligations.ContractTypesAndOffers
+import QuebecLaw.Obligations.ContractAcceptance
+import QuebecLaw.Obligations.ConsentDefects
+import QuebecLaw.Obligations.ContractValidity
+import QuebecLaw.Obligations.ContractInterpretation
+import QuebecLaw.Obligations.ContractEffectsBetweenParties
+import QuebecLaw.Obligations.ContractEffectsForThirdPersons
+import QuebecLaw.Obligations.SimulationAndCivilLiability

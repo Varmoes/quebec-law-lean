@@ -1,5 +1,5 @@
 name = "quebec-law-lean"
-defaultTargets = ["QuebecLaw", "NoticeExamples", "GeneralLeaseExamples"]
+defaultTargets = ["QuebecLaw", "NoticeExamples", "GeneralLeaseExamples", "ObligationsExamples"]
 
 [[lean_lib]]
 name = "QuebecLaw"
@@ -16,4 +16,18 @@ roots = [
   "QuebecLaw.GeneralLease.GeneralLeaseRemediesAndTransferExamples",
   "QuebecLaw.GeneralLease.GeneralLeaseTerminationExamples",
   "QuebecLaw.GeneralLease.GeneralLeaseEndEffectsExamples",
+]
+
+[[lean_lib]]
+name = "ObligationsExamples"
+roots = [
+  "QuebecLaw.Obligations.ObligationAndContractBasicsExamples",
+  "QuebecLaw.Obligations.ContractTypesAndOffersExamples",
+  "QuebecLaw.Obligations.ContractAcceptanceExamples",
+  "QuebecLaw.Obligations.ConsentDefectsExamples",
+  "QuebecLaw.Obligations.ContractValidityExamples",
+  "QuebecLaw.Obligations.ContractInterpretationExamples",
+  "QuebecLaw.Obligations.ContractEffectsBetweenPartiesExamples",
+  "QuebecLaw.Obligations.ContractEffectsForThirdPersonsExamples",
+  "QuebecLaw.Obligations.SimulationAndCivilLiabilityExamples",
 ]
