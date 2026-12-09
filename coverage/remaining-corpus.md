@@ -35,6 +35,7 @@
 | Act respecting occupational health and safety | Partial Lean models | The [occupational health and safety wiki](occupational-health-and-safety/README.md) accounts for all 522 numbered entries and the Repeal Schedules. |
 | Act respecting industrial accidents and occupational diseases | Partial Lean models | The [industrial accidents wiki](industrial-accidents/README.md) accounts for all 800 numbered entries and all ten schedules. |
 | Act to establish the Administrative Labour Tribunal | Partial Lean models | The [Tribunal wiki](administrative-labour-tribunal/README.md) accounts for all 284 numbered entries and Schedule I. |
+| Pay Equity Act | Partial Lean models | The [pay equity wiki](pay-equity/README.md) accounts for all 177 numbered entries and the Repeal Schedules. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

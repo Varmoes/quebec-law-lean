@@ -220,3 +220,17 @@ cmp /tmp/t-15.1-articles.csv inventory/2026-12-08/t-15.1-articles.csv
 
 See the [Tribunal coverage wiki](../coverage/administrative-labour-tribunal/README.md)
 for provision-level models, amendment destinations and the jurisdiction schedule.
+
+## Pay Equity Act section inventory
+
+The [bilingual section index](2026-12-08/e-12.001-articles.csv) lists all 177
+numbered entries in source order, with publisher metadata and links for
+both language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-12.001 > /tmp/e-12.001-articles.csv
+cmp /tmp/e-12.001-articles.csv inventory/2026-12-08/e-12.001-articles.csv
+```
+
+See the [Pay Equity Act coverage wiki](../coverage/pay-equity/README.md)
+for provision-level models and the Repeal Schedules.

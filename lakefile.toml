@@ -510,4 +510,12 @@ roots = [
   "QuebecLaw.AdministrativeLabourTribunal.CommissionAndTribunalTransitionsExamples",
   "QuebecLaw.AdministrativeLabourTribunal.LegacyProceedingsAndFinalTransitionExamples",
   "QuebecLaw.AdministrativeLabourTribunal.ScheduleJurisdictionExamples",
+  "QuebecLaw.PayEquity.ScopePlansAndEmployeeParticipationExamples",
+  "QuebecLaw.PayEquity.CommitteeAndPlanObligationsExamples",
+  "QuebecLaw.PayEquity.SectorCommitteesAndJobValuationExamples",
+  "QuebecLaw.PayEquity.CompensationAdjustmentsAndAuditExamples",
+  "QuebecLaw.PayEquity.CommissionAndAdvisoryCommitteeExamples",
+  "QuebecLaw.PayEquity.PayEquityComplaintsAndConciliationExamples",
+  "QuebecLaw.PayEquity.EnforcementAndLegacyPlansExamples",
+  "QuebecLaw.PayEquity.RepealSchedulesExamples",
 ]

@@ -45,3 +45,5 @@ The model covers all 31 operative entries in Schedule I and the opening rule for
 - [Checked examples](../../QuebecLaw/AdministrativeLabourTribunal/ScheduleJurisdictionExamples.lean)
 
 This model follows the schedule’s opening wording. Apply the additional limitations and assignments tracked under [sections 5–8](jurisdiction-and-originating-proceedings.md) before deciding the Tribunal division for a case. Eligibility under destination provisions, historical versions and legal review remain open.
+
+The [Pay Equity Act coverage](../pay-equity/README.md) tracks the source provisions listed in entry 11.
