@@ -36,6 +36,6 @@ Both archives contain 27 numbered entries and no schedules. Fourteen operative e
 
 ## Sources and checks
 
-- [French publisher archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-25.01,%20r.%2011) · [English publisher archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-25.01,%20r.%2011) · [Provision inventory](../../inventory/2026-12-08/c-25.01-r.11-articles.csv)
+- [French publisher archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-25.01,%20r.%2011) · [English publisher archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-25.01,%20r.%2011)
 - [Lean model](../../QuebecLaw/CivilProcedure/HistoricalMontrealSuperiorCourtRules.lean) · [Examples](../../QuebecLaw/CivilProcedure/HistoricalMontrealSuperiorCourtRulesExamples.lean)
 - Legal review pending. The examples cover deadline boundaries, summary roll timing, striking and place and time of applicability.
