@@ -14,9 +14,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 
 | Measure | Count |
 |---|---:|
-| Provisions indexed individually | 3,524 |
+| Civil Code article entries indexed individually | 3,524 |
+| Repealed article entries recorded | 68 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 3,351 |
-| Provisions with a mechanically verified partial model | 3,351 |
+| Provisions with a partial Lean model | 3,456 |
+| Provisions with a mechanically verified partial model | 3,456 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |

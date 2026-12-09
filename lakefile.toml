@@ -285,4 +285,10 @@ roots = [
   "QuebecLaw.Property.InalienabilityAndSubstitutionExamples",
   "QuebecLaw.Property.SubstitutionRightsAndOpeningExamples",
   "QuebecLaw.Property.FoundationAndTrustCreationExamples",
+  "QuebecLaw.Property.TrustPurposesAndBeneficiariesExamples",
+  "QuebecLaw.Property.TrustSupervisionAndAdministrationExamples",
+  "QuebecLaw.Property.AdministrationPowersAndDutiesExamples",
+  "QuebecLaw.Property.AdministrationInventoryAndDelegationExamples",
+  "QuebecLaw.Property.AdministrationInvestmentsAndAccountsExamples",
+  "QuebecLaw.Property.AdministrationTerminationAndAccountingExamples",
 ]

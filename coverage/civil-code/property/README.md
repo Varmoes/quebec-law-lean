@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The first 392 of the 497 indexed provisions in Book Four, articles 898.1–1265, have partial, mechanically checked Lean models. Version applicability and legal review remain open.
+The 497 indexed provisions in Book Four, articles 898.1–1370, have partial, mechanically checked Lean models. Version applicability and legal review remain open.
 
 - [Classification of property](classification.md) (articles 898.1–910)
 - [Property holding and possession](property-holding-and-possession.md) (articles 911–925)
@@ -26,5 +26,11 @@ The first 392 of the 497 indexed provisions in Book Four, articles 898.1–1265,
 - [Stipulations of inalienability and administration of substitutions](inalienability-and-substitution.md) (articles 1212–1232)
 - [Substitution rights, opening and effects](substitution-rights-and-opening.md) (articles 1233–1255)
 - [Foundations and trust creation](foundation-and-trust-creation.md) (articles 1256–1265)
+- [Trust purposes, trustees and beneficiaries](trust-purposes-and-beneficiaries.md) (articles 1266–1284)
+- [Trust supervision, termination, and simple administration](trust-supervision-and-administration.md) (articles 1285–1302)
+- [Administration powers, duties and liability](administration-powers-and-duties.md) (articles 1303–1320)
+- [Administration safeguards, joint action and delegation](administration-inventory-and-delegation.md) (articles 1321–1338)
+- [Administration investments, allocation and accounts](administration-investments-and-accounts.md) (articles 1339–1354)
+- [End of administration, accounting and handover](administration-termination-and-accounting.md) (articles 1355–1370)
 
-The later provisions are indexed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).
+The article entries are listed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).
