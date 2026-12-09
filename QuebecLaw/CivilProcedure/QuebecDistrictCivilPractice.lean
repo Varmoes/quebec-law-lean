@@ -32,9 +32,15 @@ def additionalDesignationGate (associateChiefJusticeDesignates deemedNecessaryFo
 def baseRestrictedFiling (sealedEnvelope backingIdentification restrictedAccessMark : Prop) : Prop :=
   sealedEnvelope ∧ backingIdentification ∧ restrictedAccessMark
 
-/-- Section 8, separate conferencing and filing scenarios. -/
-def oralDefenceSupplementTiming (conferenceDays briefStatementDays : Nat) : Prop :=
-  conferenceDays ≤ 50 ∨ briefStatementDays ≤ 30
+inductive OralDefenceSupplement where
+  | conference (daysAfterProtocolFiling : Nat)
+  | briefStatement (daysAfterProtocolAcceptedOrEstablished : Nat)
+
+/-- Section 8. Each method uses a distinct triggering event and deadline. -/
+def oralDefenceSupplementTiming : OralDefenceSupplement → Prop
+  | .conference daysAfterProtocolFiling => daysAfterProtocolFiling ≤ 50
+  | .briefStatement daysAfterProtocolAcceptedOrEstablished =>
+    daysAfterProtocolAcceptedOrEstablished ≤ 30
 
 /-- Section 9, prompt completion. -/
 def completeTrialPromptly (trialBegan terminatedWithoutDelay : Prop) : Prop :=
@@ -53,16 +59,19 @@ def lengthyCase (expectedTrialDays : Nat) : Prop :=
   5 < expectedTrialDays
 
 /-- Section 13, notification recipient by assignment stage. -/
-def incidentalApplicationNotice (preTrialAssignment notifiedLengthyCaseJudge notifiedTrialJudge : Prop) : Prop :=
-  (preTrialAssignment → notifiedLengthyCaseJudge) ∧ (¬ preTrialAssignment → notifiedTrialJudge)
+def incidentalApplicationNotice (readinessCertificateIssued preTrialAssignment
+    notifiedLengthyCaseJudge notifiedTrialJudge : Prop) : Prop :=
+  readinessCertificateIssued →
+    (preTrialAssignment → notifiedLengthyCaseJudge) ∧ (¬ preTrialAssignment → notifiedTrialJudge)
 
 /-- Section 14, immediate clerk contact. -/
 def jointApplicationHearingContact (qualifyingJointApplication promptlyContactedClerk : Prop) : Prop :=
   qualifyingJointApplication → promptlyContactedClerk
 
 /-- Section 15, base discretionary decision gate. -/
-def jointDecisionWithoutTrialBase (evidenceByAffidavit : Prop) : Prop :=
-  evidenceByAffidavit
+def jointDecisionWithoutTrialBase (jointApplicationOnDraftAgreement evidenceByAffidavit : Prop) :
+    Prop :=
+  jointApplicationOnDraftAgreement ∧ evidenceByAffidavit
 
 /-- Section 16, administrative scheduling. -/
 def administrativeTrialDateGate (readyForTrial requestToAssociateChiefJusticesStaff : Prop) : Prop :=
@@ -113,8 +122,11 @@ def videoOriginatingWitnesses (advanceDays : Nat) (courtAuthorization judgeNotif
   5 ≤ advanceDays ∧ courtAuthorization ∧ judgeNotified
 
 /-- Section 28, remote examination gate. -/
-def remoteExaminationGate (advanceHours : Nat) (reliable proportional judgeNotified : Prop) : Prop :=
-  48 ≤ advanceHours ∧ reliable ∧ proportional ∧ judgeNotified
+def remoteExaminationGate (advanceHours : Nat)
+    (coveredExamination courtAuthorizedOrOrdered reliable proportional judgeNotified : Prop) :
+    Prop :=
+  coveredExamination ∧ courtAuthorizedOrOrdered ∧
+    48 ≤ advanceHours ∧ reliable ∧ proportional ∧ judgeNotified
 
 /-- Section 29, former regulation. -/
 def predecessor  : String :=
@@ -126,8 +138,9 @@ def lexiusConfidentiality (identifiedAsConfidential keptConfidential requestAuth
   identifiedAsConfidential ∧ keptConfidential ∧ (accessGiven → requestAuthorized ∨ courtOrJudgePermitted)
 
 /-- Schedule 1, paragraph 3 adds statements deemed sworn. -/
-def lexiusJointDecisionWithoutTrial (affidavit deemedSworn : Prop) : Prop :=
-  affidavit ∨ deemedSworn
+def lexiusJointDecisionWithoutTrial (jointApplicationOnDraftAgreement affidavit deemedSworn :
+    Prop) : Prop :=
+  jointApplicationOnDraftAgreement ∧ (affidavit ∨ deemedSworn)
 
 /-- Schedule 1, paragraph 4 adds Business Corporations Act proceedings. -/
 def lexiusCommercialProceeding (baseCommercial underQuebecBusinessCorporationsAct : Prop) : Prop :=
@@ -137,8 +150,10 @@ def lexiusCommercialProceeding (baseCommercial underQuebecBusinessCorporationsAc
 def section18Applies (coveredLexiusApplication : Prop) : Prop := ¬ coveredLexiusApplication
 
 /-- Schedule 1, paragraph 6 requires backing markings for an originating application. -/
-def lexiusCommercialMarkings (pleadingMarked originatingApplication backingMarked : Prop) : Prop :=
-  pleadingMarked ∧ (originatingApplication → backingMarked)
+def lexiusCommercialMarkings (pleadingMarkedWithChamberAndGoverningLaw originatingApplication
+    backingMarkedWithSameInformation : Prop) : Prop :=
+  pleadingMarkedWithChamberAndGoverningLaw ∧
+    (originatingApplication → backingMarkedWithSameInformation)
 
 /-- Schedule 1, paragraph 7, given a verified calendar day number. -/
 def lexiusSchedulePublicationOffset (publicationDay : Nat) : Nat := publicationDay + 15

@@ -1,6 +1,6 @@
 # Québec law formalization coverage
 
-[Recovery register](recovery.md) tracks restored drafts and their verification status.
+[Recovery register](recovery.md) tracks restored regulations and their verification status.
 
 Updated December 9, 2026. The [provincial instrument inventory](../inventory/README.md)
 contains 1,004 statutes and 492 regulations from the December 8, 2026
@@ -10,6 +10,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 
 - [Civil Code of Québec](civil-code/README.md)
 - [Code of Civil Procedure](civil-procedure/README.md)
+- [Professional Code regulations](professional-code/README.md)
 - [Charter of human rights and freedoms](charter-rights/README.md)
 - [Charter of the French language](french-language/README.md)
 - [Interpretation Act](interpretation-act/README.md)
@@ -79,6 +80,8 @@ provisions, the Civil Code’s final provisions, the Hague Service Convention’
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
 both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules eight Police Act schedules, and the Repeal Schedule of the Act respecting administrative justice.
-The project has **8,071** partial models in total.
+The recovered regulation batch adds 333 checked numbered partial models and 22 checked partial schedule models. Its 26 other numbered entries have separate archive dispositions.
+
+The project has **8,426** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

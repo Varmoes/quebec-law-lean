@@ -6,8 +6,8 @@ inductive SourceVersion where
   deriving DecidableEq, Repr
 
 structure ServiceFacts where
-  recognizedUnderFormerCrimeVictimsAssistanceAct : Prop
-  recognizedUnderCrimeVictimsRecoveryAct : Prop
+  victimSupportCentreRecognizedByJusticeMinisterUnderFormerAct : Prop
+  victimSupportCentreRecognizedByJusticeMinisterUnderRecoveryAct : Prop
   localCommunityServiceCentreUnderHealthSystemGovernanceAct : Prop
   localCommunityServiceCentreUnderChapterS4_2 : Prop
   localCommunityServiceCentreUnderCreeHealthServicesAct : Prop
@@ -20,19 +20,25 @@ wording. Chapter S-4.2 is identified by its citation across both versions. -/
 def ServiceFacts.recognized (facts : ServiceFacts) (version : SourceVersion) : Prop :=
   (match version with
     | .laterFrenchConsolidation =>
-      facts.recognizedUnderCrimeVictimsRecoveryAct ∨
+      facts.victimSupportCentreRecognizedByJusticeMinisterUnderRecoveryAct ∨
         facts.localCommunityServiceCentreUnderHealthSystemGovernanceAct
     | .earlierFrenchTextInEnglishPlaceholder =>
-      facts.recognizedUnderFormerCrimeVictimsAssistanceAct) ∨
+      facts.victimSupportCentreRecognizedByJusticeMinisterUnderFormerAct) ∨
   facts.localCommunityServiceCentreUnderChapterS4_2 ∨
   facts.localCommunityServiceCentreUnderCreeHealthServicesAct ∨
   (facts.communityOrganizationSubsidizedUnderChapterS4_2 ∧
     facts.primarilyProvidesDomesticViolenceVictimServices ∧
     facts.includedInJusticeMinistryPublishedList)
 
+/-- The latest French section carries a December 1, 2024 source-version date.
+    The earlier placeholder is evidence for its own archived wording only. -/
+def sourceVersionStart : SourceVersion → Nat
+  | .laterFrenchConsolidation => 20241201
+  | .earlierFrenchTextInEnglishPlaceholder => 20160101
+
 /-- Confirm that the selected version governed the event. Dates use YYYYMMDD. -/
 def recognizedForArticle417 (facts : ServiceFacts) (version : SourceVersion) (date : Nat)
     (versionVerified : Prop) : Prop :=
-  versionVerified ∧ 20160101 ≤ date ∧ date < 20250604 ∧ facts.recognized version
+  versionVerified ∧ sourceVersionStart version ≤ date ∧ date < 20250604 ∧ facts.recognized version
 
 end QuebecLaw.CivilProcedure.HistoricalVictimSupportRecognition

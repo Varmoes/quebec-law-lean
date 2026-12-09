@@ -48,8 +48,10 @@ def ordinaryPostponementMotionConsiderable (c : HistoricalContext) (daysFromPubl
 
 /-- Section 9. Exceptional late written motion, subject to former Code art. 288. -/
 def exceptionalPostponementMotionConsiderable (c : HistoricalContext)
-    (exceptionalCircumstancesAlleged writtenMotionPresentableToChiefJustice : Prop) : Prop :=
-  c.applies ∧ exceptionalCircumstancesAlleged ∧ writtenMotionPresentableToChiefJustice
+    (formerArticle288PermitsApplyingRule exceptionalCircumstancesAlleged
+      writtenMotionPresentableToChiefJustice : Prop) : Prop :=
+  c.applies ∧ formerArticle288PermitsApplyingRule ∧ exceptionalCircumstancesAlleged ∧
+    writtenMotionPresentableToChiefJustice
 
 /-- Section 10. Serious inability permits a message to the Chief Justice or presiding judge. -/
 def postponementMessagePermitted (c : HistoricalContext)

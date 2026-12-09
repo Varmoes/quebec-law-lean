@@ -28,4 +28,7 @@ example : ¬ modifiesPriorMontrealRules ⟨20160616, True, True⟩ := by
 example : ¬ modifiesPriorMontrealRules ⟨20150101, True, False⟩ := by
   simp [modifiesPriorMontrealRules, HistoricalContext.applies]
 
+example : ¬ exceptionalPostponementMotionConsiderable archivedCase False True True := by
+  simp [exceptionalPostponementMotionConsiderable]
+
 end QuebecLaw.CivilProcedure.HistoricalMontrealSuperiorCourtRules

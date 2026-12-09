@@ -1,8 +1,10 @@
 # Historical translator order elections
 
+[Schedules I–IX](historical-occupational-and-translator-election-schedules.md)
+
 [Recovery register](../recovery.md)
 
-French archive has 35 numbered entries. English archive has replacement notice only. Both record replacement by r. 275.1 effective 2015-03-12. Thirty-three partial models, one spent and one omitted.
+French archive has 35 numbered entries. English archive has replacement notice only. Both record replacement by r. 275.1 effective 2015-03-12. Thirty-three numbered sections have partial models, one is spent and one is omitted. The nine archived schedules are outside this topic.
 
 | Provision | Status and scope | Publisher dates FR / EN | XML IDs FR / EN | Remaining work |
 | --- | --- | --- | --- | --- | --- |
@@ -33,7 +35,7 @@ French archive has 35 numbered entries. English archive has replacement notice o
 | C-26, r. 275, s. 25 | Partial Lean model. Reject noncompliant outer envelopes unopened. | `20120901` / — | `75409` / — | Verify governing rules. |
 | C-26, r. 275, s. 26 | Partial Lean model. Accept only first duplicate for voter and position. | `20120901` / — | `75410` / — | Verify receipt order. |
 | C-26, r. 275, s. 27 | Partial Lean model. Reject identifying inner envelopes unopened and loose ballots. | `20120901` / — | `75411` / — | Verify envelope separation. |
-| C-26, r. 275, s. 28 | Partial Lean model. Seven rejection grounds. | `20120901` / — | `75412` / — | Apply section 29 to overflow. |
+| C-26, r. 275, s. 28 | Partial Lean model. Seven rejection grounds. A mark extending outside its reserved space is not, by itself, a ground for rejection under section 29. | `20120901` / — | `75412` / — | Apply section 29 to overflow. |
 | C-26, r. 275, s. 29 | Partial Lean model. Overflow alone insufficient if mark is in reserved space. | `20120901` / — | `75413` / — | Determine other grounds. |
 | C-26, r. 275, s. 30 | Partial Lean model. Secretary immediately and finally decides validity challenge. | `20120901` / — | `75414` / — | Verify procedural facts. |
 | C-26, r. 275, s. 31 | Partial Lean model. Immediate draw for tie affecting outcome. | `20120901` / — | `75415` / — | Model ranking and Annex IX statement. |

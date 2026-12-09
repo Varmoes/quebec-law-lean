@@ -10,4 +10,10 @@ example : ¬ nominationTimely archivedElection 30 1021 := by
 example : ¬ presidentialTerm ⟨20150312, True⟩ 1 := by
   simp [presidentialTerm, HistoricalContext.applies]
 
+example : ¬ ballotRejected archivedElection 1 1 False False False False False False False := by
+  simp [ballotRejected]
+
+example : overflowAloneInsufficient archivedElection True := by
+  simp [overflowAloneInsufficient, HistoricalContext.applies, archivedElection]
+
 end QuebecLaw.ProfessionalCode.HistoricalTranslatorOrderElections

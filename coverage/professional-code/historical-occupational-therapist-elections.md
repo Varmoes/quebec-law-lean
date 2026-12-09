@@ -1,5 +1,7 @@
 # Historical occupational therapist elections
 
+[Schedules I–IX](historical-occupational-and-translator-election-schedules.md)
+
 [Coverage home](../README.md)
 
 Thirty-four provisions have partial Lean models and section 34 is omitted. Both archives record replacement by C-26, r. 116.01 effective July 26, 2012 under Décision 2012-06-27. The French edition supplies the numbered body, including section 32.1. The English edition has chapter-level metadata only. Each model requires independent verification that the archived version applied and an event date before replacement. Legal review is pending.
@@ -43,3 +45,5 @@ Thirty-four provisions have partial Lean models and section 34 is omitted. Both 
 | C-26, r. 116, s. 34 | Omitted | French archive marks the section omitted. | `20120901` / — | `59321` / — | Retrieve original text if historically material. |
 
 [Lean model](../../QuebecLaw/ProfessionalCode/HistoricalOccupationalTherapistElections.lean) · [Lean examples](../../QuebecLaw/ProfessionalCode/HistoricalOccupationalTherapistElectionsExamples.lean)
+
+[Official French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20116) · [Official English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%20116)

@@ -16,7 +16,9 @@ structure Application where
   certifiedPhotoIdentificationIncluded : Prop
   certifiedQualificationIncluded : Prop
   proofOfSupplementaryTrainingIncluded : Prop
+  relevantDecisionsExist : Prop
   certifiedRelevantDecisionsIncluded : Prop
+  pendingProceedingsExist : Prop
   pendingProceedingsDisclosed : Prop
   contactEmailIncluded : Prop
 
@@ -31,7 +33,8 @@ def Application.meetsSelectedConditions (application : Application) : Prop :=
     application.officialElectronicFormSubmitted ∧ application.prescribedFeesIncluded ∧
     application.certifiedPhotoIdentificationIncluded ∧ application.certifiedQualificationIncluded ∧
     application.proofOfSupplementaryTrainingIncluded ∧
-    application.certifiedRelevantDecisionsIncluded ∧ application.pendingProceedingsDisclosed ∧
+    (application.relevantDecisionsExist → application.certifiedRelevantDecisionsIncluded) ∧
+    (application.pendingProceedingsExist → application.pendingProceedingsDisclosed) ∧
     application.contactEmailIncluded
 
 /-- Section 3. Acknowledgment and notice of any missing documents. -/

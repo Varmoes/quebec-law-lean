@@ -69,7 +69,7 @@ def spouseChoiceTimely (statementMailed choiceProvided : Nat) : Prop :=
   withinDaysAfter statementMailed choiceProvided 60
 
 def transferTimely (choicePeriodExpiry transferDay : Nat) : Prop :=
-  transferDay ≤ choicePeriodExpiry + 120
+  withinDaysAfter choicePeriodExpiry transferDay 120
 
 inductive TransferDestination where
   | annuity | lockedInAccount | lifeIncomeFund | retirementSavingsPlan

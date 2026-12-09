@@ -1,6 +1,6 @@
 # Code of Civil Procedure
 
-[Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
+[Coverage home](../README.md) · [Recovered regulation topics](../recovery.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
 The wiki accounts for all 876 numbered article entries in the December 2026
 export. It records 823 mechanically checked partial Lean models, 50 integrated

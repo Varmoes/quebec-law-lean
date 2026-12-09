@@ -117,9 +117,10 @@ def duplicateEnvelopeRetained (c : HistoricalContext) (firstForVoterAndPosition 
 def innerEnvelopeOrLooseBallotRejected (c : HistoricalContext) (identifyingInner looseBallot : Prop) : Prop :=
   c.applies ∧ (identifyingInner ∨ looseBallot)
 
-/-- Seven rejection grounds. -/
-def ballotRejected (c : HistoricalContext) (seats marks : Nat) (notCertified notProvided identifiesVoter nonCandidate blank outsideSpace fancifulOrInjurious : Prop) : Prop :=
-  c.applies ∧ (seats < marks ∨ notCertified ∨ notProvided ∨ identifiesVoter ∨ nonCandidate ∨ blank ∨ outsideSpace ∨ fancifulOrInjurious)
+/-- Section 28 grounds, read with section 29. A mark extending past its reserved space
+is distinct from a mark placed only outside that space. -/
+def ballotRejected (c : HistoricalContext) (seats marks : Nat) (notCertified notProvided identifiesVoter nonCandidate blank markPlacedOutsideAllReservedSpaces fancifulOrInjurious : Prop) : Prop :=
+  c.applies ∧ (seats < marks ∨ notCertified ∨ notProvided ∨ identifiesVoter ∨ nonCandidate ∨ blank ∨ markPlacedOutsideAllReservedSpaces ∨ fancifulOrInjurious)
 
 /-- Overflow alone insufficient if mark is in reserved space. -/
 def overflowAloneInsufficient (c : HistoricalContext) (overflowOnly : Prop) : Prop :=

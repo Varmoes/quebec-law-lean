@@ -18,4 +18,14 @@ example : ¬ reviewNoticeConforms 14 True True := by
 example : ¬ finalReviewDeliveryConforms 31 True := by
   simp [finalReviewDeliveryConforms]
 
+example :
+    (Application.mk True True True 17 True True True True True True True
+      False False False False True).meetsSelectedConditions := by
+  simp [Application.meetsSelectedConditions]
+
+example :
+    ¬ (Application.mk True True True 17 True True True True True True True
+      True False False False True).meetsSelectedConditions := by
+  simp [Application.meetsSelectedConditions]
+
 end QuebecLaw.ProfessionalCode.FranceSocialWorkerPermits

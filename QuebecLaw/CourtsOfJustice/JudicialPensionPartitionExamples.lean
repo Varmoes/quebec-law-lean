@@ -3,6 +3,8 @@ import QuebecLaw.CourtsOfJustice.JudicialPensionPartition
 namespace QuebecLaw.CourtsOfJustice.JudicialPensionPartition
 
 example : statementTimely 20 110 := ⟨by decide, by decide⟩
+example : transferTimely 30 150 := ⟨by decide, by decide⟩
+example : ¬ transferTimely 30 29 := fun h => (by decide : ¬ 30 ≤ 29) h.1
 example : proportionalAllocation 5 2 10 = some 1 := by decide
 example : proportionalAllocation 5 2 0 = none := by decide
 example : weightedActuarialValue 100 200 = 120 := by decide
