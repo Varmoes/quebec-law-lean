@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/s-2.1-articles.csv)
 
-The wiki accounts for 395 of 522 numbered entries from the December 2026 export, through section 222. It records 328 mechanically checked partial models, 58 repeals and 9 replacements.
+The wiki accounts for all 522 numbered entries from the December 2026 export and the unnumbered Repeal Schedules. It records 365 mechanically checked partial models for numbered provisions, 69 repeals, 58 integrated amendments, 15 omissions, 14 replacements and one provision that ceased to have effect. The Repeal Schedules have a separate partial model.
 
 - [Definitions, purpose and application](definitions-and-application.md) (sections 1–8.12)
 - [Worker rights and refusal of dangerous work](worker-rights-and-refusal.md) (sections 9–19)
@@ -24,5 +24,11 @@ The wiki accounts for 395 of 522 numbered entries from the December 2026 export,
 - [Inspector powers, enforcement and review](inspector-enforcement-and-review.md) (sections 177–191.2)
 - [Inspector decision challenges and construction prevention](construction-prevention.md) (sections 192–206)
 - [Construction site representation and inspection](construction-site-representation-and-inspection.md) (sections 207–222)
+- [Regulation-making powers and approval](regulation-making-powers.md) (sections 223–226)
+- [Occupational remedies and offences](remedies-and-offences.md) (sections 227–243.2)
+- [Enforcement proceeds, funding and historical amendments](enforcement-proceeds-and-funding.md) (sections 244–270)
+- [Continued regulations and integrated amendments](continued-regulations-and-integrated-amendments.md) (sections 271–300)
+- [Integrated amendments and transitional safety rules](legacy-regulations-and-committees.md) (sections 301–327)
+- [Final transitions, special sector rules and repeal schedules](final-transitions-and-sector-rules.md) (sections 328–338)
 
-Later sections are indexed. The unnumbered schedule, historical applicability, version pinning and legal review remain open.
+Historical applicability, version pinning and legal review remain open.

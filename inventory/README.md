@@ -192,3 +192,17 @@ cmp /tmp/s-2.1-articles.csv inventory/2026-12-08/s-2.1-articles.csv
 
 See the [occupational health and safety coverage wiki](../coverage/occupational-health-and-safety/README.md)
 for modeled provisions and remaining work.
+
+## Act respecting industrial accidents and occupational diseases section inventory
+
+The [bilingual section index](2026-12-08/a-3.001-articles.csv) lists all 800
+numbered entries in source order, with publisher metadata and links for both
+language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-3.001 > /tmp/a-3.001-articles.csv
+cmp /tmp/a-3.001-articles.csv inventory/2026-12-08/a-3.001-articles.csv
+```
+
+See the [industrial accidents and occupational diseases coverage wiki](../coverage/industrial-accidents/README.md)
+for modeled provisions and remaining work.

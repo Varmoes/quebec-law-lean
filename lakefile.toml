@@ -459,4 +459,11 @@ roots = [
   "QuebecLaw.OccupationalHealthAndSafety.InspectorEnforcementAndReviewExamples",
   "QuebecLaw.OccupationalHealthAndSafety.ConstructionPreventionExamples",
   "QuebecLaw.OccupationalHealthAndSafety.ConstructionSiteRepresentationAndInspectionExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.RegulationMakingPowersExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.RemediesAndOffencesExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.EnforcementProceedsAndFundingExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.ContinuedRegulationsExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.LegacyRegulationsAndCommitteesExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.FinalTransitionsAndSectorRulesExamples",
+  "QuebecLaw.IndustrialAccidents.PurposeAndScopeExamples",
 ]
