@@ -28,5 +28,8 @@ review by a Québec jurist are pending.
 · [Tribunal notice table](https://www.tal.gouv.qc.ca/en/renewal-of-the-lease-and-fixing-of-rent/changing-a-condition-of-the-lease#table)
 
 The current model assumes the lease has already been classified and article
-1942 applies. Calendar-date arithmetic, historical versions, transitional
-rules, and questions of service and notice validity remain to be modeled.
+1942 applies. `noticeDatesWithMonthClipping` computes provisional inclusive
+dates from the applicable anchor. It clips calendar-month calculations to the
+last day of the target month when needed. The legal treatment of anchor dates,
+month-end and holiday adjustments, historical versions, transitional rules,
+service, and notice validity remains open.

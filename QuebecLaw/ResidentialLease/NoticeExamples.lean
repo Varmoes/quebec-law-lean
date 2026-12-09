@@ -1,4 +1,4 @@
-import QuebecLaw.ResidentialLease.Notice
+import QuebecLaw.ResidentialLease.NoticeDates
 
 namespace QuebecLaw.ResidentialLease
 
@@ -32,5 +32,39 @@ example : roomWindow.contains 10 = true := by decide
 example : roomWindow.contains 20 = true := by decide
 example : roomWindow.contains 21 = false := by decide
 example : roomWindow.contains (-1) = false := by decide
+
+open Std.Time
+
+private def shortLeaseWindow : NoticeWindow := ⟨.leaseExpiry, .calendarMonths, 1, 2⟩
+
+example : shortLeaseWindow.datesWithMonthClipping (.ofYearMonthDayClip 2024 3 31) =
+    ⟨.ofYearMonthDayClip 2024 1 31, .ofYearMonthDayClip 2024 2 29⟩ := by decide
+
+example : shortLeaseWindow.datesWithMonthClipping (.ofYearMonthDayClip 2025 3 31) =
+    ⟨.ofYearMonthDayClip 2025 1 31, .ofYearMonthDayClip 2025 2 28⟩ := by decide
+
+example : shortLeaseWindow.datesWithMonthClipping (.ofYearMonthDayClip 2025 1 31) =
+    ⟨.ofYearMonthDayClip 2024 11 30, .ofYearMonthDayClip 2024 12 31⟩ := by decide
+
+private def roomDates := roomWindow.datesWithMonthClipping (.ofYearMonthDayClip 2025 1 8)
+
+example : roomDates =
+    ⟨.ofYearMonthDayClip 2024 12 19, .ofYearMonthDayClip 2024 12 29⟩ := by decide
+
+example : roomDates.contains (.ofYearMonthDayClip 2024 12 18) = false := by decide
+example : roomDates.contains (.ofYearMonthDayClip 2024 12 19) = true := by decide
+example : roomDates.contains (.ofYearMonthDayClip 2024 12 29) = true := by decide
+example : roomDates.contains (.ofYearMonthDayClip 2024 12 30) = false := by decide
+
+example : noticeDatesWithMonthClipping ⟨some true, some .indeterminate⟩
+    ⟨some (.ofYearMonthDayClip 2025 9 1), some (.ofYearMonthDayClip 2025 1 8)⟩ =
+    .ok roomDates := rfl
+
+example : noticeDatesWithMonthClipping ⟨some true, some .indeterminate⟩
+    ⟨some (.ofYearMonthDayClip 2025 9 1), none⟩ =
+    .error (.missingAnchorDate .proposedModification) := rfl
+
+example : noticeDatesWithMonthClipping ⟨none, some .indeterminate⟩ ⟨none, none⟩ =
+    .error (.missingLeaseFact .whetherRoomLease) := rfl
 
 end QuebecLaw.ResidentialLease

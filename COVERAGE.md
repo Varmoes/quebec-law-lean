@@ -30,7 +30,7 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
 |---|---|---|---|---|---|---|---|
-| CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window and checking a supplied lead time. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
 ### Article 1942 branch coverage
 
@@ -48,13 +48,26 @@ The model accepts an already classified lease for which article 1942 applies. Th
 
 The Tribunal administratif du logement's table confirmed the windows and reference events on December 9, 2026. The bilingual article text in the December 8 statutes archive confirms the numerical bounds in all categories and the expiry reference for fixed terms. For indeterminate leases, the model uses the Tribunal’s proposed-modification reference event. The amendment history, effective interval, and transitional applicability still need verification. [Archive provenance](inventory/README.md#civil-code-of-québec-article-inventory) · [Civil Code, art. 1942](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1942) · [Tribunal notice periods](https://www.tal.gouv.qc.ca/en/renewal-of-the-lease-and-fixing-of-rent/changing-a-condition-of-the-lease#table)
 
+### Calendar-date calculation
+
+The date query selects lease expiry or proposed modification from supplied
+facts and reports a missing anchor when needed. It subtracts days or calendar
+months from that anchor to compute inclusive bounds. The month calculation
+uses the corresponding day in the target month or that month's last day
+when the day number is absent. This clipping convention and the supplied
+anchor date are assumptions awaiting legal review. Lean checks date inclusion
+against the inclusive interval proposition and checks examples for leap and
+non-leap February, year crossings, both boundary dates and their adjacent
+dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLease/NoticeDates.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
 ### Open work in the pilot
 
 | Item | Status | Evidence required to close |
 |---|---|---|
 | Official text and version | In progress | The bilingual source and archive hash are recorded. Verify the effective interval and applicable amendments or transitional provisions. |
 | Applicability and lease classification | Pending | Identify governing provisions and encode when the input lease and proposed modification fall under the rule. Check the 12-month classification boundary from concrete lease dates. |
-| Date calculation | Pending | Define how to derive the earliest and latest permissible notice dates, with calendar-month, leap-year, month-end, and year-crossing examples. |
+| Date calculation | Provisional implementation verified | Confirm the legal calendar-month computation, which date represents expiry, and any applicable adjustments for holidays or other deadline rules. |
 | Notice delivery and validity | Pending | Inventory related provisions and identify which date counts, what constitutes delivery, and which validity questions belong to the query. |
 | Historical rules | Pending | Record available versions and applicability. Add a version-sensitive example if the sourced rules differ in a way that changes the result. |
 | Legal review | Pending | Record a Québec jurist's review of the statutory interpretation, applicability, and examples. |
