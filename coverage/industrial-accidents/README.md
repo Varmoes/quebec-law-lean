@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/a-3.001-articles.csv)
 
-The December 2026 export contains 800 numbered entries. The wiki tracks the first 367 through section 280.22, including 344 mechanically checked partial models, 16 repeals and seven replacements.
+The December 2026 export contains 800 numbered entries. The wiki tracks the first 553 through section 415.1, including 461 mechanically checked partial models, 84 repeals and eight replacements.
 
 - [Purpose, definitions and territorial scope](purpose-and-scope.md) (sections 1–8.4)
 - [Deemed workers and voluntary registration](deemed-workers-and-registration.md) (sections 9–24)
@@ -26,5 +26,13 @@ The December 2026 export contains 800 numbered entries. The wiki tracks the firs
 - [Complaint orders, injury notice and claim deadlines](complaint-orders-and-injury-claims.md) (sections 256–272.1)
 - [Claim notices and supplier authorization](claim-notices-and-supplier-authorization.md) (sections 273–280.10)
 - [Supplier recovery and inspection](supplier-recovery-and-inspection.md) (sections 280.11–280.22)
+- [Financing, actuarial reserves and wage declarations](financing-reserves-and-wage-declarations.md) (sections 281–296)
+- [Employer assessment and adjustment](employer-assessment-and-adjustment.md) (sections 297–314.4)
+- [Assessment payment and recovery](assessment-payment-and-recovery.md) (sections 315–323.5)
+- [Benefit cost allocation, inspection and direct payment](benefit-cost-allocation-and-direct-payment.md) (sections 324–339)
+- [Personal employer liability and scientific committee on occupational diseases](personal-employer-liability-and-disease-committee.md) (sections 340–348.9)
+- [Commission decisions and Tribunal review](commission-decisions-and-tribunal-review.md) (sections 349–359.1)
+- [Decision effects, interest and reconsideration](review-effects-and-reconsideration.md) (sections 360–366.1)
+- [Former appeal provisions](former-appeal-provisions.md) (sections 367–415.1)
 
 Later sections are indexed. The Act’s schedules, version applicability and legal review remain open.

@@ -487,4 +487,11 @@ roots = [
   "QuebecLaw.IndustrialAccidents.ComplaintOrdersAndInjuryClaimsExamples",
   "QuebecLaw.IndustrialAccidents.ClaimNoticesAndSupplierAuthorizationExamples",
   "QuebecLaw.IndustrialAccidents.SupplierRecoveryAndInspectionExamples",
+  "QuebecLaw.IndustrialAccidents.FinancingReservesAndWageDeclarationsExamples",
+  "QuebecLaw.IndustrialAccidents.EmployerAssessmentAndAdjustmentExamples",
+  "QuebecLaw.IndustrialAccidents.AssessmentPaymentAndRecoveryExamples",
+  "QuebecLaw.IndustrialAccidents.BenefitCostAllocationAndDirectPaymentExamples",
+  "QuebecLaw.IndustrialAccidents.PersonalEmployerLiabilityAndDiseaseCommitteeExamples",
+  "QuebecLaw.IndustrialAccidents.CommissionDecisionsAndTribunalReviewExamples",
+  "QuebecLaw.IndustrialAccidents.ReviewEffectsAndReconsiderationExamples",
 ]
