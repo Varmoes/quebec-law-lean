@@ -237,3 +237,10 @@ import QuebecLaw.Family.AcquestAdministrationAndDissolution
 import QuebecLaw.Family.AcquestCompensationAndPartition
 import QuebecLaw.Family.SeparationOfPropertyAndCommunity
 import QuebecLaw.Family.SeparationFromBedAndBoard
+import QuebecLaw.Family.SeparationDivorceAndCivilUnion
+import QuebecLaw.Family.CivilUnionDissolutionAndParentalUnion
+import QuebecLaw.Family.ParentalUnionPatrimonyAndAllowance
+import QuebecLaw.Family.FiliationBasics
+import QuebecLaw.Family.ParentalProjects
+import QuebecLaw.Family.QuebecSurrogacyRecords
+import QuebecLaw.Family.JudicialSurrogacyFiliation

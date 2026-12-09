@@ -222,4 +222,11 @@ roots = [
   "QuebecLaw.Family.AcquestCompensationAndPartitionExamples",
   "QuebecLaw.Family.SeparationOfPropertyAndCommunityExamples",
   "QuebecLaw.Family.SeparationFromBedAndBoardExamples",
+  "QuebecLaw.Family.SeparationDivorceAndCivilUnionExamples",
+  "QuebecLaw.Family.CivilUnionDissolutionAndParentalUnionExamples",
+  "QuebecLaw.Family.ParentalUnionPatrimonyAndAllowanceExamples",
+  "QuebecLaw.Family.FiliationBasicsExamples",
+  "QuebecLaw.Family.ParentalProjectsExamples",
+  "QuebecLaw.Family.QuebecSurrogacyRecordsExamples",
+  "QuebecLaw.Family.JudicialSurrogacyFiliationExamples",
 ]
