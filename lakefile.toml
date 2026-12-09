@@ -138,4 +138,11 @@ roots = [
   "QuebecLaw.Obligations.HypothecContinuityAndGrantorsExamples",
   "QuebecLaw.Obligations.HypothecObligationsAndFormExamples",
   "QuebecLaw.Obligations.HypothecDeliveryAndClaimsExamples",
+  "QuebecLaw.Obligations.HypothecControlExamples",
+  "QuebecLaw.Obligations.FloatingAndLegalHypothecsExamples",
+  "QuebecLaw.Obligations.HypothecAdministrationExamples",
+  "QuebecLaw.Obligations.HypothecExerciseAndNoticeExamples",
+  "QuebecLaw.Obligations.HypothecSurrenderAndPossessionExamples",
+  "QuebecLaw.Obligations.HypothecTakingInPaymentAndSaleExamples",
+  "QuebecLaw.Obligations.HypothecJudicialSaleAndExtinctionExamples",
 ]

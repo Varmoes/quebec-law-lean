@@ -153,3 +153,10 @@ import QuebecLaw.Obligations.HypothecNatureAndProperty
 import QuebecLaw.Obligations.HypothecContinuityAndGrantors
 import QuebecLaw.Obligations.HypothecObligationsAndForm
 import QuebecLaw.Obligations.HypothecDeliveryAndClaims
+import QuebecLaw.Obligations.HypothecControl
+import QuebecLaw.Obligations.FloatingAndLegalHypothecs
+import QuebecLaw.Obligations.HypothecAdministration
+import QuebecLaw.Obligations.HypothecExerciseAndNotice
+import QuebecLaw.Obligations.HypothecSurrenderAndPossession
+import QuebecLaw.Obligations.HypothecTakingInPaymentAndSale
+import QuebecLaw.Obligations.HypothecJudicialSaleAndExtinction
