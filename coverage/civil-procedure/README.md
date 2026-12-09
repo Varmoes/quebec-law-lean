@@ -2,9 +2,9 @@
 
 [Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
-The first 530 of the 876 article entries in the December 2026 export have
+The first 651 of the 876 article entries in the December 2026 export have
 partial, mechanically checked Lean models. This covers every entry in Books
-One through Five and the first five entries in Book Six, through article 513.
+One through Six and the first eight entries in Book Seven, through article 611.
 Version applicability and legal review remain open.
 
 | Book | Indexed article entries | Partial Lean models |
@@ -14,8 +14,8 @@ Version applicability and legal review remain open.
 | 3. Procedure in non-contentious proceedings | 19 | 19 |
 | 4. Judgment, application for revocation and appeal | 70 | 70 |
 | 5. Rules applicable to certain civil matters | 132 | 132 |
-| 6. Special procedures | 118 | 5 |
-| 7. Private dispute prevention and resolution processes | 52 | 0 |
+| 6. Special procedures | 118 | 118 |
+| 7. Private dispute prevention and resolution processes | 52 | 8 |
 | 8. Execution of judgments | 181 | 0 |
 
 ## Topic pages
@@ -55,6 +55,13 @@ Version applicability and legal review remain open.
 - [Security proceedings, authentic records and international procedure](security-records-and-international-procedure.md) (articles 480–494)
 - [Cross-border notification and evidence](cross-border-notification-and-evidence.md) (articles 495–508)
 - [Injunctions and originating application service](injunctions.md) (articles 509–513)
+- [Protection orders, seizure, sequestration and review](protection-orders-seizure-and-review.md) (articles 514–529)
+- [Judicial review, special Court of Québec procedure, and small claims](judicial-review-and-small-claims.md) (articles 530–546)
+- [Small claims defence, settlement and hearing](small-claims-defence-and-hearing.md) (articles 547–562)
+- [Small claims enforcement and class action authorization](small-claims-enforcement-and-class-authorization.md) (articles 563–578)
+- [Class action notices, conduct and judgments](class-action-notices-and-judgments.md) (articles 579–592)
+- [Class action recovery and appeal](class-action-recovery-and-appeal.md) (articles 593–604)
+- [Mediation process](mediation-process.md) (articles 605–611)
 
 Later articles are indexed in the inventory. The preliminary provision and
 historical versions remain open.

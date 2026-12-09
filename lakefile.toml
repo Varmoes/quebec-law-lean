@@ -326,4 +326,11 @@ roots = [
   "QuebecLaw.CivilProcedure.SecurityRecordsAndInternationalProcedureExamples",
   "QuebecLaw.CivilProcedure.CrossBorderNotificationAndEvidenceExamples",
   "QuebecLaw.CivilProcedure.InjunctionsExamples",
+  "QuebecLaw.CivilProcedure.ProtectionOrdersSeizureAndReviewExamples",
+  "QuebecLaw.CivilProcedure.JudicialReviewAndSmallClaimsExamples",
+  "QuebecLaw.CivilProcedure.SmallClaimsDefenceAndHearingExamples",
+  "QuebecLaw.CivilProcedure.SmallClaimsEnforcementAndClassAuthorizationExamples",
+  "QuebecLaw.CivilProcedure.ClassActionNoticesAndJudgmentsExamples",
+  "QuebecLaw.CivilProcedure.ClassActionRecoveryAndAppealExamples",
+  "QuebecLaw.CivilProcedure.MediationProcessExamples",
 ]
