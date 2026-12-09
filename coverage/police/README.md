@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/p-13.1-articles.csv)
 
-The wiki accounts for the first 373 of 514 numbered entries in the December 2026 export, through section 275. It records 359 mechanically checked partial models and 14 repeals. Later numbered entries are indexed. The wiki also records all eight schedules, with partial models for seven schedules. Schedule G is indexed.
+The wiki accounts for all 514 numbered entries in the December 2026 export and all eight schedules. It records 458 mechanically checked partial models for numbered provisions, 30 repeals, 21 integrated amendments and five omissions. All eight schedules have partial models.
 
 - [Professional training and the police school](professional-training-and-police-school.md) (sections 1–20)
 - [Police school governance and training commission](school-governance-and-training.md) (sections 21–40)
@@ -22,6 +22,12 @@ The wiki accounts for the first 373 of 514 numbered entries in the December 2026
 - [Police ethics appeals and remission](ethics-appeals-and-remission.md) (sections 245–255.11)
 - [Police internal discipline and duties](internal-discipline-and-duties.md) (sections 256–263.5)
 - [Ministerial reporting and inspection](ministerial-reporting-and-inspection.md) (sections 264–275)
+- [Provisional administration, inquiries and independent investigations](provisional-administration-and-independent-investigations.md) (sections 276–289.3.1)
+- [Bureau des enquêtes indépendantes](independent-investigations-bureau.md) (sections 289.4–289.27)
+- [Québec Police Services Council](police-services-council.md) (sections 290–303.13)
+- [Ministerial oversight and offences](ministerial-oversight-and-offences.md) (sections 304–324)
+- [Police institutional succession and transitional rules](institutional-succession-and-transitional-rules.md) (sections 325–353)
+- [Police transitions and final provisions](transition-and-final-provisions.md) (sections 353.1–358)
 - [Schedules](oaths-and-repeal-schedule.md)
 
 The catalog title carries a repealed suffix. Both XML files carry an October 1, 2026 document date, and both statute status files say updated to October 15, 2026. The wiki tracks the provision-level XML markers. [English catalog](../../inventory/2026-12-08/liste_lois_regs_en_2026-12-08.csv) · [French status file](../../inventory/2026-12-08/Statutes_FR_Status.txt) · [English status file](../../inventory/2026-12-08/Statutes_EN_Status.txt)

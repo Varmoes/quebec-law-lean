@@ -609,3 +609,10 @@ import QuebecLaw.Police.PoliceInternalDisciplineAndDuties
 import QuebecLaw.Police.MinisterialReportingAndInspection
 import QuebecLaw.Police.SureteScheduleServices
 import QuebecLaw.Police.CensusAreas
+import QuebecLaw.Police.ProvisionalAdministrationAndIndependentInvestigations
+import QuebecLaw.Police.IndependentInvestigationsBureau
+import QuebecLaw.Police.PoliceServicesCouncil
+import QuebecLaw.Police.MinisterialOversightAndOffences
+import QuebecLaw.Police.InstitutionalSuccessionAndTransitionalRules
+import QuebecLaw.Police.PoliceTransitionAndFinalProvisions
+import QuebecLaw.Police.PoliceServiceLevels

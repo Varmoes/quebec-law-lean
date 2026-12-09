@@ -594,4 +594,11 @@ roots = [
   "QuebecLaw.Police.MinisterialReportingAndInspectionExamples",
   "QuebecLaw.Police.SureteScheduleServicesExamples",
   "QuebecLaw.Police.CensusAreasExamples",
+  "QuebecLaw.Police.ProvisionalAdministrationAndIndependentInvestigationsExamples",
+  "QuebecLaw.Police.IndependentInvestigationsBureauExamples",
+  "QuebecLaw.Police.PoliceServicesCouncilExamples",
+  "QuebecLaw.Police.MinisterialOversightAndOffencesExamples",
+  "QuebecLaw.Police.InstitutionalSuccessionAndTransitionalRulesExamples",
+  "QuebecLaw.Police.PoliceTransitionAndFinalProvisionsExamples",
+  "QuebecLaw.Police.PoliceServiceLevelsExamples",
 ]
