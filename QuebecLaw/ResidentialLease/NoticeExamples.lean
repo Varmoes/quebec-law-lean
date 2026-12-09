@@ -10,6 +10,7 @@ import QuebecLaw.ResidentialLease.RentFixingApplications
 import QuebecLaw.ResidentialLease.RentDetermination
 import QuebecLaw.ResidentialLease.RepossessionGrounds
 import QuebecLaw.ResidentialLease.RepossessionProcedure
+import QuebecLaw.ResidentialLease.RepossessionConsequences
 
 namespace QuebecLaw.ResidentialLease
 
@@ -401,5 +402,51 @@ example : article1964BarsRepossession false [qualifyingAlternativeDwelling] = tr
 example : article1964BarsRepossession true [qualifyingAlternativeDwelling] = false := by decide
 example : article1964BarsRepossession false
     [{ qualifyingAlternativeDwelling with equivalentRent := false }] = false := by decide
+
+private def compliantConversionOffer : ConversionEvictionOfferFacts :=
+  ⟨true, true, true, true, true⟩
+
+example : compliantConversionOffer.checkArticle1959_2 .accepted true = false := by decide
+example : compliantConversionOffer.checkArticle1959_2 .refused false = true := by decide
+example : compliantConversionOffer.checkArticle1959_2 .none false = false := by decide
+example : compliantConversionOffer.checkArticle1959_2 .none true = true := by decide
+example : ConversionEvictionOfferFacts.checkArticle1959_2
+    { compliantConversionOffer with replacementRentCompliesWithArticle1955_1 := false }
+    .refused true = false := by decide
+example : article1959_2MayChallengeReplacementLease true true = true := rfl
+example : article1959_2MayChallengeReplacementLease true false = false := rfl
+
+example : article1965IndemnityMonths 2 = 3 := by decide
+example : article1965IndemnityMonths 3 = 3 := by decide
+example : article1965IndemnityMonths 24 = 24 := by decide
+example : article1965IndemnityMonths 25 = 24 := by decide
+example : article1965IndemnityInCents 80000 10 = 800000 := by decide
+
+example : article1965IndemnityPaymentTime false = .leaseExpiry := rfl
+example : article1965IndemnityPaymentTime true = .asOrderedByCourt := rfl
+example : article1965ReasonableMovingExpensesPayable true = true := rfl
+example : article1965ReasonableMovingExpensesPayable false = false := rfl
+
+example : article1967MayImposeConditions true = true := rfl
+example : article1967MayAwardRepossessionMovingExpenses false = false := rfl
+
+example : article1968MayRecoverDamages true false = true := rfl
+example : article1968MayRecoverDamages true true = false := rfl
+example : article1968MayRecoverDamages false false = false := rfl
+example : article1968MaySeekPunitiveDamages true = true := rfl
+example : article1968MaySeekPunitiveDamages false = false := rfl
+
+example : (Article1969RenewalFacts.missedActionDate true true).rentApplicationAnchor =
+    some .dateFixedForRepossessionOrEviction := rfl
+example : (Article1969RenewalFacts.missedActionDate true false).rentApplicationAnchor =
+    none := rfl
+example : (Article1969RenewalFacts.courtRefused true).rentApplicationAnchor =
+    some .finalDecision := rfl
+example : (Article1969RenewalFacts.courtRefused false).rentApplicationAnchor = none := rfl
+
+example : article1970MayUseForDifferentPurpose false = false := rfl
+example : article1970MayUseForDifferentPurpose true = true := rfl
+example : article1970RentDutySatisfied true true := by decide
+example : ¬article1970RentDutySatisfied true false := by decide
 
 end QuebecLaw.ResidentialLease
