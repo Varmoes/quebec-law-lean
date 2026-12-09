@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The wiki records 158 articles (2389–2544). The 157 operative provisions have partial, mechanically checked Lean models. Article 2441.1 is indexed as repealed. Version applicability and legal review remain open.
+The wiki records all 242 articles in the insurance chapter (2389–2628). The 241 operative provisions have partial, mechanically checked Lean models. Article 2441.1 is indexed as repealed. Version applicability and legal review remain open.
 
 ## General insurance rules
 
@@ -36,7 +36,12 @@ The wiki records 158 articles (2389–2544). The 157 operative provisions have p
 - [Insurable value and contract forms](marine-valuation.md) (articles 2515–2526)
 - [Policies, assignment and premium payment](marine-policy.md) (articles 2527–2537)
 - [Premium returns and broker rights](marine-premium-returns.md) (articles 2538–2544)
+- [Disclosure and warranties](marine-disclosure.md) (articles 2545–2556)
+- [Voyage, seaworthiness and deviation](marine-voyage.md) (articles 2557–2574)
+- [Notice and classification of loss](marine-loss.md) (articles 2575–2586)
+- [Abandonment](marine-abandonment.md) (articles 2587–2595)
+- [Average and measures of indemnity](marine-average-and-indemnity.md) (articles 2596–2610)
+- [Indemnity limits and subrogation](marine-indemnity-and-subrogation.md) (articles 2611–2620)
+- [Multiple policies and mutual insurance](marine-multiple-policies.md) (articles 2621–2628)
 
 The marine models track the Civil Code text. The interaction with federal maritime law remains open.
-
-The later insurance provisions are indexed in the [Civil Code article inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).

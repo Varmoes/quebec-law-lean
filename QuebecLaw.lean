@@ -139,3 +139,10 @@ import QuebecLaw.Obligations.MarineInsuranceAdventure
 import QuebecLaw.Obligations.MarineInsuranceValuation
 import QuebecLaw.Obligations.MarineInsurancePolicy
 import QuebecLaw.Obligations.MarineInsurancePremiumReturns
+import QuebecLaw.Obligations.MarineInsuranceDisclosure
+import QuebecLaw.Obligations.MarineInsuranceVoyage
+import QuebecLaw.Obligations.MarineInsuranceLoss
+import QuebecLaw.Obligations.MarineInsuranceAbandonment
+import QuebecLaw.Obligations.MarineInsuranceAverageAndIndemnity
+import QuebecLaw.Obligations.MarineInsuranceIndemnityAndSubrogation
+import QuebecLaw.Obligations.MarineInsuranceMultiplePolicies
