@@ -685,4 +685,11 @@ roots = [
   "QuebecLaw.ProfessionalCode.PhysiotherapyPermitCategoriesExamples",
   "QuebecLaw.ProfessionalCode.ProfessionalTechnologistsTrainingCommitteeExamples",
   "QuebecLaw.ProfessionalCode.PsychologistsTrainingCommitteeExamples",
+  "QuebecLaw.ProfessionalCode.ArchivedCharteredAppraiserEthicsExamples",
+  "QuebecLaw.ProfessionalCode.DefinitionsAndScopeExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalAppraiserEthicsExamples",
+  "QuebecLaw.ProfessionalCode.PhysiotherapyEthicsClientDutiesExamples",
+  "QuebecLaw.ProfessionalCode.PhysiotherapyEthicsRecordsAndPracticeExamples",
+  "QuebecLaw.ProfessionalCode.PsychologistEthicsClientDutiesExamples",
+  "QuebecLaw.ProfessionalCode.PsychologistServicesResearchAndAdvertisingExamples",
 ]

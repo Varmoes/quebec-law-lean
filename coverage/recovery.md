@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 1,758 numbered archive entries and 62 schedules across 74 regulations. Of these, 1,644 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 114 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 2,017 numbered archive entries and 62 schedules across 77 regulations. Of these, 1,899 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 118 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [Professional Code statute inventory](professional-code/code-inventory.md) also records the initial two partial statute models. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -86,3 +86,9 @@ The restored topics below account for 1,758 numbered archive entries and 62 sche
 | Historical dental technologist governance | [Coverage details](professional-code/historical-dental-technologist-governance.md) |
 | Out-of-Québec medical technologist permits | [Coverage details](professional-code/out-of-quebec-medical-technologist-permits.md) |
 | Out-of-Québec professional technologist permits | [Coverage details](professional-code/out-of-quebec-professional-technologist-permits.md) |
+| Archived chartered appraiser ethics, sections 1–35 | [Coverage details](professional-code/archived-chartered-appraiser-ethics.md) |
+| Historical chartered appraiser ethics | [Coverage details](professional-code/historical-appraiser-ethics.md) |
+| Physiotherapy ethics and client duties | [Coverage details](professional-code/physiotherapy-ethics-client-duties.md) |
+| Physiotherapy records and professional practice | [Coverage details](professional-code/physiotherapy-ethics-records-and-practice.md) |
+| Psychologists’ ethics and duties to clients | [Coverage details](professional-code/psychologist-ethics-client-duties.md) |
+| Psychologist services, research and advertising | [Coverage details](professional-code/psychologist-services-research-and-advertising.md) |

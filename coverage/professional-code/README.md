@@ -1,8 +1,8 @@
 # Professional Code regulations
 
-[Coverage home](../README.md) · [Recovery register](../recovery.md)
+[Coverage home](../README.md) · [Professional Code statute inventory](code-inventory.md) · [Recovery register](../recovery.md)
 
-The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Sixty-seven have numbered coverage, three are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Seventy have numbered coverage, and one has a renumbering notice with empty bodies in both editions. The archive audit accounts for 1,888 numbered entries and 60 schedules. The checked Lean models partially cover 1,787 numbered entries and all 60 schedules. The topic pages record the other 101 numbered dispositions, remaining modeling work, and legal review gaps.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -95,3 +95,12 @@ The [regulation inventory](regulation-inventory.md) lists all 71 Professional Co
 - [Historical dental technologist governance](historical-dental-technologist-governance.md)
 - [Out-of-Québec medical technologist permits](out-of-quebec-medical-technologist-permits.md)
 - [Out-of-Québec professional technologist permits](out-of-quebec-professional-technologist-permits.md)
+
+## Appraiser, physiotherapy and psychologist ethics
+
+- [Archived chartered appraiser ethics, sections 1–35](archived-chartered-appraiser-ethics.md)
+- [Historical chartered appraiser ethics](historical-appraiser-ethics.md)
+- [Physiotherapy ethics and client duties](physiotherapy-ethics-client-duties.md)
+- [Physiotherapy records and professional practice](physiotherapy-ethics-records-and-practice.md)
+- [Psychologists’ ethics and duties to clients](psychologist-ethics-client-duties.md)
+- [Psychologist services, research and advertising](psychologist-services-research-and-advertising.md)

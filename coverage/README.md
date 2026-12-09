@@ -80,8 +80,10 @@ provisions, the Civil Code’s final provisions, the Hague Service Convention’
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
 both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules eight Police Act schedules, and the Repeal Schedule of the Act respecting administrative justice.
-The recovered regulation batch adds 1,644 checked numbered partial models and 62 checked partial schedule models. Its 114 other numbered entries have separate archive dispositions.
+The recovered regulation batch adds 1,899 checked numbered partial models and 62 checked partial schedule models. Its 118 other numbered entries have separate archive dispositions.
 
-The project has **9,777** partial models in total.
+The [Professional Code statute inventory](professional-code/code-inventory.md) records 488 numbered entries and three schedules, and its definitions and scope page adds two checked partial models.
+
+The project has **10,034** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
