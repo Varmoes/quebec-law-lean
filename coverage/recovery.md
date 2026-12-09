@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 1,394 numbered archive entries and 54 schedules across 51 regulations. Of these, 1,302 numbered entries and 54 schedules have partial Lean models. The pages give the disposition of the remaining 92 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 1,564 numbered archive entries and 62 schedules across 61 regulations. Of these, 1,464 numbered entries and 62 schedules have partial Lean models. The pages give the disposition of the remaining 100 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -63,3 +63,13 @@ The restored topics below account for 1,394 numbered archive entries and 54 sche
 | Historical translator professional inspection | [Coverage details](professional-code/historical-translator-inspection.md) |
 | Historical social-work inspections | [Coverage details](professional-code/historical-social-work-inspections.md) |
 | Social worker records and consultation offices | [Coverage details](professional-code/social-worker-records-and-offices.md) |
+| Human resources counsellors’ account conciliation and arbitration | [Coverage details](professional-code/human-resources-account-conciliation.md) |
+| Respiratory therapist account conciliation and arbitration | [Coverage details](professional-code/respiratory-therapist-account-disputes.md) |
+| Translator, terminologist and interpreter fee disputes | [Coverage details](professional-code/translator-fee-disputes.md) |
+| Social worker fee disputes | [Coverage details](professional-code/social-worker-fee-disputes.md) |
+| Historical chartered administrator insurance | [Coverage details](professional-code/historical-chartered-administrator-insurance.md) |
+| Occupational therapist liability insurance | [Coverage details](professional-code/occupational-therapist-insurance.md) |
+| Respiratory therapist liability insurance | [Coverage details](professional-code/respiratory-therapist-insurance.md) |
+| Respiratory therapist company and partnership practice | [Coverage details](professional-code/respiratory-therapist-company-practice.md) |
+| Letters patent constituting the criminologists’ order | [Coverage details](professional-code/criminologist-order-letters-patent.md) |
+| Historical criminologist director remuneration | [Coverage details](professional-code/historical-criminologist-director-remuneration.md) |

@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Recovery register](../recovery.md)
 
-The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Forty-four have numbered coverage, 26 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Fifty-four have numbered coverage, 16 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -66,3 +66,16 @@ The [regulation inventory](regulation-inventory.md) lists all 71 Professional Co
 - [Historical translator professional inspection](historical-translator-inspection.md)
 - [Historical social-work inspections](historical-social-work-inspections.md)
 - [Social worker records and consultation offices](social-worker-records-and-offices.md)
+
+## Account disputes, insurance and professional practice
+
+- [Human resources counsellors’ account conciliation and arbitration](human-resources-account-conciliation.md)
+- [Respiratory therapist account conciliation and arbitration](respiratory-therapist-account-disputes.md)
+- [Translator, terminologist and interpreter fee disputes](translator-fee-disputes.md)
+- [Social worker fee disputes](social-worker-fee-disputes.md)
+- [Historical chartered administrator insurance](historical-chartered-administrator-insurance.md)
+- [Occupational therapist liability insurance](occupational-therapist-insurance.md)
+- [Respiratory therapist liability insurance](respiratory-therapist-insurance.md)
+- [Respiratory therapist company and partnership practice](respiratory-therapist-company-practice.md)
+- [Letters patent constituting the criminologists’ order](criminologist-order-letters-patent.md)
+- [Historical criminologist director remuneration](historical-criminologist-director-remuneration.md)

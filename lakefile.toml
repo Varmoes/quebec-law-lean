@@ -664,4 +664,13 @@ roots = [
   "QuebecLaw.ProfessionalCode.PsychoeducatorRecordsAndCustodyExamples",
   "QuebecLaw.ProfessionalCode.SocialWorkerRecordsAndOfficesExamples",
   "QuebecLaw.ProfessionalCode.SpeechLanguageAudiologyRecordsExamples",
+  "QuebecLaw.ProfessionalCode.CriminologistOrderAndDirectorRemunerationExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalCharteredAdministratorInsuranceExamples",
+  "QuebecLaw.ProfessionalCode.HumanResourcesAccountConciliationExamples",
+  "QuebecLaw.ProfessionalCode.OccupationalTherapistInsuranceExamples",
+  "QuebecLaw.ProfessionalCode.RespiratoryTherapistAccountDisputesExamples",
+  "QuebecLaw.ProfessionalCode.RespiratoryTherapistCompanyPracticeExamples",
+  "QuebecLaw.ProfessionalCode.RespiratoryTherapistInsuranceExamples",
+  "QuebecLaw.ProfessionalCode.SocialWorkerFeeDisputesExamples",
+  "QuebecLaw.ProfessionalCode.TranslatorFeeDisputesExamples",
 ]
