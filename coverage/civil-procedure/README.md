@@ -2,18 +2,18 @@
 
 [Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
-The first 304 of the 876 article entries in the December 2026 export have
-partial, mechanically checked Lean models. This covers all 143 entries in
-Book One and all 161 entries in Book Two, through article 301. Version
-applicability and legal review remain open.
+The first 426 of the 876 article entries in the December 2026 export have
+partial, mechanically checked Lean models. This covers every entry in Books
+One through Four and the first 33 entries in Book Five, through article 419.
+Version applicability and legal review remain open.
 
 | Book | Indexed article entries | Partial Lean models |
 |---|---:|---:|
 | 1. General framework of civil procedure | 143 | 143 |
 | 2. Contentious proceedings | 161 | 161 |
-| 3. Procedure in non-contentious proceedings | 19 | 0 |
-| 4. Judgment, application for revocation and appeal | 70 | 0 |
-| 5. Rules applicable to certain civil matters | 132 | 0 |
+| 3. Procedure in non-contentious proceedings | 19 | 19 |
+| 4. Judgment, application for revocation and appeal | 70 | 70 |
+| 5. Rules applicable to certain civil matters | 132 | 33 |
 | 6. Special procedures | 118 | 0 |
 | 7. Private dispute prevention and resolution processes | 52 | 0 |
 | 8. Execution of judgments | 181 | 0 |
@@ -41,6 +41,13 @@ applicability and legal review remain open.
 - [Preserved evidence, challenges to documents, trial and witnesses](evidence-challenges-and-witnesses.md) (articles 256–274)
 - [Examination of witnesses and expert evidence](witness-and-expert-evidence.md) (articles 275–294)
 - [External witness examination, interpreters and recording](external-witness-examination.md) (articles 295–301)
+- [Non-contentious proceedings before a court or notary](non-contentious-proceedings.md) (articles 302–320)
+- [Judgments, advisement, court records, and notification](judgments-and-notification.md) (articles 321–337)
+- [Judgment correction, costs, revocation and appeal](costs-revocation-and-appeal.md) (articles 338–354)
+- [Appeal initiation, deadlines and management](appeal-initiation-and-management.md) (articles 355–372)
+- [Appeal briefs, incidental applications, hearings and judgments](appeal-briefs-and-judgments.md) (articles 373–390)
+- [Personal status, liberty and family proceedings](personal-status-and-family-proceedings.md) (articles 391–411)
+- [Family joinder, financial filings and information sessions](family-joinder-and-information-sessions.md) (articles 412–419)
 
 Later articles are indexed in the inventory. The preliminary provision and
 historical versions remain open.

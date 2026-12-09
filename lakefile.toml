@@ -312,4 +312,11 @@ roots = [
   "QuebecLaw.CivilProcedure.EvidenceChallengesAndWitnessesExamples",
   "QuebecLaw.CivilProcedure.WitnessAndExpertEvidenceExamples",
   "QuebecLaw.CivilProcedure.ExternalWitnessExaminationExamples",
+  "QuebecLaw.CivilProcedure.NonContentiousProceedingsExamples",
+  "QuebecLaw.CivilProcedure.JudgmentsAndNotificationExamples",
+  "QuebecLaw.CivilProcedure.CostsRevocationAndAppealExamples",
+  "QuebecLaw.CivilProcedure.AppealInitiationAndManagementExamples",
+  "QuebecLaw.CivilProcedure.AppealBriefsAndJudgmentsExamples",
+  "QuebecLaw.CivilProcedure.PersonalStatusAndFamilyProceedingsExamples",
+  "QuebecLaw.CivilProcedure.FamilyJoinderAndInformationSessionsExamples",
 ]
