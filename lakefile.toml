@@ -416,4 +416,11 @@ roots = [
   "QuebecLaw.LabourCode.PopulationWellBeingServicesOrdersExamples",
   "QuebecLaw.LabourCode.SectorRelationsAndArbitrationReferralExamples",
   "QuebecLaw.LabourCode.RegulationAndJudicialReviewExamples",
+  "QuebecLaw.LabourCode.NegotiationAndWorkStoppageOffencesExamples",
+  "QuebecLaw.LabourCode.PenalProvisionsExamples",
+  "QuebecLaw.LabourCode.FinalProvisionsAndSchedulesExamples",
+  "QuebecLaw.LabourStandards.DefinitionsAndScopeExamples",
+  "QuebecLaw.LabourStandards.CommissionFunctionsExamples",
+  "QuebecLaw.LabourStandards.CommissionPowersAndContributionsExamples",
+  "QuebecLaw.LabourStandards.MinimumWageAndPaymentExamples",
 ]

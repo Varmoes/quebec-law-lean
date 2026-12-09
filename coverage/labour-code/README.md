@@ -2,10 +2,10 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-27-articles.csv)
 
-The wiki accounts for the first 427 of 451 numbered entries in the December
-2026 export, through section 140.1. It records 252 mechanically checked
-partial Lean models, 170 repealed entries, four replaced entries and one
-inoperative entry.
+The wiki accounts for all 451 numbered entries in the December 2026 export.
+It records 273 mechanically checked partial Lean models, 172 repealed
+entries, four replaced entries, one inoperative entry and one section that
+ceased to have effect. The Repeal Schedule has a separate partial model, and Schedule I is recorded as repealed.
 
 - [Definitions and association rights](definitions-and-association.md) (sections 1–5)
 - [Association protection, internal governance and certification windows](association-protection-and-certification.md) (sections 6–22)
@@ -27,6 +27,8 @@ inoperative entry.
 - [Sector labour relations and arbitration referral](sector-relations-and-arbitration-referral.md) (sections 111.23–112)
 - [Historical administrative and tribunal entries](historical-administrative-and-tribunal-entries.md) (sections 113–137.63)
 - [Regulation and judicial review](regulation-and-judicial-review.md) (sections 138–140.1)
+- [Negotiation, work stoppage and interference offences](negotiation-and-work-stoppage-offences.md) (sections 141–143.1)
+- [Penal provisions](penal-provisions.md) (sections 144–150)
+- [Holidays, final provisions and schedules](final-provisions-and-schedules.md) (sections 151–153)
 
-Later sections are indexed. The schedules, historical versions, version
-applicability and legal review remain open.
+Historical versions, version applicability and legal review remain open.

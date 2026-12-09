@@ -164,3 +164,17 @@ cmp /tmp/c-27-articles.csv inventory/2026-12-08/c-27-articles.csv
 
 See the [Labour Code coverage wiki](../coverage/labour-code/README.md) for
 modeled provisions and remaining work.
+
+## Act respecting labour standards section inventory
+
+The [bilingual section index](2026-12-08/n-1.1-articles.csv) lists all 353
+numbered entries in the December 2026 export, in source order, with publisher
+metadata and links for both language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument N-1.1 > /tmp/n-1.1-articles.csv
+cmp /tmp/n-1.1-articles.csv inventory/2026-12-08/n-1.1-articles.csv
+```
+
+See the [labour standards coverage wiki](../coverage/labour-standards/README.md)
+for modeled provisions and remaining work.
