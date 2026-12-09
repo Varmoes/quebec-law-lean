@@ -120,3 +120,18 @@ cmp /tmp/c-12-articles.csv inventory/2026-12-08/c-12-articles.csv
 
 See the [Charter coverage wiki](../coverage/charter-rights/README.md) for
 modeled provisions and remaining work.
+
+## Charter of the French language section inventory
+
+The [bilingual section index](2026-12-08/c-11-articles.csv) lists all 482
+section entries in the December 2026 export. The shared extractor uses the
+`book` column for the ordinal of the Charter's nine source titles, including
+inserted titles. The preamble and schedules are tracked separately.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11 > /tmp/c-11-articles.csv
+cmp /tmp/c-11-articles.csv inventory/2026-12-08/c-11-articles.csv
+```
+
+See the [French language Charter coverage wiki](../coverage/french-language/README.md)
+for modeled provisions and remaining work.

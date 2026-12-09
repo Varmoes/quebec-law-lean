@@ -12,3 +12,5 @@ The Lean model and examples compile. Version applicability and legal review rema
 · [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#id-pr)
 · [Model](../../QuebecLaw/PreliminaryProvisions.lean)
 · [Examples](../../QuebecLaw/PreliminaryProvisionsExamples.lean)
+
+See the [Charter of the French language coverage](../french-language/README.md) for the referenced language rules.

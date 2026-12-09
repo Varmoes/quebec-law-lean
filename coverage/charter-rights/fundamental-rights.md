@@ -26,3 +26,5 @@ Interpret the bilingual integrity and inviolability wording in section 1 and the
 · [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-12#se:1)
 · [Model](../../QuebecLaw/CharterRights/FundamentalRights.lean)
 · [Examples](../../QuebecLaw/CharterRights/FundamentalRightsExamples.lean)
+
+See the [Charter of the French language coverage](../french-language/README.md) for the referenced language rules.

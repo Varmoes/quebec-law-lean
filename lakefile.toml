@@ -361,4 +361,11 @@ roots = [
   "QuebecLaw.CharterRights.TribunalJurisdictionAndProcedureExamples",
   "QuebecLaw.CharterRights.TribunalEnforcementAndFinalProvisionsExamples",
   "QuebecLaw.CharterRights.PreambleExamples",
+  "QuebecLaw.FrenchLanguage.PreambleExamples",
+  "QuebecLaw.FrenchLanguage.FundamentalRightsAndCourtsExamples",
+  "QuebecLaw.FrenchLanguage.JudgmentsAndAdministrationExamples",
+  "QuebecLaw.FrenchLanguage.AdministrationCommunicationsAndContractsExamples",
+  "QuebecLaw.FrenchLanguage.AdministrativeLanguageExceptionsExamples",
+  "QuebecLaw.FrenchLanguage.RecognitionAndStateLanguagePolicyExamples",
+  "QuebecLaw.FrenchLanguage.ProfessionalServicesAndPermitsExamples",
 ]
