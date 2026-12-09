@@ -2,10 +2,10 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The 210 articles in the current scope (1371–1580) are indexed and have
+The 271 articles in the current scope (1371–1640, including article 1603.1) are indexed and have
 partial, mechanically checked Lean models. This covers the general provisions,
 contract classification and formation, interpretation, effects, civil liability, management of another’s affairs, unjust enrichment,
-obligation modalities, and payment through tender and creditor default.
+obligation modalities, payment, performance remedies, and the initial assignment rules.
 
 ## Topics
 
@@ -29,7 +29,12 @@ obligation modalities, and payment through tender and creditor default.
 - [Alternative and facultative obligations and payment basics](alternative-and-facultative.md) (articles 1545–1556)
 - [General payment rules](general-payment.md) (articles 1557–1568)
 - [Payment imputation, tender, and creditor default](payment-imputation-and-tender.md) (articles 1569–1580)
+- [Tender, deposit, and initial performance remedies](tender-and-deposit-effects.md) (articles 1581–1592)
+- [Default and enforcement of obligations](default-and-enforcement.md) (articles 1593–1604)
+- [Resolution, resiliation, and compensatory damages](resolution-and-compensatory-damages.md) (articles 1605–1616)
+- [Interest, penalty clauses, and creditor preservation](interest-and-stipulated-damages.md) (articles 1617–1628)
+- [Oblique and inopposability actions and assignment](protective-actions-and-assignment.md) (articles 1629–1640)
 
-The remaining performance provisions, applicability across versions, and legal
+Further assignment and obligation rules, applicability across versions, and legal
 review remain open. See [general leases](../general-leases/README.md)
 for rules specific to lease contracts.

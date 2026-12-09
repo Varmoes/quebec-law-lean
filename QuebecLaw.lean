@@ -56,3 +56,8 @@ import QuebecLaw.Obligations.SolidaryContributionAndCreditors
 import QuebecLaw.Obligations.AlternativeAndFacultativeObligations
 import QuebecLaw.Obligations.GeneralPayment
 import QuebecLaw.Obligations.PaymentImputationAndTender
+import QuebecLaw.Obligations.TenderAndDepositEffects
+import QuebecLaw.Obligations.DefaultAndEnforcement
+import QuebecLaw.Obligations.ResolutionAndCompensatoryDamages
+import QuebecLaw.Obligations.InterestAndStipulatedDamages
+import QuebecLaw.Obligations.ProtectiveActionsAndAssignment
