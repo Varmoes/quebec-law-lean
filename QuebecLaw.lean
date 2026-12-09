@@ -3,3 +3,4 @@ import QuebecLaw.ResidentialLease.NoticeDates
 import QuebecLaw.ResidentialLease.NoticeContent
 import QuebecLaw.ResidentialLease.RenewalResponse
 import QuebecLaw.ResidentialLease.RentFixingRestriction
+import QuebecLaw.ResidentialLease.SeniorsConversionLease

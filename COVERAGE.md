@@ -36,21 +36,22 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1947 | Ordinary modification objection and lessee renewal on existing terms when the lessor fails to file in time. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
-| CCQ-1991, art. 1955.1 | Classification of a qualifying change of destination for a former seniors’ dwelling. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
 ### Articles 1955 and 1955.1 rent-fixing coverage
 
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
 | 1955 | Cooperative and qualifying building restrictions, lease disclosure, five-year maximum rent disclosure for qualifying buildings, and exclusion for a qualifying seniors’ dwelling conversion. | Compute the five-year period from readiness for intended use. Check lease disclosures and transitional rules. Verify how this classification feeds the article 1945 duty to vacate before connecting the models. |
-| 1955.1 | Classifies a change of destination for a dwelling in a qualifying seniors’ facility that remains offered for dwelling purposes. | Model the first lease’s rent calculation and permissible adjustments, required notice, and tenant application deadlines. |
+| 1955.1 | Classifies the conversion and first lease. Computes prior rent less discontinued benefit costs plus a supplied permitted adjustment. Checks delivery and content of the notice. Selects one month from lease conclusion, two months from lease beginning when no notice was received, or two months from awareness of misrepresentation. | Derive the permitted adjustment from regulations. Verify cost allocation, notice classification, actual filing dates, and legal applicability. |
 
 The December 8, 2026 bilingual XML export records `20260224` for article 1955
 and `20220610` for article 1955.1 as publisher metadata. The models use
 classified facts. Historical applicability and Québec jurist review remain open.
 [Article 1955](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1955)
 · [Article 1955.1](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1955_1)
-· [Model](QuebecLaw/ResidentialLease/RentFixingRestriction.lean)
+· [Restriction model](QuebecLaw/ResidentialLease/RentFixingRestriction.lean)
+· [First-lease model](QuebecLaw/ResidentialLease/SeniorsConversionLease.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1945 and 1947 response coverage

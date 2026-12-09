@@ -2,6 +2,7 @@ import QuebecLaw.ResidentialLease.NoticeDates
 import QuebecLaw.ResidentialLease.NoticeContent
 import QuebecLaw.ResidentialLease.RenewalResponse
 import QuebecLaw.ResidentialLease.RentFixingRestriction
+import QuebecLaw.ResidentialLease.SeniorsConversionLease
 
 namespace QuebecLaw.ResidentialLease
 
@@ -161,5 +162,30 @@ example : convertedSeniorsDwelling.lessorMayInvoke = false := by decide
 private def ceasedDwellingUse : SeniorsDwellingConversion := ⟨true, true, false⟩
 
 example : ceasedDwellingUse.isArticle1955_1Conversion = false := by decide
+
+example : article1955_1AppliesToLease ⟨true, true, true⟩ true = true := by decide
+example : article1955_1AppliesToLease ⟨true, true, true⟩ false = false := by decide
+example : article1955_1AppliesToLease ⟨true, true, false⟩ true = false := by decide
+
+private def conversionRent : ConversionRentFacts := ⟨100000, [10000, 5000], 2000⟩
+
+example : conversionRent.matchesRequiredRent 87000 = true := by decide
+example : conversionRent.matchesRequiredRent 85000 = false := by decide
+example : ({ conversionRent with permittedAdjustmentInCents := -2000 }).matchesRequiredRent
+    83000 = true := by decide
+
+private def conversionNotice : ConversionNoticeFacts := ⟨true, true, true, true⟩
+
+example : conversionNotice.checkArticle1955_1 = true := by decide
+example : ({ conversionNotice with givenToNewLesseeAtLeaseConclusion := false }).checkArticle1955_1 =
+    false := by decide
+example : ({ conversionNotice with statesCostOfEachDiscontinuedBenefit := false }).checkArticle1955_1 =
+    false := by decide
+
+example : article1955_1ApplicationPeriod .receivedWithoutMisrepresentation =
+    ⟨.leaseConclusion, 1⟩ := rfl
+example : article1955_1ApplicationPeriod .notReceived = ⟨.leaseBeginning, 2⟩ := rfl
+example : article1955_1ApplicationPeriod .receivedWithMisrepresentation =
+    ⟨.awarenessOfMisrepresentation, 2⟩ := rfl
 
 end QuebecLaw.ResidentialLease
