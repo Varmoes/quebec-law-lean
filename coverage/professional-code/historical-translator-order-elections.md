@@ -1,6 +1,6 @@
 # Historical translator order elections
 
-[Professional Code coverage](README.md) · [Coverage home](../README.md)
+[Recovery register](../recovery.md)
 
 French archive has 35 numbered entries. English archive has replacement notice only. Both record replacement by r. 275.1 effective 2015-03-12. Thirty-three partial models, one spent and one omitted.
 
@@ -44,7 +44,7 @@ French archive has 35 numbered entries. English archive has replacement notice o
 
 ## Sources and checks
 
-- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20275) · [English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%20275) · [Provision inventory](../../inventory/2026-12-08/c-26-r.275-articles.csv)
+- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20275) · [English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%20275)
 - [Lean model](../../QuebecLaw/ProfessionalCode/HistoricalTranslatorOrderElections.lean) · [Examples](../../QuebecLaw/ProfessionalCode/HistoricalTranslatorOrderElectionsExamples.lean)
 
 Legal review pending.
