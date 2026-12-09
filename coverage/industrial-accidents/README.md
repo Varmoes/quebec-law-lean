@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/a-3.001-articles.csv)
 
-The December 2026 export contains 800 numbered entries. The wiki tracks the first 553 through section 415.1, including 461 mechanically checked partial models, 84 repeals and eight replacements.
+The wiki accounts for all 800 numbered entries in the December 2026 export. It records 552 mechanically checked partial models, 166 repeals, 62 integrated amendments, 11 omissions, eight replacements and one provision that ceased to have effect. The [schedule register](compensation-schedules.md) accounts for all ten schedules, with seven partial models and three repealed schedules.
 
 - [Purpose, definitions and territorial scope](purpose-and-scope.md) (sections 1–8.4)
 - [Deemed workers and voluntary registration](deemed-workers-and-registration.md) (sections 9–24)
@@ -34,5 +34,12 @@ The December 2026 export contains 800 numbered entries. The wiki tracks the firs
 - [Commission decisions and Tribunal review](commission-decisions-and-tribunal-review.md) (sections 349–359.1)
 - [Decision effects, interest and reconsideration](review-effects-and-reconsideration.md) (sections 360–366.1)
 - [Former appeal provisions](former-appeal-provisions.md) (sections 367–415.1)
+- [Repealed adjudication provisions](repealed-adjudication-provisions.md) (sections 416–429.59)
+- [Recovery, civil actions and benefit coordination](recovery-civil-actions-and-benefit-coordination.md) (sections 430–452)
+- [Regulations, offences and transition](regulations-offences-and-transition.md) (sections 453–480)
+- [Consequential amendments and legacy mining claims](legacy-mining-claims.md) (sections 481–510)
+- [Integrated amendments to pension and occupational statutes](integrated-pension-and-occupational-amendments.md) (sections 511–540)
+- [Integrated amendments and transitional benefit elections](legacy-benefits-and-elections.md) (sections 541–570.2)
+- [Legacy claims and final administration](legacy-claims-and-final-administration.md) (sections 571–596)
 
-Later sections are indexed. The Act’s schedules, version applicability and legal review remain open.
+Version applicability and legal review remain open.

@@ -44,3 +44,5 @@ under sections 322–325.
 · [Act respecting industrial accidents and occupational diseases, English, sections 156–170.4](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-3.001#se:156)
 · [Model](../../QuebecLaw/IndustrialAccidents/HomeAssistanceAndVocationalRehabilitation.lean)
 · [Examples](../../QuebecLaw/IndustrialAccidents/HomeAssistanceAndVocationalRehabilitationExamples.lean)
+
+The [compensation schedules](compensation-schedules.md) record the Schedule V base amounts for child care. Eligibility and current payable rates still need to be resolved.

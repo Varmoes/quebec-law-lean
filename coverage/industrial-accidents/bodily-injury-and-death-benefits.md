@@ -32,3 +32,5 @@ Twenty-one provisions have mechanically checked partial Lean models. The calcula
 - [Checked examples](../../QuebecLaw/IndustrialAccidents/BodilyInjuryAndDeathBenefitsExamples.lean)
 
 Version applicability and legal review remain open.
+
+The [compensation schedules](compensation-schedules.md) model the published Schedule II and III values and Schedule IV duration. Selecting values for a case and applying revalorization remain separate steps.

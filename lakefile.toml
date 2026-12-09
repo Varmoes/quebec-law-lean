@@ -494,4 +494,10 @@ roots = [
   "QuebecLaw.IndustrialAccidents.PersonalEmployerLiabilityAndDiseaseCommitteeExamples",
   "QuebecLaw.IndustrialAccidents.CommissionDecisionsAndTribunalReviewExamples",
   "QuebecLaw.IndustrialAccidents.ReviewEffectsAndReconsiderationExamples",
+  "QuebecLaw.IndustrialAccidents.RecoveryCivilActionsAndBenefitCoordinationExamples",
+  "QuebecLaw.IndustrialAccidents.RegulationsOffencesAndTransitionExamples",
+  "QuebecLaw.IndustrialAccidents.LegacyMiningClaimsExamples",
+  "QuebecLaw.IndustrialAccidents.LegacyBenefitsAndElectionsExamples",
+  "QuebecLaw.IndustrialAccidents.LegacyClaimsAndFinalAdministrationExamples",
+  "QuebecLaw.IndustrialAccidents.CompensationSchedulesExamples",
 ]
