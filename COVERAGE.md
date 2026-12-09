@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 6 |
-| Provisions with a mechanically verified partial model | 6 |
+| Provisions with a partial Lean model | 9 |
+| Provisions with a mechanically verified partial model | 9 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -30,13 +30,34 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
 |---|---|---|---|---|---|---|---|
+| CCQ-1991, art. 1941 | Default fixed-term renewal duration and precedence of a different agreed duration. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
 | CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1944 | Non-renewal after a sublease exceeding twelve months. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1946 | Lessee non-renewal or resiliation in the absence of a lessor modification notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1947 | Ordinary modification objection and lessee renewal on existing terms when the lessor fails to file in time. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1941, 1944, and 1946 renewal coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1941 | For an eligible fixed-term lease, a different agreed duration takes precedence. Otherwise the renewal has the same duration when the initial term is at most twelve months, and a twelve-month duration when it exceeds twelve months. | Derive eligibility to maintain occupancy, calculate the initial term from lease dates, and compose renewal with other changes or conditions. |
+| 1944 | The sublease branch requires a sublease exceeding twelve months and timely notice of intention to terminate to both lessee and sublessee. | Compute duration and timeliness, model the branch for a deceased lessee, and link to the sublease remedy in article 1947. |
+| 1946 | With no lessor modification notice received and timely lessee notice given, distinguish fixed-term non-renewal from indeterminate-term resiliation. | Derive deadlines and assess receipt and service before deciding whether the lessee's notice was effective. |
+
+In the bilingual XML export, article 1941 has publisher metadata dates of
+`19990401` (French) and `20140501` (English). Both languages record
+`19990401` for articles 1944 and 1946. Classified inputs, version
+applicability, and Québec jurist review remain part of the open work.
+[Article 1941](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1941)
+· [Article 1944](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1944)
+· [Article 1946](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1946)
+· [Model](QuebecLaw/ResidentialLease/RenewalAndNonRenewal.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1955 and 1955.1 rent-fixing coverage
 
@@ -133,7 +154,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1942, 1943, 1945, 1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1941–1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

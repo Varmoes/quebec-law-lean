@@ -3,6 +3,7 @@ import QuebecLaw.ResidentialLease.NoticeContent
 import QuebecLaw.ResidentialLease.RenewalResponse
 import QuebecLaw.ResidentialLease.RentFixingRestriction
 import QuebecLaw.ResidentialLease.SeniorsConversionLease
+import QuebecLaw.ResidentialLease.RenewalAndNonRenewal
 
 namespace QuebecLaw.ResidentialLease
 
@@ -187,5 +188,22 @@ example : article1955_1ApplicationPeriod .receivedWithoutMisrepresentation =
 example : article1955_1ApplicationPeriod .notReceived = ⟨.leaseBeginning, 2⟩ := rfl
 example : article1955_1ApplicationPeriod .receivedWithMisrepresentation =
     ⟨.awarenessOfMisrepresentation, 2⟩ := rfl
+
+example : article1941RenewalTerm .atMostTwelveMonths false = .sameTerm := rfl
+example : article1941RenewalTerm .overTwelveMonths false = .twelveMonths := rfl
+example : article1941RenewalTerm .overTwelveMonths true = .agreedTerm := rfl
+example : article1941RenewalTerm .atMostTwelveMonths true = .agreedTerm := rfl
+
+example : (SubleaseNonRenewalFacts.mk true true true).checkArticle1944 = true := by decide
+example : (SubleaseNonRenewalFacts.mk false true true).checkArticle1944 = false := by decide
+example : (SubleaseNonRenewalFacts.mk true false true).checkArticle1944 = false := by decide
+example : (SubleaseNonRenewalFacts.mk true true false).checkArticle1944 = false := by decide
+
+example : article1946Effect .fixedAtLeastTwelveMonths false true = some .fixedTermNonRenewal :=
+  rfl
+example : article1946Effect .fixedUnderTwelveMonths false true = some .fixedTermNonRenewal := rfl
+example : article1946Effect .indeterminate false true = some .indeterminateTermResiliation := rfl
+example : article1946Effect .indeterminate true true = none := rfl
+example : article1946Effect .indeterminate false false = none := rfl
 
 end QuebecLaw.ResidentialLease
