@@ -244,3 +244,10 @@ import QuebecLaw.Family.FiliationBasics
 import QuebecLaw.Family.ParentalProjects
 import QuebecLaw.Family.QuebecSurrogacyRecords
 import QuebecLaw.Family.JudicialSurrogacyFiliation
+import QuebecLaw.Family.CrossBorderSurrogacyRecognition
+import QuebecLaw.Family.AccessToFiliationOrigins
+import QuebecLaw.Family.FiliationRecordsAdministration
+import QuebecLaw.Family.FiliationActionsAndContributions
+import QuebecLaw.Family.AdoptionEligibility
+import QuebecLaw.Family.AdoptionConsent
+import QuebecLaw.Family.AdoptionPlacementAndOrders

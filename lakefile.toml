@@ -229,4 +229,11 @@ roots = [
   "QuebecLaw.Family.ParentalProjectsExamples",
   "QuebecLaw.Family.QuebecSurrogacyRecordsExamples",
   "QuebecLaw.Family.JudicialSurrogacyFiliationExamples",
+  "QuebecLaw.Family.CrossBorderSurrogacyRecognitionExamples",
+  "QuebecLaw.Family.AccessToFiliationOriginsExamples",
+  "QuebecLaw.Family.FiliationRecordsAdministrationExamples",
+  "QuebecLaw.Family.FiliationActionsAndContributionsExamples",
+  "QuebecLaw.Family.AdoptionEligibilityExamples",
+  "QuebecLaw.Family.AdoptionConsentExamples",
+  "QuebecLaw.Family.AdoptionPlacementAndOrdersExamples",
 ]
