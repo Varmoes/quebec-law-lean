@@ -78,3 +78,8 @@ Convention articles separately. Historical versions and legal review remain open
 - [Compilation updates and integrated Civil Code amendments](compilation-update-and-integrated-amendments.md) (articles 783–800)
 - [Integrated amendments in articles 801–818](integrated-amendments-801-818.md) (articles 801–818)
 - [Integrated amendments, transitional provisions and procedural terminology](transitional-and-terminology-rules.md) (articles 819–836)
+
+## Historical regulations
+
+- [Québec district civil practice archive redirect](historical-quebec-district-civil-practice-c25-r12.md)
+- [Former small claims enforcement fees](historical-small-claims-enforcement-fees.md)

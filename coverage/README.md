@@ -107,6 +107,8 @@ The former Municipal Courts Act and Jurors Act each have a checked partial repea
 
 The instrument lists and chapter XML leave current applicability unresolved for C-72.01 and J-2. The counts reflect models of the archived wording.
 
-The project has **11,207** partial models in total.
+One checked historical model covers [former small claims enforcement fees](civil-procedure/historical-small-claims-enforcement-fees.md). The [former Québec district practice rules](civil-procedure/historical-quebec-district-civil-practice-c25-r12.md) are tracked through their archive redirect.
+
+The project has **11,208** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

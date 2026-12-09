@@ -766,3 +766,4 @@ import QuebecLaw.MunicipalCourts.Establishment
 import QuebecLaw.MunicipalCourts.Amendments
 import QuebecLaw.MunicipalCourts.Predecessor
 import QuebecLaw.Jurors.Act
+import QuebecLaw.CivilProcedure.HistoricalSmallClaimsEnforcementFees
