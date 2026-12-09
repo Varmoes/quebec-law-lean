@@ -719,4 +719,5 @@ roots = [
   "QuebecLaw.AdministrativeJustice.SocialAffairsScheduleExamples",
   "QuebecLaw.AdministrativeJustice.ImmovablePropertyJurisdictionExamples",
   "QuebecLaw.AdministrativeJustice.TerritoryAndEnvironmentScheduleExamples",
+  "QuebecLaw.CourtsOfJustice.StatutorySchedulesExamples",
 ]

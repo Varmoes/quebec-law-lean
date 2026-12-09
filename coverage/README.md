@@ -84,6 +84,8 @@ The recovered regulation batch adds 1,899 checked numbered partial models and 62
 
 The [Professional Code statute inventory](professional-code/code-inventory.md) records 488 numbered entries and three schedules, and its topic pages account for all 488 numbered entries, with 446 checked partial models and 42 other dispositions. All three schedules have checked partial models.
 
-The project has **10,552** partial models in total.
+The [Courts of Justice Act](courts-of-justice/README.md) has four checked partial schedule models.
+
+The project has **10,556** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -734,3 +734,4 @@ import QuebecLaw.AdministrativeJustice.CouncilComplaintsAndCapacity
 import QuebecLaw.AdministrativeJustice.SocialAffairsSchedule
 import QuebecLaw.AdministrativeJustice.ImmovablePropertyJurisdiction
 import QuebecLaw.AdministrativeJustice.TerritoryAndEnvironmentSchedule
+import QuebecLaw.CourtsOfJustice.StatutorySchedules
