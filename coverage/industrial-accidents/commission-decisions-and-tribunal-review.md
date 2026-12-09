@@ -32,3 +32,5 @@ and version applicability remain pending.
 · [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-3.001#se:349)
 · [Model](../../QuebecLaw/IndustrialAccidents/CommissionDecisionsAndTribunalReview.lean)
 · [Examples](../../QuebecLaw/IndustrialAccidents/CommissionDecisionsAndTribunalReviewExamples.lean)
+
+The [Administrative Labour Tribunal coverage](../administrative-labour-tribunal/README.md) covers the Tribunal’s general jurisdiction and procedure under T-15.1.

@@ -41,3 +41,5 @@ requirements and compute deadlines under the incorporated legislation.
 · [Act respecting occupational health and safety, English, sections 177–191.2](https://www.legisquebec.gouv.qc.ca/en/document/cs/S-2.1#se:177)
 · [Model](../../QuebecLaw/OccupationalHealthAndSafety/InspectorEnforcementAndReview.lean)
 · [Examples](../../QuebecLaw/OccupationalHealthAndSafety/InspectorEnforcementAndReviewExamples.lean)
+
+The [Administrative Labour Tribunal coverage](../administrative-labour-tribunal/README.md) records the Tribunal’s occupational health and safety jurisdiction under T-15.1.

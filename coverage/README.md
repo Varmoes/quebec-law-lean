@@ -15,6 +15,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting labour standards](labour-standards/README.md)
 - [Act respecting occupational health and safety](occupational-health-and-safety/README.md)
 - [Act respecting industrial accidents and occupational diseases](industrial-accidents/README.md)
+- [Act to establish the Administrative Labour Tribunal](administrative-labour-tribunal/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -31,7 +32,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting labour standards | 353 | 57 | 278 |
 | Act respecting occupational health and safety | 522 | 69 | 365 |
 | Act respecting industrial accidents and occupational diseases | 800 | 166 | 552 |
-| **Total** | **7,243** | **601** | **6,379** |
+| **Total** | Act to establish the Administrative Labour Tribunal | 284 | 1 | 155 |
+| **7,527** | **602** | **6,534** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -39,11 +41,12 @@ ceased to have effect. Eleven French language Charter sections were replaced. Th
 Four Labour Code sections were replaced, one is inoperative and one ceased to have effect.
 The labour standards inventory also records seven integrated amendments, six omissions, four replacements and one section that ceased to have effect. The occupational health and safety register also records 58 integrated amendments, 15 omissions, 14 replacements and one provision that ceased to have effect.
 The industrial accidents inventory also records 62 integrated amendments, 11 omissions, eight replacements and one provision that ceased to have effect.
-Fifty-five additional partial models cover the two codes’ preliminary
+The Tribunal inventory also records 111 integrated amendments, 14 omissions and three entries with differing bilingual status markers.
+Fifty-six additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
-both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, plus seven schedules of the Act respecting industrial accidents and occupational diseases.
-The project has **6,434** partial models in total.
+both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, and Schedule I of the Act to establish the Administrative Labour Tribunal.
+The project has **6,590** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
