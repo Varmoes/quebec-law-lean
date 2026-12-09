@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 19 |
-| Provisions with a mechanically verified partial model | 19 |
+| Provisions with a partial Lean model | 24 |
+| Provisions with a mechanically verified partial model | 24 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -50,6 +50,31 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1954 | Duration of rent fixed on a new-lessee application and eligibility for annual fixing. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1956 | Referral to the special rules for low-rental housing. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1957 | Ownership and beneficiary requirements for repossession. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1958 | Restriction on repossession by an undivided co-owner. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1959 | Classification of the three statutory eviction grounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1959.1 | Senior tenant or spouse protection and repossession exceptions. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1956–1959.1 low-rental housing, repossession, and eviction coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1956 | Flags when rent fixing or a change to another lease condition must follow the special low-rental housing rules. | Model the specific lease regime and classify covered dwellings. |
+| 1957 | Checks owner-lessor status, qualifying beneficiaries, and the main-support conditions for the applicable relationships. | Derive ownership, relationships and support from evidence. Model actual residential purpose and the other requirements for repossession. |
+| 1958 | An undivided co-owner passes this rule only when the sole other owner is their spouse. | Establish title, co-ownership and spouse facts. |
+| 1959 | Classifies subdivision, substantial enlargement, and change of destination. | Establish the asserted ground and check any applicable moratorium, exceptions and transitional rules, including S.Q. 2024, c. 23. |
+| 1959.1 | Checks age 65 or over, at least ten years of occupancy, and income at or below 125% of the supplied low-rental housing maximum for either the lessee or spouse. Checks all three repossession exceptions. | Derive applicable income limits from S-8, r. 1 and published thresholds. Determine age, occupancy and income at the event date. Verify statutory versions, transitions and legal interpretation. |
+
+Publisher XML metadata in both languages is `19990401` for article 1956,
+`20020624` for articles 1957 and 1958, and `20240606` for article 1959.1.
+Article 1959 records `19990401` in French and `20140501` in English.
+The models assess individual conditions rather than adjudicating an eviction
+or repossession. Source version applicability and Québec jurist review are pending.
+[Articles 1956–1959.1](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1956)
+· [Model](QuebecLaw/ResidentialLease/RepossessionGrounds.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1938 and 1939 occupancy and succession coverage
 
@@ -230,7 +255,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1955 and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1959 and articles 1955.1 and 1959.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

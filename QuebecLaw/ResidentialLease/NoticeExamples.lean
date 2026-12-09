@@ -8,6 +8,7 @@ import QuebecLaw.ResidentialLease.OccupancyAndSuccession
 import QuebecLaw.ResidentialLease.SubleaseOccupancy
 import QuebecLaw.ResidentialLease.RentFixingApplications
 import QuebecLaw.ResidentialLease.RentDetermination
+import QuebecLaw.ResidentialLease.RepossessionGrounds
 
 namespace QuebecLaw.ResidentialLease
 
@@ -318,5 +319,43 @@ example : article1953MaySpreadArrears false 12 12 = false := by decide
 
 example : article1954RentTerm false = .leaseTerm := rfl
 example : article1954RentTerm true = .leaseTermWithAnnualApplication := rfl
+
+example : article1956RequiresSpecificProcedure true = true := rfl
+example : article1956RequiresSpecificProcedure false = false := rfl
+
+example : article1957MeetsBeneficiaryRequirement false .lessor = false := rfl
+example : article1957MeetsBeneficiaryRequirement true .firstDegreeDescendant = true := rfl
+example : article1957MeetsBeneficiaryRequirement true (.otherRelativeOrConnectedPerson false) =
+    false := rfl
+example : article1957MeetsBeneficiaryRequirement true (.spouseAfterQualifyingSeparation true) =
+    true := rfl
+
+example : RepossessionOwnership.otherUndividedShare.satisfiesArticle1958 = false := rfl
+example : RepossessionOwnership.undividedShareWithSpouseAsOnlyOtherOwner.satisfiesArticle1958 =
+    true := rfl
+
+example : EvictionPurpose.subdivision.isArticle1959Ground = true := rfl
+example : EvictionPurpose.substantialEnlargement.isArticle1959Ground = true := rfl
+example : EvictionPurpose.changeOfDestination.isArticle1959Ground = true := rfl
+example : EvictionPurpose.other.isArticle1959Ground = false := rfl
+
+private def seniorAtThreshold : SeniorOccupantFacts := ⟨65, 10, 50000, 40000⟩
+private def youngerOccupant := { seniorAtThreshold with ageInCompletedYears := 64 }
+
+example : seniorAtThreshold.protectedUnderArticle1959_1 = true := by decide
+example : ({ seniorAtThreshold with income := 50001 }).protectedUnderArticle1959_1 =
+    false := by decide
+example : ({ seniorAtThreshold with occupancyInCompletedYears := 9 }).protectedUnderArticle1959_1 =
+    false := by decide
+example : article1959_1Bars .eviction youngerOccupant none = false := by decide
+example : article1959_1Bars .eviction youngerOccupant (some seniorAtThreshold) = true := by decide
+example : article1959_1Bars (.repossessForLessor 65) seniorAtThreshold none = false := by decide
+example : article1959_1Bars (.repossessForLessor 64) seniorAtThreshold none = true := by decide
+example : article1959_1Bars (.repossessForBeneficiary 65 64 false) seniorAtThreshold none =
+    false := by decide
+example : article1959_1Bars (.repossessForBeneficiary 64 65 true) seniorAtThreshold none =
+    false := by decide
+example : article1959_1Bars (.repossessForBeneficiary 64 65 false) seniorAtThreshold none =
+    true := by decide
 
 end QuebecLaw.ResidentialLease
