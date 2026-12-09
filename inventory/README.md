@@ -323,3 +323,17 @@ cmp /tmp/l-6.1-articles.csv inventory/2026-12-08/l-6.1-articles.csv
 
 See the [Public Protector coverage wiki](../coverage/public-protector/README.md)
 and [Anti-Corruption Act coverage wiki](../coverage/anti-corruption/README.md).
+
+## Police Act section inventory
+
+The [bilingual section index](2026-12-08/p-13.1-articles.csv) lists all 514
+numbered entries in source order, with publisher metadata and links for both
+language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-13.1 > /tmp/p-13.1-articles.csv
+cmp /tmp/p-13.1-articles.csv inventory/2026-12-08/p-13.1-articles.csv
+```
+
+See the [Police Act coverage wiki](../coverage/police/README.md) for modeled
+provisions and remaining work.

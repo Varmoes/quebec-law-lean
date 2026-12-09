@@ -570,4 +570,11 @@ roots = [
   "QuebecLaw.AntiCorruption.AntiCorruptionDisclosureAndAccountabilityExamples",
   "QuebecLaw.PublicProtector.OathAndRepealSchedulesExamples",
   "QuebecLaw.AntiCorruption.OfficeOathsExamples",
+  "QuebecLaw.AntiCorruption.OversightCommitteeExamples",
+  "QuebecLaw.AntiCorruption.CommitteeReportingAndProtectionsExamples",
+  "QuebecLaw.AntiCorruption.CommissionerAndLabourTransitionsExamples",
+  "QuebecLaw.Police.ProfessionalTrainingAndPoliceSchoolExamples",
+  "QuebecLaw.Police.SchoolGovernanceAndTrainingExamples",
+  "QuebecLaw.Police.PoliceSchoolAndSureteGovernanceExamples",
+  "QuebecLaw.Police.SureteEmploymentAndPensionsExamples",
 ]
