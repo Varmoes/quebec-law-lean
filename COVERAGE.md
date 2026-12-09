@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 4 |
-| Provisions with a mechanically verified partial model | 4 |
+| Provisions with a partial Lean model | 6 |
+| Provisions with a mechanically verified partial model | 6 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -35,6 +35,23 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1947 | Ordinary modification objection and lessee renewal on existing terms when the lessor fails to file in time. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1955.1 | Classification of a qualifying change of destination for a former seniors’ dwelling. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1955 and 1955.1 rent-fixing coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1955 | Cooperative and qualifying building restrictions, lease disclosure, five-year maximum rent disclosure for qualifying buildings, and exclusion for a qualifying seniors’ dwelling conversion. | Compute the five-year period from readiness for intended use. Check lease disclosures and transitional rules. Verify how this classification feeds the article 1945 duty to vacate before connecting the models. |
+| 1955.1 | Classifies a change of destination for a dwelling in a qualifying seniors’ facility that remains offered for dwelling purposes. | Model the first lease’s rent calculation and permissible adjustments, required notice, and tenant application deadlines. |
+
+The December 8, 2026 bilingual XML export records `20260224` for article 1955
+and `20220610` for article 1955.1 as publisher metadata. The models use
+classified facts. Historical applicability and Québec jurist review remain open.
+[Article 1955](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1955)
+· [Article 1955.1](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1955_1)
+· [Model](QuebecLaw/ResidentialLease/RentFixingRestriction.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1945 and 1947 response coverage
 
@@ -115,7 +132,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1942, 1943, 1945, and 1947 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1942, 1943, 1945, 1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

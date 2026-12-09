@@ -1,6 +1,7 @@
 import QuebecLaw.ResidentialLease.NoticeDates
 import QuebecLaw.ResidentialLease.NoticeContent
 import QuebecLaw.ResidentialLease.RenewalResponse
+import QuebecLaw.ResidentialLease.RentFixingRestriction
 
 namespace QuebecLaw.ResidentialLease
 
@@ -122,5 +123,43 @@ example : article1947ObjectionEffect false false = .filingWindowOpen := rfl
 example : article1947ObjectionEffect false true = .renewedOnSameConditions := rfl
 example : article1947ObjectionEffect true false = .timelyApplicationFiled := rfl
 example : article1947ObjectionEffect true true = .timelyApplicationFiled := rfl
+
+private def cooperative : RentFixingRestrictionFacts where
+  leasedByHousingCooperative := true
+  qualifyingBuildingWithinFiveYears := false
+  restrictedTermsSetOutInLease := true
+  maximumRentIndicatedForFiveYears := false
+  seniorsDwellingConversion := ⟨false, false, true⟩
+
+example : cooperative.lessorMayInvoke = true := by decide
+
+private def cooperativeWithoutDisclosure :=
+  { cooperative with restrictedTermsSetOutInLease := false }
+
+example : cooperativeWithoutDisclosure.restrictedDwelling = true := by decide
+example : cooperativeWithoutDisclosure.lessorMayInvoke = false := by decide
+
+private def qualifyingBuilding :=
+  { cooperative with
+    leasedByHousingCooperative := false
+    qualifyingBuildingWithinFiveYears := true }
+
+example : qualifyingBuilding.restrictedDwelling = true := by decide
+example : qualifyingBuilding.lessorMayInvoke = false := by decide
+
+private def qualifyingBuildingWithMaximum :=
+  { qualifyingBuilding with maximumRentIndicatedForFiveYears := true }
+
+example : qualifyingBuildingWithMaximum.lessorMayInvoke = true := by decide
+
+private def convertedSeniorsDwelling :=
+  { qualifyingBuildingWithMaximum with seniorsDwellingConversion := ⟨true, true, true⟩ }
+
+example : convertedSeniorsDwelling.restrictedDwelling = false := by decide
+example : convertedSeniorsDwelling.lessorMayInvoke = false := by decide
+
+private def ceasedDwellingUse : SeniorsDwellingConversion := ⟨true, true, false⟩
+
+example : ceasedDwellingUse.isArticle1955_1Conversion = false := by decide
 
 end QuebecLaw.ResidentialLease
