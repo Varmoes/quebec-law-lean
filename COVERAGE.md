@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 35 |
-| Provisions with a mechanically verified partial model | 35 |
+| Provisions with a partial Lean model | 43 |
+| Provisions with a mechanically verified partial model | 43 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -70,6 +70,50 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1968 | Damages, good faith, and punitive damages. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1969 | Renewal after a missed date or late refusal and the corresponding rent-fixing period. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1970 | Court authorization for a different use and rent-fixing duty when letting is authorized. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1971 | Resiliation grounds for late payment of rent. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1972 | Application for resiliation where a dwelling becomes unfit for habitation. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1973 | Court discretion to allow performance and resiliation upon noncompliance. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1974 | Lessee grounds, documents, relative periods, and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1974.1 | Resiliation for safety threatened by qualifying violence. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1975 | Effect of abandonment with belongings or abandonment of an uninhabitable dwelling without notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1976 | Resiliation and prior notice under an employment-related lease. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1977 | Renewal after a late refusal of resiliation and resulting rent application period. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1975–1977 further lease resiliation coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1975 | Distinguishes automatic resiliation on unreasoned abandonment with movable effects from permissive resiliation on abandonment of an unfit dwelling without notice. | Assess evidence of abandonment, unfitness, reasons, and effective notice. |
+| 1976 | Selects the one-month prior notice for the qualifying employer or employee route or follows a contrary employment term. | Determine whether a lease is accessory and establish employment cessation, contract terms, and effective dates. |
+| 1977 | Where the court refuses resiliation after expiry of the applicable notice period, the lease renews and the lessor may seek rent fixing within one month from the final decision. | Establish finality and compute dates under the applicable notice period. |
+
+Publisher XML metadata is `19990401` (French) and `20140501` (English) for
+article 1975, `19990401` in both languages for article 1976, and `19990401`
+(French) and `20151101` (English) for article 1977. Version applicability
+and Québec jurist review remain open.
+[Articles 1975–1977](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1975)
+· [Model](QuebecLaw/ResidentialLease/AdditionalResiliation.lean)
+· [Examples](QuebecLaw/ResidentialLease/AdditionalResiliationExamples.lean)
+
+### Articles 1971–1974.1 lease resiliation coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1971 | More than three weeks late, or frequent late payment that causes serious injury to the lessor. Examples distinguish 21 and 22 days. | Derive overdue days, causation and seriousness from case facts, and integrate procedural and payment rules, including pre-judgment payment under article 1883. |
+| 1972 | Either party may apply if the dwelling becomes unfit for habitation. | Determine unfitness and the procedural requirements before granting resiliation. |
+| 1973 | The court may allow time for performance except when rent is more than three weeks late. Checks creditor application and noncompliance with the prior decision for the subsequent resiliation branch. | Model court choices, compliance, and procedural constraints in context. |
+| 1974 | Represents four classified grounds and checks an authority acknowledgement and a certificate for permanent seniors' admission. Selects one or two months from sending notice, or an earlier effect by agreement or qualifying re-letting. Filters allocated personal-service charges by delivery before departure. | Establish documentary requirements for senior lessees proceeding on another ground. Resolve bilingual wording of qualifying care and services. Derive actual dates and assess admission, service, and charge evidence. |
+| 1974.1 | Checks qualifying violence, threat to safety and the required attestation. Uses the same periods, earlier-effect exceptions, and pre-departure personal-service rule, including qualifying services to a child living with the lessee. | Model the official's designation, evidentiary assessment and duty to act promptly. Derive effective dates and verify service and costs. |
+
+Publisher XML metadata is `19990401` (French) and `20140501` (English) for
+article 1971. Both languages record `19990401` for articles 1972 and 1973,
+`20111130` for article 1974, and `20241204` for article 1974.1.
+Source version applicability and Québec jurist review remain pending.
+[Articles 1971–1974.1](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1971)
+· [Model](QuebecLaw/ResidentialLease/LeaseResiliation.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Article 1959.2 and articles 1965–1970 eviction and repossession consequences
 
@@ -308,7 +352,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1970 have partial models, including 1955.1, 1959.1 and 1959.2. Article 1966 is indexed as repealed. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1977 have partial models, including 1955.1, 1959.1, 1959.2 and 1974.1. Article 1966 is indexed as repealed. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

@@ -12,3 +12,5 @@ import QuebecLaw.ResidentialLease.RentDetermination
 import QuebecLaw.ResidentialLease.RepossessionGrounds
 import QuebecLaw.ResidentialLease.RepossessionProcedure
 import QuebecLaw.ResidentialLease.RepossessionConsequences
+import QuebecLaw.ResidentialLease.LeaseResiliation
+import QuebecLaw.ResidentialLease.AdditionalResiliation

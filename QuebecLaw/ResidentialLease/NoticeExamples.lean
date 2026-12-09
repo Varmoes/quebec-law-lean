@@ -11,6 +11,8 @@ import QuebecLaw.ResidentialLease.RentDetermination
 import QuebecLaw.ResidentialLease.RepossessionGrounds
 import QuebecLaw.ResidentialLease.RepossessionProcedure
 import QuebecLaw.ResidentialLease.RepossessionConsequences
+import QuebecLaw.ResidentialLease.LeaseResiliation
+import QuebecLaw.ResidentialLease.AdditionalResiliationExamples
 
 namespace QuebecLaw.ResidentialLease
 
@@ -448,5 +450,42 @@ example : article1970MayUseForDifferentPurpose false = false := rfl
 example : article1970MayUseForDifferentPurpose true = true := rfl
 example : article1970RentDutySatisfied true true := by decide
 example : ¬article1970RentDutySatisfied true false := by decide
+
+example : article1971RentDelayGround 21 false false = false := by decide
+example : article1971RentDelayGround 22 false false = true := by decide
+example : article1971RentDelayGround 3 true true = true := by decide
+example : article1971RentDelayGround 3 true false = false := by decide
+
+example : article1972MayApply true = true := rfl
+example : article1972MayApply false = false := rfl
+
+example : article1973MayAllowTimeToPerform true = false := rfl
+example : article1973MayAllowTimeToPerform false = true := rfl
+example : article1973ResiliationAfterNoncompliance true true = true := rfl
+example : article1973ResiliationAfterNoncompliance false true = false := rfl
+
+example : Article1974Ground.lowRentalHousingAllocated.checkNoticeDocuments true false =
+    true := rfl
+example : Article1974Ground.seniorPermanentlyAdmittedToQualifyingFacility.checkNoticeDocuments
+    true false = false := rfl
+example : Article1974Ground.seniorPermanentlyAdmittedToQualifyingFacility.checkNoticeDocuments
+    true true = true := rfl
+
+example : lesseeResiliationNoticeMonths .fixedAtLeastTwelveMonths = 2 := rfl
+example : lesseeResiliationNoticeMonths .fixedUnderTwelveMonths = 1 := rfl
+example : lesseeResiliationNoticeMonths .indeterminate = 1 := rfl
+example : lesseeResiliationMayTakeEffectEarlier false true = true := rfl
+example : lesseeResiliationMayTakeEffectEarlier false false = false := rfl
+
+example : (Article1974_1ResiliationFacts.mk (some .spousal) true true).checkRequirements =
+    true := rfl
+example : (Article1974_1ResiliationFacts.mk (some .sexual) true false).checkRequirements =
+    false := rfl
+example : Article1974_1ResiliationFacts.checkRequirements
+    ⟨some .againstChildLivingInDwelling, false, true⟩ = false := by decide
+example : (Article1974_1ResiliationFacts.mk none true true).checkRequirements = false := rfl
+
+example : personalServiceChargeBeforeDeparture 4500 false = 0 := rfl
+example : personalServiceChargeBeforeDeparture 4500 true = 4500 := rfl
 
 end QuebecLaw.ResidentialLease
