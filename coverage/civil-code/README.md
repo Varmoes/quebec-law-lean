@@ -13,3 +13,5 @@ covers all ten books in the December 8, 2026 export.
 - [Residential leases](residential-leases/README.md)
 - [Affreightment](affreightment/README.md)
 - [Carriage](carriage/README.md)
+- [Employment contracts](employment/README.md)
+- [Contracts of enterprise or for services](enterprise-and-services/README.md)

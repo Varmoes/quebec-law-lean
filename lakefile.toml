@@ -73,4 +73,9 @@ roots = [
   "QuebecLaw.Obligations.MaritimeCargoCarriageExamples",
   "QuebecLaw.Obligations.MaritimeCarriageLiabilityExamples",
   "QuebecLaw.Obligations.MaritimeHandlingExamples",
+  "QuebecLaw.Obligations.EmploymentDutiesExamples",
+  "QuebecLaw.Obligations.EmploymentTerminationExamples",
+  "QuebecLaw.Obligations.EnterpriseContractBasicsExamples",
+  "QuebecLaw.Obligations.EnterpriseWorksAcceptanceExamples",
+  "QuebecLaw.Obligations.EnterpriseWarrantiesAndResiliationExamples",
 ]

@@ -88,3 +88,8 @@ import QuebecLaw.Obligations.CarriageDeliveryAndLiability
 import QuebecLaw.Obligations.MaritimeCargoCarriage
 import QuebecLaw.Obligations.MaritimeCarriageLiability
 import QuebecLaw.Obligations.MaritimeHandling
+import QuebecLaw.Obligations.EmploymentDuties
+import QuebecLaw.Obligations.EmploymentTermination
+import QuebecLaw.Obligations.EnterpriseContractBasics
+import QuebecLaw.Obligations.EnterpriseWorksAcceptance
+import QuebecLaw.Obligations.EnterpriseWarrantiesAndResiliation
