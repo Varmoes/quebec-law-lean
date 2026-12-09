@@ -251,3 +251,10 @@ import QuebecLaw.Family.FiliationActionsAndContributions
 import QuebecLaw.Family.AdoptionEligibility
 import QuebecLaw.Family.AdoptionConsent
 import QuebecLaw.Family.AdoptionPlacementAndOrders
+import QuebecLaw.Family.AdoptionEffectsAndRecognition
+import QuebecLaw.Family.AdoptionRecordsAndVetoes
+import QuebecLaw.Family.SupportObligation
+import QuebecLaw.Family.ParentalAuthority
+import QuebecLaw.Successions.OpeningAndQualifications
+import QuebecLaw.Successions.SeisinAndOption
+import QuebecLaw.Successions.Acceptance

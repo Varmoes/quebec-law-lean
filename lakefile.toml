@@ -236,4 +236,11 @@ roots = [
   "QuebecLaw.Family.AdoptionEligibilityExamples",
   "QuebecLaw.Family.AdoptionConsentExamples",
   "QuebecLaw.Family.AdoptionPlacementAndOrdersExamples",
+  "QuebecLaw.Family.AdoptionEffectsAndRecognitionExamples",
+  "QuebecLaw.Family.AdoptionRecordsAndVetoesExamples",
+  "QuebecLaw.Family.SupportObligationExamples",
+  "QuebecLaw.Family.ParentalAuthorityExamples",
+  "QuebecLaw.Successions.OpeningAndQualificationsExamples",
+  "QuebecLaw.Successions.SeisinAndOptionExamples",
+  "QuebecLaw.Successions.AcceptanceExamples",
 ]
