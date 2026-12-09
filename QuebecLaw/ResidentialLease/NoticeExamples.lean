@@ -6,6 +6,7 @@ import QuebecLaw.ResidentialLease.SeniorsConversionLease
 import QuebecLaw.ResidentialLease.RenewalAndNonRenewal
 import QuebecLaw.ResidentialLease.OccupancyAndSuccession
 import QuebecLaw.ResidentialLease.SubleaseOccupancy
+import QuebecLaw.ResidentialLease.RentFixingApplications
 
 namespace QuebecLaw.ResidentialLease
 
@@ -270,5 +271,27 @@ example : article1940MustVacate true .sublessor false 10 = true := by decide
 example : article1940MustVacate true .principalLessor false 10 = false := by decide
 example : article1940MustVacate true .principalLessor true 10 = true := by decide
 example : article1940MustVacate false .principalLessor true 10 = false := by decide
+
+example : article1948ContestEffect false false = .filingWindowOpen := rfl
+example : article1948ContestEffect true true = .timelyContestFiled := rfl
+example : article1948ContestEffect false true = .deemedAgreementToTermination := rfl
+example : article1948LateGrantRenewal true true = true := rfl
+example : article1948LateGrantRenewal true false = false := rfl
+example : article1948LateGrantRenewal false true = false := rfl
+
+example : article1949MayContestAdjustment true true = true := rfl
+example : article1949MayContestAdjustment false true = false := rfl
+example : article1949MayContestAdjustment true false = false := rfl
+
+example : article1950MayApply 90000 89999 false = true := by decide
+example : article1950MayApply 90000 90000 false = false := by decide
+example : article1950MayApply 90000 89999 true = false := by decide
+
+example : article1950ApplicationPeriod .accurateNoticeAtConclusion =
+    .tenDaysAfterConclusion := rfl
+example : article1950ApplicationPeriod .noNoticeAtConclusion =
+    .twoMonthsAfterBeginning := rfl
+example : article1950ApplicationPeriod .noticeWithMisrepresentation =
+    .twoMonthsAfterAwarenessOfMisrepresentation := rfl
 
 end QuebecLaw.ResidentialLease

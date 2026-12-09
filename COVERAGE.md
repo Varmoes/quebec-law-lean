@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 12 |
-| Provisions with a mechanically verified partial model | 12 |
+| Provisions with a partial Lean model | 15 |
+| Provisions with a mechanically verified partial model | 15 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -41,6 +41,9 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1946 | Lessee non-renewal or resiliation in the absence of a lessor modification notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1947 | Modification-objection and sublease filing effects, plus the special effect of a late dismissal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1948 | Contest of non-renewal by heir or liquidator and special relief after a late grant. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1949 | Ground to contest an excessive or inadequate rent adjustment. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1950 | Prior-rent comparison, prior court fixing, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
@@ -86,6 +89,26 @@ applicability, and Québec jurist review remain part of the open work.
 · [Article 1946](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1946)
 · [Sublease model](QuebecLaw/ResidentialLease/SubleaseOccupancy.lean)
 · [Renewal model](QuebecLaw/ResidentialLease/RenewalAndNonRenewal.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+### Articles 1948–1950 contest and rent-fixing coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1948 | A timely contest by the heir or liquidator avoids deemed agreement to termination. A contest granted after the modification notice period renews the lease and opens one month from final judgment for the lessor to seek new rent. | Derive receipt, filing deadlines, standing, and the merits of the contest. |
+| 1949 | Either party can contest an excessive or inadequate proposed or agreed adjustment where the lease provides for it. | Reconcile the English timing (“within one month from the date”) with the French wording (“dans le mois où le réajustement doit prendre effet”). Determine the exact filing window before encoding it. |
+| 1950 | For a new lessee or sublessee, checks that the rent exceeds the applicable lowest prior rent and was not already fixed by the court. Selects the ten-day or two-month filing period and its reference event from the notice status. | Establish the lowest rent paid in the twelve-month lookback, verify disclosure and misrepresentation, and compute actual filing dates. |
+
+In the bilingual XML export, publisher metadata for article 1948 is
+`20240221` in both languages and for article 1949 is `19990401` in both.
+Article 1950 records `19990401` in French and `20151101` in English.
+The examples cover the deemed-agreement branch, strict rent comparison, prior
+judicial fixing, and each article 1950 notice status. Historical applicability
+and Québec jurist review are pending.
+[Article 1948](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1948)
+· [Article 1949](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1949)
+· [Article 1950](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1950)
+· [Model](QuebecLaw/ResidentialLease/RentFixingApplications.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1955 and 1955.1 rent-fixing coverage
@@ -183,7 +206,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1950, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
