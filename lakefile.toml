@@ -264,4 +264,11 @@ roots = [
   "QuebecLaw.Successions.PartitionTitlesAndReturnExamples",
   "QuebecLaw.Successions.PartitionEffectsAndRemediesExamples",
   "QuebecLaw.Property.ClassificationExamples",
+  "QuebecLaw.Property.PropertyHoldingAndPossessionExamples",
+  "QuebecLaw.Property.PossessionAndOwnerlessPropertyExamples",
+  "QuebecLaw.Property.LostThingsAndOwnershipExamples",
+  "QuebecLaw.Property.ImmovableAccessionExamples",
+  "QuebecLaw.Property.MovableAccessionAndNeighbourhoodExamples",
+  "QuebecLaw.Property.NeighbourAccessAndPassageExamples",
+  "QuebecLaw.Property.CommonWallsAndOwnershipModalitiesExamples",
 ]

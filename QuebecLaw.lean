@@ -279,3 +279,10 @@ import QuebecLaw.Successions.PartitionCompositionAndAllotment
 import QuebecLaw.Successions.PartitionTitlesAndReturn
 import QuebecLaw.Successions.PartitionEffectsAndRemedies
 import QuebecLaw.Property.Classification
+import QuebecLaw.Property.PropertyHoldingAndPossession
+import QuebecLaw.Property.PossessionAndOwnerlessProperty
+import QuebecLaw.Property.LostThingsAndOwnership
+import QuebecLaw.Property.ImmovableAccession
+import QuebecLaw.Property.MovableAccessionAndNeighbourhood
+import QuebecLaw.Property.NeighbourAccessAndPassage
+import QuebecLaw.Property.CommonWallsAndOwnershipModalities
