@@ -250,4 +250,11 @@ roots = [
   "QuebecLaw.Successions.CollateralDevolutionAndSupportExamples",
   "QuebecLaw.Successions.DevolutionToStateAndWillsExamples",
   "QuebecLaw.Successions.TestamentaryCapacityAndFormExamples",
+  "QuebecLaw.Successions.NotarialWillFormalitiesExamples",
+  "QuebecLaw.Successions.WitnessedWillsAndLegacyKindsExamples",
+  "QuebecLaw.Successions.LegaciesAndTheirEffectsExamples",
+  "QuebecLaw.Successions.LegacyLapseAndIneffectivenessExamples",
+  "QuebecLaw.Successions.LegacyEffectsAndRevocationExamples",
+  "QuebecLaw.Successions.ProbateAndLiquidatorExamples",
+  "QuebecLaw.Successions.LiquidatorAppointmentAndInventoryExamples",
 ]

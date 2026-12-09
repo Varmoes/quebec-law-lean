@@ -265,3 +265,10 @@ import QuebecLaw.Successions.AscendantsAndCollaterals
 import QuebecLaw.Successions.CollateralDevolutionAndSupport
 import QuebecLaw.Successions.DevolutionToStateAndWills
 import QuebecLaw.Successions.TestamentaryCapacityAndForm
+import QuebecLaw.Successions.NotarialWillFormalities
+import QuebecLaw.Successions.WitnessedWillsAndLegacyKinds
+import QuebecLaw.Successions.LegaciesAndTheirEffects
+import QuebecLaw.Successions.LegacyLapseAndIneffectiveness
+import QuebecLaw.Successions.LegacyEffectsAndRevocation
+import QuebecLaw.Successions.ProbateAndLiquidator
+import QuebecLaw.Successions.LiquidatorAppointmentAndInventory
