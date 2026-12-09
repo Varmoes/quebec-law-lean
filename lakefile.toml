@@ -391,4 +391,11 @@ roots = [
   "QuebecLaw.FrenchLanguage.PenalLiabilityAndSentencingExamples",
   "QuebecLaw.FrenchLanguage.FinalProvisionsAndSchedulesExamples",
   "QuebecLaw.Interpretation.ApplicationAndCommencementExamples",
+  "QuebecLaw.Interpretation.RepealAndPublicationExamples",
+  "QuebecLaw.Interpretation.OrdersInCouncilExamples",
+  "QuebecLaw.Interpretation.StatutoryConstructionExamples",
+  "QuebecLaw.Interpretation.ReferencesDeadlinesAndAppointmentsExamples",
+  "QuebecLaw.Interpretation.OfficialsAndDefinedTermsExamples",
+  "QuebecLaw.Interpretation.HistoricalCitationsAndRepealExamples",
+  "QuebecLaw.LabourCode.DefinitionsAndAssociationExamples",
 ]

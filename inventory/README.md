@@ -150,3 +150,17 @@ cmp /tmp/i-16-articles.csv inventory/2026-12-08/i-16-articles.csv
 
 See the [Interpretation Act coverage wiki](../coverage/interpretation-act/README.md)
 for modeled provisions and remaining work.
+
+## Labour Code section inventory
+
+The [bilingual section index](2026-12-08/c-27-articles.csv) lists all 451
+numbered section entries in the December 2026 export. The shared extractor
+preserves source order and the publisher metadata for both languages.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-27 > /tmp/c-27-articles.csv
+cmp /tmp/c-27-articles.csv inventory/2026-12-08/c-27-articles.csv
+```
+
+See the [Labour Code coverage wiki](../coverage/labour-code/README.md) for
+modeled provisions and remaining work.

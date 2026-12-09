@@ -29,7 +29,8 @@
 | Code of Civil Procedure | Partial Lean models | The [procedure wiki](civil-procedure/README.md) accounts for all 876 numbered article entries and has a separate partial model for the preliminary provision. It also tracks all 31 articles of Schedule I. Treaty implementation, historical versions and legal review remain open. |
 | Charter of human rights and freedoms | Partial Lean models | The [Charter wiki](charter-rights/README.md) accounts for all 162 numbered section entries and tracks the preamble and three schedules separately. Version applicability and legal review remain open. |
 | Charter of the French language | Partial Lean models | The [French language Charter wiki](french-language/README.md) accounts for all 482 numbered section entries and tracks the preamble and three schedules separately. |
-| Interpretation Act | Partial Lean models | The [Interpretation Act wiki](interpretation-act/README.md) tracks the first 10 of 73 numbered entries. |
+| Interpretation Act | Partial Lean models | The [Interpretation Act wiki](interpretation-act/README.md) accounts for all 73 numbered entries and tracks both schedules separately. |
+| Labour Code | Partial Lean models | The [Labour Code wiki](labour-code/README.md) tracks the first five of 451 numbered entries. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

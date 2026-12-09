@@ -33,3 +33,5 @@ version applicability remain pending.
 
 [Official French text](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-11#se:41) ·
 [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-11#se:41)
+
+See the [Labour Code coverage wiki](../labour-code/README.md) for related collective labour provisions.
