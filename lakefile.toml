@@ -194,4 +194,11 @@ roots = [
   "QuebecLaw.Persons.CivilStatusAnnotationsExamples",
   "QuebecLaw.Persons.CivilStatusAccessExamples",
   "QuebecLaw.Persons.CapacityAndMinorActsExamples",
+  "QuebecLaw.Persons.EmancipationAndTutorshipBasicsExamples",
+  "QuebecLaw.Persons.MinorLegalTutorshipExamples",
+  "QuebecLaw.Persons.SuppletiveTutorshipExamples",
+  "QuebecLaw.Persons.DativeTutorshipAndAdministrationExamples",
+  "QuebecLaw.Persons.TutorshipPropertyAndCouncilExamples",
+  "QuebecLaw.Persons.TutorshipCouncilExamples",
+  "QuebecLaw.Persons.TutorshipAccountsAndReplacementExamples",
 ]

@@ -209,3 +209,10 @@ import QuebecLaw.Persons.DeathAndReplacementRecords
 import QuebecLaw.Persons.CivilStatusAnnotations
 import QuebecLaw.Persons.CivilStatusAccess
 import QuebecLaw.Persons.CapacityAndMinorActs
+import QuebecLaw.Persons.EmancipationAndTutorshipBasics
+import QuebecLaw.Persons.MinorLegalTutorship
+import QuebecLaw.Persons.SuppletiveTutorship
+import QuebecLaw.Persons.DativeTutorshipAndAdministration
+import QuebecLaw.Persons.TutorshipPropertyAndCouncil
+import QuebecLaw.Persons.TutorshipCouncil
+import QuebecLaw.Persons.TutorshipAccountsAndReplacement
