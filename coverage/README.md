@@ -26,8 +26,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Charter of the French language | 482 | 42 | 428 |
 | Interpretation Act | 73 | 24 | 48 |
 | Labour Code | 451 | 172 | 273 |
-| Act respecting labour standards | 353 | 39 | 30 |
-| **Total** | **5,921** | **348** | **5,214** |
+| Act respecting labour standards | 353 | 43 | 131 |
+| **Total** | **5,921** | **352** | **5,315** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -38,6 +38,6 @@ provisions, the Civil Code’s final provisions, the Hague Service Convention’
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
 the Interpretation Act’s two schedules and the Labour Code’s Repeal Schedule.
-The project has **5,260** partial models in total.
+The project has **5,361** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

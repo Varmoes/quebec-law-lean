@@ -37,3 +37,5 @@ Version applicability and legal review remain open.
 · [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-27#se:100)
 · [Model](../../QuebecLaw/LabourCode/GrievanceReferralAndMediation.lean)
 · [Examples](../../QuebecLaw/LabourCode/GrievanceReferralAndMediationExamples.lean)
+
+See the [labour standards coverage](../labour-standards/reservist-emergency-leave-and-harassment.md) for the psychological harassment definition referenced by section 100.0.0.1.

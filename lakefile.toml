@@ -423,4 +423,11 @@ roots = [
   "QuebecLaw.LabourStandards.CommissionFunctionsExamples",
   "QuebecLaw.LabourStandards.CommissionPowersAndContributionsExamples",
   "QuebecLaw.LabourStandards.MinimumWageAndPaymentExamples",
+  "QuebecLaw.LabourStandards.PayrollAndOvertimeExamples",
+  "QuebecLaw.LabourStandards.OvertimeAndGeneralHolidaysExamples",
+  "QuebecLaw.LabourStandards.AnnualLeaveAndRestExamples",
+  "QuebecLaw.LabourStandards.ProtectedAbsencesExamples",
+  "QuebecLaw.LabourStandards.BereavementAndFamilyEventLeaveExamples",
+  "QuebecLaw.LabourStandards.PregnancyAndParentalLeavesExamples",
+  "QuebecLaw.LabourStandards.ReservistEmergencyLeaveAndHarassmentExamples",
 ]

@@ -31,7 +31,7 @@
 | Charter of the French language | Partial Lean models | The [French language Charter wiki](french-language/README.md) accounts for all 482 numbered section entries and tracks the preamble and three schedules separately. |
 | Interpretation Act | Partial Lean models | The [Interpretation Act wiki](interpretation-act/README.md) accounts for all 73 numbered entries and tracks both schedules separately. |
 | Labour Code | Partial Lean models | The [Labour Code wiki](labour-code/README.md) accounts for all 451 numbered entries and both schedules. |
-| Act respecting labour standards | Partial Lean models | The [labour standards wiki](labour-standards/README.md) tracks the first 69 of 353 numbered entries. |
+| Act respecting labour standards | Partial Lean models | The [labour standards wiki](labour-standards/README.md) tracks the first 174 of 353 numbered entries. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

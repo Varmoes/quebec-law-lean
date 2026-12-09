@@ -2,13 +2,20 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/n-1.1-articles.csv)
 
-The wiki accounts for the first 69 of 353 numbered entries in the December
-2026 export, through section 44. It records 30 mechanically checked partial
-Lean models and 39 repealed entries.
+The wiki accounts for the first 174 of 353 numbered entries in the December
+2026 export, through section 81.20. It records 131 mechanically checked
+partial Lean models and 43 repealed entries.
 
 - [Definitions and scope of labour standards](definitions-and-scope.md) (sections 1–4)
 - [Commission functions and repealed institutional provisions](commission-functions.md) (sections 5–20)
 - [Commission powers, advisory committee and contributions](commission-powers-and-contributions.md) (sections 21–39.1)
 - [Minimum wage, wage parity and payment](minimum-wage-and-payment.md) (sections 40–44)
+- [Payroll, tips, deductions and overtime](payroll-and-overtime.md) (sections 45–55)
+- [Overtime and statutory general holidays](overtime-and-general-holidays.md) (sections 56–65)
+- [Annual leave and rest](annual-leave-and-rest.md) (sections 66–79)
+- [Protected personal and family absences](protected-absences.md) (sections 79.1–79.16)
+- [Bereavement, marriage and early family event leave](bereavement-and-family-event-leave.md) (sections 80–81.3)
+- [Pregnancy and parental leaves](pregnancy-and-parental-leaves.md) (sections 81.4–81.16)
+- [Reservist and emergency leave, and psychological harassment](reservist-emergency-leave-and-harassment.md) (sections 81.17–81.20)
 
 Later sections are indexed. Version applicability and legal review remain open.
