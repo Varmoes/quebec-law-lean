@@ -601,4 +601,12 @@ roots = [
   "QuebecLaw.Police.InstitutionalSuccessionAndTransitionalRulesExamples",
   "QuebecLaw.Police.PoliceTransitionAndFinalProvisionsExamples",
   "QuebecLaw.Police.PoliceServiceLevelsExamples",
+  "QuebecLaw.AdministrativeJustice.ProceduralFairnessAndTribunalJurisdictionExamples",
+  "QuebecLaw.AdministrativeJustice.DivisionJurisdictionAndMembershipExamples",
+  "QuebecLaw.AdministrativeJustice.TribunalMemberTenureAndCompensationExamples",
+  "QuebecLaw.AdministrativeJustice.TribunalAdministrationAndPanelsExamples",
+  "QuebecLaw.AdministrativeJustice.TribunalOperationsAndParticipationExamples",
+  "QuebecLaw.AdministrativeJustice.TribunalProceedingsAndConciliationExamples",
+  "QuebecLaw.AdministrativeJustice.ConciliationEvidenceAndHearingsExamples",
+  "QuebecLaw.AdministrativeJustice.RepealScheduleExamples",
 ]

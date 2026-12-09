@@ -337,3 +337,17 @@ cmp /tmp/p-13.1-articles.csv inventory/2026-12-08/p-13.1-articles.csv
 
 See the [Police Act coverage wiki](../coverage/police/README.md) for modeled
 provisions and remaining work.
+
+## Act respecting administrative justice section inventory
+
+The [bilingual section index](2026-12-08/j-3-articles.csv) lists all 220
+numbered entries in source order, with publisher metadata and links for both
+language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument J-3 > /tmp/j-3-articles.csv
+cmp /tmp/j-3-articles.csv inventory/2026-12-08/j-3-articles.csv
+```
+
+See the [administrative justice coverage wiki](../coverage/administrative-justice/README.md)
+for modeled provisions and remaining work.
