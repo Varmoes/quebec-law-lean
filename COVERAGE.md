@@ -1,6 +1,6 @@
 # Québec law formalization coverage
 
-The [coverage wiki](coverage/README.md) contains the summary counts, status
-criteria, and provision records. Start with the
-[residential lease chapter](coverage/civil-code/residential-leases/README.md)
-for the current Lean models.
+Use the [coverage wiki](coverage/README.md) to browse the Civil Code by book and
+topic, check the project-wide counts, and find the remaining corpus. Topic
+pages link to the Lean models, checked examples, and official sources and
+record the work still needed for legal review.

@@ -293,3 +293,10 @@ import QuebecLaw.Property.CoOwnershipSyndicate
 import QuebecLaw.Property.CoownershipGovernance
 import QuebecLaw.Property.CoownershipTerminationAndSuperficies
 import QuebecLaw.Property.UsufructCreationAndEnjoyment
+import QuebecLaw.Property.UsufructRightsAndSecurity
+import QuebecLaw.Property.UsufructAdministrationAndExtinction
+import QuebecLaw.Property.UsufructUseAndServitudes
+import QuebecLaw.Property.ServitudeExtinctionAndEmphyteusis
+import QuebecLaw.Property.InalienabilityAndSubstitution
+import QuebecLaw.Property.SubstitutionRightsAndOpening
+import QuebecLaw.Property.FoundationAndTrustCreation

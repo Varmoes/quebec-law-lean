@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The first 254 of the 497 indexed provisions in Book Four, articles 898.1–1127, have partial, mechanically checked Lean models. Version applicability and legal review remain open.
+The first 392 of the 497 indexed provisions in Book Four, articles 898.1–1265, have partial, mechanically checked Lean models. Version applicability and legal review remain open.
 
 - [Classification of property](classification.md) (articles 898.1–910)
 - [Property holding and possession](property-holding-and-possession.md) (articles 911–925)
@@ -19,5 +19,12 @@ The first 254 of the 497 indexed provisions in Book Four, articles 898.1–1127,
 - [Co-ownership governance](coownership-governance.md) (articles 1080–1097 and inserted articles)
 - [Co-ownership termination and superficies](coownership-termination-and-superficies.md) (articles 1098–1118 and inserted articles)
 - [Ownership dismemberments and usufruct](usufruct-creation-and-enjoyment.md) (articles 1119–1127)
+- [Usufruct rights, property administration and security](usufruct-rights-and-security.md) (articles 1128–1146)
+- [Usufruct administration, obligations, and extinction](usufruct-administration-and-extinction.md) (articles 1147–1168)
+- [Usufruct renunciation, use and servitudes](usufruct-use-and-servitudes.md) (articles 1169–1190)
+- [Extinction of servitudes and emphyteusis](servitude-extinction-and-emphyteusis.md) (articles 1191–1211)
+- [Stipulations of inalienability and administration of substitutions](inalienability-and-substitution.md) (articles 1212–1232)
+- [Substitution rights, opening and effects](substitution-rights-and-opening.md) (articles 1233–1255)
+- [Foundations and trust creation](foundation-and-trust-creation.md) (articles 1256–1265)
 
 The later provisions are indexed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).

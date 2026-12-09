@@ -278,4 +278,11 @@ roots = [
   "QuebecLaw.Property.CoownershipGovernanceExamples",
   "QuebecLaw.Property.CoownershipTerminationAndSuperficiesExamples",
   "QuebecLaw.Property.UsufructCreationAndEnjoymentExamples",
+  "QuebecLaw.Property.UsufructRightsAndSecurityExamples",
+  "QuebecLaw.Property.UsufructAdministrationAndExtinctionExamples",
+  "QuebecLaw.Property.UsufructUseAndServitudesExamples",
+  "QuebecLaw.Property.ServitudeExtinctionAndEmphyteusisExamples",
+  "QuebecLaw.Property.InalienabilityAndSubstitutionExamples",
+  "QuebecLaw.Property.SubstitutionRightsAndOpeningExamples",
+  "QuebecLaw.Property.FoundationAndTrustCreationExamples",
 ]
