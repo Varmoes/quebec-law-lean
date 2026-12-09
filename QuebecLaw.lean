@@ -93,3 +93,10 @@ import QuebecLaw.Obligations.EmploymentTermination
 import QuebecLaw.Obligations.EnterpriseContractBasics
 import QuebecLaw.Obligations.EnterpriseWorksAcceptance
 import QuebecLaw.Obligations.EnterpriseWarrantiesAndResiliation
+import QuebecLaw.Obligations.MandateFormation
+import QuebecLaw.Obligations.MandataryObligations
+import QuebecLaw.Obligations.MandatorObligations
+import QuebecLaw.Obligations.MandateThirdPersons
+import QuebecLaw.Obligations.ProtectionMandateFormation
+import QuebecLaw.Obligations.ProtectionMandatePerformance
+import QuebecLaw.Obligations.MandateTermination

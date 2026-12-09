@@ -78,4 +78,11 @@ roots = [
   "QuebecLaw.Obligations.EnterpriseContractBasicsExamples",
   "QuebecLaw.Obligations.EnterpriseWorksAcceptanceExamples",
   "QuebecLaw.Obligations.EnterpriseWarrantiesAndResiliationExamples",
+  "QuebecLaw.Obligations.MandateFormationExamples",
+  "QuebecLaw.Obligations.MandataryObligationsExamples",
+  "QuebecLaw.Obligations.MandatorObligationsExamples",
+  "QuebecLaw.Obligations.MandateThirdPersonsExamples",
+  "QuebecLaw.Obligations.ProtectionMandateFormationExamples",
+  "QuebecLaw.Obligations.ProtectionMandatePerformanceExamples",
+  "QuebecLaw.Obligations.MandateTerminationExamples",
 ]

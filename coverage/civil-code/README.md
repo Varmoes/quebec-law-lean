@@ -15,3 +15,4 @@ covers all ten books in the December 8, 2026 export.
 - [Carriage](carriage/README.md)
 - [Employment contracts](employment/README.md)
 - [Contracts of enterprise or for services](enterprise-and-services/README.md)
+- [Mandate](mandate/README.md)
