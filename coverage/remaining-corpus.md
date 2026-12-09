@@ -45,7 +45,7 @@
 | Public Protector Act | Partial Lean models | The [Public Protector wiki](public-protector/README.md) accounts for all 58 numbered entries and all three schedules. |
 | Anti-Corruption Act | Partial Lean models | The [anti-corruption wiki](anti-corruption/README.md) accounts for all 124 numbered entries and all three schedules. |
 | Police Act | Partial Lean models | The [police wiki](police/README.md) accounts for all 514 numbered entries and all eight schedules. |
-| Act respecting administrative justice | Partial Lean models | The [administrative justice wiki](administrative-justice/README.md) accounts for all 220 numbered entries and indexes all five schedules. |
+| Act respecting administrative justice | Partial Lean models | The [administrative justice wiki](administrative-justice/README.md) accounts for all 220 numbered entries and has checked partial models for all five schedules. |
 | Professional Code | Partial Lean models | The [statute inventory](professional-code/code-inventory.md) accounts for all 488 numbered entries and three schedules, with 446 checked numbered partial models. The [regulation inventory](professional-code/regulation-inventory.md) accounts for all 71 archived instruments. Fuller formalization, legal review and live-source reconciliation remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

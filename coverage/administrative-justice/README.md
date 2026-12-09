@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/j-3-articles.csv)
 
-The wiki accounts for all 220 numbered entries in the December 2026 export, through section 201. It records 211 mechanically checked partial models, five repeals, three provisions marked not in force and one omission. All five schedules are indexed. Schedule IV and the Repeal Schedule have checked partial models.
+The wiki accounts for all 220 numbered entries in the December 2026 export, through section 201. It records 211 mechanically checked partial models, five repeals, three provisions marked not in force and one omission. All five schedules have checked partial models.
 
 - [Procedural fairness and Tribunal jurisdiction](procedural-fairness-and-tribunal-jurisdiction.md) (sections 1–22.1)
 - [Tribunal division jurisdiction and membership](division-jurisdiction-and-membership.md) (sections 23–42)
