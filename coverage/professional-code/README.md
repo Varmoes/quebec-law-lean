@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Recovery register](../recovery.md)
 
-The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Thirty-six have numbered coverage, 34 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Forty-four have numbered coverage, 26 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -58,3 +58,11 @@ The [regulation inventory](regulation-inventory.md) lists all 71 Professional Co
 - [Historical criminologist inspection](historical-criminologist-inspection.md)
 - [Historical occupational therapist inspections](historical-occupational-therapist-inspections.md)
 - [Revised occupational therapist inspection regulation](revised-occupational-therapist-inspection.md)
+- [Historical professional inspection of respiratory therapists](historical-respiratory-therapist-inspection.md)
+- [Speech-language pathologist and audiologist records](speech-language-audiology-records.md)
+- [Psychoeducator records and custody](psychoeducator-records-and-custody.md)
+- [Historical psychologist professional inspection](historical-psychologist-inspection.md)
+- [Medical technologist records](medical-technologist-records.md)
+- [Historical translator professional inspection](historical-translator-inspection.md)
+- [Historical social-work inspections](historical-social-work-inspections.md)
+- [Social worker records and consultation offices](social-worker-records-and-offices.md)

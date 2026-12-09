@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 1,138 numbered archive entries and 48 schedules across 43 regulations. Of these, 1,054 numbered entries and 48 schedules have partial Lean models. The pages give the disposition of the remaining 84 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 1,394 numbered archive entries and 54 schedules across 51 regulations. Of these, 1,302 numbered entries and 54 schedules have partial Lean models. The pages give the disposition of the remaining 92 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -55,3 +55,11 @@ The restored topics below account for 1,138 numbered archive entries and 48 sche
 | Historical criminologist inspection | [Coverage details](professional-code/historical-criminologist-inspection.md) |
 | Historical occupational therapist inspections | [Coverage details](professional-code/historical-occupational-therapist-inspections.md) |
 | Revised occupational therapist inspection regulation | [Coverage details](professional-code/revised-occupational-therapist-inspection.md) |
+| Historical professional inspection of respiratory therapists | [Coverage details](professional-code/historical-respiratory-therapist-inspection.md) |
+| Speech-language pathologist and audiologist records | [Coverage details](professional-code/speech-language-audiology-records.md) |
+| Psychoeducator records and custody | [Coverage details](professional-code/psychoeducator-records-and-custody.md) |
+| Historical psychologist professional inspection | [Coverage details](professional-code/historical-psychologist-inspection.md) |
+| Medical technologist records | [Coverage details](professional-code/medical-technologist-records.md) |
+| Historical translator professional inspection | [Coverage details](professional-code/historical-translator-inspection.md) |
+| Historical social-work inspections | [Coverage details](professional-code/historical-social-work-inspections.md) |
+| Social worker records and consultation offices | [Coverage details](professional-code/social-worker-records-and-offices.md) |
