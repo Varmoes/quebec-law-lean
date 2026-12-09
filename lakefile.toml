@@ -518,4 +518,12 @@ roots = [
   "QuebecLaw.PayEquity.PayEquityComplaintsAndConciliationExamples",
   "QuebecLaw.PayEquity.EnforcementAndLegacyPlansExamples",
   "QuebecLaw.PayEquity.RepealSchedulesExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.DefinitionsAndExtensionApplicationsExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.DecreeScopeAndArbitrationExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.DecreeWagesAndCommitteesExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.CommitteePowersExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.CommitteeOversightExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.PrescriptionScopeAndOffencesExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.DecreeOffencesAndProceedingsExamples",
+  "QuebecLaw.CollectiveAgreementDecrees.RepealScheduleExamples",
 ]

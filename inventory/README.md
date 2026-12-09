@@ -234,3 +234,17 @@ cmp /tmp/e-12.001-articles.csv inventory/2026-12-08/e-12.001-articles.csv
 
 See the [Pay Equity Act coverage wiki](../coverage/pay-equity/README.md)
 for provision-level models and the Repeal Schedules.
+
+## Act respecting collective agreement decrees section inventory
+
+The [bilingual section index](2026-12-08/d-2-articles.csv) lists all 93
+numbered entries in source order, with publisher metadata and links for
+both language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-2 > /tmp/d-2-articles.csv
+cmp /tmp/d-2-articles.csv inventory/2026-12-08/d-2-articles.csv
+```
+
+See the [collective agreement decrees coverage wiki](../coverage/collective-agreement-decrees/README.md)
+for provision-level models and the Repeal Schedule.
