@@ -445,4 +445,11 @@ roots = [
   "QuebecLaw.OccupationalHealthAndSafety.WorkRefusalFollowupExamples",
   "QuebecLaw.OccupationalHealthAndSafety.ProtectiveReassignmentAndEmployerClaimsExamples",
   "QuebecLaw.OccupationalHealthAndSafety.WorkerAndEmployerDutiesExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.EstablishmentPreventionProgramsExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.IncidentReportingAndHazardousProductInformationExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.SuppliersAndSafetyCommitteesExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.SafetyRepresentativesAndLiaisonsExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.JointSectorAssociationsExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.OccupationalHealthProgramsAndPhysiciansExamples",
+  "QuebecLaw.OccupationalHealthAndSafety.HealthProvidersAndFundExamples",
 ]
