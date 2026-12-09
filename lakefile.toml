@@ -398,4 +398,12 @@ roots = [
   "QuebecLaw.Interpretation.OfficialsAndDefinedTermsExamples",
   "QuebecLaw.Interpretation.HistoricalCitationsAndRepealExamples",
   "QuebecLaw.LabourCode.DefinitionsAndAssociationExamples",
+  "QuebecLaw.LabourCode.AssociationProtectionAndCertificationExamples",
+  "QuebecLaw.LabourCode.CertificationProcedureExamples",
+  "QuebecLaw.LabourCode.CertificationAndSuccessorshipExamples",
+  "QuebecLaw.LabourCode.UnionDuesAndRepresentationExamples",
+  "QuebecLaw.LabourCode.BargainingAndCollectiveAgreementsExamples",
+  "QuebecLaw.LabourCode.CollectiveAgreementEffectAndDisputeArbitrationExamples",
+  "QuebecLaw.LabourCode.InterestArbitrationAndFirstAgreementExamples",
+  "QuebecLaw.LabourCode.GrievanceReferralAndMediationExamples",
 ]
