@@ -6,7 +6,7 @@ Both editions of the December 8, 2026 archive contain all seven schedules. Sched
 
 | Schedule | Status | Scope | XML date FR / EN | XML ID FR / EN | Remaining work |
 | --- | --- | --- | --- | --- | --- |
-| I | Archive indexed | Concurrent district jurisdiction. | `20230315` / `20230315` | `176733` / `176224` | Model the territorial descriptions and match boundaries. |
+| I | Partial | [Concurrent district jurisdiction](concurrent-district-jurisdiction.md) across 32 groups. | `20230315` / `20230315` | `176733` / `176224` | Model the territorial descriptions and match boundaries. |
 | II | Partial | Faithful, impartial and honest exercise of duties and powers under the judicial oath. | `20240701` / `20240701` | `176734` / `176225` | Verify oath-taking and the applicable office. |
 | III | Partial | Oath restricts disclosure of matters learned in office. | `20040630` / `20040630` | `176735` / `176226` | Identify statutory authorization and applicable role. |
 | IV | Archive indexed | Powers of administrative justices of the peace. | `20220126` / `20220126` | `177219` / `176710` | Model the statutory powers and categories. |

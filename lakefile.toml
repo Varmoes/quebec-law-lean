@@ -726,4 +726,5 @@ roots = [
   "QuebecLaw.CourtsOfJustice.QuebecCourtJudgesAndLeadershipExamples",
   "QuebecLaw.CourtsOfJustice.SuperiorCourtLeadershipAndDistrictsExamples",
   "QuebecLaw.CourtsOfJustice.SuperiorCourtSittingsAndOfficersExamples",
+  "QuebecLaw.CourtsOfJustice.ConcurrentDistrictJurisdictionExamples",
 ]
