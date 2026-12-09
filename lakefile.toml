@@ -201,4 +201,11 @@ roots = [
   "QuebecLaw.Persons.TutorshipPropertyAndCouncilExamples",
   "QuebecLaw.Persons.TutorshipCouncilExamples",
   "QuebecLaw.Persons.TutorshipAccountsAndReplacementExamples",
+  "QuebecLaw.Persons.AdultTutorshipInstitutionExamples",
+  "QuebecLaw.Persons.AdultTutorshipProceedingsExamples",
+  "QuebecLaw.Persons.AdultTutorshipEndingAndTemporaryRepresentationExamples",
+  "QuebecLaw.Persons.AdultAssistantRoleExamples",
+  "QuebecLaw.Persons.AdultAssistantRecognitionExamples",
+  "QuebecLaw.Persons.LegalPersonalityAndCapacityExamples",
+  "QuebecLaw.Persons.LegalPersonGovernanceExamples",
 ]

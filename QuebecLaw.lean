@@ -216,3 +216,10 @@ import QuebecLaw.Persons.DativeTutorshipAndAdministration
 import QuebecLaw.Persons.TutorshipPropertyAndCouncil
 import QuebecLaw.Persons.TutorshipCouncil
 import QuebecLaw.Persons.TutorshipAccountsAndReplacement
+import QuebecLaw.Persons.AdultTutorshipInstitution
+import QuebecLaw.Persons.AdultTutorshipProceedings
+import QuebecLaw.Persons.AdultTutorshipEndingAndTemporaryRepresentation
+import QuebecLaw.Persons.AdultAssistantRole
+import QuebecLaw.Persons.AdultAssistantRecognition
+import QuebecLaw.Persons.LegalPersonalityAndCapacity
+import QuebecLaw.Persons.LegalPersonGovernance

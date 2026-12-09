@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The wiki records the first 290 provisions of Book One (1–255). The 289 operative provisions have partial, mechanically checked Lean models. Article 106 is indexed as repealed. Version applicability and legal review remain open.
+The wiki records the first 387 provisions of Book One (1–320). The 375 operative provisions have partial, mechanically checked Lean models. Articles 106, 259, 262, 281–285 and 291–294 are indexed as repealed. Version applicability and legal review remain open.
 
 - [Civil rights and consent](civil-rights-and-consent.md) (articles 1–12)
 - [Care, consent and authorization](care-and-consent.md) (articles 13–25)
@@ -25,5 +25,12 @@ The wiki records the first 290 provisions of Book One (1–255). The 289 operati
 - [Tutorship property and council formation](tutorship-property-and-council.md) (articles 214–225)
 - [Tutorship council](tutorship-council.md) (articles 226–239, including article 233.1)
 - [Inventory, security, accounts and replacement](tutorship-accounts-and-replacement.md) (articles 240–255)
+- [Institution of adult tutorship](adult-tutorship-institution.md) (articles 256–270, including article 268.1)
+- [Adult tutorship proceedings and scope](adult-tutorship-proceedings.md) (articles 271–288, including article 278.1)
+- [Ending adult tutorship and temporary representation](adult-tutorship-ending-and-temporary-representation.md) (articles 289–297.9)
+- [Role and powers of an adult assistant](adult-assistant-role.md) (articles 297.10–297.18)
+- [Recognition and termination of adult assistance](adult-assistant-recognition.md) (articles 297.19–297.27)
+- [Legal personality and capacity](legal-personality-and-capacity.md) (articles 298–309)
+- [Legal person governance and preconstitution acts](legal-person-governance.md) (articles 310–320)
 
 The later provisions are indexed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).
