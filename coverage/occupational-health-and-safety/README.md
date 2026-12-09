@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/s-2.1-articles.csv)
 
-The wiki accounts for 230 of 522 numbered entries from the December 2026 export, through section 136.13. It records 201 mechanically checked partial models, 20 repeals and 9 replacements.
+The wiki accounts for 395 of 522 numbered entries from the December 2026 export, through section 222. It records 328 mechanically checked partial models, 58 repeals and 9 replacements.
 
 - [Definitions, purpose and application](definitions-and-application.md) (sections 1–8.12)
 - [Worker rights and refusal of dangerous work](worker-rights-and-refusal.md) (sections 9–19)
@@ -16,5 +16,13 @@ The wiki accounts for 230 of 522 numbered entries from the December 2026 export,
 - [Joint sector associations in occupational health and safety](joint-sector-associations.md) (sections 98–106)
 - [Occupational health programs and physicians](occupational-health-programs-and-physicians.md) (sections 107–120)
 - [Occupational health providers, public health directors and the fund](health-providers-and-fund.md) (sections 121–136.13)
+- [Commission board governance](commission-board-governance.md) (sections 137–153.1)
+- [Commission governance and accountability](commission-governance-and-accountability.md) (sections 154–164)
+- [Commission powers, agreements and information](commission-powers-and-information.md) (sections 165–176)
+- [Building standards and Commission administration](building-standards-and-commission-administration.md) (sections 176.0.0.1–176.5.3)
+- [Repealed Chapter IX.1 provisions, sections 176.6–176.20](repealed-chapter-ix-1-remaining-sections.md) (sections 176.6–176.20)
+- [Inspector powers, enforcement and review](inspector-enforcement-and-review.md) (sections 177–191.2)
+- [Inspector decision challenges and construction prevention](construction-prevention.md) (sections 192–206)
+- [Construction site representation and inspection](construction-site-representation-and-inspection.md) (sections 207–222)
 
 Later sections are indexed. The unnumbered schedule, historical applicability, version pinning and legal review remain open.
