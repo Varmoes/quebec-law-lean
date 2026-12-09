@@ -749,4 +749,6 @@ roots = [
   "QuebecLaw.CourtBailiffs.CourtBailiffsActExamples",
   "QuebecLaw.MunicipalCourts.EstablishmentExamples",
   "QuebecLaw.MunicipalCourts.AmendmentsExamples",
+  "QuebecLaw.MunicipalCourts.PredecessorExamples",
+  "QuebecLaw.Jurors.ActExamples",
 ]

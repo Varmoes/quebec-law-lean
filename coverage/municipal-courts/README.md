@@ -15,4 +15,6 @@ The December 8, 2026 bilingual archive contains 258 numbered entries in chapter 
 
 Both schedules have checked partial models. The other numbered entries comprise 28 repeals, 26 replacements, 67 omissions, 16 integrated amendments and two inoperative provisions. Independent legal review, predecessor versions and cross-statute dependencies remain open.
 
+The [former Municipal Courts Act](predecessor.md) has a separate historical register for all 20 numbered entries and its Repeal Schedule.
+
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-72.01) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-72.01)

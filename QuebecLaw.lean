@@ -764,3 +764,5 @@ import QuebecLaw.MunicipalCourts.Transition
 import QuebecLaw.CourtBailiffs.CourtBailiffsAct
 import QuebecLaw.MunicipalCourts.Establishment
 import QuebecLaw.MunicipalCourts.Amendments
+import QuebecLaw.MunicipalCourts.Predecessor
+import QuebecLaw.Jurors.Act
