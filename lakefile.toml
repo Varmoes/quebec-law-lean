@@ -430,4 +430,12 @@ roots = [
   "QuebecLaw.LabourStandards.BereavementAndFamilyEventLeaveExamples",
   "QuebecLaw.LabourStandards.PregnancyAndParentalLeavesExamples",
   "QuebecLaw.LabourStandards.ReservistEmergencyLeaveAndHarassmentExamples",
+  "QuebecLaw.LabourStandards.TerminationAndCollectiveDismissalExamples",
+  "QuebecLaw.LabourStandards.RetirementAndChildEmploymentExamples",
+  "QuebecLaw.LabourStandards.EmploymentCostsAndAgencyLicensingExamples",
+  "QuebecLaw.LabourStandards.StandardsAndCivilComplaintsExamples",
+  "QuebecLaw.LabourStandards.InquiriesAndCivilRecoursesExamples",
+  "QuebecLaw.LabourStandards.ProhibitedPracticesAndHarassmentComplaintsExamples",
+  "QuebecLaw.LabourStandards.HarassmentAndDismissalRemediesExamples",
+  "QuebecLaw.LabourStandards.PenalRecordsAndObstructionExamples",
 ]

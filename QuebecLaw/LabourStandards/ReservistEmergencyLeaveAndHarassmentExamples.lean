@@ -21,3 +21,7 @@ example : section81_19PolicyContentsMet ⟨true, true, true, true, true, true, t
 example : section81_19EmployerDutiesMet true true false true true true = false := rfl
 example : section81_20AgreementRecourseRequired true false = false := rfl
 example : section81_20JointMediationRequestPermitted true true true = true := rfl
+
+example : section81_20_1TribunalRecourseApplies (.employeeAppointedUnderPublicServiceAct true) =
+    false := rfl
+example : section81_20_1TribunalRecourseApplies .memberOrOfficerOfBody = true := rfl

@@ -113,4 +113,16 @@ def section81_20JointMediationRequestPermitted
     (partiesToCollectiveAgreement jointRequest beforeDeliberation : Bool) : Bool :=
   partiesToCollectiveAgreement && jointRequest && beforeDeliberation
 
+inductive PublicSectorHarassmentRecourseCategory where
+  | employeeAppointedUnderPublicServiceAct (coveredByCollectiveAgreement : Bool)
+  | memberOrOfficerOfBody
+  | chiefOrAssistantChiefProsecutor
+  | other
+  deriving DecidableEq, Repr
+
+def section81_20_1TribunalRecourseApplies : PublicSectorHarassmentRecourseCategory → Bool
+  | .employeeAppointedUnderPublicServiceAct covered => !covered
+  | .memberOrOfficerOfBody | .chiefOrAssistantChiefProsecutor => true
+  | .other => false
+
 end QuebecLaw.LabourStandards

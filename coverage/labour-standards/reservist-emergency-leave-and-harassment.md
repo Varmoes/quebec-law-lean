@@ -18,6 +18,7 @@ These provisions have partial, mechanically checked Lean models. Dates are publi
 | N-1.1, s. 81.18 | Repeated and single serious occurrence branches of psychological harassment. | `20230608` / `20180612` | Assess vexatious conduct, dignity or integrity impact and harmful conditions or continuing effects, including sexual conduct within the definition. |
 | N-1.1, s. 81.19 | Reasonable measures to prevent and stop harassment, required policy elements, two-year retention floor, and applicable program integration. | `20251001` / `20251001` | Assess reasonable measures, policy accessibility and occupational health and safety obligations. |
 | N-1.1, s. 81.20 | Available collective-agreement recourse and joint pre-deliberation mediation request. | `20261001` / `20261001` | Model deemed incorporation, contractual recourse, section 123.7 timing, and ministerial appointment. |
+| N-1.1, s. 81.20.1 | Public Service Act employee outside a collective agreement, member or officer of a body, and chief or assistant chief prosecutor categories for Tribunal recourse. | `20261001` / `20261001` | Model deemed employment conditions, the section 123.7 deadline and application of section 123.14 with necessary modifications. |
 
 Version applicability and legal review remain open. The
 [Labour Code grievance provisions](../labour-code/grievance-referral-and-mediation.md)
