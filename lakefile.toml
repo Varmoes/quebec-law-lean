@@ -166,4 +166,11 @@ roots = [
   "QuebecLaw.PublicationOfRights.SpecialRegistrationApplicationsExamples",
   "QuebecLaw.PublicationOfRights.RegistrarDutiesExamples",
   "QuebecLaw.PublicationOfRights.CadastreAndDescriptionsExamples",
+  "QuebecLaw.PublicationOfRights.CadastralChangesExamples",
+  "QuebecLaw.PublicationOfRights.CancellationGroundsExamples",
+  "QuebecLaw.PublicationOfRights.CancellationProcedureExamples",
+  "QuebecLaw.PrivateInternationalLaw.GeneralRulesExamples",
+  "QuebecLaw.PrivateInternationalLaw.PersonalStatusAndUnionsExamples",
+  "QuebecLaw.PrivateInternationalLaw.FiliationAndSupportExamples",
+  "QuebecLaw.PrivateInternationalLaw.PropertySuccessionAndSecurityExamples",
 ]
