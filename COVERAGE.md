@@ -19,18 +19,39 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 1 |
-| Provisions with a mechanically verified partial model | 1 |
+| Provisions with a partial Lean model | 2 |
+| Provisions with a mechanically verified partial model | 2 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
 ## Civil Code of Québec
 
-The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all ten books in the December 8, 2026 export. Indexing confirms that the article has a source identifier and link. The table below tracks the article with a Lean model.
+The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all ten books in the December 8, 2026 export. Indexing confirms that the article has a source identifier and link. The table below tracks the articles with Lean models.
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
 |---|---|---|---|---|---|---|---|
 | CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+| CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Article 1943 content coverage
+
+| Requirement | What the model checks |
+|---|---|
+| Rights and remedies and prescribed particulars | Requires separately classified facts for article 1945, article 1947, and the applicable regulatory particulars. |
+| Proposed term | Requires the proposed term when a term change is proposed. |
+| Proposed rent increase | Accepts the new rent in dollars, the increase in dollars, or the increase as a percentage of current rent. |
+| Percentage of rent to be determined | Requires that an application to fix or review that rent was already filed. |
+
+The Boolean check is proved equivalent to the modeled proposition. Checked
+examples include missing required content, the three ordinary rent expressions,
+and the filing condition. The bilingual XML export records `20241226` as the
+article’s `date-eev` in both languages. The model relies on classified facts
+about the document. The regulatory particulars, the substantive rules in
+articles 1945 and 1947, historical applicability, and legal review remain open.
+[Article 1943](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1943)
+· [Model](QuebecLaw/ResidentialLease/NoticeContent.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Article 1942 branch coverage
 
@@ -76,7 +97,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Article 1942 has a partial model. Mapping related articles to renewal, notice content, and remedies is pending. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1942 and 1943 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

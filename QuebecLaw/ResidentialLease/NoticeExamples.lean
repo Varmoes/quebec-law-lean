@@ -1,4 +1,5 @@
 import QuebecLaw.ResidentialLease.NoticeDates
+import QuebecLaw.ResidentialLease.NoticeContent
 
 namespace QuebecLaw.ResidentialLease
 
@@ -66,5 +67,48 @@ example : noticeDatesWithMonthClipping ⟨some true, some .indeterminate⟩
 
 example : noticeDatesWithMonthClipping ⟨none, some .indeterminate⟩ ⟨none, none⟩ =
     .error (.missingLeaseFact .whetherRoomLease) := rfl
+
+private def noticeContent : NoticeContentFacts where
+  informsOfArticle1945 := true
+  informsOfArticle1947 := true
+  containsPrescribedParticulars := true
+  proposesTermChange := false
+  statesProposedTerm := false
+  proposesRentIncrease := false
+  rentIncreaseExpression := none
+  rentFixingOrReviewAlreadyFiled := false
+
+example : noticeContent.checkArticle1943 = true := by decide
+
+example : ({ noticeContent with informsOfArticle1945 := false }).checkArticle1943 =
+    false := by decide
+
+example : ({ noticeContent with informsOfArticle1947 := false }).checkArticle1943 =
+    false := by decide
+
+example : ({ noticeContent with containsPrescribedParticulars := false }).checkArticle1943 =
+    false := by decide
+
+example : ({ noticeContent with proposesTermChange := true }).checkArticle1943 =
+    false := by decide
+
+example : ({ noticeContent with proposesTermChange := true, statesProposedTerm := true }).checkArticle1943 = true := by decide
+
+private def rentIncrease := { noticeContent with proposesRentIncrease := true }
+
+example : rentIncrease.checkArticle1943 = false := by decide
+
+example : ({ rentIncrease with rentIncreaseExpression := some .newRentInDollars }).checkArticle1943 = true := by decide
+
+example : ({ rentIncrease with rentIncreaseExpression := some .increaseInDollars }).checkArticle1943 = true := by decide
+
+example : ({ rentIncrease with rentIncreaseExpression := some .percentageOfCurrentRent }).checkArticle1943 = true := by decide
+
+private def courtPercentage := { rentIncrease with rentIncreaseExpression := some .percentageOfRentToBeDetermined }
+
+example : courtPercentage.checkArticle1943 = false := by decide
+
+example : ({ courtPercentage with rentFixingOrReviewAlreadyFiled := true }).checkArticle1943 =
+    true := by decide
 
 end QuebecLaw.ResidentialLease
