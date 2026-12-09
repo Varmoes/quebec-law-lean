@@ -16,7 +16,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Instrument | Article entries indexed | Repealed entries recorded | Mechanically checked partial models |
 |---|---:|---:|---:|
 | Civil Code of Québec | 3,524 | 68 | 3,456 |
-| Code of Civil Procedure | 876 | 0 | 426 |
-| **Total** | **4,400** | **68** | **3,882** |
+| Code of Civil Procedure | 876 | 0 | 530 |
+| **Total** | **4,400** | **68** | **3,986** |
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -2,9 +2,9 @@
 
 [Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
-The first 426 of the 876 article entries in the December 2026 export have
+The first 530 of the 876 article entries in the December 2026 export have
 partial, mechanically checked Lean models. This covers every entry in Books
-One through Four and the first 33 entries in Book Five, through article 419.
+One through Five and the first five entries in Book Six, through article 513.
 Version applicability and legal review remain open.
 
 | Book | Indexed article entries | Partial Lean models |
@@ -13,8 +13,8 @@ Version applicability and legal review remain open.
 | 2. Contentious proceedings | 161 | 161 |
 | 3. Procedure in non-contentious proceedings | 19 | 19 |
 | 4. Judgment, application for revocation and appeal | 70 | 70 |
-| 5. Rules applicable to certain civil matters | 132 | 33 |
-| 6. Special procedures | 118 | 0 |
+| 5. Rules applicable to certain civil matters | 132 | 132 |
+| 6. Special procedures | 118 | 5 |
 | 7. Private dispute prevention and resolution processes | 52 | 0 |
 | 8. Execution of judgments | 181 | 0 |
 
@@ -48,6 +48,13 @@ Version applicability and legal review remain open.
 - [Appeal briefs, incidental applications, hearings and judgments](appeal-briefs-and-judgments.md) (articles 373–390)
 - [Personal status, liberty and family proceedings](personal-status-and-family-proceedings.md) (articles 391–411)
 - [Family joinder, financial filings and information sessions](family-joinder-and-information-sessions.md) (articles 412–419)
+- [Family mediation, assessments, filiation and adoption applications](family-mediation-assessment-and-filiation.md) (articles 420–434)
+- [Adoption procedure and support applications](adoption-and-support-applications.md) (articles 435–449)
+- [Family judgments, marriage opposition and probate](family-judgments-and-probate.md) (articles 450–464)
+- [Verification letters, register applications and property proceedings](verification-registration-and-boundary-proceedings.md) (articles 465–479)
+- [Security proceedings, authentic records and international procedure](security-records-and-international-procedure.md) (articles 480–494)
+- [Cross-border notification and evidence](cross-border-notification-and-evidence.md) (articles 495–508)
+- [Injunctions and originating application service](injunctions.md) (articles 509–513)
 
 Later articles are indexed in the inventory. The preliminary provision and
 historical versions remain open.
