@@ -307,3 +307,19 @@ cmp /tmp/f-1.1-articles.csv inventory/2026-12-08/f-1.1-articles.csv
 
 See the [National Holiday Act coverage wiki](../coverage/national-holiday/README.md)
 for modeled provisions and the Repeal Schedule.
+
+## Public Protector and Anti-Corruption Act section inventories
+
+The bilingual indexes list all [58 Public Protector Act entries](2026-12-08/p-32-articles.csv)
+and [124 Anti-Corruption Act entries](2026-12-08/l-6.1-articles.csv),
+with source order, publisher metadata and links for both languages.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-32 > /tmp/p-32-articles.csv
+cmp /tmp/p-32-articles.csv inventory/2026-12-08/p-32-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument L-6.1 > /tmp/l-6.1-articles.csv
+cmp /tmp/l-6.1-articles.csv inventory/2026-12-08/l-6.1-articles.csv
+```
+
+See the [Public Protector coverage wiki](../coverage/public-protector/README.md)
+and [Anti-Corruption Act coverage wiki](../coverage/anti-corruption/README.md).

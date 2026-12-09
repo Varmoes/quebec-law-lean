@@ -42,6 +42,8 @@
 | Act to facilitate the disclosure of wrongdoings relating to public bodies | Partial Lean models | The [disclosure wiki](disclosure-of-wrongdoings/README.md) accounts for all 76 numbered entries. |
 | Act respecting protection against reprisals related to the disclosure of wrongdoings | Partial Lean models | The [reprisal protection wiki](disclosure-reprisals/README.md) accounts for all 31 numbered entries. |
 | National Holiday Act | Partial Lean models | The [national holiday wiki](national-holiday/README.md) accounts for all 21 numbered entries and the Repeal Schedule. |
+| Public Protector Act | Partial Lean models | The [Public Protector wiki](public-protector/README.md) accounts for all 58 numbered entries and all three schedules. |
+| Anti-Corruption Act | Partial Lean models | The [anti-corruption wiki](anti-corruption/README.md) accounts for the first 60 of 124 numbered entries and all three schedules. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

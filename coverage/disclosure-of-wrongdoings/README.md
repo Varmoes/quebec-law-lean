@@ -15,3 +15,5 @@ The catalog title carries a replaced suffix. Both XML consolidations mark the in
 See also the [reprisal protection Act](../disclosure-reprisals/README.md).
 
 Version applicability and legal review remain open.
+
+The [Public Protector Act](../public-protector/README.md) and [Anti-Corruption Act](../anti-corruption/README.md) coverage pages track institutional powers and disclosure routes referenced by this Act.

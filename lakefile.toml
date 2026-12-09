@@ -561,4 +561,13 @@ roots = [
   "QuebecLaw.DisclosureOfWrongdoings.AdaptedProtectionsAndOffencesExamples",
   "QuebecLaw.DisclosureOfWrongdoings.FinalAdministrationExamples",
   "QuebecLaw.NationalHoliday.RepealScheduleExamples",
+  "QuebecLaw.PublicProtector.AppointmentsAndInterventionExamples",
+  "QuebecLaw.PublicProtector.InterventionAndInvestigationsExamples",
+  "QuebecLaw.PublicProtector.ReportingAndInstitutionalProtectionsExamples",
+  "QuebecLaw.PublicProtector.AdministrationAndStaffTransitionsExamples",
+  "QuebecLaw.AntiCorruption.CommissionerAndPermanentUnitExamples",
+  "QuebecLaw.AntiCorruption.CommissionerAuditsAndInvestigationsExamples",
+  "QuebecLaw.AntiCorruption.AntiCorruptionDisclosureAndAccountabilityExamples",
+  "QuebecLaw.PublicProtector.OathAndRepealSchedulesExamples",
+  "QuebecLaw.AntiCorruption.OfficeOathsExamples",
 ]
