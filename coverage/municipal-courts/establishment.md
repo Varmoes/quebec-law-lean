@@ -2,6 +2,8 @@
 
 [Act respecting municipal courts](README.md) · [Coverage home](../README.md)
 
+The December 2026 instrument lists mark chapter C-72.01 repealed. This page records the older snapshot for historical use. See the [chapter status and sources](README.md).
+
 Thirty-six provisions have partial Lean models. Section 18.4 and sections 25–25.7 are repealed in both archived editions. Sections 12 and 28 remain operative in part and each contains one repealed paragraph. Dates and identifiers were checked against both editions. Legal review is pending.
 
 | Provision | Status | Modeled scope or archival disposition | Publisher date FR / EN | XML identifiers FR / EN | Remaining work |

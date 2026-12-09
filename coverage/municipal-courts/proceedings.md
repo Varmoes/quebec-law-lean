@@ -2,6 +2,8 @@
 
 [Municipal courts coverage](README.md)
 
+The December 2026 instrument lists mark chapter C-72.01 repealed. This page records the older snapshot for historical use. See the [chapter status and sources](README.md).
+
 This page covers numbered archive positions 91–135, from sections 60–100, including inserted sections. Both editions have a document date of July 1, 2024. Forty-two provisions have partial models and three are repealed.
 
 | Provision | Status and scope | Publisher dates FR / EN | XML IDs FR / EN | Remaining work |

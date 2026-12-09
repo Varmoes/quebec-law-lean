@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Numbered provision inventory](../../inventory/2026-12-08/c-72.01-articles.csv)
 
-The December 8, 2026 bilingual archive contains 258 numbered entries in chapter C-72.01. Both XML documents have a publisher date of July 1, 2024. Provision dates and publisher markers are recorded on the topic pages.
+The December 8, 2026 bilingual archive contains 258 numbered entries in chapter C-72.01. Both XML documents have a publisher date of July 1, 2024. Provision dates and publisher markers are recorded on the topic pages. The December 2026 [English instrument list](../../inventory/2026-12-08/liste_lois_regs_en_2026-12-08.csv) and [French instrument list](../../inventory/2026-12-08/liste_lois_regs_fr_2026-12-08.csv) mark the chapter repealed. The models describe the older archived wording. The repeal authority, effective date and transitional application require separate verification.
 
 | Topic | Numbered entries accounted for | Checked partial | Repealed |
 |---|---:|---:|---:|

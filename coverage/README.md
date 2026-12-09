@@ -35,7 +35,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting payment of certain witnesses](witness-payments/README.md)
 - [Act respecting municipal courts](municipal-courts/README.md)
 - [Court Bailiffs Act](court-bailiffs/court-bailiffs-act.md)
-- [Jurors’ Act](jurors/README.md)
+- [Jurors Act](jurors/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -70,7 +70,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal courts | 258 | 28 | 119 |
 | Court Bailiffs Act | 38 | 0 | 29 |
 | Former Municipal Courts Act | 20 | 1 | 18 |
-| Jurors’ Act | 61 | 1 | 59 |
+| Jurors Act | 61 | 1 | 59 |
 | **Total** | **10,214** | **798** | **8,705** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
@@ -103,7 +103,9 @@ The Court of Appeal Reference Act and the Act respecting payment of certain witn
 
 The municipal courts batch has two checked partial schedule models. The Court Bailiffs Act has one checked partial repeal schedule model.
 
-The former Municipal Courts Act and Jurors’ Act each have a checked partial repeal schedule model. Each archive records one provision that ceased to have effect.
+The former Municipal Courts Act and Jurors Act each have a checked partial repeal schedule model. Each archive records one provision that ceased to have effect.
+
+The December 2026 instrument lists mark C-72.01 and J-2 repealed. Their counts include historical models of older archived wording.
 
 The project has **11,207** partial models in total.
 

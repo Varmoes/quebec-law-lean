@@ -1,5 +1,7 @@
 # Jurors Act
 
+The December 2026 instrument lists mark J-2 repealed. The numbered models record the older snapshot for historical use. See the [chapter status and sources](README.md).
+
 This page accounts for all 61 numbered sections and inserts in both official archived editions of the *Jurors Act* (CQLR, c. J-2), plus its repeal schedule. There are 59 partial numbered models, one repealed section, one section that ceased to have effect and one partial historical schedule model. No numbered or schedule entry has an explicit commencement marker in either edition. The archive differs in the version dates of sections 1, 4, 6, 33 and 38. In particular, section 4’s English history includes a 2020 amendment while French shows an earlier version. The models use shared rule elements and classified inputs. Further bilingual legal review is pending.
 
 - [Lean model](../../QuebecLaw/Jurors/Act.lean)
