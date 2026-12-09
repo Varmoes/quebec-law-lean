@@ -1,5 +1,7 @@
 # Québec law formalization coverage
 
+[Recovery register](recovery.md) tracks restored drafts and their verification status.
+
 Updated December 9, 2026. The [provincial instrument inventory](../inventory/README.md)
 contains 1,004 statutes and 492 regulations from the December 8, 2026
 Données Québec export. Province-wide completion cannot yet be quantified.
