@@ -16,3 +16,4 @@ covers all ten books in the December 8, 2026 export.
 - [Employment contracts](employment/README.md)
 - [Contracts of enterprise or for services](enterprise-and-services/README.md)
 - [Mandate](mandate/README.md)
+- [Partnerships and associations](partnerships/README.md)

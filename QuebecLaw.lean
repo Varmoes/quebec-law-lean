@@ -100,3 +100,13 @@ import QuebecLaw.Obligations.MandateThirdPersons
 import QuebecLaw.Obligations.ProtectionMandateFormation
 import QuebecLaw.Obligations.ProtectionMandatePerformance
 import QuebecLaw.Obligations.MandateTermination
+import QuebecLaw.Obligations.PartnershipFormation
+import QuebecLaw.Obligations.PartnershipContributions
+import QuebecLaw.Obligations.PartnershipGovernance
+import QuebecLaw.Obligations.PartnershipLiabilityAndMembership
+import QuebecLaw.Obligations.PartnershipContinuity
+import QuebecLaw.Obligations.LimitedPartnershipRights
+import QuebecLaw.Obligations.UndeclaredPartnershipBasics
+import QuebecLaw.Obligations.UndeclaredPartnershipTermination
+import QuebecLaw.Obligations.AssociationGovernance
+import QuebecLaw.Obligations.AssociationLiabilityAndLiquidation
