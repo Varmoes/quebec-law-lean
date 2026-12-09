@@ -747,3 +747,4 @@ import QuebecLaw.CourtsOfJustice.CourtOfQuebecOfficersAndRules
 import QuebecLaw.CourtsOfJustice.JusticesOfThePeace
 import QuebecLaw.CourtsOfJustice.MunicipalJudgesAndCoordinatingRegions
 import QuebecLaw.CourtsOfJustice.OathsCourtRecordsAndPensionEligibility
+import QuebecLaw.CourtsOfJustice.JudicialPensionBenefitsAndTransfers
