@@ -52,8 +52,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | National Holiday Act | 21 | 2 | 11 |
 | Public Protector Act | 58 | 1 | 55 |
 | Anti-Corruption Act | 124 | 0 | 93 |
-| Police Act | 514 | 7 | 78 |
-| **9,079** | **686** | **7,473** |
+| Police Act | 514 | 11 | 228 |
+| **9,079** | **690** | **7,623** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -68,11 +68,11 @@ The construction labour relations inventory also records 30 replacements and one
 The public-body disclosure inventory also records 17 integrated amendments, one replacement and one omission. The National Holiday Act inventory also records five integrated amendments, two omissions and one provision that ceased to have effect.
 The Public Protector Act inventory also records one replacement and one provision that ceased to have effect.
 The Anti-Corruption Act inventory also records 29 integrated amendments and two omissions.
-Sixty-five additional partial models cover the two codes’ preliminary
+Sixty-nine additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
-both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules and three Anti-Corruption Act schedules.
-The project has **7,538** partial models in total.
+both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules and four Police Act schedules.
+The project has **7,692** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

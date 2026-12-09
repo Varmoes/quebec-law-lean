@@ -577,4 +577,12 @@ roots = [
   "QuebecLaw.Police.SchoolGovernanceAndTrainingExamples",
   "QuebecLaw.Police.PoliceSchoolAndSureteGovernanceExamples",
   "QuebecLaw.Police.SureteEmploymentAndPensionsExamples",
+  "QuebecLaw.Police.MunicipalPoliceServicesAndGovernanceExamples",
+  "QuebecLaw.Police.IndigenousPoliceAndManagementBoardsExamples",
+  "QuebecLaw.Police.NaskapiAndCreePoliceExamples",
+  "QuebecLaw.Police.EmergencyCommandAndInterjurisdictionalAuthorizationExamples",
+  "QuebecLaw.Police.ConstablesAndProfessionalDutiesExamples",
+  "QuebecLaw.Police.PoliceEthicsIntakeAndConciliationExamples",
+  "QuebecLaw.Police.EthicsConciliationAndInvestigationsExamples",
+  "QuebecLaw.Police.OathsAndRepealScheduleExamples",
 ]

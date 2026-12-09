@@ -9,7 +9,7 @@ Sixteen provisions have mechanically checked partial Lean models. Sections 58 an
 | P-13.1, s. 57 | Ordinary pay-setting route and exclusion of Director General and deputy directors. | `20250606` / `20250606` | Verify Government decision and recommendation, classifications and other conditions. |
 | P-13.1, s. 58 | Repealed. Inventory only. | `20190515` / `20190515` | Historical text and applicability. |
 | P-13.1, s. 59 | Repealed. Inventory only. | `20190515` / `20190515` | Historical text and applicability. |
-| P-13.1, s. 60 | Authorized recipients for Sûreté member oaths and oath-administering authority in office. | `20000616` / `20000616` | Apply Schedules A and B and the Courts of Justice Act. |
+| P-13.1, s. 60 | Authorized recipients for Sûreté member oaths and oath-administering authority in office. | `20000616` / `20000616` | Apply [Schedules A and B](oaths-and-repeal-schedule.md) and the Courts of Justice Act. |
 | P-13.1, s. 61 | Prior notice of 30 days and surrender of Sûreté property before departure. | `20000616` / `20000616` | Determine notice date, property and return. |
 | P-13.1, s. 62 | Job-related discretion to apply the additional section 115 hiring conditions to non-members. | `20000616` / `20000616` | Apply the Public Service Act and verify the additional requirements. |
 | P-13.1, s. 63 | Regulation-making subjects on recommendation of the Director General. | `20000616` / `20000616` | Apply regulations governing operation, training and medical costs. |

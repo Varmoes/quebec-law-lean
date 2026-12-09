@@ -44,7 +44,7 @@
 | National Holiday Act | Partial Lean models | The [national holiday wiki](national-holiday/README.md) accounts for all 21 numbered entries and the Repeal Schedule. |
 | Public Protector Act | Partial Lean models | The [Public Protector wiki](public-protector/README.md) accounts for all 58 numbered entries and all three schedules. |
 | Anti-Corruption Act | Partial Lean models | The [anti-corruption wiki](anti-corruption/README.md) accounts for all 124 numbered entries and all three schedules. |
-| Police Act | Partial Lean models | The [police wiki](police/README.md) accounts for the first 85 of 514 numbered entries. |
+| Police Act | Partial Lean models | The [police wiki](police/README.md) accounts for the first 239 of 514 numbered entries. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
