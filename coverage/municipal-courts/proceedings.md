@@ -1,6 +1,6 @@
 # Municipal court proceedings and administration
 
-[Recovery register](../recovery.md)
+[Municipal courts coverage](README.md)
 
 This page covers numbered archive positions 91–135, from sections 60–100, including inserted sections. Both editions have a document date of July 1, 2024. Forty-two provisions have partial models and three are repealed.
 

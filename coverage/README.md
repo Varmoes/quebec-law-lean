@@ -66,9 +66,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Courts of Justice Act | 527 | 54 | 407 |
 | Court of Appeal Reference Act | 7 | 0 | 6 |
 | Act respecting payment of certain witnesses | 4 | 0 | 3 |
-| Act respecting municipal courts | 258 | 15 | 63 |
+| Act respecting municipal courts | 258 | 28 | 119 |
 | Court Bailiffs Act | 38 | 0 | 29 |
-| **Total** | **9,595** | **729** | **8,089** |
+| **Total** | **10,133** | **796** | **8,628** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -85,11 +85,11 @@ The Public Protector Act inventory also records one replacement and one provisio
 The Anti-Corruption Act inventory also records 29 integrated amendments and two omissions.
 The Police Act inventory also records 21 integrated amendments and five omissions.
 The administrative justice archive marks sections 118.1, 119.4 and 200.1 not in force and section 201 omitted. Section 119.4 has a separately guarded prospective model.
-Seventy-four additional partial models cover the two codes’ preliminary
+Seventy-eight additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
-both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules eight Police Act schedules, and all five schedules of the Act respecting administrative justice.
+both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules, eight Police Act schedules, and all five schedules of the Act respecting administrative justice.
 The recovered regulation batch adds 1,899 checked numbered partial models and 62 checked partial schedule models. Its 118 other numbered entries have separate archive dispositions.
 
 The [Professional Code statute inventory](professional-code/code-inventory.md) records 488 numbered entries and three schedules, and its topic pages account for all 488 numbered entries, with 446 checked partial models and 42 other dispositions. All three schedules have checked partial models.
@@ -100,6 +100,6 @@ The Court of Appeal Reference Act and the Act respecting payment of certain witn
 
 The municipal courts batch has two checked partial schedule models. The Court Bailiffs Act has one checked partial repeal schedule model.
 
-The project has **11,072** partial models in total.
+The project has **11,128** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

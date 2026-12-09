@@ -6,11 +6,13 @@ The December 8, 2026 bilingual archive contains 258 numbered entries in chapter 
 
 | Topic | Numbered entries accounted for | Checked partial | Repealed |
 |---|---:|---:|---:|
+| [Establishment and jurisdiction](establishment.md) | 45 | 36 | 9 |
 | [Court organisation](court-organisation.md) | 45 | 10 | 9 |
 | [Proceedings and administration](proceedings.md) | 45 | 42 | 3 |
+| [Suspension, abolition and amendments](amendments.md) | 43 | 20 | 4 |
 | [Transition and schedules](transition.md) | 80 | 11 | 3 |
-| **Total** | **170** | **63** | **15** |
+| **Total** | **258** | **119** | **28** |
 
-Both schedules have checked partial models. The remaining numbered entries, legal review, predecessor versions, and cross-statute dependencies remain open.
+Both schedules have checked partial models. The other numbered entries comprise 28 repeals, 26 replacements, 67 omissions, 16 integrated amendments and two inoperative provisions. Independent legal review, predecessor versions and cross-statute dependencies remain open.
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-72.01) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-72.01)
