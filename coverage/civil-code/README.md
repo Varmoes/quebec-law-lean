@@ -8,5 +8,7 @@ covers all ten books in the December 8, 2026 export.
 - [Obligations and contracts](obligations/README.md)
 - [Sale](sales/README.md)
 - [Gifts](gifts/README.md)
+- [Leasing (crédit-bail)](leasing/README.md)
 - [General leases](general-leases/README.md)
 - [Residential leases](residential-leases/README.md)
+- [Affreightment](affreightment/README.md)

@@ -76,3 +76,9 @@ import QuebecLaw.Obligations.ResidentialSalesAndRecourse
 import QuebecLaw.Obligations.ResidentialSaleContracts
 import QuebecLaw.Obligations.SpecialSalesExchangeAndDation
 import QuebecLaw.Obligations.GiftCapacityAndValidity
+import QuebecLaw.Obligations.GiftFormAndEffects
+import QuebecLaw.Obligations.GiftRevocationAndMarriage
+import QuebecLaw.Obligations.GiftAndLeasing
+import QuebecLaw.Obligations.AffreightmentBasics
+import QuebecLaw.Obligations.BareboatAndTimeCharters
+import QuebecLaw.Obligations.VoyageCharters

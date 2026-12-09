@@ -9,6 +9,7 @@
 | Civil Code of Québec, obligations and contracts | Article entries indexed | See the [obligations and contracts index](civil-code/obligations/README.md) for current coverage and open work. |
 | Civil Code of Québec, sale | Article entries indexed | See the [sale chapter](civil-code/sales/README.md) for the modeled scope and remaining coverage. |
 | Civil Code of Québec, gifts | Article entries indexed | See [gift coverage](civil-code/gifts/README.md) for the initial models and remaining work. |
+| Civil Code of Québec, leasing and affreightment | Article entries indexed | See [leasing](civil-code/leasing/README.md) and [affreightment](civil-code/affreightment/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

@@ -61,4 +61,10 @@ roots = [
   "QuebecLaw.Obligations.ResidentialSaleContractsExamples",
   "QuebecLaw.Obligations.SpecialSalesExchangeAndDationExamples",
   "QuebecLaw.Obligations.GiftCapacityAndValidityExamples",
+  "QuebecLaw.Obligations.GiftFormAndEffectsExamples",
+  "QuebecLaw.Obligations.GiftRevocationAndMarriageExamples",
+  "QuebecLaw.Obligations.GiftAndLeasingExamples",
+  "QuebecLaw.Obligations.AffreightmentBasicsExamples",
+  "QuebecLaw.Obligations.BareboatAndTimeChartersExamples",
+  "QuebecLaw.Obligations.VoyageChartersExamples",
 ]
