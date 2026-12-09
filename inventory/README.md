@@ -366,3 +366,17 @@ cmp /tmp/c-26-articles.csv inventory/2026-12-08/c-26-articles.csv
 The [statute inventory](../coverage/professional-code/code-inventory.md)
 tracks the three schedules and distinguishes statute coverage from regulation
 coverage.
+
+## Courts of Justice Act section inventory
+
+The [bilingual section index](2026-12-08/t-16-articles.csv) lists all 527
+numbered entries in source order, with publisher metadata and links for both
+editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-16 > /tmp/t-16-articles.csv
+cmp /tmp/t-16-articles.csv inventory/2026-12-08/t-16-articles.csv
+```
+
+See the [Courts of Justice Act coverage wiki](../coverage/courts-of-justice/README.md)
+for modeled provisions, schedule metadata and remaining work.

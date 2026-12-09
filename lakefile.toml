@@ -720,4 +720,10 @@ roots = [
   "QuebecLaw.AdministrativeJustice.ImmovablePropertyJurisdictionExamples",
   "QuebecLaw.AdministrativeJustice.TerritoryAndEnvironmentScheduleExamples",
   "QuebecLaw.CourtsOfJustice.StatutorySchedulesExamples",
+  "QuebecLaw.CourtsOfJustice.CoordinatingJudgesAndRemunerationExamples",
+  "QuebecLaw.CourtsOfJustice.CourtOrganizationAndAppealSittingsExamples",
+  "QuebecLaw.CourtsOfJustice.CriminalTermsAndCourtOfQuebecJurisdictionExamples",
+  "QuebecLaw.CourtsOfJustice.QuebecCourtJudgesAndLeadershipExamples",
+  "QuebecLaw.CourtsOfJustice.SuperiorCourtLeadershipAndDistrictsExamples",
+  "QuebecLaw.CourtsOfJustice.SuperiorCourtSittingsAndOfficersExamples",
 ]

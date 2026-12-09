@@ -30,6 +30,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Anti-Corruption Act](anti-corruption/README.md)
 - [Police Act](police/README.md)
 - [Act respecting administrative justice](administrative-justice/README.md)
+- [Courts of Justice Act](courts-of-justice/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -58,6 +59,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Anti-Corruption Act | 124 | 0 | 93 |
 | Police Act | 514 | 30 | 458 |
 | Act respecting administrative justice | 220 | 5 | 211 |
+| Courts of Justice Act | 527 | 40 | 118 |
 | **9,299** | **714** | **7,997** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
@@ -86,6 +88,6 @@ The [Professional Code statute inventory](professional-code/code-inventory.md) r
 
 The [Courts of Justice Act](courts-of-justice/README.md) has four checked partial schedule models.
 
-The project has **10,556** partial models in total.
+The project has **10,674** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

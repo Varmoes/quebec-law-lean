@@ -47,6 +47,7 @@
 | Police Act | Partial Lean models | The [police wiki](police/README.md) accounts for all 514 numbered entries and all eight schedules. |
 | Act respecting administrative justice | Partial Lean models | The [administrative justice wiki](administrative-justice/README.md) accounts for all 220 numbered entries and has checked partial models for all five schedules. |
 | Professional Code | Partial Lean models | The [statute inventory](professional-code/code-inventory.md) accounts for all 488 numbered entries and three schedules, with 446 checked numbered partial models. The [regulation inventory](professional-code/regulation-inventory.md) accounts for all 71 archived instruments. Fuller formalization, legal review and live-source reconciliation remain open. |
+| Courts of Justice Act | Partial Lean models | The [coverage wiki](courts-of-justice/README.md) accounts for the first 180 of 527 numbered entries and has four checked partial schedule models. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
