@@ -541,4 +541,13 @@ roots = [
   "QuebecLaw.ConstructionLabour.GrievanceDecisionsAndEnforcementExamples",
   "QuebecLaw.ConstructionLabour.ConstructionTrainingStewardsAndBenefitsExamples",
   "QuebecLaw.ConstructionLabour.SocialBenefitsAndAssociationFinanceExamples",
+  "QuebecLaw.ConstructionLabour.AssociationProtectionsAndLabourReferralExamples",
+  "QuebecLaw.ConstructionLabour.UnionSecurityExamples",
+  "QuebecLaw.ConstructionLabour.RecoursesAndPenaltiesExamples",
+  "QuebecLaw.ConstructionLabour.CompetencyAndElectionOffencesExamples",
+  "QuebecLaw.ConstructionLabour.OffencesRegulationAndDisclosureExamples",
+  "QuebecLaw.ConstructionLabour.ConstructionFinalProvisionsExamples",
+  "QuebecLaw.WorkplaceTrainees.ScopeAndProtectedLeaveExamples",
+  "QuebecLaw.WorkplaceTrainees.AbsenceHarassmentAndComplaintsExamples",
+  "QuebecLaw.WorkplaceTrainees.TribunalRemediesAndPenaltiesExamples",
 ]

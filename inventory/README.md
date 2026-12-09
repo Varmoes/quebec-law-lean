@@ -263,3 +263,17 @@ cmp /tmp/r-20-articles.csv inventory/2026-12-08/r-20-articles.csv
 
 See the [construction labour coverage wiki](../coverage/construction-labour/README.md)
 for modeled scope and remaining work.
+
+## Act to ensure the protection of trainees in the workplace section inventory
+
+The [bilingual section index](2026-12-08/p-39.3-articles.csv) lists all 43
+numbered entries in source order, with publisher metadata and links for both
+language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-39.3 > /tmp/p-39.3-articles.csv
+cmp /tmp/p-39.3-articles.csv inventory/2026-12-08/p-39.3-articles.csv
+```
+
+See the [workplace trainees coverage wiki](../coverage/workplace-trainees/README.md)
+for modeled provisions and remaining work.
