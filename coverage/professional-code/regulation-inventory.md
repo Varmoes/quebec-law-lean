@@ -6,12 +6,12 @@ Both title catalogs and both XML editions in the December 8, 2026 archive contai
 
 | Instrument | French catalog title | Numbered FR / EN | Schedules FR / EN | Coverage |
 | --- | --- | --- | --- | --- |
-| C-26, r. 1 | Règlement concernant l’allocation de présence et les frais de déplacement des administrateurs nommés par l’Office des professions du Québec aux Conseils d’administration des ordres professionnels remplacée | 6 / 0 | 0 / 0 | Archive indexed |
-| C-26, r. 5 | Décret concernant le montant de la contribution de chaque membre d’un ordre professionnel pour l’année financière 2026-2027 de l’Office des professions du Québec | 2 / 2 | 0 / 0 | Archive indexed |
+| C-26, r. 1 | Règlement concernant l’allocation de présence et les frais de déplacement des administrateurs nommés par l’Office des professions du Québec aux Conseils d’administration des ordres professionnels remplacée | 6 / 0 | 0 / 0 | [Sections 1–6](historical-director-allowances.md) |
+| C-26, r. 5 | Décret concernant le montant de la contribution de chaque membre d’un ordre professionnel pour l’année financière 2026-2027 de l’Office des professions du Québec | 2 / 2 | 0 / 0 | [Sections 1–2](office-of-professions-member-contribution.md) |
 | C-26, r. 6 | Règlement sur les normes de délivrance et de détention des permis de radiologie | 15 / 15 | 2 / 2 | [Sections 1–15](radiology-permits.md) · [Schedules](radiology-permits.md) |
 | C-26, r. 12 | Règlement sur l’assurance de la responsabilité professionnelle des membres de l’Ordre des administrateurs agréés du Québec remplacée | 5 / 5 | 0 / 0 | Archive indexed |
-| C-26, r. 14 | Code de déontologie des administrateurs agréés remplacée | 93 / 93 | 0 / 0 | Archive indexed |
-| C-26, r. 14.1 | Code de déontologie des administrateurs agréés revoquée | 67 / 67 | 0 / 0 | Archive indexed |
+| C-26, r. 14 | Code de déontologie des administrateurs agréés remplacée | 93 / 93 | 0 / 0 | [Sections 1–44](historical-administrator-ethics-client-duties.md) · [Sections 45–87](historical-administrators-records-fees-and-advertising.md) |
+| C-26, r. 14.1 | Code de déontologie des administrateurs agréés revoquée | 67 / 67 | 0 / 0 | [Sections 1–34](archived-chartered-administrator-ethics.md) · [Sections 35–67](chartered-administrator-fees-and-public-duties.md) |
 | C-26, r. 22 | Règlement sur la procédure du comité d’inspection professionnelle des administrateurs agréés remplacée | 39 / 39 | 2 / 2 | Archive indexed |
 | C-26, r. 52 | Règlement sur la délivrance du permis de l’Ordre des comptables généraux accrédités du Québec pour donner effet à l’arrangement conclu par l’Ordre en vertu de l’Entente entre le Québec et la France en matière de reconnaissance mutuelle des qualifications professionnelles | 0 / 0 | 0 / 0 | [Renumbering notice](cga-france-permit-renumbering.md) |
 | C-26, r. 53 | Règlement sur les dossiers d’un comptable général accrédité cessant d’exercer abrogée | 20 / 20 | 0 / 0 | Archive indexed |
@@ -65,7 +65,7 @@ Both title catalogs and both XML editions in the December 8, 2026 archive contai
 | C-26, r. 257 | Règlement sur les autorisations légales d’exercer la profession de technologue professionnel hors du Québec qui donnent ouverture au permis de l’Ordre des technologues professionnels du Québec | 3 / 3 | 0 / 0 | Archive indexed |
 | C-26, r. 260 | Règlement sur le comité de la formation des technologues professionnels | 14 / 14 | 0 / 0 | Archive indexed |
 | C-26, r. 264 | Règlement sur les stages de perfectionnement des technologues professionnels remplacée | 19 / 19 | 0 / 0 | [Sections 1–19](historical-technologist-refresher-training.md) |
-| C-26, r. 270 | Code de déontologie de l’Ordre des traducteurs, terminologues et interprètes agréés du Québec revoquée | 65 / 65 | 0 / 0 | Archive indexed |
+| C-26, r. 270 | Code de déontologie de l’Ordre des traducteurs, terminologues et interprètes agréés du Québec revoquée | 65 / 65 | 0 / 0 | [Sections 1–26](translator-client-duties.md) · [Sections 27–49](translator-ethics-secrecy-and-advertising.md) |
 | C-26, r. 271 | Règlement sur le comité d’inspection professionnelle de l’Ordre des traducteurs, terminologues et interprètes agréés du Québec remplacée | 32 / 32 | 2 / 2 | Archive indexed |
 | C-26, r. 275 | Règlement sur les élections au Conseil d’administration de l’Ordre des traducteurs, terminologues et interprètes agréés du Québec remplacée | 35 / 0 | 9 / 0 | [Sections 1–35](historical-translator-order-elections.md) · [Schedules](historical-occupational-and-translator-election-schedules.md) |
 | C-26, r. 278 | Règlement sur la procédure de conciliation et d’arbitrage des comptes des membres de l’Ordre des traducteurs, terminologues et interprètes agréés du Québec | 30 / 30 | 2 / 2 | Archive indexed |

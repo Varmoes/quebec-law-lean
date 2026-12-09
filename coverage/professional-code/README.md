@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Recovery register](../recovery.md)
 
-The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Twenty-four have numbered coverage, 46 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
+The [regulation inventory](regulation-inventory.md) lists all 71 Professional Code instruments in the December 8, 2026 archive. Twenty-nine have numbered coverage, 41 are indexed for future modeling, and one has a renumbering notice with empty bodies in both editions.
 
 - [Guidance counsellor training attestation](guidance-counsellor-training-attestation.md)
 - [Historical professional inspection of dietitians and nutritionists](historical-dietitian-inspection.md)
@@ -37,3 +37,14 @@ The [regulation inventory](regulation-inventory.md) lists all 71 Professional Co
 - [Historical refresher training for professional technologists](historical-technologist-refresher-training.md)
 - [Historical translator refresher training](historical-translator-refresher-training.md)
 - [Certified general accountant permit regulation renumbering](cga-france-permit-renumbering.md)
+
+## Ethics, contributions and allowances
+
+- [Historical allowance and travel expenses for appointed directors](historical-director-allowances.md)
+- [2026–2027 member contribution to the Office des professions](office-of-professions-member-contribution.md)
+- [Historical ethics of chartered administrators and duties to clients](historical-administrator-ethics-client-duties.md)
+- [Historical chartered administrator records, fees and advertising](historical-administrators-records-fees-and-advertising.md)
+- [Archived chartered administrator ethics, sections 1–34](archived-chartered-administrator-ethics.md)
+- [Chartered administrator fees and public duties](chartered-administrator-fees-and-public-duties.md)
+- [Translator, terminologist and interpreter duties to clients](translator-client-duties.md)
+- [Translator ethics, secrecy and advertising](translator-ethics-secrecy-and-advertising.md)

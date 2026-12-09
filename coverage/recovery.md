@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 656 numbered archive entries and 44 schedules across 31 regulations. Of these, 593 numbered entries and 44 schedules have partial Lean models. The pages give the disposition of the remaining 63 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 889 numbered archive entries and 44 schedules across 36 regulations. Of these, 811 numbered entries and 44 schedules have partial Lean models. The pages give the disposition of the remaining 78 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The renumbering notice for C-26, r. 52 is tracked separately. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -40,3 +40,11 @@ The restored topics below account for 656 numbered archive entries and 44 schedu
 | Historical refresher training for professional technologists | [Coverage details](professional-code/historical-technologist-refresher-training.md) |
 | Historical translator refresher training | [Coverage details](professional-code/historical-translator-refresher-training.md) |
 | Certified general accountant permit regulation renumbering | [Coverage details](professional-code/cga-france-permit-renumbering.md) |
+| Historical allowance and travel expenses for appointed directors | [Coverage details](professional-code/historical-director-allowances.md) |
+| 2026–2027 member contribution to the Office des professions | [Coverage details](professional-code/office-of-professions-member-contribution.md) |
+| Historical ethics of chartered administrators and duties to clients | [Coverage details](professional-code/historical-administrator-ethics-client-duties.md) |
+| Historical chartered administrator records, fees and advertising | [Coverage details](professional-code/historical-administrators-records-fees-and-advertising.md) |
+| Archived chartered administrator ethics, sections 1–34 | [Coverage details](professional-code/archived-chartered-administrator-ethics.md) |
+| Chartered administrator fees and public duties | [Coverage details](professional-code/chartered-administrator-fees-and-public-duties.md) |
+| Translator, terminologist and interpreter duties to clients | [Coverage details](professional-code/translator-client-duties.md) |
+| Translator ethics, secrecy and advertising | [Coverage details](professional-code/translator-ethics-secrecy-and-advertising.md) |
