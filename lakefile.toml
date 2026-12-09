@@ -30,4 +30,10 @@ roots = [
   "QuebecLaw.Obligations.ContractEffectsBetweenPartiesExamples",
   "QuebecLaw.Obligations.ContractEffectsForThirdPersonsExamples",
   "QuebecLaw.Obligations.SimulationAndCivilLiabilityExamples",
+  "QuebecLaw.Obligations.CivilLiabilityAndDefensesExamples",
+  "QuebecLaw.Obligations.CivilLiabilityLimitsAndManagementExamples",
+  "QuebecLaw.Obligations.ManagementAndUnduePaymentExamples",
+  "QuebecLaw.Obligations.UnjustEnrichmentAndConditionsExamples",
+  "QuebecLaw.Obligations.EffectsOfConditionsAndTermsExamples",
+  "QuebecLaw.Obligations.TermsAndJointObligationsExamples",
 ]

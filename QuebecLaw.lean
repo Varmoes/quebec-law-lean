@@ -45,3 +45,9 @@ import QuebecLaw.Obligations.ContractInterpretation
 import QuebecLaw.Obligations.ContractEffectsBetweenParties
 import QuebecLaw.Obligations.ContractEffectsForThirdPersons
 import QuebecLaw.Obligations.SimulationAndCivilLiability
+import QuebecLaw.Obligations.CivilLiabilityAndDefenses
+import QuebecLaw.Obligations.CivilLiabilityLimitsAndManagement
+import QuebecLaw.Obligations.ManagementAndUnduePayment
+import QuebecLaw.Obligations.UnjustEnrichmentAndConditions
+import QuebecLaw.Obligations.EffectsOfConditionsAndTerms
+import QuebecLaw.Obligations.TermsAndJointObligations
