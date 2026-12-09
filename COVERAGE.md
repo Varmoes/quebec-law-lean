@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 2 |
-| Provisions with a mechanically verified partial model | 2 |
+| Provisions with a partial Lean model | 4 |
+| Provisions with a mechanically verified partial model | 4 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -33,6 +33,24 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
 | CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1947 | Ordinary modification objection and lessee renewal on existing terms when the lessor fails to file in time. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1945 and 1947 response coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1945 | A qualifying notice with no timely effective response leads to deemed agreement. A timely notice to vacate is distinguished from an objection. An objection branches by applicability of the article 1955 exception, including an unknown assessment. | Compute the one-month response deadline, verify service and notice validity, and establish whether the article 1955 exception may be invoked. |
+| 1947 | For an ordinary eligible modification objection, the lease renews on the same conditions precisely when the filing window expired without a timely application. | Compute the one-month deadline from receipt of the objection. Model access to the remedy, sublease-related termination, and rent fixing after a dismissal. |
+
+The December 8, 2026 XML export records `19990401` for article 1945 in both
+languages and `20240221` (French) and `20260224` (English) for article 1947.
+These are publisher metadata. The checked cases use classified facts, and
+version applicability and Québec jurist review are pending.
+[Article 1945](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1945)
+· [Article 1947](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1947)
+· [Model](QuebecLaw/ResidentialLease/RenewalResponse.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Article 1943 content coverage
 
@@ -47,8 +65,8 @@ The Boolean check is proved equivalent to the modeled proposition. Checked
 examples include missing required content, the three ordinary rent expressions,
 and the filing condition. The bilingual XML export records `20241226` as the
 article’s `date-eev` in both languages. The model relies on classified facts
-about the document. The regulatory particulars, the substantive rules in
-articles 1945 and 1947, historical applicability, and legal review remain open.
+about the document. The regulatory particulars, historical applicability, and legal review remain open. The partial models
+of articles 1945 and 1947 are tracked above.
 [Article 1943](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1943)
 · [Model](QuebecLaw/ResidentialLease/NoticeContent.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
@@ -97,7 +115,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1942 and 1943 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1942, 1943, 1945, and 1947 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

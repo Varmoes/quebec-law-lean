@@ -1,5 +1,6 @@
 import QuebecLaw.ResidentialLease.NoticeDates
 import QuebecLaw.ResidentialLease.NoticeContent
+import QuebecLaw.ResidentialLease.RenewalResponse
 
 namespace QuebecLaw.ResidentialLease
 
@@ -110,5 +111,16 @@ example : courtPercentage.checkArticle1943 = false := by decide
 
 example : ({ courtPercentage with rentFixingOrReviewAlreadyFiled := true }).checkArticle1943 =
     true := by decide
+
+example : article1945Effect .none none = .deemedAgreementToProposedRenewal := rfl
+example : article1945Effect .willVacate none = .lesseeWillVacate := rfl
+example : article1945Effect .objects (some false) = .objection := rfl
+example : article1945Effect .objects (some true) = .mustVacateAtTermination := rfl
+example : article1945Effect .objects none = .needsArticle1955Assessment := rfl
+
+example : article1947ObjectionEffect false false = .filingWindowOpen := rfl
+example : article1947ObjectionEffect false true = .renewedOnSameConditions := rfl
+example : article1947ObjectionEffect true false = .timelyApplicationFiled := rfl
+example : article1947ObjectionEffect true true = .timelyApplicationFiled := rfl
 
 end QuebecLaw.ResidentialLease
