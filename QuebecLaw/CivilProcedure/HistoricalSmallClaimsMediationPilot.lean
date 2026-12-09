@@ -86,8 +86,8 @@ def mediationParticipationSatisfied (verified : Prop) (date : Nat)
 
 /-- Section 17. Consent, usefulness, non-expert role and mediator restrictions govern attendance. -/
 def supportPersonMayAttend (verified : Prop) (date : Nat)
-    (everyoneConsents useful neitherExpertNorAdviser mediatorAllows : Prop) : Prop :=
-  historicallyApplicable verified date ∧ (everyoneConsents ∧ useful ∧ neitherExpertNorAdviser ∧ mediatorAllows)
+    (everyoneConsents useful neitherExpertNorAdviser mediatorRestrictsAttendance : Prop) : Prop :=
+  historicallyApplicable verified date ∧ (everyoneConsents ∧ useful ∧ neitherExpertNorAdviser ∧ ¬ mediatorRestrictsAttendance)
 
 /-- Section 18. Research, teaching, statistics or pilot evaluation route excluding personal information. -/
 def secondaryInformationReleasePermitted (verified : Prop) (date : Nat)
@@ -139,10 +139,11 @@ def interestPenaltyAvailable (verified : Prop) (date : Nat)
     (mediatorRecordedNonparticipation faultyPartyIsCreditor : Prop) : Prop :=
   historicallyApplicable verified date ∧ (mediatorRecordedNonparticipation ∧ faultyPartyIsCreditor)
 
-/-- Section 28. Mediator attests within ten days and parties file notice or signed agreement. -/
+/-- Section 28. The ten-day clock applies to the mediator’s attestation.
+The parties separately file a notice or signed agreement. -/
 def settledSessionRequirementsSatisfied (verified : Prop) (date : Nat)
-    (daysFromSession : Nat) (sentSignedAttestationToClerk filedSettlementNoticeOrAgreement : Prop) : Prop :=
-  historicallyApplicable verified date ∧ (daysFromSession ≤ 10 ∧ sentSignedAttestationToClerk ∧ filedSettlementNoticeOrAgreement)
+    (daysFromSessionToAttestation : Nat) (sentSignedAttestationToClerk filedSettlementNoticeOrAgreement : Prop) : Prop :=
+  historicallyApplicable verified date ∧ (daysFromSessionToAttestation ≤ 10 ∧ sentSignedAttestationToClerk ∧ filedSettlementNoticeOrAgreement)
 
 /-- Section 29. Ten-day report with facts, positions and legal questions before hearing route. -/
 def unsettledSessionReportSatisfied (verified : Prop) (date : Nat)
