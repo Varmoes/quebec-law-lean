@@ -117,4 +117,11 @@ roots = [
   "QuebecLaw.Obligations.DamageInsuranceCoverageExamples",
   "QuebecLaw.Obligations.DamageInsuranceClaimsExamples",
   "QuebecLaw.Obligations.DamageInsuranceTransferAndCancellationExamples",
+  "QuebecLaw.Obligations.PropertyInsuranceCoverageExamples",
+  "QuebecLaw.Obligations.PropertyInsuranceIndemnityExamples",
+  "QuebecLaw.Obligations.LiabilityInsuranceExamples",
+  "QuebecLaw.Obligations.MarineInsuranceAdventureExamples",
+  "QuebecLaw.Obligations.MarineInsuranceValuationExamples",
+  "QuebecLaw.Obligations.MarineInsurancePolicyExamples",
+  "QuebecLaw.Obligations.MarineInsurancePremiumReturnsExamples",
 ]

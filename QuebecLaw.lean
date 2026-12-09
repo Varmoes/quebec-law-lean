@@ -132,3 +132,10 @@ import QuebecLaw.Obligations.PersonsInsuranceBeneficiaryRights
 import QuebecLaw.Obligations.DamageInsuranceCoverage
 import QuebecLaw.Obligations.DamageInsuranceClaims
 import QuebecLaw.Obligations.DamageInsuranceTransferAndCancellation
+import QuebecLaw.Obligations.PropertyInsuranceCoverage
+import QuebecLaw.Obligations.PropertyInsuranceIndemnity
+import QuebecLaw.Obligations.LiabilityInsurance
+import QuebecLaw.Obligations.MarineInsuranceAdventure
+import QuebecLaw.Obligations.MarineInsuranceValuation
+import QuebecLaw.Obligations.MarineInsurancePolicy
+import QuebecLaw.Obligations.MarineInsurancePremiumReturns
