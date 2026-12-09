@@ -20,3 +20,5 @@ covers all ten books in the December 8, 2026 export.
 - [Deposit](deposit/README.md)
 - [Loan](loan/README.md)
 - [Suretyship](suretyship/README.md)
+- [Annuities](annuities/README.md)
+- [Insurance](insurance/README.md)

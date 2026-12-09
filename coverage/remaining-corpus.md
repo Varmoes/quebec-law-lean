@@ -15,6 +15,7 @@
 | Civil Code of Québec, mandate | Partial Lean models | See [mandate](civil-code/mandate/README.md) for scope and remaining work. |
 | Civil Code of Québec, partnerships and associations | Partial Lean models | See [partnerships and associations](civil-code/partnerships/README.md) for scope and remaining work. |
 | Civil Code of Québec, deposit, loan and suretyship | Partial Lean models | See [deposit](civil-code/deposit/README.md), [loan](civil-code/loan/README.md) and [suretyship](civil-code/suretyship/README.md) for scope and remaining work. |
+| Civil Code of Québec, annuities and insurance | Partial Lean models | See [annuities](civil-code/annuities/README.md) and [insurance](civil-code/insurance/README.md) for scope and remaining work. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

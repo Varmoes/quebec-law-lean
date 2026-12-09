@@ -102,4 +102,11 @@ roots = [
   "QuebecLaw.Obligations.LoanFormationAndUseExamples",
   "QuebecLaw.Obligations.LoanLossAndRepaymentExamples",
   "QuebecLaw.Obligations.SuretyshipFormationExamples",
+  "QuebecLaw.Obligations.SuretyshipCreditorEffectsExamples",
+  "QuebecLaw.Obligations.SuretyshipRecourseAndTerminationExamples",
+  "QuebecLaw.Obligations.AnnuityFormationExamples",
+  "QuebecLaw.Obligations.AnnuityPerformanceExamples",
+  "QuebecLaw.Obligations.InsuranceClassificationExamples",
+  "QuebecLaw.Obligations.InsuranceContractDocumentsExamples",
+  "QuebecLaw.Obligations.InsuranceRepresentationsExamples",
 ]

@@ -117,3 +117,10 @@ import QuebecLaw.Obligations.Sequestration
 import QuebecLaw.Obligations.LoanFormationAndUse
 import QuebecLaw.Obligations.LoanLossAndRepayment
 import QuebecLaw.Obligations.SuretyshipFormation
+import QuebecLaw.Obligations.SuretyshipCreditorEffects
+import QuebecLaw.Obligations.SuretyshipRecourseAndTermination
+import QuebecLaw.Obligations.AnnuityFormation
+import QuebecLaw.Obligations.AnnuityPerformance
+import QuebecLaw.Obligations.InsuranceClassification
+import QuebecLaw.Obligations.InsuranceContractDocuments
+import QuebecLaw.Obligations.InsuranceRepresentations
