@@ -298,4 +298,11 @@ roots = [
   "QuebecLaw.CivilProcedure.VenueAndAbuseOfProcedureExamples",
   "QuebecLaw.CivilProcedure.ContemptAndCourtAdministrationExamples",
   "QuebecLaw.CivilProcedure.ClerksAndAttorneyGeneralExamples",
+  "QuebecLaw.CivilProcedure.PublicProceedingsTimeAndRepresentationExamples",
+  "QuebecLaw.CivilProcedure.RepresentationAndPleadingsExamples",
+  "QuebecLaw.CivilProcedure.PleadingsAndNotificationExamples",
+  "QuebecLaw.CivilProcedure.NotificationMethodsAndProofExamples",
+  "QuebecLaw.CivilProcedure.OriginatingApplicationsAndCaseProtocolsExamples",
+  "QuebecLaw.CivilProcedure.CaseManagementAndTrialReadinessExamples",
+  "QuebecLaw.CivilProcedure.SettingDownConsequencesAndDefaultExamples",
 ]
