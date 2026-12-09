@@ -1,6 +1,6 @@
 # Historical professional inspection of dietitians and nutritionists
 
-[Professional Code coverage](README.md) · [Coverage home](../README.md)
+[Recovery register](../recovery.md)
 
 French archive has 25 entries, 24 partial and one omitted. English contains replacement metadata and has no numbered body. Both record implicit replacement effective 2026-11-02. The model requires verified historical applicability.
 
@@ -34,7 +34,7 @@ French archive has 25 entries, 24 partial and one omitted. English contains repl
 
 ## Sources and checks
 
-- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20100.3) · [English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%20100.3) · [Provision inventory](../../inventory/2026-12-08/c-26-r.100.3-articles.csv)
+- [French archive](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20100.3) · [English archive](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-26,%20r.%20100.3)
 - [Lean model](../../QuebecLaw/ProfessionalCode/HistoricalDietitianInspection.lean) · [Examples](../../QuebecLaw/ProfessionalCode/HistoricalDietitianInspectionExamples.lean)
 
 Legal review pending.
