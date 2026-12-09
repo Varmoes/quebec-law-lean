@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 15 |
-| Provisions with a mechanically verified partial model | 15 |
+| Provisions with a partial Lean model | 19 |
+| Provisions with a mechanically verified partial model | 19 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -44,6 +44,10 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1948 | Contest of non-renewal by heir or liquidator and special relief after a late grant. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1949 | Ground to contest an excessive or inadequate rent adjustment. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1950 | Prior-rent comparison, prior court fixing, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1951 | Exclusion of a lessee by statutory continuation from the new-lessee remedy. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1952 | Court duties on rent and relative value when authorizing a lease change. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1953 | Regulatory standards, duration of fixed rent, and limits on spreading arrears. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1954 | Duration of rent fixed on a new-lessee application and eligibility for annual fixing. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
@@ -109,6 +113,26 @@ and Québec jurist review are pending.
 · [Article 1949](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1949)
 · [Article 1950](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1950)
 · [Model](QuebecLaw/ResidentialLease/RentFixingApplications.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+### Articles 1951–1954 rent determination coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1951 | The article 1950 remedy for a new lessee or sublessee excludes a lessee classified as having acquired the lease by statutory continuation. | Connect the classified status to article 1938 and establish how other occupancy transitions affect eligibility. |
+| 1952 | When the court authorizes a lease change, the check requires fixing rent and consideration of the relative value of the change. | Assess how the court determines relative value from facts and applies it to rent. |
+| 1953 | Records the obligation to consider regulatory standards. Accepts the renewed lease term or a separate positive whole-month term of at most twelve months. Checks that an arrears schedule follows an increase and does not exceed the renewed term, using durations in the same unit. | Encode the applicable regulatory standards, court discretion, and calendar calculations for terms and schedules. |
+| 1954 | Rent fixed on a new lessee's application applies for the lease term, with annual applications available to the lessor for leases exceeding twelve months. | Verify annual period boundaries from the date fixed rent took effect and calculate the three-month advance filing deadline. |
+
+Publisher XML metadata is `19990401` in both languages for articles
+1951–1953. Article 1954 records `19990401` in French and `20140501` in
+English. The models take adjudicated or classified facts as inputs. Historical
+applicability and Québec jurist review remain open.
+[Article 1951](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1951)
+· [Article 1952](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1952)
+· [Article 1953](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1953)
+· [Article 1954](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1954)
+· [Model](QuebecLaw/ResidentialLease/RentDetermination.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1955 and 1955.1 rent-fixing coverage
@@ -206,7 +230,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1950, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1955 and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

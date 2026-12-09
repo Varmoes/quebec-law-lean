@@ -7,6 +7,7 @@ import QuebecLaw.ResidentialLease.RenewalAndNonRenewal
 import QuebecLaw.ResidentialLease.OccupancyAndSuccession
 import QuebecLaw.ResidentialLease.SubleaseOccupancy
 import QuebecLaw.ResidentialLease.RentFixingApplications
+import QuebecLaw.ResidentialLease.RentDetermination
 
 namespace QuebecLaw.ResidentialLease
 
@@ -293,5 +294,29 @@ example : article1950ApplicationPeriod .noNoticeAtConclusion =
     .twoMonthsAfterBeginning := rfl
 example : article1950ApplicationPeriod .noticeWithMisrepresentation =
     .twoMonthsAfterAwarenessOfMisrepresentation := rfl
+
+example : PriorRentApplicant.newLessee.mayApplyUnderArticle1950 90000 80000 false =
+    true := by decide
+example : PriorRentApplicant.sublessee.mayApplyUnderArticle1950 90000 80000 false =
+    true := by decide
+example : PriorRentApplicant.lesseeByStatutoryContinuation.mayApplyUnderArticle1950
+    90000 80000 false = false := rfl
+
+example : article1952CheckCourtDuty true true true = true := by decide
+example : article1952CheckCourtDuty true true false = false := by decide
+example : article1952CheckCourtDuty true false true = false := by decide
+
+example : article1953StandardsDutySatisfied true true := by decide
+example : ¬article1953StandardsDutySatisfied true false := by decide
+
+example : CourtFixedRentTerm.renewedLeaseTerm.checkArticle1953 = true := rfl
+example : (CourtFixedRentTerm.courtSelectedWholeMonths 12).checkArticle1953 = true := by decide
+example : (CourtFixedRentTerm.courtSelectedWholeMonths 13).checkArticle1953 = false := by decide
+example : article1953MaySpreadArrears true 12 12 = true := by decide
+example : article1953MaySpreadArrears true 13 12 = false := by decide
+example : article1953MaySpreadArrears false 12 12 = false := by decide
+
+example : article1954RentTerm false = .leaseTerm := rfl
+example : article1954RentTerm true = .leaseTermWithAnnualApplication := rfl
 
 end QuebecLaw.ResidentialLease
