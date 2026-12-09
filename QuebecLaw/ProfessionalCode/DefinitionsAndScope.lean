@@ -12,6 +12,10 @@ def isOrderBoard (establishedWithinProfessionalOrder : Prop) : Prop :=
 def isMemberOfOrder (holdsPermitFromOrder enteredOnThatOrderRoll : Prop) : Prop :=
   holdsPermitFromOrder ∧ enteredOnThatOrderRoll
 
+/-- Section 1(d)–(e) identifies the two statutory bodies. -/
+def interprofessionalCouncilName : String := "Conseil interprofessionnel du Québec"
+def officeName : String := "Office des professions du Québec"
+
 inductive PermissionScope where
   | exclusivePracticeAndReservedTitle
   | reservedTitleOnly
@@ -31,6 +35,15 @@ person who lacks the permit. Its permitted scope is determined separately. -/
 def specialAuthorizationMayBeUsed (grantedUnderCode lacksPermit withinAuthorizedTerm : Prop) :
     Prop :=
   grantedUnderCode ∧ lacksPermit ∧ withinAuthorizedTerm
+
+/-- Section 1(h). The roll lists members in good standing and must be
+prepared under the Code. -/
+def membershipOfCodeRoll (memberOfOrderInGoodStanding rollPreparedUnderCode : Prop) : Prop :=
+  memberOfOrderInGoodStanding ∧ rollPreparedUnderCode
+
+/-- Section 1(i). The Minister is determined by a government designation. -/
+def isDesignatedMinister (designatedByGovernment : Prop) : Prop :=
+  designatedByGovernment
 
 /-- Section 2. Scope of a particular Code provision given its verified
 version and any inconsistent provision governing the facts. -/

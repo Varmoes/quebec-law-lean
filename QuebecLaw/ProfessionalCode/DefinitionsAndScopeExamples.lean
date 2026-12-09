@@ -10,4 +10,6 @@ example : ¬ specialAuthorizationMayBeUsed True True False := by
 example : ¬ codeProvisionApplies True True False True False := by
   simp [codeProvisionApplies]
 
+example : ¬ membershipOfCodeRoll True False := by simp [membershipOfCodeRoll]
+
 end QuebecLaw.ProfessionalCode.DefinitionsAndScope

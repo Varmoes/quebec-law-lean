@@ -706,4 +706,10 @@ roots = [
   "QuebecLaw.ProfessionalCode.ProfessionalInspectionAndDisciplinaryCouncilsExamples",
   "QuebecLaw.ProfessionalCode.StatutoryProtectionsFundingAndFinalRulesExamples",
   "QuebecLaw.ProfessionalCode.TribunalAppealsAndDisciplinaryNoticesExamples",
+  "QuebecLaw.ProfessionalCode.DentalLaboratoryDirectionExamples",
+  "QuebecLaw.ProfessionalCode.GovernmentRegulationAndRadiologyExamples",
+  "QuebecLaw.ProfessionalCode.PenalProsecutionsAndInjunctionsExamples",
+  "QuebecLaw.ProfessionalCode.ProfessionalPenalOffencesExamples",
+  "QuebecLaw.ProfessionalCode.ProfessionalPracticeInOrganizationsExamples",
+  "QuebecLaw.ProfessionalCode.PsychotherapyAuthorizationAndOversightExamples",
 ]
