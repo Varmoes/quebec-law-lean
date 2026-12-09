@@ -202,3 +202,10 @@ import QuebecLaw.Persons.PrivacyAndAfterDeath
 import QuebecLaw.Persons.NameAndSubstitution
 import QuebecLaw.Persons.ChangeOfName
 import QuebecLaw.Persons.DesignationAndDomicile
+import QuebecLaw.Persons.AbsenceAndDeathJudgment
+import QuebecLaw.Persons.ReturnAndCivilStatus
+import QuebecLaw.Persons.BirthAndUnionRecords
+import QuebecLaw.Persons.DeathAndReplacementRecords
+import QuebecLaw.Persons.CivilStatusAnnotations
+import QuebecLaw.Persons.CivilStatusAccess
+import QuebecLaw.Persons.CapacityAndMinorActs

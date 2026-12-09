@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The first 93 provisions of Book One (1–83, including decimal-numbered articles) have partial, mechanically checked Lean models. Version applicability and legal review remain open.
+The wiki records the first 188 provisions of Book One (1–166). The 187 operative provisions have partial, mechanically checked Lean models. Article 106 is indexed as repealed. Version applicability and legal review remain open.
 
 - [Civil rights and consent](civil-rights-and-consent.md) (articles 1–12)
 - [Care, consent and authorization](care-and-consent.md) (articles 13–25)
@@ -11,5 +11,12 @@ The first 93 provisions of Book One (1–83, including decimal-numbered articles
 - [Disinterment, name and substitution](name-and-substitution.md) (articles 49–56.4)
 - [Change of name](change-of-name.md) (articles 57–70, including article 66.1)
 - [Civil status designation and domicile](designation-and-domicile.md) (articles 70.1–83)
+- [Absence and declaratory judgment of death](absence-and-death-judgment.md) (articles 84–96)
+- [Return and civil status basics](return-and-civil-status.md) (articles 97–110)
+- [Birth, marriage and civil union records](birth-and-union-records.md) (articles 111–121.3)
+- [Death and replacement records](death-and-replacement-records.md) (articles 122–133.1)
+- [Civil status annotations and corrections](civil-status-annotations.md) (articles 134–143)
+- [Access and local civil-status offices](civil-status-access.md) (articles 144–152.1)
+- [Capacity and acts of minors](capacity-and-minor-acts.md) (articles 153–166)
 
 The later provisions are indexed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).

@@ -187,4 +187,11 @@ roots = [
   "QuebecLaw.Persons.NameAndSubstitutionExamples",
   "QuebecLaw.Persons.ChangeOfNameExamples",
   "QuebecLaw.Persons.DesignationAndDomicileExamples",
+  "QuebecLaw.Persons.AbsenceAndDeathJudgmentExamples",
+  "QuebecLaw.Persons.ReturnAndCivilStatusExamples",
+  "QuebecLaw.Persons.BirthAndUnionRecordsExamples",
+  "QuebecLaw.Persons.DeathAndReplacementRecordsExamples",
+  "QuebecLaw.Persons.CivilStatusAnnotationsExamples",
+  "QuebecLaw.Persons.CivilStatusAccessExamples",
+  "QuebecLaw.Persons.CapacityAndMinorActsExamples",
 ]
