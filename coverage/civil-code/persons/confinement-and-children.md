@@ -1,0 +1,28 @@
+# Psychiatric confinement and rights of children
+
+[Persons](README.md) · [Coverage home](../../README.md)
+
+These provisions have partial, mechanically checked Lean models. Dates are publisher XML metadata.
+
+| Provision | Modeled scope | Lean definitions and checked examples | Publisher date FR / EN |
+|---|---|---|---|
+| CCQ-1991, art. 26 | Personal consent, legal or court authorization, or eligible representative consent without objection. Distinguishes parental authority and the mandatary or tutor of an adult unable to express a wish. | `article26ConfinementBasis`, checked objection, representative eligibility and court authorization. | `20221101` / `20221101` |
+| CCQ-1991, art. 27 | Temporary assessment order on qualifying application and serious reasons of danger due to mental state. Covers necessary extra examination, new facts for repeated application after refusal, and the statutory preventive route for grave and immediate danger. | `article27CourtMayOrderTemporaryConfinement`, `article27CourtMayAuthorizeOtherExamination`, `article27PreventiveConfinementAvailable`; checked repeated applications, additional exam, and the Protection Act gate. | `19990401` / `19990401` |
+| CCQ-1991, art. 28 | First exam within 24 hours. If first physician finds confinement necessary, require a second physician, with 96 hours from taking in charge or 48 hours from court order if already preventively confined. Immediate release on either negative conclusion. Limits maintenance without consent or authorization to 48 hours where both conclude necessary. | `article28FirstExamTimely`, `article28SecondExamRequired`, `article28SecondExamCompliant`, `article28ImmediateReleaseRequired`, `article28MayKeepWithoutConsentOrOrder`; checked deadlines, physician distinction, and release or continuation. | `19990401` / `20160406` |
+| CCQ-1991, art. 29 | Required topics include necessity in light of danger from mental state, ability to care for self or administer property, and, where applicable, advisability of adult tutorship or homologating a protection mandate. Covers filing within seven days and disclosure to parties or by court authorization. | `article29RequiredTopicsCovered`, `article29ReportTimely`, `article29DisclosurePermitted`; checked missing topic, seven-day boundary and disclosure. | `20221101` / `20221101` |
+| CCQ-1991, art. 30 | Two necessary-confinement reports and the court's own serious reasons to believe the person is dangerous and confinement necessary. | `article30CourtAuthorizationConditions`, checked lack of independent grounds and satisfaction of all grounds. | `20020613` / `20020613` |
+| CCQ-1991, art. 30.1 | Judgment specifying duration, release as soon as confinement is unjustified, and authorization under article 30 to continue beyond the judgment's duration. | `article30_1JudgmentSpecifiesDuration`, `article30_1ReleaseRequired`, `article30_1ExtensionConditions`; checked duration, early release, expiry, and extension. | `20020613` / `20020613` |
+| CCQ-1991, art. 31 | Recipient of care plan and important changes to that plan or living conditions for a confined person receiving care. Under 14 or if unable to consent, recipient is qualified substitute. | `article31InformationRecipient`, checked ages 13 and 14 and incapacity. | `19990401` / `20140501` |
+| CCQ-1991, art. 32 | Child's right to protection, security, and attention parents or persons acting in their stead are able to provide. | `article32ChildRightApplies`, checked attention within caregivers' ability. | `19990401` / `19990401` |
+| CCQ-1991, art. 33 | Interests and rights of the child and consideration of needs, age, health, personality, family environment including family and spousal violence or sexual violence, and other circumstances. | `article33ChildDecisionConditions`, checked all-factor construction and proved spousal and sexual violence considerations follow. | `20230606` / `20230606` |
+| CCQ-1991, art. 34 | Opportunity to be heard in applications affecting the child's interests as age and discernment permit. | `article34MustOfferHearing`, checked qualifying application and insufficient discernment or age. | `19990401` / `19990401` |
+| CCQ-1991, art. 34.1 | Pregnancy with the child as a necessary condition for being considered conceived but unborn for legal purposes. | `article34_1PregnancyConditionForConceivedButUnborn`, checked pregnancy is required. | `20220608` / `20220608` |
+
+## Remaining work
+
+Establish authority, capacity, consent, and objection. Model the requirements of the Protection Act, court procedure and evidentiary assessment, and determine the start and legal computation of each confinement, examination, and report period. Article 28's maintenance limit uses elapsed hours from the legally applicable trigger supplied by the caller. Evaluate the sufficiency and confidentiality of reports, the court's independent grounds, and continuation and release orders. Determine which changes require notice, who can provide substitute consent, what care parents or caregivers are able to provide, how the child's interests and rights apply to the facts, and how the child's views are heard. Validate pregnancy evidence and the consequences under other provisions that refer to a conceived but unborn child. Version applicability and legal review remain pending.
+
+[Official French text](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:26)
+· [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:26)
+· [Model](../../../QuebecLaw/Persons/ConfinementAndChildren.lean)
+· [Examples](../../../QuebecLaw/Persons/ConfinementAndChildrenExamples.lean)

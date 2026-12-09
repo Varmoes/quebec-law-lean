@@ -5,6 +5,7 @@
 The [article inventory](../../inventory/2026-12-08/ccq-1991-articles.csv)
 covers all ten books in the December 8, 2026 export.
 
+- [Persons](persons/README.md)
 - [Obligations and contracts](obligations/README.md)
 - [Sale](sales/README.md)
 - [Gifts](gifts/README.md)

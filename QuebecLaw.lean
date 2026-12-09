@@ -195,3 +195,10 @@ import QuebecLaw.PrivateInternationalLaw.GeneralAndPersonalJurisdiction
 import QuebecLaw.PrivateInternationalLaw.PatrimonialJurisdiction
 import QuebecLaw.PrivateInternationalLaw.ForeignDecisionRecognition
 import QuebecLaw.PrivateInternationalLaw.ForeignJurisdiction
+import QuebecLaw.Persons.CivilRightsAndConsent
+import QuebecLaw.Persons.CareAndConsent
+import QuebecLaw.Persons.ConfinementAndChildren
+import QuebecLaw.Persons.PrivacyAndAfterDeath
+import QuebecLaw.Persons.NameAndSubstitution
+import QuebecLaw.Persons.ChangeOfName
+import QuebecLaw.Persons.DesignationAndDomicile

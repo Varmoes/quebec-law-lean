@@ -180,4 +180,11 @@ roots = [
   "QuebecLaw.PrivateInternationalLaw.PatrimonialJurisdictionExamples",
   "QuebecLaw.PrivateInternationalLaw.ForeignDecisionRecognitionExamples",
   "QuebecLaw.PrivateInternationalLaw.ForeignJurisdictionExamples",
+  "QuebecLaw.Persons.CivilRightsAndConsentExamples",
+  "QuebecLaw.Persons.CareAndConsentExamples",
+  "QuebecLaw.Persons.ConfinementAndChildrenExamples",
+  "QuebecLaw.Persons.PrivacyAndAfterDeathExamples",
+  "QuebecLaw.Persons.NameAndSubstitutionExamples",
+  "QuebecLaw.Persons.ChangeOfNameExamples",
+  "QuebecLaw.Persons.DesignationAndDomicileExamples",
 ]
