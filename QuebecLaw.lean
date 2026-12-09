@@ -61,3 +61,8 @@ import QuebecLaw.Obligations.DefaultAndEnforcement
 import QuebecLaw.Obligations.ResolutionAndCompensatoryDamages
 import QuebecLaw.Obligations.InterestAndStipulatedDamages
 import QuebecLaw.Obligations.ProtectiveActionsAndAssignment
+import QuebecLaw.Obligations.AssignmentOfClaims
+import QuebecLaw.Obligations.SubrogationAndNovation
+import QuebecLaw.Obligations.NovationDelegationAndCompensation
+import QuebecLaw.Obligations.CompensationConfusionAndRelease
+import QuebecLaw.Obligations.ExtinctionAndRestitution

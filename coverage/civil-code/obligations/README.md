@@ -2,10 +2,11 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The 271 articles in the current scope (1371–1640, including article 1603.1) are indexed and have
+The 331 articles in the current scope (1371–1700, including article 1603.1) are indexed and have
 partial, mechanically checked Lean models. This covers the general provisions,
 contract classification and formation, interpretation, effects, civil liability, management of another’s affairs, unjust enrichment,
-obligation modalities, payment, performance remedies, and the initial assignment rules.
+obligation modalities, payment, performance remedies, assignment, novation,
+extinction, and the initial restitution rules.
 
 ## Topics
 
@@ -34,7 +35,12 @@ obligation modalities, payment, performance remedies, and the initial assignment
 - [Resolution, resiliation, and compensatory damages](resolution-and-compensatory-damages.md) (articles 1605–1616)
 - [Interest, penalty clauses, and creditor preservation](interest-and-stipulated-damages.md) (articles 1617–1628)
 - [Oblique and inopposability actions and assignment](protective-actions-and-assignment.md) (articles 1629–1640)
+- [Assignment of claims, bearer instruments, and subrogation basics](claim-assignment-and-bearer-instruments.md) (articles 1641–1652)
+- [Subrogation and novation](subrogation-and-novation.md) (articles 1653–1664)
+- [Effects of novation, payment delegation, and compensation](novation-delegation-and-compensation.md) (articles 1665–1676)
+- [Compensation, confusion, and release](compensation-confusion-and-release.md) (articles 1677–1688)
+- [Release, impossibility, and restitution](extinction-and-restitution.md) (articles 1689–1700)
 
-Further assignment and obligation rules, applicability across versions, and legal
-review remain open. See [general leases](../general-leases/README.md)
+Further restitution and other obligation rules, applicability across versions,
+and legal review remain open. See [general leases](../general-leases/README.md)
 for rules specific to lease contracts.

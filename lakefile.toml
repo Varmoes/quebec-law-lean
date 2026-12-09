@@ -46,4 +46,9 @@ roots = [
   "QuebecLaw.Obligations.ResolutionAndCompensatoryDamagesExamples",
   "QuebecLaw.Obligations.InterestAndStipulatedDamagesExamples",
   "QuebecLaw.Obligations.ProtectiveActionsAndAssignmentExamples",
+  "QuebecLaw.Obligations.AssignmentOfClaimsExamples",
+  "QuebecLaw.Obligations.SubrogationAndNovationExamples",
+  "QuebecLaw.Obligations.NovationDelegationAndCompensationExamples",
+  "QuebecLaw.Obligations.CompensationConfusionAndReleaseExamples",
+  "QuebecLaw.Obligations.ExtinctionAndRestitutionExamples",
 ]
