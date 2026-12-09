@@ -257,4 +257,11 @@ roots = [
   "QuebecLaw.Successions.LegacyEffectsAndRevocationExamples",
   "QuebecLaw.Successions.ProbateAndLiquidatorExamples",
   "QuebecLaw.Successions.LiquidatorAppointmentAndInventoryExamples",
+  "QuebecLaw.Successions.InventoryEffectsAndLiquidationPaymentExamples",
+  "QuebecLaw.Successions.LiquidationClosureAndLiabilityExamples",
+  "QuebecLaw.Successions.RecourseAndMaintenanceOfIndivisionExamples",
+  "QuebecLaw.Successions.PartitionCompositionAndAllotmentExamples",
+  "QuebecLaw.Successions.PartitionTitlesAndReturnExamples",
+  "QuebecLaw.Successions.PartitionEffectsAndRemediesExamples",
+  "QuebecLaw.Property.ClassificationExamples",
 ]

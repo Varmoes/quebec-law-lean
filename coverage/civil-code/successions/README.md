@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The wiki accounts for 191 of the 294 indexed provisions in Book Three, through article 795. Of these, 190 have partial, mechanically checked Lean models and one is recorded as repealed. Version applicability and legal review remain open.
+The wiki accounts for all 294 provisions in the [Book Three inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv) (articles 613–898). Of these, 293 have partial, mechanically checked Lean models and one is recorded as repealed. Version applicability and legal review remain open.
 
 - [Opening and qualifications to inherit](opening-and-qualifications.md) (articles 613–624)
 - [Seisin and the option](seisin-and-option.md) (articles 625–634)
@@ -21,5 +21,9 @@ The wiki accounts for 191 of the 294 indexed provisions in Book Three, through a
 - [Legacy effects and revocation](legacy-effects-and-revocation.md) (articles 760–771)
 - [Probate and the office of liquidator](probate-and-liquidator.md) (articles 772–785, including article 785.1)
 - [Liquidator appointment and inventory](liquidator-appointment-and-inventory.md) (articles 786–795)
-
-The later provisions are indexed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).
+- [Inventory effects and payment during liquidation](inventory-effects-and-liquidation-payment.md) (articles 796–813)
+- [Closure of liquidation and liability](liquidation-closure-and-liability.md) (articles 814–830)
+- [Recourse and maintenance of indivision](recourse-and-maintenance-of-indivision.md) (articles 831–847)
+- [Composition and allotment on partition](partition-composition-and-allotment.md) (articles 848–864)
+- [Titles and return on partition](partition-titles-and-return.md) (articles 865–881)
+- [Effects of partition and remedies](partition-effects-and-remedies.md) (articles 882–898)

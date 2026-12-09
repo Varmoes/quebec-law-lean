@@ -8,6 +8,7 @@ covers all ten books in the December 8, 2026 export.
 - [Persons](persons/README.md)
 - [Family](family/README.md)
 - [Successions](successions/README.md)
+- [Property](property/README.md)
 - [Obligations and contracts](obligations/README.md)
 - [Sale](sales/README.md)
 - [Gifts](gifts/README.md)

@@ -24,6 +24,7 @@
 | Civil Code of Québec, persons | Partial Lean models | See [persons](civil-code/persons/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, family | Partial Lean models | See [family](civil-code/family/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, successions | Partial Lean models | See [successions](civil-code/successions/README.md) for modeled scope and remaining work. |
+| Civil Code of Québec, property | Partial Lean models | See [property](civil-code/property/README.md) for modeled scope and remaining work. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
