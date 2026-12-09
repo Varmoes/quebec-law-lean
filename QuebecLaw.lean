@@ -769,3 +769,4 @@ import QuebecLaw.Jurors.Act
 import QuebecLaw.CivilProcedure.HistoricalSmallClaimsEnforcementFees
 import QuebecLaw.CourtBailiffs.HistoricalBailiffProfessionalInspection
 import QuebecLaw.CourtBailiffs.BailiffTrustAccountsAndIndemnity
+import QuebecLaw.PenalProcedure.Schedules

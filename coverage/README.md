@@ -36,6 +36,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting municipal courts](municipal-courts/README.md)
 - [Court Bailiffs Act](court-bailiffs/README.md)
 - [Jurors Act](jurors/README.md)
+- [Code of Penal Procedure](penal-procedure/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -111,6 +112,8 @@ One checked historical model covers [former small claims enforcement fees](civil
 
 The court bailiff regulations add 80 checked numbered partial models and six checked partial schedule models. Two numbered entries are omitted. [Court bailiffs coverage](court-bailiffs/README.md)
 
-The project has **11,294** partial models in total.
+The Code of Penal Procedure has two checked partial schedule models.
+
+The project has **11,296** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

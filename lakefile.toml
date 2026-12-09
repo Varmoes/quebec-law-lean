@@ -754,4 +754,5 @@ roots = [
   "QuebecLaw.CivilProcedure.HistoricalSmallClaimsEnforcementFeesExamples",
   "QuebecLaw.CourtBailiffs.HistoricalBailiffProfessionalInspectionExamples",
   "QuebecLaw.CourtBailiffs.BailiffTrustAccountsAndIndemnityExamples",
+  "QuebecLaw.PenalProcedure.SchedulesExamples",
 ]
