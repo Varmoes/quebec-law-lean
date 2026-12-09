@@ -2,10 +2,13 @@
 
 [Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
-The first 768 of the 876 article entries in the December 2026 export have
-partial, mechanically checked Lean models. This covers every entry in Books
-One through Seven and the first 73 entries in Book Eight, through article 728.
-Version applicability and legal review remain open.
+The wiki accounts for all 876 numbered article entries in the December 2026
+export. It records 823 mechanically checked partial Lean models, 50 integrated
+amendment entries, one repealed entry and two omitted entries.
+
+The [preliminary provision](preliminary-provision.md) has a separate partial
+model. Schedule I, the Hague Service Convention referred to in article 494,
+historical versions and legal review remain open.
 
 | Book | Indexed article entries | Partial Lean models |
 |---|---:|---:|
@@ -16,7 +19,7 @@ Version applicability and legal review remain open.
 | 5. Rules applicable to certain civil matters | 132 | 132 |
 | 6. Special procedures | 118 | 118 |
 | 7. Private dispute prevention and resolution processes | 52 | 52 |
-| 8. Execution of judgments | 181 | 73 |
+| 8. Execution of judgments | 181 | 128 |
 
 ## Topic pages
 
@@ -69,6 +72,9 @@ Version applicability and legal review remain open.
 - [Enforcement, seizure and exemptions](enforcement-and-seizure-exemptions.md) (articles 687–704)
 - [Property seizure and garnishment](property-seizure-and-garnishment.md) (articles 705–722)
 - [Seizure of securities and technological media](securities-and-technological-media.md) (articles 723–728)
-
-Later articles are indexed in the inventory. The preliminary provision and
-historical versions remain open.
+- [Custody of seized property, opposition and judicial sale](seizure-custody-opposition-and-sale.md) (articles 729–746)
+- [Judicial sale, challenges, and distribution](judicial-sale-and-distribution.md) (articles 747–764)
+- [Collocation, seized-income distribution and statutory references](collocation-and-transitional-references.md) (articles 765–782)
+- [Compilation updates and integrated Civil Code amendments](compilation-update-and-integrated-amendments.md) (articles 783–800)
+- [Integrated amendments in articles 801–818](integrated-amendments-801-818.md) (articles 801–818)
+- [Integrated amendments, transitional provisions and procedural terminology](transitional-and-terminology-rules.md) (articles 819–836)

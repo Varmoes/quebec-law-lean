@@ -19,8 +19,9 @@ covers all ten books in the December 8, 2026 export.
 | 10. [Private international law](private-international-law/README.md) | 107 | 107 | 0 |
 | **Total** | **3,524** | **3,456** | **68** |
 
-Version applicability and legal review remain open. The preliminary provision
-and historical versions are outside this article inventory.
+The [preliminary provision](preliminary-provision.md) has a separate partial
+model. The final provisions, historical versions, version applicability and
+legal review remain open.
 
 ## Book Five contract topics
 

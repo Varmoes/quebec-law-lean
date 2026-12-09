@@ -1,0 +1,35 @@
+# Collocation, seized-income distribution and statutory references
+
+[Civil procedure](README.md) · [Coverage home](../README.md)
+
+The operative provisions below have partial, mechanically checked Lean models. Articles 779–781 record amendments integrated into other instruments. Dates are publisher XML metadata.
+
+| Provision | Modeled scope or status | Lean definitions and checked examples | Publisher date FR / EN |
+|---|---|---|---|
+| C-25.01, art. 765 | Bailiff's report to debtor, entitled creditors, registered creditors and applicable local municipal and education authorities for immovables. | `article765ReportNoticeCompliant`, checked missing immovable recipients. | `20200615` / `20200615` |
+| C-25.01, art. 766 | Scheme particulars and exact execution-cost order, followed by prior, hypothecary and unsecured claims. Enter late opposition allowed after sale by rank. | `article766SchemeDetailsCompliant`, `article766CollocationOrder`, `article766MustEnterLateAllowedClaimByRank`; checked particulars, order and late claim. | `20160101` / `20160101` |
+| C-25.01, art. 767 | Reserve for indeterminate or unliquidated claims. Conditional-claim payment priority with security, including interest obligation of conditional creditors and one-month limit for eligible subsequent creditors. Term hypothec due on sale. | `article767MustReserveInTrust`, `article767ConditionalPaymentRecipient`, `article767InterestDisposition`, `article767TermHypothecDue`; checked reserve exception, fallback and term. | `20160101` / `20160101` |
+| C-25.01, art. 768 | Prorate insufficient proceeds for aggregate sale of separately charged items or claim limited to part. Expert opinion if information insufficient. Exact proportional share. | `article768ProrationRequired`, `article768ExpertOpinionRequired`, `article768ShareRatio`; checked trigger, expert requirement and arithmetic. | `20160101` / `20160101` |
+| C-25.01, art. 769 | Bailiff may revise erroneous scheme on own initiative or interested person's request. Revision must be re-notified and filed. | `article769BailiffMayRevise`, `article769RevisionFiledAndRenotified`; checked error and re-notification. | `20160101` / `20160101` |
+| C-25.01, art. 770 | Interested person contests within ten days of report or revised scheme notice. Notifying bailiff and report recipients triggers total or partial stay. | `article770ContestationTimely`, `article770StayTriggered`; checked boundary and partial stay. | `20160101` / `20160101` |
+| C-25.01, art. 771 | Prompt distribution as reported absent contest or after dismissal judgment. | `article771BailiffMustDistributePromptlyAsReported`, checked dismissal route. | `20160101` / `20160101` |
+| C-25.01, art. 772 | Periodic seized or collected income distributed at least quarterly, or monthly for support creditor. | `article772RequiredDistributionFrequency`, checked support creditor. | `20160101` / `20160101` |
+| C-25.01, art. 773 | Creditor participation while seizure binding, notified claims and particulars, supporting material unless court satisfied production impossible. | `article773CreditorMayParticipate`, checked documentary exception. | `20160101` / `20160101` |
+| C-25.01, art. 774 | Claim interest from notice to bailiff or clerk at lower of legal and agreed rate. No differential claim during legal-rate period. | `article774InterestTerms`, `article774DifferenceClaimBarApplies`; checked rate priority and bar. | `20160101` / `20160101` |
+| C-25.01, art. 775 | Contest within 15 days of claim notice, notifying administrator, debtor and seizing creditor. Hold affected sums pending decision. | `article775ContestAndHoldCompliant`, `article775AmountsWithheld`; checked deadline and retention. | `20160101` / `20160101` |
+| C-25.01, art. 776 | Execution-cost, special support and other claim priorities. Support minimum of half monthly distribution subject to support due. Marriage or civil union contract claim deferred until others discharged. Full-payment notice and possible acquittance after uncontested 15 days. | `article776RankOrder`, `article776SupportSpecialPool`, `article776SupportMinimumMet`, `article776MarriageOrCivilUnionContractClaimPayable`, `article776NotifyPayment`, `article776MayGiveAcquittance`; checked ranks, amount and notices. | `20160101` / `20160101` |
+| C-25.01, art. 777 | Justice Minister can by order specify cases, circumstances and conditions for clerk to replace bailiff in seized-income administration and distribution. | `article777MinisterMaySetClerkAdministrationConditions`, checked situation requirement. | `20160101` / `20160101` |
+| C-25.01, art. 778 | Classified bilingual maps for old procedural terminology, including context-dependent writ substitution or deletion, French-only terms and statutory judicial-review references. | `article778Terminology`, `article778DeletesTerm`, `article778EnglishTribunalPracticeRules`; checked French writ, removed fees and English habeas corpus. | `20160101` / `20160101` |
+| C-25.01, art. 779 | Integrated amendments. Targets are A-32 s. 358, C-23.1 s. 86, C-25.1 ss. 265, 291 and 367, C-26 s. 194, E-20.1 s. 74.4, R-9 s. 28, S-11.011 s. 16.1, and S-29.01 s. 244. | Integrated amendment record. | `20160101` / `20160101` |
+| C-25.01, art. 780 | Integrated amendments. Targets are C-19 ss. 14.1, 468.45.8, 568, 569 and 573.3.4, C-27.1 ss. 19, 614.8, 938.4, 1082 and 1094, C-37.01 s. 118.2, C-37.02 s. 111.2, S-30.01 s. 108.2, T-14 s. 6, and V-6.1 ss. 204 and 358. | Integrated amendment record. | `20160101` / `20160101` |
+| C-25.01, art. 781 | Integrated amendments. Targets are A-6.002 s. 41, B-1.1 s. 146, E-2.2 ss. 37 and 657, E-3.3 s. 573, F-3.1.1 s. 114, R-8.1 s. 18, T-12 s. 86, and V-5.01 s. 53. | Integrated amendment record. | `20160101` / `20160101` |
+| C-25.01, art. 782 | Replace references to former Code in Acts or statutory instruments with corresponding new-Code provision. | `article782ReferenceReplacement`, checked qualifying reference and scope. | `20160101` / `20160101` |
+
+## Remaining work
+
+Resolve qualifying recipients, including local school authorities under the two official versions of article 765. Establish titles and actual creditor rank, valuations, time limits, contested claims and stays, conditional security and interest allocation, and monetary rounding. Article 776 checks the minimum using doubled amounts and accepts classified distribution amounts. Resolve distribution across competing support creditors and apply any ministerial order. For articles 778 and 782, classify actual legacy phrases and contexts, determine required adaptations and construct the provision correspondence. Verify historical amendments against their receiving instruments. Version applicability and legal review remain pending.
+
+[Official French text](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-25.01#se:765)
+· [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-25.01#se:765)
+· [Model](../../QuebecLaw/CivilProcedure/CollocationAndTransitionalReferences.lean)
+· [Examples](../../QuebecLaw/CivilProcedure/CollocationAndTransitionalReferencesExamples.lean)

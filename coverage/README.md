@@ -16,7 +16,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Instrument | Article entries indexed | Repealed entries recorded | Mechanically checked partial models |
 |---|---:|---:|---:|
 | Civil Code of Québec | 3,524 | 68 | 3,456 |
-| Code of Civil Procedure | 876 | 0 | 768 |
-| **Total** | **4,400** | **68** | **4,224** |
+| Code of Civil Procedure | 876 | 1 | 823 |
+| **Total** | **4,400** | **69** | **4,279** |
+
+The Code of Civil Procedure inventory also records 50 integrated amendments and
+two omitted entries. Two additional partial models cover the preliminary
+provisions of the Civil Code and the Code of Civil Procedure, for a project
+total of **4,281** partial models.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

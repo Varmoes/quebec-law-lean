@@ -340,4 +340,10 @@ roots = [
   "QuebecLaw.CivilProcedure.EnforcementAndSeizureExemptionsExamples",
   "QuebecLaw.CivilProcedure.PropertySeizureAndGarnishmentExamples",
   "QuebecLaw.CivilProcedure.SecuritiesAndTechnologicalMediaExamples",
+  "QuebecLaw.CivilProcedure.SeizureCustodyOppositionAndSaleExamples",
+  "QuebecLaw.CivilProcedure.JudicialSaleAndDistributionExamples",
+  "QuebecLaw.CivilProcedure.CollocationAndTransitionalReferencesExamples",
+  "QuebecLaw.CivilProcedure.CompilationUpdateExamples",
+  "QuebecLaw.CivilProcedure.TransitionalAndTerminologyRulesExamples",
+  "QuebecLaw.PreliminaryProvisionsExamples",
 ]
