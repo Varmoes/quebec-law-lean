@@ -230,3 +230,10 @@ import QuebecLaw.Family.MarriageSolemnization
 import QuebecLaw.Family.MarriageNullity
 import QuebecLaw.Family.MarriageEffects
 import QuebecLaw.Family.FamilyResidence
+import QuebecLaw.Family.FamilyPatrimony
+import QuebecLaw.Family.CompensatoryAllowanceAndMarriageContracts
+import QuebecLaw.Family.SpousalMandatesAndAcquestClassification
+import QuebecLaw.Family.AcquestAdministrationAndDissolution
+import QuebecLaw.Family.AcquestCompensationAndPartition
+import QuebecLaw.Family.SeparationOfPropertyAndCommunity
+import QuebecLaw.Family.SeparationFromBedAndBoard

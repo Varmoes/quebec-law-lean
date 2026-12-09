@@ -1,0 +1,35 @@
+# Spousal mandates and classification of acquests
+
+[Family](README.md) · [Coverage home](../../README.md)
+
+These provisions have partial, mechanically checked Lean models. Dates are publisher XML metadata.
+
+| Provision | Modeled scope | Lean definitions and checked examples | Publisher date FR / EN |
+|---|---|---|---|
+| CCQ-1991, art. 443 | Mandate to a spouse for exercise of rights and powers under the matrimonial regime. | `article443SpousalMandatePermitted`, checked qualifying mandate. | `19990401` / `19990401` |
+| CCQ-1991, art. 444 | Judicial administration mandate for spouse unable to express will in time, over property of that spouse or administered by that spouse under the regime. Court sets terms and conditions. | `article444JudicialMandateAvailable`, `article444CourtTermsFixed`; checked availability and terms requirement. | `19990401` / `19990401` |
+| CCQ-1991, art. 445 | Judicial withdrawal when need has ended, and automatic cessation on adult tutorship or homologation of protection mandate. | `article445CourtMayWithdraw`, `article445MandateCeasesByLaw`; checked withdrawal condition and homologation. | `20221101` / `20221101` |
+| CCQ-1991, art. 446 | Spousal administrator accounts even for fruits and revenues consumed before default to account. | `article446ConsumedIncomeIncludedInAccount`, checked inclusion. | `19990401` / `20151101` |
+| CCQ-1991, art. 447 | Nullity claim for excess of powers without ratification, and deemed power as to good-faith third persons for acts for value concerning movables that would need spousal consent. | `article447MaySeekNullity`, `article447DeemedPowerAsToThirdPerson`; checked ratification and good faith. | `19990401` / `20140501` |
+| CCQ-1991, art. 448 | Classification applies to property possessed at regime start or acquired during the regime. | `article448AppliesToHolding`, checked later acquisition. | `19990401` / `20160406` |
+| CCQ-1991, art. 449 | Acquests encompass property outside statutory private classifications, including work proceeds during regime and fruits or income due or collected during regime. | `article449AcquestBasisApplies`, checked fruits or income timing. | `19990401` / `19990401` |
+| CCQ-1991, art. 450 | Private holdings at onset, gratuitous acquisitions during regime and stipulated fruits or income, substitute property and associated insurance, specified benefit or subrogation, personal effects, and necessary occupational instruments with possible compensation. | `article450PrivatePropertyBasis`, `article450CompensationReservation`; checked donor or testator stipulation and occupational compensation reservation. | `19990401` / `19990401` |
+| CCQ-1991, art. 451 | Mixed funding yields private property if private contribution exceeds half acquisition cost, otherwise acquest, in either case with compensation. Aggregate premiums or payments measure cost for covered insurance or annuities, with latest premium for term insurance. | `article451MixedFunding`, `article451InsuranceOrAnnuityCost`; checked just above half, exactly half, and term insurance. | `19990401` / `19990401` |
+| CCQ-1991, art. 452 | Additional share acquired during regime in asset already held partly as private property in indivision is private with possible compensation. The resulting holding becomes an acquest with compensation when acquests used reach half its total value. | `article452AcquiredUndividedShare`, checked below and at half. | `19990401` / `20140501` |
+| CCQ-1991, art. 453 | Private underlying right to support, disability pension or similar benefit. Acquest for monetary benefit due or collected during regime or payable to heirs or successors at death. No compensation for acquisition payments or premiums from either class. | `article453BenefitClassification`, `article453CompensationForPaymentsOrPremiums`; checked underlying right, death payment, and no compensation. | `19990401` / `20140501` |
+| CCQ-1991, art. 454 | Private right to claim and compensation for moral or bodily injury, including insurance or other indemnity programs, with no compensation for premiums or amounts paid from acquests for the latter. | `article454ClaimAndCompensation`, `article454CompensationForAmountsPaidFromAcquests`; checked injury and insurance branches. | `19990401` / `20140501` |
+| CCQ-1991, art. 455 | Accessory, annex or work on private property is private with possible compensation. Whole becomes acquest with compensation when acquest-funded addition is worth at least as much as private property. | `article455AccessoryOrImprovement`, checked below and at equal value. | `19990401` / `19990401` |
+| CCQ-1991, art. 456 | Private securities obtained through dividends or qualifying rights on private securities, with compensation for dividends and possible compensation for rights. Redemption or early repayment premium remains private without compensation. | `article456SecuritiesAndPremiums`, checked no compensation on redemption or early repayment. | `19990401` / `19990401` |
+| CCQ-1991, art. 457 | Income reinvested in private enterprise remains private, with compensation except where investment was needed to maintain enterprise income. | `article457ReinvestedIncome`, checked necessary reinvestment and absence of reinvestment. | `19990401` / `20151101` |
+| CCQ-1991, art. 458 | Intellectual and industrial property right is private. Fruits and revenue due or collected during regime are acquests. | `article458PropertyClassification`, checked underlying right and revenue. | `19990401` / `19990401` |
+| CCQ-1991, art. 459 | Presumption of acquest as between spouses and toward third persons unless private property established. | `article459PresumesAcquest`, checked proof of private property defeats presumption. | `19990401` / `19990401` |
+| CCQ-1991, art. 460 | Presumption of equal undivided shares if exclusive private property or acquest cannot be proved. | `article460PresumesHalfShareEach`, checked absence of exclusive proof. | `19990401` / `20160406` |
+
+## Remaining work
+
+Establish the matrimonial regime and its dates, mandate terms, power and ratification, and the legal effect of the deemed power in a nullity dispute. Trace assets, acquisition funds, beneficial ownership, gift or testament terms, premiums and indemnities. Establish valuation dates, comparable monetary units and inputs, and compute and allocate compensation in liquidation. The threshold models accept classified amounts and assume legally meaningful acquisition costs and values. Determine whether benefits qualify, establish timing, and evaluate relevant special rules. Assess legal presumptions against evidence and complete version applicability and legal review.
+
+[Official French text](https://www.legisquebec.gouv.qc.ca/fr/document/lc/CCQ-1991#se:443)
+· [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:443)
+· [Model](../../../QuebecLaw/Family/SpousalMandatesAndAcquestClassification.lean)
+· [Examples](../../../QuebecLaw/Family/SpousalMandatesAndAcquestClassificationExamples.lean)

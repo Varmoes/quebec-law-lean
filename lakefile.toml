@@ -215,4 +215,11 @@ roots = [
   "QuebecLaw.Family.MarriageNullityExamples",
   "QuebecLaw.Family.MarriageEffectsExamples",
   "QuebecLaw.Family.FamilyResidenceExamples",
+  "QuebecLaw.Family.FamilyPatrimonyExamples",
+  "QuebecLaw.Family.CompensatoryAllowanceAndMarriageContractsExamples",
+  "QuebecLaw.Family.SpousalMandatesAndAcquestClassificationExamples",
+  "QuebecLaw.Family.AcquestAdministrationAndDissolutionExamples",
+  "QuebecLaw.Family.AcquestCompensationAndPartitionExamples",
+  "QuebecLaw.Family.SeparationOfPropertyAndCommunityExamples",
+  "QuebecLaw.Family.SeparationFromBedAndBoardExamples",
 ]
