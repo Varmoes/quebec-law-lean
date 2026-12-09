@@ -2,6 +2,8 @@
 
 [Residential leases](README.md) · [Coverage home](../../README.md)
 
+See [general termination and rent arrears](../general-leases/termination-and-renewal.md) for article 1883 and [general assignment and sublease](../general-leases/repair-accounting-and-transfer.md) for articles 1870–1874.
+
 ## Provision status
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |

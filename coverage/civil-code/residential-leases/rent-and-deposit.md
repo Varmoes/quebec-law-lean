@@ -2,6 +2,8 @@
 
 [Residential leases](README.md) · [Coverage home](../../README.md)
 
+See also [general lease obligations and repairs](../general-leases/obligations-and-repairs.md) and [repair accounting](../general-leases/repair-accounting-and-transfer.md) for articles 1867 and 1869.
+
 [Civil Code of Québec, articles 1903–1909](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1903)
 
 ## Provision status

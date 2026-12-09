@@ -31,3 +31,8 @@ import QuebecLaw.ResidentialLease.MajorDwellingWork
 import QuebecLaw.ResidentialLease.MajorWorkProceedings
 import QuebecLaw.ResidentialLease.DwellingAccess
 import QuebecLaw.ResidentialLease.CoreOccupancyRight
+import QuebecLaw.GeneralLease.GeneralLeaseFormation
+import QuebecLaw.GeneralLease.GeneralLeaseObligations
+import QuebecLaw.GeneralLease.GeneralLeaseRemediesAndTransfer
+import QuebecLaw.GeneralLease.GeneralLeaseTermination
+import QuebecLaw.GeneralLease.GeneralLeaseEndEffects

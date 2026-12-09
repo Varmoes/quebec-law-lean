@@ -2,6 +2,8 @@
 
 [Residential leases](README.md) · [Coverage home](../../README.md)
 
+See also [general termination and renewal](../general-leases/termination-and-renewal.md) and [title changes](../general-leases/effects-at-end.md).
+
 See also [rent-fixing applications](rent-fixing.md#articles-19481950-contest-and-rent-fixing-coverage).
 
 ## Provision status

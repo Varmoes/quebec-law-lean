@@ -1,5 +1,5 @@
 name = "quebec-law-lean"
-defaultTargets = ["QuebecLaw", "NoticeExamples"]
+defaultTargets = ["QuebecLaw", "NoticeExamples", "GeneralLeaseExamples"]
 
 [[lean_lib]]
 name = "QuebecLaw"
@@ -7,3 +7,13 @@ name = "QuebecLaw"
 [[lean_lib]]
 name = "NoticeExamples"
 roots = ["QuebecLaw.ResidentialLease.NoticeExamples"]
+
+[[lean_lib]]
+name = "GeneralLeaseExamples"
+roots = [
+  "QuebecLaw.GeneralLease.GeneralLeaseFormationExamples",
+  "QuebecLaw.GeneralLease.GeneralLeaseObligationsExamples",
+  "QuebecLaw.GeneralLease.GeneralLeaseRemediesAndTransferExamples",
+  "QuebecLaw.GeneralLease.GeneralLeaseTerminationExamples",
+  "QuebecLaw.GeneralLease.GeneralLeaseEndEffectsExamples",
+]
