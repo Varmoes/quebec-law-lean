@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual numbered inventory](../../inventory/2026-12-08/t-16-articles.csv)
 
-Both editions of the December 8, 2026 statute archive contain 527 numbered entries and seven schedules. The statute's [schedule coverage](statutory-schedules.md) records checked partial Lean models for concurrent district jurisdiction, the two oaths, coordinating regions, and the Repeal Schedule. The other two schedules are indexed.
+Both editions of the December 8, 2026 statute archive contain 527 numbered entries and seven schedules. The statute's [schedule coverage](statutory-schedules.md) records checked partial Lean models for all seven schedules.
 
 The topic pages account for the first 360 numbered entries, through section 224.34. They record 255 checked partial models, 44 repeals, 57 replacements, three renumberings and one provision marked not in force. Another 167 numbered entries are indexed for modeling.
 
