@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 9 |
-| Provisions with a mechanically verified partial model | 9 |
+| Provisions with a partial Lean model | 11 |
+| Provisions with a mechanically verified partial model | 11 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -30,6 +30,8 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
 |---|---|---|---|---|---|---|---|
+| CCQ-1991, art. 1938 | Continued occupancy after cohabitation or death and the succession notice period when a co-resident does not exercise the right. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1939 | Resiliation notice period after death without a co-resident and grounds for an earlier effective date. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1941 | Default fixed-term renewal duration and precedence of a different agreed duration. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
@@ -40,6 +42,22 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1947 | Modification-objection and sublease filing effects, plus the special effect of a late dismissal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+### Articles 1938 and 1939 occupancy and succession coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1938 | Relationship and six-month cohabitation conditions after cohabitation ends. Co-resident occupancy and timely notice after death. Where the co-resident lets the two-month period expire without exercising the right, the liquidator or, failing a liquidator, an heir has one month to give one month's notice. | Calculate the calendar periods and assess service, continued occupancy and competing claims. Model amounts owed for personal services provided during the lessee's lifetime, including under a separate contract. |
+| 1939 | Without a co-resident at death, the liquidator or, failing a liquidator, an heir has six months after death to give two months' notice. Agreement on an earlier date or re-letting during the notice period can accelerate resiliation. | Compute effective dates and amounts owed for personal services. Check the interaction with landlord-initiated non-renewal under article 1944. |
+
+The bilingual XML export records `20250630` for article 1938 and `20111130`
+for article 1939 as publisher metadata. The Lean model takes receipt,
+timeliness, and related facts as supplied inputs where applicable. Historical
+applicability and Québec jurist review remain open.
+[Article 1938](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1938)
+· [Article 1939](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1939)
+· [Model](QuebecLaw/ResidentialLease/OccupancyAndSuccession.lean)
+· [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1941, 1944, and 1946 renewal coverage
 
@@ -154,7 +172,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1941–1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1939, 1941–1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

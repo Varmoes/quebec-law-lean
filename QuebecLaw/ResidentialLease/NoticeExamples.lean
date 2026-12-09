@@ -4,6 +4,7 @@ import QuebecLaw.ResidentialLease.RenewalResponse
 import QuebecLaw.ResidentialLease.RentFixingRestriction
 import QuebecLaw.ResidentialLease.SeniorsConversionLease
 import QuebecLaw.ResidentialLease.RenewalAndNonRenewal
+import QuebecLaw.ResidentialLease.OccupancyAndSuccession
 
 namespace QuebecLaw.ResidentialLease
 
@@ -229,5 +230,28 @@ example : article1947LateDismissalEffect true true =
     some .renewedWithOneMonthFromFinalJudgmentToSeekNewRent := rfl
 example : article1947LateDismissalEffect true false = none := rfl
 example : article1947LateDismissalEffect false true = none := rfl
+
+example : article1938OccupancyAfterCohabitation .parentalUnionSpouse false true true =
+    true := rfl
+example : article1938OccupancyAfterCohabitation .deFactoSpouse true true true = true := rfl
+example : article1938OccupancyAfterCohabitation .relative false true true = false := rfl
+example : article1938OccupancyAfterCohabitation .other true true true = false := rfl
+example : article1938OccupancyAfterCohabitation .marriedSpouse false false true = false := rfl
+example : article1938OccupancyAfterCohabitation .civilUnionSpouse false true false = false := rfl
+
+example : article1938OccupancyAfterDeath true true true = true := rfl
+example : article1938OccupancyAfterDeath true true false = false := rfl
+example : article1938OccupancyAfterDeath false true true = false := rfl
+
+example : successionResiliationPeriod .liquidator true .noCoResidentAtDeath =
+    some ⟨.death, 6, 2⟩ := rfl
+example : successionResiliationPeriod .heir false .didNotExerciseByDeadline =
+    some ⟨.expiryOfCoResidentExercisePeriod, 1, 1⟩ := rfl
+example : successionResiliationPeriod .heir true .noCoResidentAtDeath = none := rfl
+example : successionResiliationPeriod .liquidator true .occupancyRightExercised = none := rfl
+
+example : article1939EarlyResiliation true false = true := rfl
+example : article1939EarlyResiliation false true = true := rfl
+example : article1939EarlyResiliation false false = false := rfl
 
 end QuebecLaw.ResidentialLease
