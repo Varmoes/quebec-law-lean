@@ -692,4 +692,11 @@ roots = [
   "QuebecLaw.ProfessionalCode.PhysiotherapyEthicsRecordsAndPracticeExamples",
   "QuebecLaw.ProfessionalCode.PsychologistEthicsClientDutiesExamples",
   "QuebecLaw.ProfessionalCode.PsychologistServicesResearchAndAdvertisingExamples",
+  "QuebecLaw.ProfessionalCode.BoardGovernanceAndRegulationsExamples",
+  "QuebecLaw.ProfessionalCode.CaregiverExceptionsAndProfessionalAdmissionExamples",
+  "QuebecLaw.ProfessionalCode.OfficeAndOversightExamples",
+  "QuebecLaw.ProfessionalCode.OfficeFinanceAndAdmissionsCommissionerExamples",
+  "QuebecLaw.ProfessionalCode.ProfessionalStatusAndBoardElectionsExamples",
+  "QuebecLaw.ProfessionalCode.StatutorySchedulesExamples",
+  "QuebecLaw.ProfessionalCode.TrainingCoordinationAndOrderScopeExamples",
 ]
