@@ -1,0 +1,2 @@
+*.csv -text whitespace=-blank-at-eol
+*.txt -text whitespace=-blank-at-eol

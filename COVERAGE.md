@@ -1,6 +1,6 @@
 # Québec law formalization coverage
 
-Updated December 9, 2026. This register reports the work recorded in this repository. The province-wide inventory is pending, so a province-wide completion percentage is unavailable.
+Updated December 9, 2026. This register reports the work recorded in this repository. The [provincial instrument inventory](inventory/README.md) contains 1,004 statutes and 492 regulations from the December 8, 2026 Données Québec export. These are instrument counts. The provision-level counts below measure formalization progress. A province-wide completion percentage is unavailable.
 
 ## Status criteria
 
@@ -62,9 +62,9 @@ The Tribunal administratif du logement's table confirmed the windows and referen
 | Source area | Inventory status | Known coverage |
 |---|---|---|
 | Civil Code of Québec, residential leases | Partial | Article 1942 is the sole provision currently indexed. Related provisions on renewal, notice content, and remedies await inventory. |
-| Civil Code of Québec, other provisions | Pending | No provisions recorded. |
-| Other Québec statutes | Pending | No instruments recorded. |
-| Québec regulations | Pending | No instruments recorded. |
+| Civil Code of Québec, other provisions | Instrument indexed | No additional provisions indexed. |
+| Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
+| Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
 | Applicable federal and constitutional rules | Pending | No provisions recorded. |
 | Case law | Pending | No decisions or interpretive propositions recorded. |

@@ -1,6 +1,11 @@
 # quebec-law-lean
 A Lean 4 project for modeling Québec law. See the [formalization plan](PLAN.md) and [coverage register](COVERAGE.md).
 
+## Legislation inventory
+
+The [provincial legislation inventory](inventory/README.md) catalogs the Québec
+statutes and regulations in the December 8, 2026 government export.
+
 ## Residential lease notice pilot
 
 With [Elan](https://github.com/leanprover/elan) installed, run `lake build` to
