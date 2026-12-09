@@ -19,10 +19,31 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 67 |
-| Provisions with a mechanically verified partial model | 67 |
+| Provisions with a partial Lean model | 72 |
+| Provisions with a mechanically verified partial model | 72 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
+
+## Residential lease chapter inventory
+
+The official XML contains 121 article entries in the chapter *Special Rules
+for Leases of Dwellings*, articles 1892–2000 including inserted articles.
+The counts below refer to individual articles, and all current models are
+partial. Article 1966 accounts for the repealed entry.
+
+| Division | Indexed | Partial models | Repealed | Awaiting a model |
+|---|---:|---:|---:|---:|
+| Application | 3 | 0 | 0 | 3 |
+| Lease | 10 | 0 | 0 | 10 |
+| Rent | 7 | 0 | 0 | 7 |
+| Condition of dwelling | 12 | 0 | 0 | 12 |
+| Certain changes to dwelling | 8 | 0 | 0 | 8 |
+| Access to and visit of dwelling | 6 | 0 | 0 | 6 |
+| Right to maintain occupancy | 39 | 36 | 1 | 2 |
+| Resiliation of lease | 9 | 9 | 0 | 0 |
+| Assignment of lease | 4 | 4 | 0 | 0 |
+| Special provisions as to certain leases | 23 | 23 | 0 | 0 |
+| **Total** | **121** | **72** | **1** | **48** |
 
 ## Civil Code of Québec
 
@@ -38,6 +59,7 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1944 | Non-renewal after a sublease exceeding twelve months or after the lessee’s death without a co-resident. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1944.1 | Response and deemed refusal after a qualifying long-sublease non-renewal notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1946 | Lessee non-renewal or resiliation in the absence of a lessor modification notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1947 | Modification-objection and sublease filing effects, plus the special effect of a late dismissal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
@@ -83,11 +105,15 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | CCQ-1991, art. 1978 | Duty to clear movable effects and referral to forgotten-property rules. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1978.1 | Date required in a dwelling lease assignment notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1978.2 | Resiliation following refusal of an assignment for a non-serious reason. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1978.3 | Prohibition on consideration exacted for assigning a dwelling lease. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1978.4 | Maximum amount demanded from a sublessee. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1979 | Student occupancy eligibility and the summer-only exclusion. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1980 | Student renewal notice periods and relocation requirements. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1981 | Student sublease and assignment restrictions. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1982 | Student-housing resiliation eligibility and relative notice and contest periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1983 | Automatic termination when studies end or enrollment ceases. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1983.1 | Preservation of existing occupancy rights for leases predating owner recognition. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1984 | Low-rental housing classification and the register and list exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1985 | Application register, eligibility list and vacancy duties. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1986 | Review of applications and eligibility listings. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
@@ -140,20 +166,25 @@ Historical applicability and Québec jurist review remain pending for both group
 · [Model](QuebecLaw/ResidentialLease/MobileHomeSiteLease.lean)
 · [Examples](QuebecLaw/ResidentialLease/MobileHomeSiteLeaseExamples.lean)
 
-### Articles 1978–1978.1 departure and assignment notices
+### Articles 1978–1978.4 departure, assignment, and sublease rules
 
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
 | 1978 | Distinguishes the duty to clear non-lessor-owned movable effects and referral to the Book on Property when effects remain after lease end or abandonment. | Assess ownership and classify effects. Determine how the forgotten-property procedures in articles 944–946 apply. |
 | 1978.1 | A dwelling lease assignment notice must state the assignment date fixed by the lessee. | Check the other article 1870 requirements, effective notice, and consequences of deficiencies. |
+| 1978.2 | Refusal for a classified non-serious reason resiliates the lease on the assignment date stated in the notice. | Establish grounds for refusal, effective notice, and the article 1871 procedure. |
+| 1978.3 | The assigning lessee may not exact consideration for assignment. | Assess payments and other benefits alleged to be consideration. |
+| 1978.4 | Caps the demand at the rent paid to the lessor plus qualifying service costs and reasonable expenses for use of lessee-owned movables. | Determine qualification, allocation and reasonableness of the amounts. |
 
 Both languages record publisher dates `19990401` for article 1978 and
-`20240221` for article 1978.1.
+`20240221` for articles 1978.1–1978.4.
 [Articles 1978–1978.1](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1978)
 · [Model](QuebecLaw/ResidentialLease/DepartureAfterLease.lean)
 · [Examples](QuebecLaw/ResidentialLease/DepartureAfterLeaseExamples.lean)
+· [Assignment refusal and charges model](QuebecLaw/ResidentialLease/DwellingAssignment.lean)
+· [Assignment examples](QuebecLaw/ResidentialLease/DwellingAssignmentExamples.lean)
 
-### Articles 1979–1983 student housing
+### Articles 1979–1983.1 student housing
 
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
@@ -162,11 +193,14 @@ Both languages record publisher dates `19990401` for article 1978 and
 | 1981 | Institution leases cannot be subleased or assigned. Recognized-owner leases require owner consent. | Assess consent and other applicable assignment rules. |
 | 1982 | Provider resiliation when full-time study ends, reciprocal route for a person studying who leases from an institution, and relative one-month notice and contest periods. | Verify effective notice, exact dates, whether additional requirements carry over to the reciprocal route, and the merits of a contest. |
 | 1983 | An institution lease ends by operation of law when studies finish or enrollment at that institution ceases. | Verify triggering dates and interaction with article 1982. |
+| 1983.1 | Preserves an existing occupancy right for a lease concluded before the owner obtained recognition, regardless of study status. | Verify the recognition date, lease date, and existence of the underlying right. |
 
-Both languages record publisher date `20240221` for articles 1979–1983.
+Both languages record publisher date `20240221` for articles 1979–1983.1.
 [Articles 1979–1983](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1979)
 · [Model](QuebecLaw/ResidentialLease/StudentHousing.lean)
 · [Examples](QuebecLaw/ResidentialLease/StudentHousingExamples.lean)
+· [Pre-recognition lease model](QuebecLaw/ResidentialLease/SpecialDwellingProvisions.lean)
+· [Examples for pre-recognition leases and long subleases](QuebecLaw/ResidentialLease/SpecialDwellingProvisionsExamples.lean)
 
 ### Articles 1984–1990 low-rental housing allocation
 
@@ -305,19 +339,20 @@ applicability and Québec jurist review remain open.
 · [Model](QuebecLaw/ResidentialLease/OccupancyAndSuccession.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
-### Articles 1940, 1941, 1944, and 1946 renewal and occupancy coverage
+### Articles 1940, 1941, 1944, 1944.1, and 1946 renewal and occupancy coverage
 
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
 | 1940 | A sublessee has no right to maintain occupancy. A scheduled sublease end is capped by the principal lease end. The vacate check requires the sublease to have ended and ten elapsed days after notice from the sublessor or, in default, the principal lessor. | Determine effective receipt, day counting, and when the principal lessor can give notice in default of the sublessor. Check interactions with other rules. |
 | 1941 | For an eligible fixed-term lease, a different agreed duration takes precedence. Otherwise the renewal has the same duration when the initial term is at most twelve months, and a twelve-month duration when it exceeds twelve months. | Derive eligibility to maintain occupancy, calculate the initial term from lease dates, and compose renewal with other changes or conditions. |
 | 1944 | The sublease branch requires a sublease exceeding twelve months and timely notice to both lessee and sublessee. The deceased-lessee branch requires no co-resident at death and effective notice to the heir or liquidator. | Derive duration, notice timing and validity. Check the interaction with articles 1938–1939 and with the article 1947 remedy. |
+| 1944.1 | After receipt of a qualifying long-sublease non-renewal notice, records a timely refusal or intent to vacate. Deems refusal on expiry of a month without an effective response. | Verify receipt, notice validity, the one-month deadline, and the connection to article 1947. |
 | 1946 | With no lessor modification notice received and timely lessee notice given, distinguish fixed-term non-renewal from indeterminate-term resiliation. | Derive deadlines and assess receipt and service before deciding whether the lessee's notice was effective. |
 
 In the bilingual XML export, article 1940 has publisher metadata dates of
 `19990401` (French) and `20151101` (English). Article 1941 has dates of
 `19990401` (French) and `20140501` (English). Both languages record
-`19990401` for articles 1944 and 1946. Classified inputs, version
+`19990401` for articles 1944 and 1946 and `20240221` for article 1944.1. Classified inputs, version
 applicability, and Québec jurist review remain part of the open work.
 [Article 1940](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1940)
 · [Article 1941](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1941)
@@ -325,6 +360,7 @@ applicability, and Québec jurist review remain part of the open work.
 · [Article 1946](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1946)
 · [Sublease model](QuebecLaw/ResidentialLease/SubleaseOccupancy.lean)
 · [Renewal model](QuebecLaw/ResidentialLease/RenewalAndNonRenewal.lean)
+· [Long-sublease response model](QuebecLaw/ResidentialLease/SpecialDwellingProvisions.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1948–1950 contest and rent-fixing coverage

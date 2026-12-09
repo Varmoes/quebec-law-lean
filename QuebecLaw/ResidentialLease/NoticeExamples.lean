@@ -19,6 +19,8 @@ import QuebecLaw.ResidentialLease.LowRentalEligibilityExamples
 import QuebecLaw.ResidentialLease.LowRentalContinuationExamples
 import QuebecLaw.ResidentialLease.LowRentalLeaseChangesExamples
 import QuebecLaw.ResidentialLease.MobileHomeSiteLeaseExamples
+import QuebecLaw.ResidentialLease.SpecialDwellingProvisionsExamples
+import QuebecLaw.ResidentialLease.DwellingAssignmentExamples
 
 namespace QuebecLaw.ResidentialLease
 
