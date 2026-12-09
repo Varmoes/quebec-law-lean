@@ -48,6 +48,26 @@ theorem SubleaseNonRenewalFacts.checkArticle1944_eq_true_iff (facts : SubleaseNo
       facts.intentionToTerminateGivenToSublesseeInTime = true := by
   simp [checkArticle1944, and_assoc]
 
+/-- Classified facts for the deceased-lessee branch of art. 1944. -/
+structure DeceasedLesseeNonRenewalFacts where
+  lesseeDied : Bool
+  someoneLivedWithLesseeAtDeath : Bool
+  effectiveNoticeGivenToHeir : Bool
+  effectiveNoticeGivenToLiquidator : Bool
+  deriving Repr
+
+def DeceasedLesseeNonRenewalFacts.checkArticle1944
+    (facts : DeceasedLesseeNonRenewalFacts) : Bool :=
+  facts.lesseeDied && !facts.someoneLivedWithLesseeAtDeath &&
+    (facts.effectiveNoticeGivenToHeir || facts.effectiveNoticeGivenToLiquidator)
+
+theorem DeceasedLesseeNonRenewalFacts.checkArticle1944_eq_true_iff
+    (facts : DeceasedLesseeNonRenewalFacts) :
+    facts.checkArticle1944 = true ↔ facts.lesseeDied = true ∧
+      facts.someoneLivedWithLesseeAtDeath = false ∧
+      (facts.effectiveNoticeGivenToHeir = true ∨ facts.effectiveNoticeGivenToLiquidator = true) := by
+  simp [checkArticle1944, and_assoc]
+
 inductive LesseeNonRenewalEffect where
   | fixedTermNonRenewal
   | indeterminateTermResiliation

@@ -206,4 +206,28 @@ example : article1946Effect .indeterminate false true = some .indeterminateTermR
 example : article1946Effect .indeterminate true true = none := rfl
 example : article1946Effect .indeterminate false false = none := rfl
 
+example : (DeceasedLesseeNonRenewalFacts.mk true false true false).checkArticle1944 =
+    true := by decide
+example : (DeceasedLesseeNonRenewalFacts.mk true false false true).checkArticle1944 =
+    true := by decide
+example : (DeceasedLesseeNonRenewalFacts.mk true false false false).checkArticle1944 =
+    false := by decide
+example : (DeceasedLesseeNonRenewalFacts.mk true true true true).checkArticle1944 =
+    false := by decide
+example : (DeceasedLesseeNonRenewalFacts.mk false false true true).checkArticle1944 =
+    false := by decide
+
+example : article1947SubleaseFilingEffect true true true true =
+    some .timelyApplicationFiled := rfl
+example : article1947SubleaseFilingEffect true true false false = some .filingWindowOpen := rfl
+example : article1947SubleaseFilingEffect true true false true =
+    some .renewedOnSameConditions := rfl
+example : article1947SubleaseFilingEffect false true false true = none := rfl
+example : article1947SubleaseFilingEffect true false false true = none := rfl
+
+example : article1947LateDismissalEffect true true =
+    some .renewedWithOneMonthFromFinalJudgmentToSeekNewRent := rfl
+example : article1947LateDismissalEffect true false = none := rfl
+example : article1947LateDismissalEffect false true = none := rfl
+
 end QuebecLaw.ResidentialLease

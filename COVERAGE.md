@@ -34,10 +34,10 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
 | CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
-| CCQ-1991, art. 1944 | Non-renewal after a sublease exceeding twelve months. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1944 | Non-renewal after a sublease exceeding twelve months or after the lessee’s death without a co-resident. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1946 | Lessee non-renewal or resiliation in the absence of a lessor modification notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
-| CCQ-1991, art. 1947 | Ordinary modification objection and lessee renewal on existing terms when the lessor fails to file in time. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1947 | Modification-objection and sublease filing effects, plus the special effect of a late dismissal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955 | Classification of dwellings subject to rent-fixing restrictions and whether the lessor may invoke a restriction. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1955.1 | Qualifying conversion, first-lease rent and notice, and relative application periods. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
@@ -46,7 +46,7 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
 | 1941 | For an eligible fixed-term lease, a different agreed duration takes precedence. Otherwise the renewal has the same duration when the initial term is at most twelve months, and a twelve-month duration when it exceeds twelve months. | Derive eligibility to maintain occupancy, calculate the initial term from lease dates, and compose renewal with other changes or conditions. |
-| 1944 | The sublease branch requires a sublease exceeding twelve months and timely notice of intention to terminate to both lessee and sublessee. | Compute duration and timeliness, model the branch for a deceased lessee, and link to the sublease remedy in article 1947. |
+| 1944 | The sublease branch requires a sublease exceeding twelve months and timely notice to both lessee and sublessee. The deceased-lessee branch requires no co-resident at death and effective notice to the heir or liquidator. | Derive duration, notice timing and validity. Check the interaction with articles 1938–1939 and with the article 1947 remedy. |
 | 1946 | With no lessor modification notice received and timely lessee notice given, distinguish fixed-term non-renewal from indeterminate-term resiliation. | Derive deadlines and assess receipt and service before deciding whether the lessee's notice was effective. |
 
 In the bilingual XML export, article 1941 has publisher metadata dates of
@@ -80,7 +80,7 @@ classified facts. Historical applicability and Québec jurist review remain open
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
 | 1945 | A qualifying notice with no timely effective response leads to deemed agreement. A timely notice to vacate is distinguished from an objection. An objection branches by applicability of the article 1955 exception, including an unknown assessment. | Compute the one-month response deadline, verify service and notice validity, and establish whether the article 1955 exception may be invoked. |
-| 1947 | For an ordinary eligible modification objection, the lease renews on the same conditions precisely when the filing window expired without a timely application. | Compute the one-month deadline from receipt of the objection. Model access to the remedy, sublease-related termination, and rent fixing after a dismissal. |
+| 1947 | For an eligible modification objection or refusal to vacate after a qualifying sublease, no timely application by expiry of the filing period results in renewal on the same conditions. A termination application dismissed after expiry of the modification notice period results in renewal and a one-month period from final judgment to seek new rent. | Calculate calendar deadlines from objection, refusal, and final judgment. Assess access to remedies, service, and how the branches apply to a combined proceeding. |
 
 The December 8, 2026 XML export records `19990401` for article 1945 in both
 languages and `20240221` (French) and `20260224` (English) for article 1947.
