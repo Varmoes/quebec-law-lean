@@ -208,4 +208,11 @@ roots = [
   "QuebecLaw.Persons.AdultAssistantRecognitionExamples",
   "QuebecLaw.Persons.LegalPersonalityAndCapacityExamples",
   "QuebecLaw.Persons.LegalPersonGovernanceExamples",
+  "QuebecLaw.Persons.DirectorsAndRetroactivePersonalityExamples",
+  "QuebecLaw.Persons.CorporateAdministrationExamples",
+  "QuebecLaw.Persons.LegalPersonDissolutionExamples",
+  "QuebecLaw.Family.MarriageSolemnizationExamples",
+  "QuebecLaw.Family.MarriageNullityExamples",
+  "QuebecLaw.Family.MarriageEffectsExamples",
+  "QuebecLaw.Family.FamilyResidenceExamples",
 ]

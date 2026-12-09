@@ -2,7 +2,7 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The wiki records the first 387 provisions of Book One (1–320). The 375 operative provisions have partial, mechanically checked Lean models. Articles 106, 259, 262, 281–285 and 291–294 are indexed as repealed. Version applicability and legal review remain open.
+The wiki records the all 431 provisions of Book One (1–364). The 419 operative provisions have partial, mechanically checked Lean models. Articles 106, 259, 262, 281–285 and 291–294 are indexed as repealed. Version applicability and legal review remain open.
 
 - [Civil rights and consent](civil-rights-and-consent.md) (articles 1–12)
 - [Care, consent and authorization](care-and-consent.md) (articles 13–25)
@@ -32,5 +32,6 @@ The wiki records the first 387 provisions of Book One (1–320). The 375 operati
 - [Recognition and termination of adult assistance](adult-assistant-recognition.md) (articles 297.19–297.27)
 - [Legal personality and capacity](legal-personality-and-capacity.md) (articles 298–309)
 - [Legal person governance and preconstitution acts](legal-person-governance.md) (articles 310–320)
-
-The later provisions are indexed in the [Civil Code inventory](../../../inventory/2026-12-08/ccq-1991-articles.csv).
+- [Directors and retroactive personality](directors-and-retroactive-personality.md) (articles 321–334)
+- [Corporate administration](corporate-administration.md) (articles 335–354)
+- [Dissolution and liquidation of legal persons](legal-person-dissolution.md) (articles 355–364)

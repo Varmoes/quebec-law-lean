@@ -223,3 +223,10 @@ import QuebecLaw.Persons.AdultAssistantRole
 import QuebecLaw.Persons.AdultAssistantRecognition
 import QuebecLaw.Persons.LegalPersonalityAndCapacity
 import QuebecLaw.Persons.LegalPersonGovernance
+import QuebecLaw.Persons.DirectorsAndRetroactivePersonality
+import QuebecLaw.Persons.CorporateAdministration
+import QuebecLaw.Persons.LegalPersonDissolution
+import QuebecLaw.Family.MarriageSolemnization
+import QuebecLaw.Family.MarriageNullity
+import QuebecLaw.Family.MarriageEffects
+import QuebecLaw.Family.FamilyResidence
