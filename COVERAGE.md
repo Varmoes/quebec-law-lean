@@ -19,8 +19,8 @@ Updated December 9, 2026. This register reports the work recorded in this reposi
 |---|---:|
 | Provisions indexed individually | 3,524 |
 | Provisions with a pinned official version | 0 |
-| Provisions with a partial Lean model | 11 |
-| Provisions with a mechanically verified partial model | 11 |
+| Provisions with a partial Lean model | 12 |
+| Provisions with a mechanically verified partial model | 12 |
 | Provisions with recorded legal review | 0 |
 | Provisions complete for declared scope | 0 |
 
@@ -30,8 +30,9 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
 |---|---|---|---|---|---|---|---|
-| CCQ-1991, art. 1938 | Continued occupancy after cohabitation or death and the succession notice period when a co-resident does not exercise the right. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
-| CCQ-1991, art. 1939 | Resiliation notice period after death without a co-resident and grounds for an earlier effective date. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1938 | Continued occupancy after cohabitation or death and the succession notice period when a co-resident does not exercise the right, and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1939 | Resiliation notice period after death without a co-resident and grounds for an earlier effective date and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1940 | Sublease termination, lack of right to maintain occupancy, and ten-day notice to vacate. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1941 | Default fixed-term renewal duration and precedence of a different agreed duration. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 
@@ -47,8 +48,14 @@ The [article inventory](inventory/2026-12-08/ccq-1991-articles.csv) covers all t
 
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
-| 1938 | Relationship and six-month cohabitation conditions after cohabitation ends. Co-resident occupancy and timely notice after death. Where the co-resident lets the two-month period expire without exercising the right, the liquidator or, failing a liquidator, an heir has one month to give one month's notice. | Calculate the calendar periods and assess service, continued occupancy and competing claims. Model amounts owed for personal services provided during the lessee's lifetime, including under a separate contract. |
-| 1939 | Without a co-resident at death, the liquidator or, failing a liquidator, an heir has six months after death to give two months' notice. Agreement on an earlier date or re-letting during the notice period can accelerate resiliation. | Compute effective dates and amounts owed for personal services. Check the interaction with landlord-initiated non-renewal under article 1944. |
+| 1938 | Relationship and six-month cohabitation conditions after cohabitation ends. Co-resident occupancy and timely notice after death. Where the co-resident lets the two-month period expire without exercising the right, the liquidator or, failing a liquidator, an heir has one month to give one month's notice. | Calculate the calendar periods and assess service, continued occupancy and competing claims. Determine how to allocate the price of mixed-period services and assess which charges qualify. |
+| 1939 | Without a co-resident at death, the liquidator or, failing a liquidator, an heir has six months after death to give two months' notice. Agreement on an earlier date or re-letting during the notice period can accelerate resiliation. | Compute effective dates and determine allocations for mixed-period services. Check the interaction with landlord-initiated non-renewal under article 1944. |
+
+For both articles, the charge model retains the amount allocated to personal
+services provided during the lessee's lifetime and excludes charges allocated
+outside it. It applies to classified portions of the rent and to qualifying
+charges under a separate contract with the lessor. Allocation and the
+determination of the person liable are inputs.
 
 The bilingual XML export records `20250630` for article 1938 and `20111130`
 for article 1939 as publisher metadata. The Lean model takes receipt,
@@ -59,22 +66,26 @@ applicability and Québec jurist review remain open.
 · [Model](QuebecLaw/ResidentialLease/OccupancyAndSuccession.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
-### Articles 1941, 1944, and 1946 renewal coverage
+### Articles 1940, 1941, 1944, and 1946 renewal and occupancy coverage
 
 | Provision | Mechanically checked scope | Open work |
 |---|---|---|
+| 1940 | A sublessee has no right to maintain occupancy. A scheduled sublease end is capped by the principal lease end. The vacate check requires the sublease to have ended and ten elapsed days after notice from the sublessor or, in default, the principal lessor. | Determine effective receipt, day counting, and when the principal lessor can give notice in default of the sublessor. Check interactions with other rules. |
 | 1941 | For an eligible fixed-term lease, a different agreed duration takes precedence. Otherwise the renewal has the same duration when the initial term is at most twelve months, and a twelve-month duration when it exceeds twelve months. | Derive eligibility to maintain occupancy, calculate the initial term from lease dates, and compose renewal with other changes or conditions. |
 | 1944 | The sublease branch requires a sublease exceeding twelve months and timely notice to both lessee and sublessee. The deceased-lessee branch requires no co-resident at death and effective notice to the heir or liquidator. | Derive duration, notice timing and validity. Check the interaction with articles 1938–1939 and with the article 1947 remedy. |
 | 1946 | With no lessor modification notice received and timely lessee notice given, distinguish fixed-term non-renewal from indeterminate-term resiliation. | Derive deadlines and assess receipt and service before deciding whether the lessee's notice was effective. |
 
-In the bilingual XML export, article 1941 has publisher metadata dates of
+In the bilingual XML export, article 1940 has publisher metadata dates of
+`19990401` (French) and `20151101` (English). Article 1941 has dates of
 `19990401` (French) and `20140501` (English). Both languages record
 `19990401` for articles 1944 and 1946. Classified inputs, version
 applicability, and Québec jurist review remain part of the open work.
-[Article 1941](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1941)
+[Article 1940](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1940)
+· [Article 1941](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1941)
 · [Article 1944](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1944)
 · [Article 1946](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1946)
-· [Model](QuebecLaw/ResidentialLease/RenewalAndNonRenewal.lean)
+· [Sublease model](QuebecLaw/ResidentialLease/SubleaseOccupancy.lean)
+· [Renewal model](QuebecLaw/ResidentialLease/RenewalAndNonRenewal.lean)
 · [Examples](QuebecLaw/ResidentialLease/NoticeExamples.lean)
 
 ### Articles 1955 and 1955.1 rent-fixing coverage
@@ -172,7 +183,7 @@ dates, anchor selection, and missing input. [Date model](QuebecLaw/ResidentialLe
 
 | Source area | Inventory status | Known coverage |
 |---|---|---|
-| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1939, 1941–1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
+| Civil Code of Québec, residential leases | Article entries indexed | Articles 1938–1947, 1955, and 1955.1 have partial models. Mapping related articles to renewal, prescribed particulars, and remedies continues. |
 | Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

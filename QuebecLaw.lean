@@ -6,3 +6,4 @@ import QuebecLaw.ResidentialLease.RentFixingRestriction
 import QuebecLaw.ResidentialLease.SeniorsConversionLease
 import QuebecLaw.ResidentialLease.RenewalAndNonRenewal
 import QuebecLaw.ResidentialLease.OccupancyAndSuccession
+import QuebecLaw.ResidentialLease.SubleaseOccupancy

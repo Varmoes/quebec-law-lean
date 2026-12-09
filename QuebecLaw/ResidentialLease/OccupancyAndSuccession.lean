@@ -87,4 +87,24 @@ theorem article1939_earlyResiliation_iff (agreed reLeased : Bool) :
     article1939EarlyResiliation agreed reLeased = true ↔ agreed = true ∨ reLeased = true := by
   simp [article1939EarlyResiliation]
 
+/--
+An allocated portion of a charge for personal services to the deceased lessee.
+This covers charges in the rent or under a separate contract with the lessor.
+Allocate any mixed-period charge before applying the rule.
+-/
+structure PersonalServiceCharge where
+  amountInCents : Nat
+  serviceProvidedDuringLesseeLifetime : Bool
+  deriving Repr
+
+/-- The personal-service portion payable by a person covered by art. 1938 or 1939. -/
+def PersonalServiceCharge.payableInCents (charge : PersonalServiceCharge) : Nat :=
+  if charge.serviceProvidedDuringLesseeLifetime then charge.amountInCents else 0
+
+theorem PersonalServiceCharge.payable_eq_zero_of_outside_lifetime
+    (charge : PersonalServiceCharge)
+    (outsideLifetime : charge.serviceProvidedDuringLesseeLifetime = false) :
+    charge.payableInCents = 0 := by
+  simp [payableInCents, outsideLifetime]
+
 end QuebecLaw.ResidentialLease

@@ -5,6 +5,7 @@ import QuebecLaw.ResidentialLease.RentFixingRestriction
 import QuebecLaw.ResidentialLease.SeniorsConversionLease
 import QuebecLaw.ResidentialLease.RenewalAndNonRenewal
 import QuebecLaw.ResidentialLease.OccupancyAndSuccession
+import QuebecLaw.ResidentialLease.SubleaseOccupancy
 
 namespace QuebecLaw.ResidentialLease
 
@@ -253,5 +254,21 @@ example : successionResiliationPeriod .liquidator true .occupancyRightExercised 
 example : article1939EarlyResiliation true false = true := rfl
 example : article1939EarlyResiliation false true = true := rfl
 example : article1939EarlyResiliation false false = false := rfl
+
+example : (PersonalServiceCharge.mk 5000 true).payableInCents = 5000 := rfl
+example : (PersonalServiceCharge.mk 5000 false).payableInCents = 0 := rfl
+
+example : article1940SublesseeMayMaintainOccupancy = false := rfl
+
+example : article1940SubleaseEnd (.ofYearMonthDayClip 2025 7 30)
+    (.ofYearMonthDayClip 2025 6 30) = .ofYearMonthDayClip 2025 6 30 := by decide
+example : article1940SubleaseEnd (.ofYearMonthDayClip 2025 5 30)
+    (.ofYearMonthDayClip 2025 6 30) = .ofYearMonthDayClip 2025 5 30 := by decide
+
+example : article1940MustVacate true .sublessor false 9 = false := by decide
+example : article1940MustVacate true .sublessor false 10 = true := by decide
+example : article1940MustVacate true .principalLessor false 10 = false := by decide
+example : article1940MustVacate true .principalLessor true 10 = true := by decide
+example : article1940MustVacate false .principalLessor true 10 = false := by decide
 
 end QuebecLaw.ResidentialLease
