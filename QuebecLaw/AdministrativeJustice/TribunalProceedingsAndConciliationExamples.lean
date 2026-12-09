@@ -18,8 +18,9 @@ example : section117MustReferQuestionToCourtOfQuebecAndNotifyRevenueMinister tru
 example : section118MayJoinCases true true false false = true := rfl
 example : section119HasHearingAndDecisionPriority
     (some .expropriationSection71ParagraphOneSupplementalProvisionalIndemnity) = true := rfl
-example : section119_4TimetableRequired (.municipalTaxation 100000 100000) = true := by decide
-example : section119_4AssessorReportRequired 99999 100000 = true := by decide
+example : section119_4TimetableRequired true (.municipalTaxation 100000 100000) = true := by decide
+example : section119_4AssessorReportRequired true 99999 100000 = true := by decide
+example : section119_4TimetableRequired false .expropriation = false := by decide
 example : section119_6MustOfferConciliation true false = false := rfl
 example : section120ConsensualConciliationPermitted .president true true false true = false := rfl
 example : section121ConciliationSuspendsProceeding = false := rfl

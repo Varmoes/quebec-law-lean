@@ -195,17 +195,22 @@ inductive AdministrativeTimetableContext where
   | municipalTaxation (rollValue regulatoryThreshold : Nat)
   | expropriation
 
-def section119_4TimetableRequired (context : AdministrativeTimetableContext) : Bool :=
-  match context with
-  | .municipalTaxation value threshold => decide (threshold ≤ value)
-  | .expropriation => true
+/-- The archive marks section 119.4 not in force. Confirm commencement
+before applying the prospective timetable rule. -/
+def section119_4TimetableRequired (commencementVerified : Bool)
+    (context : AdministrativeTimetableContext) : Bool :=
+  commencementVerified &&
+    (match context with
+    | .municipalTaxation value threshold => decide (threshold ≤ value)
+    | .expropriation => true)
 
 def section119_4TimetableFiledWithinThreeMonths (withinThreeMonthsFromApplicableTrigger : Bool) :
     Bool :=
   withinThreeMonthsFromApplicableTrigger
 
-def section119_4AssessorReportRequired (rollValue regulatoryThreshold : Nat) : Bool :=
-  decide (rollValue < regulatoryThreshold)
+def section119_4AssessorReportRequired (commencementVerified : Bool)
+    (rollValue regulatoryThreshold : Nat) : Bool :=
+  commencementVerified && decide (rollValue < regulatoryThreshold)
 
 def section119_4BelowThresholdReportRequirementsMet
     (assessorReportFiledAndSentWithinThreeMonthsOfMotion otherPartyHasExpertReport

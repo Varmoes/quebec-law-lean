@@ -713,4 +713,7 @@ roots = [
   "QuebecLaw.ProfessionalCode.ProfessionalPracticeInOrganizationsExamples",
   "QuebecLaw.ProfessionalCode.PsychotherapyAuthorizationAndOversightExamples",
   "QuebecLaw.AdministrativeJustice.EconomicAffairsScheduleExamples",
+  "QuebecLaw.AdministrativeJustice.EvidenceDecisionsAndAppealExamples",
+  "QuebecLaw.AdministrativeJustice.AppealStaysAndAdministrativeJusticeCouncilExamples",
+  "QuebecLaw.AdministrativeJustice.CouncilComplaintsAndCapacityExamples",
 ]

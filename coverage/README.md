@@ -57,7 +57,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Public Protector Act | 58 | 1 | 55 |
 | Anti-Corruption Act | 124 | 0 | 93 |
 | Police Act | 514 | 30 | 458 |
-| Act respecting administrative justice | 220 | 5 | 144 |
+| Act respecting administrative justice | 220 | 5 | 211 |
 | **9,299** | **714** | **7,997** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
@@ -74,7 +74,7 @@ The public-body disclosure inventory also records 17 integrated amendments, one 
 The Public Protector Act inventory also records one replacement and one provision that ceased to have effect.
 The Anti-Corruption Act inventory also records 29 integrated amendments and two omissions.
 The Police Act inventory also records 21 integrated amendments and five omissions.
-The administrative justice inventory records section 118.1 as not in force.
+The administrative justice archive marks sections 118.1, 119.4 and 200.1 not in force and section 201 omitted. Section 119.4 has a separately guarded prospective model.
 Seventy-four additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
@@ -84,6 +84,6 @@ The recovered regulation batch adds 1,899 checked numbered partial models and 62
 
 The [Professional Code statute inventory](professional-code/code-inventory.md) records 488 numbered entries and three schedules, and its topic pages account for all 488 numbered entries, with 446 checked partial models and 42 other dispositions. All three schedules have checked partial models.
 
-The project has **10,482** partial models in total.
+The project has **10,549** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
