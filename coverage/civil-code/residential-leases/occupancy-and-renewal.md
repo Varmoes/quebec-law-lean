@@ -8,6 +8,8 @@ See also [rent-fixing applications](rent-fixing.md#articles-19481950-contest-and
 
 | Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
 |---|---|---|---|---|---|---|---|
+| CCQ-1991, art. 1936 | Personal right to maintain occupancy and eviction limited to statutory cases. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1937 | Continuation of the lease on transfer or extinction of the lessor title; the successor inherits lease rights and obligations. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1938 | Continued occupancy after cohabitation or death and the succession notice period when a co-resident does not exercise the right, and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1939 | Resiliation notice period after death without a co-resident and grounds for an earlier effective date and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1940 | Sublease termination, lack of right to maintain occupancy, and ten-day notice to vacate. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
@@ -20,6 +22,15 @@ See also [rent-fixing applications](rent-fixing.md#articles-19481950-contest-and
 | CCQ-1991, art. 1946 | Lessee non-renewal or resiliation in the absence of a lessor modification notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1947 | Modification-objection and sublease filing effects, plus the special effect of a late dismissal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
 | CCQ-1991, art. 1948 | Contest of non-renewal by heir or liquidator and special relief after a late grant. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+## Articles 1936 and 1937 continuity of occupancy
+
+| Article | Publisher date FR / EN | Remaining work |
+|---|---|---|
+| 1936 | `19990401` / `19990401` | Derive all applicable grounds, prohibitions and prerequisites. |
+| 1937 | `19990401` / `19990401` | Establish the title event, successor and applicable lease terms. |
+
+[CoreOccupancyRight model](../../../QuebecLaw/ResidentialLease/CoreOccupancyRight.lean) · [CoreOccupancyRight examples](../../../QuebecLaw/ResidentialLease/CoreOccupancyRightExamples.lean)
 
 ## Articles 1938 and 1939 occupancy and succession coverage
 

@@ -22,3 +22,12 @@ import QuebecLaw.ResidentialLease.LowRentalLeaseChanges
 import QuebecLaw.ResidentialLease.MobileHomeSiteLease
 import QuebecLaw.ResidentialLease.SpecialDwellingProvisions
 import QuebecLaw.ResidentialLease.DwellingAssignment
+import QuebecLaw.ResidentialLease.LeaseApplication
+import QuebecLaw.ResidentialLease.DwellingLeaseTerms
+import QuebecLaw.ResidentialLease.DwellingRent
+import QuebecLaw.ResidentialLease.DwellingCondition
+import QuebecLaw.ResidentialLease.DwellingConditionRemedies
+import QuebecLaw.ResidentialLease.MajorDwellingWork
+import QuebecLaw.ResidentialLease.MajorWorkProceedings
+import QuebecLaw.ResidentialLease.DwellingAccess
+import QuebecLaw.ResidentialLease.CoreOccupancyRight
