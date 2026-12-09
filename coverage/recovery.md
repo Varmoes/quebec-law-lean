@@ -2,7 +2,7 @@
 
 The recovery branch starts from `b4afbd6`, the last pushed checkpoint on `residential-lease-pilot`. It recorded 8,071 partial models. The former Cloud checkout recorded 32,763. The two checkpoints are distinct, and the intermediate work remains largely unrecovered.
 
-The restored topics below account for 359 numbered archive entries and 22 schedules across 14 regulations. Of these, 333 numbered entries and 22 schedules have partial Lean models. The pages give the disposition of the remaining 26 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The [main coverage register](README.md) includes only the checked partial models.
+The restored topics below account for 491 numbered archive entries and 25 schedules across 24 regulations. Of these, 442 numbered entries and 25 schedules have partial Lean models. The pages give the disposition of the remaining 49 numbered entries, cite the December 8, 2026 French and English records, and describe remaining legal and modeling work. The [main coverage register](README.md) includes only the checked partial models.
 
 | Recovered topic | Coverage page |
 | --- | --- |
@@ -22,3 +22,12 @@ The restored topics below account for 359 numbered archive entries and 22 schedu
 | Historical translator order elections | [Provision and schedule details](professional-code/historical-translator-order-elections.md) |
 | Historical occupational therapist and translator election forms | [Provision and schedule details](professional-code/historical-occupational-and-translator-election-schedules.md) |
 | Québec–France social worker permits | [Provision and schedule details](professional-code/france-social-worker-permits.md) |
+| Radiology permits | [Provision and schedule details](professional-code/radiology-permits.md) |
+| Historical professional integration of psychoeducators | [Provision and schedule details](professional-code/historical-psychoeducator-integration.md) |
+| Dietitian training and dental hygienist permit evidence | [Provision and schedule details](professional-code/dietitian-training-and-dental-permit-evidence.md) |
+| Historical respiratory therapist continuing training | [Provision and schedule details](professional-code/historical-respiratory-therapist-training.md) |
+| Historical speech therapy and audiology refresher training | [Provision and schedule details](professional-code/historical-speech-and-audiology-refresher-training.md) |
+| Physiotherapist training attestation | [Provision and schedule details](professional-code/physiotherapist-training-attestation.md) |
+| Dental technologist diploma and training equivalence | [Provision and schedule details](professional-code/dental-technologist-equivalence.md) |
+| Historical authorization and training for criminology graduates | [Provision and schedule details](professional-code/historical-criminology-practice.md) |
+| Professional activities of social work technicians | [Provision and schedule details](professional-code/social-work-technician-reserved-activity.md) |

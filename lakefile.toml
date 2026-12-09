@@ -625,4 +625,13 @@ roots = [
   "QuebecLaw.ProfessionalCode.HistoricalTranslatorOrderElectionsExamples",
   "QuebecLaw.ProfessionalCode.SpeechAndAudiologyProfessionalEthicsExamples",
   "QuebecLaw.ProfessionalCode.SpeechLanguageAudiologyEthicsExamples",
+  "QuebecLaw.ProfessionalCode.DentalTechnologistEquivalenceExamples",
+  "QuebecLaw.ProfessionalCode.DietitianTrainingAndDentalPermitEvidenceExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalCriminologyPracticeExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalPsychoeducatorIntegrationExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalRespiratoryTherapistTrainingExamples",
+  "QuebecLaw.ProfessionalCode.HistoricalSpeechAndAudiologyRefresherTrainingExamples",
+  "QuebecLaw.ProfessionalCode.PhysiotherapistTrainingAttestationExamples",
+  "QuebecLaw.ProfessionalCode.RadiologyPermitsExamples",
+  "QuebecLaw.ProfessionalCode.SocialWorkTechnicianReservedActivityExamples",
 ]

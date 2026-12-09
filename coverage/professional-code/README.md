@@ -13,3 +13,15 @@ These topics record the Professional Code regulations restored on this branch.
 - [Historical translator order elections](historical-translator-order-elections.md)
 - [Historical occupational therapist and translator election forms](historical-occupational-and-translator-election-schedules.md)
 - [Québec–France social worker permits](france-social-worker-permits.md)
+
+## Permits, training and reserved activities
+
+- [Radiology permits](radiology-permits.md)
+- [Historical professional integration of psychoeducators](historical-psychoeducator-integration.md)
+- [Dietitian training and dental hygienist permit evidence](dietitian-training-and-dental-permit-evidence.md)
+- [Historical respiratory therapist continuing training](historical-respiratory-therapist-training.md)
+- [Historical speech therapy and audiology refresher training](historical-speech-and-audiology-refresher-training.md)
+- [Physiotherapist training attestation](physiotherapist-training-attestation.md)
+- [Dental technologist diploma and training equivalence](dental-technologist-equivalence.md)
+- [Historical authorization and training for criminology graduates](historical-criminology-practice.md)
+- [Professional activities of social work technicians](social-work-technician-reserved-activity.md)
