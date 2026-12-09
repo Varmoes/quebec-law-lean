@@ -30,8 +30,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Labour Code | 451 | 172 | 273 |
 | Act respecting labour standards | 353 | 57 | 278 |
 | Act respecting occupational health and safety | 522 | 69 | 365 |
-| Act respecting industrial accidents and occupational diseases | 800 | 6 | 230 |
-| **Total** | **7,243** | **441** | **6,057** |
+| Act respecting industrial accidents and occupational diseases | 800 | 16 | 344 |
+| **Total** | **7,243** | **451** | **6,171** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -44,6 +44,6 @@ provisions, the Civil Code’s final provisions, the Hague Service Convention’
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
 both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety.
-The project has **6,105** partial models in total.
+The project has **6,219** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

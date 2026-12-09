@@ -33,7 +33,7 @@
 | Labour Code | Partial Lean models | The [Labour Code wiki](labour-code/README.md) accounts for all 451 numbered entries and both schedules. |
 | Act respecting labour standards | Partial Lean models | The [labour standards wiki](labour-standards/README.md) accounts for all 353 numbered entries and both schedules. |
 | Act respecting occupational health and safety | Partial Lean models | The [occupational health and safety wiki](occupational-health-and-safety/README.md) accounts for all 522 numbered entries and the Repeal Schedules. |
-| Act respecting industrial accidents and occupational diseases | Partial Lean models | The [industrial accidents wiki](industrial-accidents/README.md) accounts for the first 243 of 800 numbered entries. |
+| Act respecting industrial accidents and occupational diseases | Partial Lean models | The [industrial accidents wiki](industrial-accidents/README.md) accounts for the first 367 of 800 numbered entries. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

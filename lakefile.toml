@@ -480,4 +480,11 @@ roots = [
   "QuebecLaw.IndustrialAccidents.HomeAssistanceAndVocationalRehabilitationExamples",
   "QuebecLaw.IndustrialAccidents.VocationalRehabilitationAndTemporaryAssignmentExamples",
   "QuebecLaw.IndustrialAccidents.RehabilitationAndHealthServicesExamples",
+  "QuebecLaw.IndustrialAccidents.MedicalCostsAndAssessmentReportsExamples",
+  "QuebecLaw.IndustrialAccidents.MedicalExaminationsAndEvaluationBureauExamples",
+  "QuebecLaw.IndustrialAccidents.MedicalEvaluationAndDiseaseCommitteesExamples",
+  "QuebecLaw.IndustrialAccidents.ReturnToWorkAndComplaintsExamples",
+  "QuebecLaw.IndustrialAccidents.ComplaintOrdersAndInjuryClaimsExamples",
+  "QuebecLaw.IndustrialAccidents.ClaimNoticesAndSupplierAuthorizationExamples",
+  "QuebecLaw.IndustrialAccidents.SupplierRecoveryAndInspectionExamples",
 ]

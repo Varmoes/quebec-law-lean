@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/a-3.001-articles.csv)
 
-The December 2026 export contains 800 numbered entries. The wiki tracks the first 243 through section 195, including 230 mechanically checked partial models, six repeals and seven replacements.
+The December 2026 export contains 800 numbered entries. The wiki tracks the first 367 through section 280.22, including 344 mechanically checked partial models, 16 repeals and seven replacements.
 
 - [Purpose, definitions and territorial scope](purpose-and-scope.md) (sections 1–8.4)
 - [Deemed workers and voluntary registration](deemed-workers-and-registration.md) (sections 9–24)
@@ -19,5 +19,12 @@ The December 2026 export contains 800 numbered entries. The wiki tracks the firs
 - [Home assistance, vocational rehabilitation and return to work](home-assistance-and-vocational-rehabilitation.md) (sections 156–170.4)
 - [Vocational rehabilitation and temporary assignment](vocational-rehabilitation-and-temporary-assignment.md) (sections 171–183)
 - [Rehabilitation measures and health services](rehabilitation-and-health-services.md) (sections 184–195)
+- [Medical costs, certificates and assessment reports](medical-costs-and-assessment-reports.md) (sections 196–205.1)
+- [Medical examinations and the Bureau d’évaluation médicale](medical-examinations-and-evaluation-bureau.md) (sections 206–216.1)
+- [Bureau and occupational disease committee evaluations](medical-evaluation-and-disease-committees.md) (sections 217–233.8)
+- [Return to work, construction reinstatement and complaints](return-to-work-and-complaints.md) (sections 234–255)
+- [Complaint orders, injury notice and claim deadlines](complaint-orders-and-injury-claims.md) (sections 256–272.1)
+- [Claim notices and supplier authorization](claim-notices-and-supplier-authorization.md) (sections 273–280.10)
+- [Supplier recovery and inspection](supplier-recovery-and-inspection.md) (sections 280.11–280.22)
 
 Later sections are indexed. The Act’s schedules, version applicability and legal review remain open.
