@@ -727,3 +727,4 @@ import QuebecLaw.ProfessionalCode.PenalProsecutionsAndInjunctions
 import QuebecLaw.ProfessionalCode.ProfessionalPenalOffences
 import QuebecLaw.ProfessionalCode.ProfessionalPracticeInOrganizations
 import QuebecLaw.ProfessionalCode.PsychotherapyAuthorizationAndOversight
+import QuebecLaw.AdministrativeJustice.EconomicAffairsSchedule

@@ -712,4 +712,5 @@ roots = [
   "QuebecLaw.ProfessionalCode.ProfessionalPenalOffencesExamples",
   "QuebecLaw.ProfessionalCode.ProfessionalPracticeInOrganizationsExamples",
   "QuebecLaw.ProfessionalCode.PsychotherapyAuthorizationAndOversightExamples",
+  "QuebecLaw.AdministrativeJustice.EconomicAffairsScheduleExamples",
 ]

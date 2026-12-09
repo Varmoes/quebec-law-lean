@@ -79,11 +79,11 @@ Seventy-four additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
-both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules eight Police Act schedules, and the Repeal Schedule of the Act respecting administrative justice.
+both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees, the construction labour relations Act and the National Holiday Act, plus two Public Protector Act schedules, three Anti-Corruption Act schedules eight Police Act schedules, and Schedule IV and the Repeal Schedule of the Act respecting administrative justice.
 The recovered regulation batch adds 1,899 checked numbered partial models and 62 checked partial schedule models. Its 118 other numbered entries have separate archive dispositions.
 
 The [Professional Code statute inventory](professional-code/code-inventory.md) records 488 numbered entries and three schedules, and its topic pages account for all 488 numbered entries, with 446 checked partial models and 42 other dispositions. All three schedules have checked partial models.
 
-The project has **10,481** partial models in total.
+The project has **10,482** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
