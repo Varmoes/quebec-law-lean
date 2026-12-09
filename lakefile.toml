@@ -305,4 +305,11 @@ roots = [
   "QuebecLaw.CivilProcedure.OriginatingApplicationsAndCaseProtocolsExamples",
   "QuebecLaw.CivilProcedure.CaseManagementAndTrialReadinessExamples",
   "QuebecLaw.CivilProcedure.SettingDownConsequencesAndDefaultExamples",
+  "QuebecLaw.CivilProcedure.InterventionContinuanceAndRecusationExamples",
+  "QuebecLaw.CivilProcedure.RecusationAndIncidentalProceedingsExamples",
+  "QuebecLaw.CivilProcedure.PretrialExaminationsAndExpertsExamples",
+  "QuebecLaw.CivilProcedure.ExpertReportsAndEvidenceDisclosureExamples",
+  "QuebecLaw.CivilProcedure.EvidenceChallengesAndWitnessesExamples",
+  "QuebecLaw.CivilProcedure.WitnessAndExpertEvidenceExamples",
+  "QuebecLaw.CivilProcedure.ExternalWitnessExaminationExamples",
 ]

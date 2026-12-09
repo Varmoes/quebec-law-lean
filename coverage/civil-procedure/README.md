@@ -2,10 +2,23 @@
 
 [Coverage home](../README.md) · [Bilingual article inventory](../../inventory/2026-12-08/c-25.01-articles.csv)
 
-The first 186 of the 876 article entries in the December 2026 export have
-partial, mechanically checked Lean models. This includes all 143 entries in
-Book One and 43 in Book Two, through article 183. Version applicability and
-legal review remain open.
+The first 304 of the 876 article entries in the December 2026 export have
+partial, mechanically checked Lean models. This covers all 143 entries in
+Book One and all 161 entries in Book Two, through article 301. Version
+applicability and legal review remain open.
+
+| Book | Indexed article entries | Partial Lean models |
+|---|---:|---:|
+| 1. General framework of civil procedure | 143 | 143 |
+| 2. Contentious proceedings | 161 | 161 |
+| 3. Procedure in non-contentious proceedings | 19 | 0 |
+| 4. Judgment, application for revocation and appeal | 70 | 0 |
+| 5. Rules applicable to certain civil matters | 132 | 0 |
+| 6. Special procedures | 118 | 0 |
+| 7. Private dispute prevention and resolution processes | 52 | 0 |
+| 8. Execution of judgments | 181 | 0 |
+
+## Topic pages
 
 - [Private dispute prevention and resolution](private-dispute-resolution.md) (articles 1–7)
 - [Civil courts, public hearings, and access restrictions](courts-and-public-access.md) (articles 8–16)
@@ -21,6 +34,13 @@ legal review remain open.
 - [Originating applications, summons and case protocols](originating-applications-and-case-protocols.md) (articles 140–156)
 - [Case management, settlement conferences and trial readiness](case-management-and-trial-readiness.md) (articles 157–175)
 - [Setting-down consequences and default proceedings](setting-down-consequences-and-default.md) (articles 176–183)
+- [Intervention, continuance and recusation](intervention-continuance-and-recusation.md) (articles 184–201)
+- [Recusation and other incidental proceedings](recusation-and-incidental-proceedings.md) (articles 202–219)
+- [Settlement, pre-trial examination and expert evidence](pretrial-examinations-and-experts.md) (articles 220–237)
+- [Expert reports and evidence disclosure](expert-reports-and-evidence-disclosure.md) (articles 238–255)
+- [Preserved evidence, challenges to documents, trial and witnesses](evidence-challenges-and-witnesses.md) (articles 256–274)
+- [Examination of witnesses and expert evidence](witness-and-expert-evidence.md) (articles 275–294)
+- [External witness examination, interpreters and recording](external-witness-examination.md) (articles 295–301)
 
 Later articles are indexed in the inventory. The preliminary provision and
 historical versions remain open.
