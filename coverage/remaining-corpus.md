@@ -1,0 +1,13 @@
+# Remaining corpus
+
+[Coverage home](README.md)
+
+| Source area | Inventory status | Known coverage |
+|---|---|---|
+| Civil Code of Québec, residential leases | Article entries indexed | See the [residential lease chapter](civil-code/residential-leases/README.md) for provision status and remaining work. |
+| Civil Code of Québec, other provisions | Article entries indexed | All 3,524 article entries in the export are indexed across the ten books, including residential leases. The preliminary provision and historical versions remain open. |
+| Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
+| Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
+| Municipal bylaws | Pending | No municipalities or instruments recorded. |
+| Applicable federal and constitutional rules | Pending | No provisions recorded. |
+| Case law | Pending | No decisions or interpretive propositions recorded. |

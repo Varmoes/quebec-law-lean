@@ -6,7 +6,7 @@ Build a **versioned, source-linked model of Québec law**. The first release sho
 
 Build a coverage register with separate inventories for Québec statutes and regulations, municipal bylaws, applicable federal and constitutional rules, and case law. Start with current Québec statutes and regulations published by LégisQuébec. Add historical versions and other sources first where they affect the areas being modeled.
 
-Track coverage at the provision level. A provision can be indexed, modeled, tested, and legally reviewed. These are separate milestones. Record repeals, unproclaimed provisions, transitional rules, and known gaps in the register. For case law, start with decisions that affect the interpretation of modeled provisions. Record the court, citation, proposition, and scope of each interpretation.
+Track coverage at the provision level in the [coverage wiki](coverage/README.md). A provision can be indexed, modeled, tested, and legally reviewed. These are separate milestones. Record repeals, unproclaimed provisions, transitional rules, and known gaps in the register. For case law, start with decisions that affect the interpretation of modeled provisions. Record the court, citation, proposition, and scope of each interpretation.
 
 ## 2. Build a small shared foundation in Lean 4
 

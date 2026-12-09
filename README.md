@@ -1,5 +1,5 @@
 # quebec-law-lean
-A Lean 4 project for modeling Québec law. See the [formalization plan](PLAN.md) and [coverage register](COVERAGE.md).
+A Lean 4 project for modeling Québec law. See the [formalization plan](PLAN.md) and [coverage wiki index](coverage/README.md).
 
 ## Legislation inventory
 

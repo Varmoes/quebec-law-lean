@@ -1,0 +1,143 @@
+# Occupancy and lease renewal
+
+[Residential leases](README.md) · [Coverage home](../../README.md)
+
+See also [rent-fixing applications](rent-fixing.md#articles-19481950-contest-and-rent-fixing-coverage).
+
+## Provision status
+
+| Provision | Scope | Index | Version | Model | Mechanical checks | Legal review | Overall |
+|---|---|---|---|---|---|---|---|
+| CCQ-1991, art. 1938 | Continued occupancy after cohabitation or death and the succession notice period when a co-resident does not exercise the right, and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1939 | Resiliation notice period after death without a co-resident and grounds for an earlier effective date and personal-service charges. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1940 | Sublease termination, lack of right to maintain occupancy, and ten-day notice to vacate. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1941 | Default fixed-term renewal duration and precedence of a different agreed duration. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1942 | Lessor's notice period for a proposed rent increase or other lease modification. Covers selection of the relative window, checking a supplied lead time, and provisional calendar-date bounds. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1943 | Content of a lease-modification notice, including proposed term and rent increase. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1944 | Non-renewal after a sublease exceeding twelve months or after the lessee’s death without a co-resident. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1944.1 | Response and deemed refusal after a qualifying long-sublease non-renewal notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1945 | Lessee response to a qualifying modification notice and the effect of the article 1955 exception. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1946 | Lessee non-renewal or resiliation in the absence of a lessor modification notice. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1947 | Modification-objection and sublease filing effects, plus the special effect of a late dismissal. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+| CCQ-1991, art. 1948 | Contest of non-renewal by heir or liquidator and special relief after a late grant. | Indexed | Source snapshot identified; applicability pending | Partial | Passed for modeled scope | Pending | In progress |
+
+## Articles 1938 and 1939 occupancy and succession coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1938 | Relationship and six-month cohabitation conditions after cohabitation ends. Co-resident occupancy and timely notice after death. Where the co-resident lets the two-month period expire without exercising the right, the liquidator or, failing a liquidator, an heir has one month to give one month's notice. | Calculate the calendar periods and assess service, continued occupancy and competing claims. Determine how to allocate the price of mixed-period services and assess which charges qualify. |
+| 1939 | Without a co-resident at death, the liquidator or, failing a liquidator, an heir has six months after death to give two months' notice. Agreement on an earlier date or re-letting during the notice period can accelerate resiliation. | Compute effective dates and determine allocations for mixed-period services. Check the interaction with landlord-initiated non-renewal under article 1944. |
+
+For both articles, the charge model retains the amount allocated to personal
+services provided during the lessee's lifetime and excludes charges allocated
+outside it. It applies to classified portions of the rent and to qualifying
+charges under a separate contract with the lessor. Allocation and the
+determination of the person liable are inputs.
+
+The bilingual XML export records `20250630` for article 1938 and `20111130`
+for article 1939 as publisher metadata. The Lean model takes receipt,
+timeliness, and related facts as supplied inputs where applicable. Historical
+applicability and Québec jurist review remain open.
+[Article 1938](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1938)
+· [Article 1939](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1939)
+· [Model](../../../QuebecLaw/ResidentialLease/OccupancyAndSuccession.lean)
+· [Examples](../../../QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+## Articles 1940, 1941, 1944, 1944.1, and 1946 renewal and occupancy coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1940 | A sublessee has no right to maintain occupancy. A scheduled sublease end is capped by the principal lease end. The vacate check requires the sublease to have ended and ten elapsed days after notice from the sublessor or, in default, the principal lessor. | Determine effective receipt, day counting, and when the principal lessor can give notice in default of the sublessor. Check interactions with other rules. |
+| 1941 | For an eligible fixed-term lease, a different agreed duration takes precedence. Otherwise the renewal has the same duration when the initial term is at most twelve months, and a twelve-month duration when it exceeds twelve months. | Derive eligibility to maintain occupancy, calculate the initial term from lease dates, and compose renewal with other changes or conditions. |
+| 1944 | The sublease branch requires a sublease exceeding twelve months and timely notice to both lessee and sublessee. The deceased-lessee branch requires no co-resident at death and effective notice to the heir or liquidator. | Derive duration, notice timing and validity. Check the interaction with articles 1938–1939 and with the article 1947 remedy. |
+| 1944.1 | After receipt of a qualifying long-sublease non-renewal notice, records a timely refusal or intent to vacate. Deems refusal on expiry of a month without an effective response. | Verify receipt, notice validity, the one-month deadline, and the connection to article 1947. |
+| 1946 | With no lessor modification notice received and timely lessee notice given, distinguish fixed-term non-renewal from indeterminate-term resiliation. | Derive deadlines and assess receipt and service before deciding whether the lessee's notice was effective. |
+
+In the bilingual XML export, article 1940 has publisher metadata dates of
+`19990401` (French) and `20151101` (English). Article 1941 has dates of
+`19990401` (French) and `20140501` (English). Both languages record
+`19990401` for articles 1944 and 1946 and `20240221` for article 1944.1. Classified inputs, version
+applicability, and Québec jurist review remain part of the open work.
+[Article 1940](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1940)
+· [Article 1941](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1941)
+· [Article 1944](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1944)
+· [Article 1946](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1946)
+· [Sublease model](../../../QuebecLaw/ResidentialLease/SubleaseOccupancy.lean)
+· [Renewal model](../../../QuebecLaw/ResidentialLease/RenewalAndNonRenewal.lean)
+· [Long-sublease response model](../../../QuebecLaw/ResidentialLease/SpecialDwellingProvisions.lean)
+· [Examples](../../../QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+## Article 1942 branch coverage
+
+| Lease classification | Reference event | Inclusive lead time | Lean evidence |
+|---|---|---|---|
+| Fixed term of at least 12 months, other than a room | Lease expiry | 3–6 calendar months | Selector example |
+| Fixed term under 12 months, other than a room | Lease expiry | 1–2 calendar months | Selector example |
+| Indeterminate term, other than a room | Proposed modification | 1–2 calendar months | Selector example |
+| Room lease with a fixed term | Lease expiry | 10–20 days | Selector examples on both sides of the 12-month cutoff |
+| Room lease with an indeterminate term | Proposed modification | 10–20 days | Selector example |
+| Room classification missing | Pending fact | — | Missing-fact example |
+| Lease term classification missing | Pending fact | — | Missing-fact example |
+
+The model accepts an already classified lease for which article 1942 applies. The Boolean lead-time check is proved equivalent to the inclusive interval proposition for every window. Sample checks cover 9, 10, 20, and 21 days and a negative lead time. `lake build` compiles the model, theorem, and examples with Lean 4.19.0. [Model](../../../QuebecLaw/ResidentialLease/Notice.lean) · [Examples](../../../QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+The Tribunal administratif du logement's table confirmed the windows and reference events on December 9, 2026. The bilingual article text in the December 8 statutes archive confirms the numerical bounds in all categories and the expiry reference for fixed terms. For indeterminate leases, the model uses the Tribunal’s proposed-modification reference event. The amendment history, effective interval, and transitional applicability still need verification. [Archive provenance](../../../inventory/README.md#civil-code-of-québec-article-inventory) · [Civil Code, art. 1942](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1942) · [Tribunal notice periods](https://www.tal.gouv.qc.ca/en/renewal-of-the-lease-and-fixing-of-rent/changing-a-condition-of-the-lease#table)
+
+## Calendar-date calculation
+
+The date query selects lease expiry or proposed modification from supplied
+facts and reports a missing anchor when needed. It subtracts days or calendar
+months from that anchor to compute inclusive bounds. The month calculation
+uses the corresponding day in the target month or that month's last day
+when the day number is absent. This clipping convention and the supplied
+anchor date are assumptions awaiting legal review. Lean checks date inclusion
+against the inclusive interval proposition and checks examples for leap and
+non-leap February, year crossings, both boundary dates and their adjacent
+dates, anchor selection, and missing input. [Date model](../../../QuebecLaw/ResidentialLease/NoticeDates.lean)
+· [Examples](../../../QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+## Open work in the pilot
+
+| Item | Status | Evidence required to close |
+|---|---|---|
+| Official text and version | In progress | The bilingual source and archive hash are recorded. Verify the effective interval and applicable amendments or transitional provisions. |
+| Applicability and lease classification | Pending | Identify governing provisions and encode when the input lease and proposed modification fall under the rule. Check the 12-month classification boundary from concrete lease dates. |
+| Date calculation | Provisional implementation verified | Confirm the legal calendar-month computation, which date represents expiry, and any applicable adjustments for holidays or other deadline rules. |
+| Notice delivery and validity | Pending | Inventory related provisions and identify which date counts, what constitutes delivery, and which validity questions belong to the query. |
+| Historical rules | Pending | Record available versions and applicability. Add a version-sensitive example if the sourced rules differ in a way that changes the result. |
+| Legal review | Pending | Record a Québec jurist's review of the statutory interpretation, applicability, and examples. |
+
+## Article 1943 content coverage
+
+| Requirement | What the model checks |
+|---|---|
+| Rights and remedies and prescribed particulars | Requires separately classified facts for article 1945, article 1947, and the applicable regulatory particulars. |
+| Proposed term | Requires the proposed term when a term change is proposed. |
+| Proposed rent increase | Accepts the new rent in dollars, the increase in dollars, or the increase as a percentage of current rent. |
+| Percentage of rent to be determined | Requires that an application to fix or review that rent was already filed. |
+
+The Boolean check is proved equivalent to the modeled proposition. Checked
+examples include missing required content, the three ordinary rent expressions,
+and the filing condition. The bilingual XML export records `20241226` as the
+article’s `date-eev` in both languages. The model relies on classified facts
+about the document. The regulatory particulars, historical applicability, and legal review remain open. The partial models
+of articles 1945 and 1947 are tracked above.
+[Article 1943](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1943)
+· [Model](../../../QuebecLaw/ResidentialLease/NoticeContent.lean)
+· [Examples](../../../QuebecLaw/ResidentialLease/NoticeExamples.lean)
+
+## Articles 1945 and 1947 response coverage
+
+| Provision | Mechanically checked scope | Open work |
+|---|---|---|
+| 1945 | A qualifying notice with no timely effective response leads to deemed agreement. A timely notice to vacate is distinguished from an objection. An objection branches by applicability of the article 1955 exception, including an unknown assessment. | Compute the one-month response deadline, verify service and notice validity, and establish whether the article 1955 exception may be invoked. |
+| 1947 | For an eligible modification objection or refusal to vacate after a qualifying sublease, no timely application by expiry of the filing period results in renewal on the same conditions. A termination application dismissed after expiry of the modification notice period results in renewal and a one-month period from final judgment to seek new rent. | Calculate calendar deadlines from objection, refusal, and final judgment. Assess access to remedies, service, and how the branches apply to a combined proceeding. |
+
+The December 8, 2026 XML export records `19990401` for article 1945 in both
+languages and `20240221` (French) and `20260224` (English) for article 1947.
+These are publisher metadata. The checked cases use classified facts, and
+version applicability and Québec jurist review are pending.
+[Article 1945](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1945)
+· [Article 1947](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1947)
+· [Model](../../../QuebecLaw/ResidentialLease/RenewalResponse.lean)
+· [Examples](../../../QuebecLaw/ResidentialLease/NoticeExamples.lean)

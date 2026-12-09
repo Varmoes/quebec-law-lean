@@ -47,7 +47,7 @@ Québec dataset *Lois et règlements codifiés du Québec*, retrieved December 9
 Reconciliation against the full live LégisQuébec listings remains pending.
 Other open collections include annual and uncodified Acts, historical versions
 beyond this edition, municipal bylaws, applicable federal and constitutional
-rules, and case law. The [coverage register](../COVERAGE.md) tracks
+rules, and case law. The [coverage wiki index](../coverage/README.md) tracks
 provision-level indexing and formalization.
 
 ## Civil Code of Québec article inventory
