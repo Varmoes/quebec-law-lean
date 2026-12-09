@@ -2,20 +2,20 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-11-articles.csv)
 
-The wiki accounts for the first 233 of 482 numbered section entries in the
-December 2026 export, through section 109. It records 205 mechanically
-checked partial models, 27 repealed entries and one replaced entry. This covers
-all of Title I and the first 12 entries of Title II. The
-[preamble](preamble.md) has a separate partial model.
+The wiki accounts for the first 379 of 482 numbered section entries in the
+December 2026 export, through section 165.19. It records 331 mechanically
+checked partial models, 41 repealed entries and seven replaced entries. This
+covers Titles I, II, II.1, II.2 and III and the first five entries of Title III.1.
+The [preamble](preamble.md) has a separate partial model.
 
 | Title | Indexed sections | Partial Lean models |
 |---|---:|---:|
 | I. Status of the French language | 221 | 205 |
-| II. Linguistic officialization, toponymy, civil administration compliance and francization | 95 | 0 |
-| II.1. Minister of the French Language and Ministère de la Langue française | 29 | 0 |
-| II.2. Francisation Québec | 4 | 0 |
-| III. Office québécois de la langue française | 25 | 0 |
-| III.1. Complaints, disclosures, protection measures, inspections, investigations and remedial measures | 31 | 0 |
+| II. Linguistic officialization, toponymy, civil administration compliance and francization | 95 | 67 |
+| II.1. Minister of the French Language and Ministère de la Langue française | 29 | 25 |
+| II.2. Francisation Québec | 4 | 4 |
+| III. Office québécois de la langue française | 25 | 25 |
+| III.1. Complaints, disclosures, protection measures, inspections, investigations and remedial measures | 31 | 5 |
 | IV. French Language Commissioner | 36 | 0 |
 | V. Penal provisions and other sanctions | 34 | 0 |
 | VI. Transitional and miscellaneous provisions | 7 | 0 |
@@ -35,6 +35,13 @@ all of Title I and the first 12 entries of Title II. The
 - [Education language policies, integration and statutory priority](education-policies-and-common-language.md) (sections 88.2–88.16)
 - [Bilingual texts, publication and interpretation](bilingual-texts-and-interpretation.md) (sections 89–92)
 - [General rules and Indigenous exemptions](general-rules-and-indigenous-exemptions.md) (sections 93–109)
+- [Terminology, toponymy and administrative compliance](terminology-toponymy-and-compliance.md) (sections 110–128.8)
+- [Compliance programs and enterprise francization](compliance-programs-and-francization.md) (sections 129–140)
+- [Enterprise francization programs and oversight](francization-programs-and-oversight.md) (sections 141–154.1)
+- [Minister and Ministère de la Langue française](french-language-ministry.md) (sections 155–156.10)
+- [Departmental authority, linguistic heritage and Francisation Québec](department-heritage-and-francisation.md) (sections 156.11–156.26)
+- [Office québécois de la langue française governance and reporting](office-governance-and-reporting.md) (sections 157–165.14)
+- [Language complaint intake and referral](complaint-intake-and-referral.md) (sections 165.15–165.19)
 
 Later sections are indexed. The three schedules, historical versions,
 version applicability and legal review remain open.

@@ -28,7 +28,7 @@
 | Civil Code of Québec, preliminary and final provisions and historical versions | Partial Lean models | The wiki covers the 3,524 article entries across the ten books in the December 2026 export. It also records partial models for the preliminary and final provisions. Historical text, transition rules and provision-level version applicability remain open. |
 | Code of Civil Procedure | Partial Lean models | The [procedure wiki](civil-procedure/README.md) accounts for all 876 numbered article entries and has a separate partial model for the preliminary provision. It also tracks all 31 articles of Schedule I. Treaty implementation, historical versions and legal review remain open. |
 | Charter of human rights and freedoms | Partial Lean models | The [Charter wiki](charter-rights/README.md) accounts for all 162 numbered section entries and tracks the preamble and three schedules separately. Version applicability and legal review remain open. |
-| Charter of the French language | Partial Lean models | The [French language Charter wiki](french-language/README.md) tracks the preamble and the first 233 of 482 indexed sections. |
+| Charter of the French language | Partial Lean models | The [French language Charter wiki](french-language/README.md) tracks the preamble and the first 379 of 482 indexed sections. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

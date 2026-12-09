@@ -377,4 +377,11 @@ roots = [
   "QuebecLaw.FrenchLanguage.EducationPoliciesAndCommonLanguageExamples",
   "QuebecLaw.FrenchLanguage.BilingualTextsAndInterpretationExamples",
   "QuebecLaw.FrenchLanguage.GeneralRulesAndIndigenousExemptionsExamples",
+  "QuebecLaw.FrenchLanguage.TerminologyToponymyAndComplianceExamples",
+  "QuebecLaw.FrenchLanguage.ComplianceProgramsAndFrancizationExamples",
+  "QuebecLaw.FrenchLanguage.FrancizationProgramsAndOversightExamples",
+  "QuebecLaw.FrenchLanguage.FrenchLanguageMinistryExamples",
+  "QuebecLaw.FrenchLanguage.DepartmentHeritageAndFrancisationExamples",
+  "QuebecLaw.FrenchLanguage.OfficeGovernanceAndReportingExamples",
+  "QuebecLaw.FrenchLanguage.ComplaintIntakeAndReferralExamples",
 ]
