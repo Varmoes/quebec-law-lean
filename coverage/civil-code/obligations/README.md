@@ -2,11 +2,11 @@
 
 [Civil Code](../README.md) · [Coverage home](../../README.md)
 
-The 331 articles in the current scope (1371–1700, including article 1603.1) are indexed and have
+The 338 articles in the current scope (1371–1707, including article 1603.1) are indexed and have
 partial, mechanically checked Lean models. This covers the general provisions,
 contract classification and formation, interpretation, effects, civil liability, management of another’s affairs, unjust enrichment,
 obligation modalities, payment, performance remedies, assignment, novation,
-extinction, and the initial restitution rules.
+extinction, and restitution.
 
 ## Topics
 
@@ -40,7 +40,7 @@ extinction, and the initial restitution rules.
 - [Effects of novation, payment delegation, and compensation](novation-delegation-and-compensation.md) (articles 1665–1676)
 - [Compensation, confusion, and release](compensation-confusion-and-release.md) (articles 1677–1688)
 - [Release, impossibility, and restitution](extinction-and-restitution.md) (articles 1689–1700)
+- [Restitution of prestations](restitution-effects.md) (articles 1701–1707)
 
-Further restitution and other obligation rules, applicability across versions,
-and legal review remain open. See [general leases](../general-leases/README.md)
+Applicability across versions and legal review remain open. See [general leases](../general-leases/README.md)
 for rules specific to lease contracts.

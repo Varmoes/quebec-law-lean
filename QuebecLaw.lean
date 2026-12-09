@@ -66,3 +66,8 @@ import QuebecLaw.Obligations.SubrogationAndNovation
 import QuebecLaw.Obligations.NovationDelegationAndCompensation
 import QuebecLaw.Obligations.CompensationConfusionAndRelease
 import QuebecLaw.Obligations.ExtinctionAndRestitution
+import QuebecLaw.Obligations.RestitutionAndSaleFormation
+import QuebecLaw.Obligations.SaleDeliveryAndTitle
+import QuebecLaw.Obligations.SaleWarranties
+import QuebecLaw.Obligations.SaleRemediesAndInstalments
+import QuebecLaw.Obligations.RepossessionRedemptionAndAuctions

@@ -51,4 +51,9 @@ roots = [
   "QuebecLaw.Obligations.NovationDelegationAndCompensationExamples",
   "QuebecLaw.Obligations.CompensationConfusionAndReleaseExamples",
   "QuebecLaw.Obligations.ExtinctionAndRestitutionExamples",
+  "QuebecLaw.Obligations.RestitutionAndSaleFormationExamples",
+  "QuebecLaw.Obligations.SaleDeliveryAndTitleExamples",
+  "QuebecLaw.Obligations.SaleWarrantiesExamples",
+  "QuebecLaw.Obligations.SaleRemediesAndInstalmentsExamples",
+  "QuebecLaw.Obligations.RepossessionRedemptionAndAuctionsExamples",
 ]
