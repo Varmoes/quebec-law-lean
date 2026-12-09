@@ -354,4 +354,11 @@ roots = [
   "QuebecLaw.CharterRights.PoliticalRightsAndHearingsExamples",
   "QuebecLaw.CharterRights.DetentionAndTrialRightsExamples",
   "QuebecLaw.FinalProvisionsExamples",
+  "QuebecLaw.CharterRights.TrialSocialRightsAndRemediesExamples",
+  "QuebecLaw.CharterRights.PrimacyAndCommissionOrganizationExamples",
+  "QuebecLaw.CharterRights.CommissionComplaintsAndEqualAccessExamples",
+  "QuebecLaw.CharterRights.ProgramsAndTribunalOrganizationExamples",
+  "QuebecLaw.CharterRights.TribunalJurisdictionAndProcedureExamples",
+  "QuebecLaw.CharterRights.TribunalEnforcementAndFinalProvisionsExamples",
+  "QuebecLaw.CharterRights.PreambleExamples",
 ]

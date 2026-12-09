@@ -18,13 +18,15 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 |---|---:|---:|---:|
 | Civil Code of Québec | 3,524 | 68 | 3,456 |
 | Code of Civil Procedure | 876 | 1 | 823 |
-| Charter of human rights and freedoms | 162 | 0 | 45 |
-| **Total** | **4,562** | **69** | **4,324** |
+| Charter of human rights and freedoms | 162 | 2 | 156 |
+| **Total** | **4,562** | **71** | **4,435** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
-two omitted entries. Thirty-five additional partial models cover both codes’
-preliminary provisions, the Civil Code’s final provisions, and the Hague
-Service Convention’s 31 articles and final clause in Schedule I, for **4,359**
-partial models in total.
+two omitted entries. Three Québec Charter sections were replaced and one
+ceased to have effect.
+Thirty-nine additional partial models cover the two codes’ preliminary
+provisions, the Civil Code’s final provisions, the Hague Service Convention’s
+31 articles and final clause in Schedule I, and the Québec Charter’s preamble
+and three schedules. The project has **4,474** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
