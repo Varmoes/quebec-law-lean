@@ -18,6 +18,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act to establish the Administrative Labour Tribunal](administrative-labour-tribunal/README.md)
 - [Pay Equity Act](pay-equity/README.md)
 - [Act respecting collective agreement decrees](collective-agreement-decrees/README.md)
+- [Construction labour relations Act](construction-labour/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -37,7 +38,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | **Total** | Act to establish the Administrative Labour Tribunal | 284 | 1 | 155 |
 | Pay Equity Act | 177 | 24 | 149 |
 | Act respecting collective agreement decrees | 93 | 3 | 89 |
-| **7,797** | **629** | **6,772** |
+| Construction labour relations Act | 415 | 7 | 129 |
+| **8,212** | **636** | **6,901** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -48,11 +50,12 @@ The industrial accidents inventory also records 62 integrated amendments, 11 omi
 The Tribunal inventory also records 111 integrated amendments, 14 omissions and three entries with differing bilingual status markers.
 The Pay Equity Act inventory also records three integrated amendments and one omission.
 One collective agreement decrees provision ceased to have effect.
-Fifty-eight additional partial models cover the two codes’ preliminary
+The construction labour relations inventory also records 29 replacements.
+Fifty-nine additional partial models cover the two codes’ preliminary
 provisions, the Civil Code’s final provisions, the Hague Service Convention’s
 31 articles and final clause in Schedule I, the Québec Charter’s preamble
 and three schedules, the Charter of the French language’s preamble and three schedules, and
-both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act and the Act respecting collective agreement decrees.
-The project has **6,830** partial models in total.
+both Interpretation Act schedules and the repeal schedules of the Labour Code, the Act respecting labour standards and the Act respecting occupational health and safety, seven schedules of the Act respecting industrial accidents and occupational diseases, Schedule I of the Act to establish the Administrative Labour Tribunal, and the repeal schedules of the Pay Equity Act, the Act respecting collective agreement decrees and the construction labour relations Act.
+The project has **6,960** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

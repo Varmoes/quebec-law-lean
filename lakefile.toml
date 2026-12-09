@@ -526,4 +526,12 @@ roots = [
   "QuebecLaw.CollectiveAgreementDecrees.PrescriptionScopeAndOffencesExamples",
   "QuebecLaw.CollectiveAgreementDecrees.DecreeOffencesAndProceedingsExamples",
   "QuebecLaw.CollectiveAgreementDecrees.RepealScheduleExamples",
+  "QuebecLaw.ConstructionLabour.DefinitionsAndCommissionBoardExamples",
+  "QuebecLaw.ConstructionLabour.CommissionGovernanceAndInspectionExamples",
+  "QuebecLaw.ConstructionLabour.WorkResumptionAndReportingExamples",
+  "QuebecLaw.ConstructionLabour.CommissionAuditAndTrainingExamples",
+  "QuebecLaw.ConstructionLabour.BenefitsAndLabourRelationsCommitteesExamples",
+  "QuebecLaw.ConstructionLabour.ConstructionScopeAndKahnawakeExamples",
+  "QuebecLaw.ConstructionLabour.TribunalVisitsAndAssociationElectionsExamples",
+  "QuebecLaw.ConstructionLabour.RepealSchedulesExamples",
 ]

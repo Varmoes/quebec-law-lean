@@ -248,3 +248,18 @@ cmp /tmp/d-2-articles.csv inventory/2026-12-08/d-2-articles.csv
 
 See the [collective agreement decrees coverage wiki](../coverage/collective-agreement-decrees/README.md)
 for provision-level models and the Repeal Schedule.
+
+## Construction labour relations Act section inventory
+
+The [bilingual section index](2026-12-08/r-20-articles.csv) lists all 415
+numbered entries of the Act respecting labour relations, vocational training
+and workforce management in the construction industry. The entries retain
+source order, publisher metadata and links for both language editions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-20 > /tmp/r-20-articles.csv
+cmp /tmp/r-20-articles.csv inventory/2026-12-08/r-20-articles.csv
+```
+
+See the [construction labour coverage wiki](../coverage/construction-labour/README.md)
+for modeled scope and remaining work.

@@ -37,6 +37,7 @@
 | Act to establish the Administrative Labour Tribunal | Partial Lean models | The [Tribunal wiki](administrative-labour-tribunal/README.md) accounts for all 284 numbered entries and Schedule I. |
 | Pay Equity Act | Partial Lean models | The [pay equity wiki](pay-equity/README.md) accounts for all 177 numbered entries and the Repeal Schedules. |
 | Act respecting collective agreement decrees | Partial Lean models | The [collective agreement decrees wiki](collective-agreement-decrees/README.md) accounts for all 93 numbered entries and the Repeal Schedule. |
+| Construction labour relations Act | Partial Lean models | The [construction labour wiki](construction-labour/README.md) accounts for the first 165 of 415 numbered entries and the Repeal Schedules. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
