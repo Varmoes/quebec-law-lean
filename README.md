@@ -21,8 +21,9 @@ applicable event. A Lean theorem connects that check to the inclusive bounds.
 
 The provision modeled is Civil Code of Québec article 1942. The windows and
 reference events were checked against the Tribunal administratif du logement
-notice table on December 9, 2026. Verification against an archived version of
-the Code and review by a Québec jurist are pending.
+notice table on December 9, 2026. The bilingual official XML export confirms
+the bounds and the fixed-term expiry reference. Version applicability and
+review by a Québec jurist are pending.
 [Code provision](https://www.legisquebec.gouv.qc.ca/en/document/cs/CCQ-1991#se:1942)
 · [Tribunal notice table](https://www.tal.gouv.qc.ca/en/renewal-of-the-lease-and-fixing-of-rent/changing-a-condition-of-the-lease#table)
 

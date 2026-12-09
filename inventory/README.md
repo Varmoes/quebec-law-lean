@@ -49,3 +49,43 @@ Other open collections include annual and uncodified Acts, historical versions
 beyond this edition, municipal bylaws, applicable federal and constitutional
 rules, and case law. The [coverage register](../COVERAGE.md) tracks
 provision-level indexing and formalization.
+
+## Civil Code of Québec article inventory
+
+The [bilingual article index](2026-12-08/ccq-1991-articles.csv) lists all 3,524
+article entries in the ten books of the Civil Code in this export. It joins
+the French and English XML by article code and preserves the book number,
+printed labels, and language-specific XML IDs and `date-eev` attributes.
+Those dates are publisher metadata. Determining when a provision applies
+requires checking the applicable version and transitional rules. The index
+follows the source order and includes any repealed article entries present in
+the XML. It covers article entries in the Code body. The preliminary provision,
+subsections, and historical versions are outside this index.
+
+| Book | Subject | Indexed articles |
+|---:|---|---:|
+| 1 | Persons | 431 |
+| 2 | The family | 410 |
+| 3 | Successions | 294 |
+| 4 | Property | 497 |
+| 5 | Obligations | 1,298 |
+| 6 | Prior claims and hypothecs | 178 |
+| 7 | Evidence | 75 |
+| 8 | Prescription | 60 |
+| 9 | Publication of rights | 174 |
+| 10 | Private international law | 107 |
+
+To regenerate the index from the statutes archive linked above, verify the
+archive SHA-256 and run the extractor with Python 3 from the repository root.
+
+```sh
+sha256sum 20261208_lois.zip
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip > /tmp/ccq-1991-articles.csv
+cmp /tmp/ccq-1991-articles.csv inventory/2026-12-08/ccq-1991-articles.csv
+```
+
+Expected archive SHA-256
+`7af68910128b838885cb4858437729503db5b4c711df1d2425b051e299e613e3`.
+The bilingual article index contains metadata only. To inspect the official
+text for this edition, read the `CCQ-1991_FR.xml` and `CCQ-1991_EN.xml`
+members of the statutes archive. The links in the CSV point to the live Code.
