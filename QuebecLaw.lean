@@ -2043,3 +2043,9 @@ import QuebecLaw.PrivateEducation.Provisions123To183
 import QuebecLaw.PrivateEducation.Provisions184To243
 import QuebecLaw.PrivateEducation.RegulationR3
 import QuebecLaw.PublicEducation.Schedules
+import QuebecLaw.PublicEducation.Provisions001To050
+import QuebecLaw.PublicEducation.Provisions051To100
+import QuebecLaw.PublicEducation.Provisions101To150
+import QuebecLaw.PublicEducation.Provisions151To200
+import QuebecLaw.PublicEducation.Provisions201To250
+import QuebecLaw.PublicEducation.Provisions251To300

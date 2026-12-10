@@ -508,8 +508,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting financial assistance for education expenses | 77 | 7 | 65 |
 | Act respecting private education (former chapter E-9) | 89 | 1 | 87 |
 | Act respecting private education | 243 | 5 | 216 |
-| Education Act | 1126 | 0 | 0 |
-| **Total** | **47,307** | **6,442** | **34,059** |
+| Education Act | 1126 | 46 | 245 |
+| **Total** | **47,307** | **6,488** | **34,304** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1125,6 +1125,8 @@ The [private schools regulation register](private-education/regulation-r3.md) re
 
 The [Education Act consolidation repeal schedule](public-education/schedules.md) has a checked partial model.
 
-The project has **40,992** partial models in total.
+The [Education Act register](public-education/README.md) reviews positions 1–300 of 1,126 and links the bilingual index of the full chapter.
+
+The project has **41,237** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

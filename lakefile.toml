@@ -2028,4 +2028,10 @@ roots = [
   "QuebecLaw.PrivateEducation.Provisions184To243Examples",
   "QuebecLaw.PrivateEducation.RegulationR3Examples",
   "QuebecLaw.PublicEducation.SchedulesExamples",
+  "QuebecLaw.PublicEducation.Provisions001To050Examples",
+  "QuebecLaw.PublicEducation.Provisions051To100Examples",
+  "QuebecLaw.PublicEducation.Provisions101To150Examples",
+  "QuebecLaw.PublicEducation.Provisions151To200Examples",
+  "QuebecLaw.PublicEducation.Provisions201To250Examples",
+  "QuebecLaw.PublicEducation.Provisions251To300Examples",
 ]
