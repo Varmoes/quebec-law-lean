@@ -1937,4 +1937,5 @@ roots = [
   "QuebecLaw.QuebecFlagAndEmblems.SchedulesExamples",
   "QuebecLaw.RegulationsAct.SchedulesExamples",
   "QuebecLaw.RegulationsAct.Provisions001To033Examples",
+  "QuebecLaw.OfficialLegalCompilation.Provisions001To018Examples",
 ]

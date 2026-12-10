@@ -1952,3 +1952,4 @@ import QuebecLaw.HistoricalFloralEmblem.Schedules
 import QuebecLaw.QuebecFlagAndEmblems.Schedules
 import QuebecLaw.RegulationsAct.Schedules
 import QuebecLaw.RegulationsAct.Provisions001To033
+import QuebecLaw.OfficialLegalCompilation.Provisions001To018
