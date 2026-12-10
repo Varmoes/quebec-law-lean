@@ -5,3 +5,13 @@
 The paired June 12, 2026 XML editions of C-19 contain 1,291 numbered entries and 39 [form and schedule entries](schedules.md). The October 15, 2026 status lists give code J, while the December 2026 catalogs append a repeal label. Applicable versions and the publisher metadata discrepancy require independent verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-19) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-19)
 
 The December 2026 regulations archive contains C-19, r. 3, documented in the [legacy construction regulation register](../municipal-contracts/legacy-construction-regulation.md). The [municipal contracting regulations register](../municipal-contracts/regulations.md) tracks C-19, r. 5 and its Gazette revocations, with its original text absent from the December XML export. The [Cree and Naskapi village law register](../cree-naskapi-villages/README.md) records its embedded historical adaptations of the Cities and Towns Act. The baseline versions incorporated into that chapter remain open.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Municipal scope, interpretation and charter powers](positions-001-035.md), positions 1–35 | 35 | 15 | 20 | 0 |
+| [Municipal property, agreements and State land](positions-036-070.md), positions 36–70 | 35 | 22 | 11 | 2 |
+| [Municipal public domain and council powers](positions-071-105.md), positions 71–105 | 35 | 9 | 25 | 1 |
+| [Mayoral duties, historical pensions and committees](positions-106-140.md), positions 106–140 | 35 | 11 | 24 | 0 |
+| [Executive committee and municipal officers and employees](positions-141-175.md), positions 141–175 | 35 | 29 | 5 | 1 |
+| [City clerks, treasurers and chief auditors](positions-176-210.md), positions 176–210 | 35 | 31 | 3 | 1 |
+| **Total** | **210 / 1291** | **117** | **88** | **5** |

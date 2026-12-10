@@ -1367,4 +1367,10 @@ roots = [
   "QuebecLaw.MunicipalContracts.InvitationAndDirectAwards2026Examples",
   "QuebecLaw.MunicipalContracts.SupplyAmendments2026Examples",
   "QuebecLaw.CitiesAndTowns.RepealScheduleExamples",
+  "QuebecLaw.CitiesAndTowns.Provisions001To035Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions036To070Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions071To105Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions106To140Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions141To175Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions176To210Examples",
 ]
