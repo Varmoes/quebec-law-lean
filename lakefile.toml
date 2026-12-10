@@ -2388,4 +2388,6 @@ roots = [
   "QuebecLaw.CreeHealthServices.Provisions201To302Examples",
   "QuebecLaw.CreeHealthServices.Provisions101To200Examples",
   "QuebecLaw.CreeHealthServices.Provisions001To100Examples",
+  "QuebecLaw.PublicHealth.RepealSchedulesExamples",
+  "QuebecLaw.HealthInsurance.RepealSchedulesExamples",
 ]

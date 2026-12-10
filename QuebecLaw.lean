@@ -2403,3 +2403,5 @@ import QuebecLaw.InuitNaskapiHealthServices.SeniorsResidence
 import QuebecLaw.CreeHealthServices.Provisions201To302
 import QuebecLaw.CreeHealthServices.Provisions101To200
 import QuebecLaw.CreeHealthServices.Provisions001To100
+import QuebecLaw.PublicHealth.RepealSchedules
+import QuebecLaw.HealthInsurance.RepealSchedules
