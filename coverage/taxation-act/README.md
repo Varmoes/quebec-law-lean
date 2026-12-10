@@ -4,6 +4,8 @@
 
 Both archived XML editions carry the publisher date January 1, 2026. The publisher status lists give code J and an update date of October 15, 2026. The catalogue labels the Act repealed. Confirm operative provisions and commencement independently when applying the models. The paired inventory records 8,778 numbered entries in archive order.
 
+Every numbered entry in the paired archive has a coverage record. The 24 other dispositions are 21 replacements, two entries marked “Not revised,” and one cessation of effect. The recorded publisher dates differ between French and English on 84 entries. The batch pages identify the applicable sources, modeled rules, and remaining gaps. Full rule coverage, historical applicability, and independent legal review remain open.
+
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–90](positions-001-090.md) | 90 | 85 | 5 | 0 |
@@ -59,8 +61,9 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [7741–8040](positions-7741-8040.md) | 300 | 254 | 46 | 0 |
 | [8041–8290](positions-8041-8290.md) | 250 | 245 | 5 | 0 |
 | [8291–8440](positions-8291-8440.md) | 150 | 147 | 3 | 0 |
+| [8441–8640](positions-8441-8640.md) | 200 | 137 | 49 | 14 |
 | [8641–8660](positions-8641-8660.md) | 20 | 20 | 0 | 0 |
 | [8661–8687](positions-8661-8687.md) | 27 | 27 | 0 | 0 |
 | [8688–8705](positions-8688-8705.md) | 18 | 17 | 1 | 0 |
 | [8706–8778](positions-8706-8778.md) | 73 | 13 | 59 | 1 |
-| **Reviewed total** | **8578 / 8,778** | **6072** | **2496** | **10** |
+| **Reviewed total** | **8778 / 8,778** | **6209** | **2545** | **24** |
