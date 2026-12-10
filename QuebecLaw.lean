@@ -2000,3 +2000,4 @@ import QuebecLaw.HistoricalRegionsMinistry.Provisions001To038
 import QuebecLaw.HistoricalRegionsMinistry.Provisions039To076
 import QuebecLaw.HistoricalGreaterMontrealMinistry.Preamble
 import QuebecLaw.TerritorialVitality.Preamble
+import QuebecLaw.HistoricalEconomicDevelopmentMinistry.ResearchFundSignature

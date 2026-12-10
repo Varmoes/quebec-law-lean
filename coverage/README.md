@@ -1075,6 +1075,8 @@ The [Act respecting the Ministère des Régions register](historical-regions-min
 
 The [territorial vitality preamble](territorial-vitality/preamble.md) and [former Greater Montréal ministry preamble](historical-greater-montreal-ministry/preamble.md) each have a checked partial model.
 
-The project has **40,142** partial models in total.
+The [historical research fund signature regulation](historical-economic-development-ministry/research-fund-signature.md) has 13 checked partial models and one omission.
+
+The project has **40,155** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

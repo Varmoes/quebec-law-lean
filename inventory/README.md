@@ -2059,3 +2059,10 @@ The [M-15.1.0.1 bilingual index](2026-12-08/m-15.1.0.1-articles.csv) records 221
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-15.1.0.1 --chapter-only > /tmp/m-15.1.0.1-articles.csv
 cmp /tmp/m-15.1.0.1-articles.csv inventory/2026-12-08/m-15.1.0.1-articles.csv
 ```
+
+The [M-30.01, r. 2.1 provision index](2026-12-08/m-30.01-r.2.1-articles.csv) preserves 14 French entries with empty English provision fields. See the [coverage register](../coverage/historical-economic-development-ministry/research-fund-signature.md) for the conflicting replacement notices.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument M-30.01,R.2.1 --regulation --chapter-only --include-unpaired > /tmp/m-30.01-r.2.1-articles.csv
+cmp /tmp/m-30.01-r.2.1-articles.csv inventory/2026-12-08/m-30.01-r.2.1-articles.csv
+```
