@@ -1179,4 +1179,7 @@ roots = [
   "QuebecLaw.FinancialDistribution.RepresentativeTrainingAndCertificationExamples",
   "QuebecLaw.FinancialDistribution.HistoricalDamageInsuranceTrainingExamples",
   "QuebecLaw.FinancialDistribution.AccountingAndRecordsRetentionExamples",
+  "QuebecLaw.FinancialDistribution.HistoricalCertificateQualificationsExamples",
+  "QuebecLaw.FinancialDistribution.HistoricalSecuritiesEthicsExamples",
+  "QuebecLaw.FinancialDistribution.OriginalAlternativeDistributionFormsExamples",
 ]
