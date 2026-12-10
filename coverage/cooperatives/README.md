@@ -19,10 +19,12 @@ The paired chapter XML entries dated February 24, 2026 contain 557 numbered entr
 | [Housing, student and work cooperatives](housing-student-and-work-cooperatives.md), positions 351–385 | 28 | 28 | 0 | 0 |
 | [Worker and solidarity cooperatives](worker-and-solidarity-cooperatives.md), positions 386–420 | 32 | 32 | 0 | 0 |
 | [Federation governance and penalties](federation-governance-and-penalties.md), positions 421–455 | 30 | 30 | 0 | 0 |
+| [Continuance and ministerial filings](continuance-and-ministerial-filings.md), positions 456–490 | 29 | 29 | 0 | 0 |
+| [Document corrections and transitions](document-corrections-and-transitions.md), positions 491–557 | 13 | 13 | 0 | 0 |
 | [Archive dispositions, positions 176–280](dispositions-176-280.md) | 4 | 0 | 4 | 0 |
 | [Archive dispositions, positions 281–385](dispositions-281-385.md) | 26 | 0 | 26 | 0 |
 | [Archive dispositions, positions 386–490](dispositions-386-490.md) | 14 | 0 | 13 | 1 |
 | [Archive dispositions, positions 491–557](dispositions-491-557.md) | 54 | 0 | 11 | 43 |
-| **Total** | **515 / 557** | **400** | **71** | **44** |
+| **Total** | **557 / 557** | **442** | **71** | **44** |
 
 The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model. The [regulation inventory](regulations.md) records the instrument in the bilingual XML export.

@@ -109,8 +109,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting financial services cooperatives | 955 | 83 | 799 |
 | Trust Companies and Savings Companies Act | 329 | 3 | 326 |
 | Real Estate Brokerage Act | 207 | 8 | 190 |
-| Cooperatives Act | 557 | 71 | 400 |
-| **Total** | **18,914** | **1,592** | **15,525** |
+| Cooperatives Act | 557 | 71 | 442 |
+| **Total** | **18,914** | **1,592** | **15,567** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -206,10 +206,10 @@ The trust companies register accounts for all 329 numbered entries. Three additi
 
 The [Real Estate Brokerage Act register](real-estate-brokerage/README.md) accounts for all 207 numbered entries. Fifty-one partial models cover the [original broker licence rules](real-estate-brokerage/original-broker-licence-rules.md).
 
-The [Cooperatives Act register](cooperatives/README.md) accounts for 515 of 557 numbered entries and includes a checked partial model for the repeal schedule.
+The [Cooperatives Act register](cooperatives/README.md) accounts for all 557 numbered entries and includes a checked partial model for the repeal schedule.
 
-Eight checked partial models cover the [financial statement schedule](cooperatives/schedule-one-financial-statements.md) in the Regulation under the Cooperatives Act.
+The [Regulation under the Cooperatives Act register](cooperatives/regulations.md) accounts for all 23 numbered sections and adds 18 checked partial models for the regulation and eight for its financial statements schedule.
 
-The project has **19,436** partial models in total.
+The project has **19,496** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
