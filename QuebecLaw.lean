@@ -779,3 +779,7 @@ import QuebecLaw.PenalProcedure.PenalAppealHearings
 import QuebecLaw.PenalProcedure.SearchAuthorizations
 import QuebecLaw.PenalProcedure.PenaltyNotices
 import QuebecLaw.PenalProcedure.TrialEvidenceAndFitness
+import QuebecLaw.PenalProcedure.SeizedProperty
+import QuebecLaw.PenalProcedure.StatementService
+import QuebecLaw.PenalProcedure.PreliminaryApplications
+import QuebecLaw.PenalProcedure.TrialAndJudgment

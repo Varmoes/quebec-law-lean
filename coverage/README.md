@@ -2,7 +2,7 @@
 
 [Recovery register](recovery.md) tracks restored regulations and their verification status.
 
-Updated December 9, 2026. The [provincial instrument inventory](../inventory/README.md)
+Updated December 10, 2026. The [provincial instrument inventory](../inventory/README.md)
 contains 1,004 statutes and 492 regulations from the December 8, 2026
 Données Québec export. Province-wide completion cannot yet be quantified.
 
@@ -72,8 +72,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Court Bailiffs Act | 38 | 0 | 29 |
 | Former Municipal Courts Act | 20 | 1 | 18 |
 | Jurors Act | 61 | 1 | 59 |
-| Code of Penal Procedure | 496 | 1 | 184 |
-| **Total** | **10,710** | **799** | **8,889** |
+| Code of Penal Procedure | 496 | 1 | 283 |
+| **Total** | **10,710** | **799** | **8,988** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -115,6 +115,6 @@ The court bailiff regulations add 80 checked numbered partial models and six che
 
 The Code of Penal Procedure has two checked partial schedule models. Its penal appeal regulation adds 82 checked numbered partial models.
 
-The project has **11,562** partial models in total.
+The project has **11,661** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
