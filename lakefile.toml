@@ -986,4 +986,9 @@ roots = [
   "QuebecLaw.FinancialSector.CompensationFundAndConsumerCouncilExamples",
   "QuebecLaw.FinancialSector.SelfRegulatoryOrganizationsExamples",
   "QuebecLaw.FinancialSector.SchedulesExamples",
+  "QuebecLaw.FinancialSector.RecognizedOrganizationsAndTribunalExamples",
+  "QuebecLaw.FinancialSector.TribunalHearingsExamples",
+  "QuebecLaw.FinancialSector.TribunalDecisionsAndMemberTermsExamples",
+  "QuebecLaw.FinancialSector.TribunalAdministrationAndFundExamples",
+  "QuebecLaw.FinancialSector.TribunalSafeguardsAndAppealsExamples",
 ]

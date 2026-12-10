@@ -93,8 +93,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the protection of personal information in the private sector | 179 | 4 | 155 |
 | Act respecting health and social services information | 283 | 18 | 184 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
-| Act respecting the regulation of the financial sector | 938 | 67 | 163 |
-| **Total** | **15,010** | **1,177** | **12,191** |
+| Act respecting the regulation of the financial sector | 938 | 67 | 288 |
+| **Total** | **15,010** | **1,177** | **12,316** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -168,6 +168,6 @@ The credit assessment register also includes 54 partial models from three origin
 
 The financial sector register includes four checked partial schedule models. [Schedule coverage](financial-sector/schedules.md)
 
-The project has **15,596** partial models in total.
+The project has **15,721** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

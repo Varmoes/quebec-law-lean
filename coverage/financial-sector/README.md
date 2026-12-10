@@ -12,12 +12,18 @@ The September 1, 2026 French and English XML archives of chapter E-6.1 each cont
 | [Authority liability and finance](authority-liability-and-finance.md), positions 88–116 | 29 | 28 | 1 |
 | [Compensation fund and consumer council](compensation-fund-and-consumer-council.md), positions 117–145 | 29 | 28 | 1 |
 | [Self-regulatory organizations](self-regulatory-organizations.md), positions 146–174 | 29 | 29 | 0 |
+| [Recognized organizations and Tribunal jurisdiction](recognized-organizations-and-tribunal.md), positions 175–203 | 29 | 27 | 0 |
+| [Tribunal hearings](tribunal-hearings.md), positions 204–232 | 29 | 27 | 0 |
+| [Tribunal decisions and member terms](tribunal-decisions-and-member-terms.md), positions 233–261 | 29 | 29 | 0 |
+| [Tribunal administration and fund](tribunal-administration-and-fund.md), positions 262–290 | 29 | 29 | 0 |
+| [Tribunal safeguards and appeals](tribunal-safeguards-and-appeals.md), positions 291–303 | 13 | 13 | 0 |
 | [Archived amendment dispositions](amendments-300-449.md), positions 300–449 | 137 | 0 | 41 |
 | [Archived amendment dispositions](amendments-450-599.md), positions 450–599 | 147 | 0 | 9 |
 | [Archived amendment dispositions](amendments-600-749.md), positions 600–749 | 148 | 0 | 6 |
 | [Archived amendment dispositions](amendments-750-894.md), positions 750–894 | 145 | 0 | 0 |
-| **Total** | **751 / 938** | **163** | **67** |
+| [Inoperative amendment provisions](inoperative-amendment-provisions.md), within positions 304–894 | 14 | 0 | 0 |
+| **Total** | **894 / 938** | **288** | **67** |
 
-The register also accounts for 464 integrated amendments and 57 omissions. Each of the [four schedules](schedules.md) has a checked partial model.
+The register also accounts for 464 integrated amendments, 57 omissions, four replacements, and 14 inoperative amendments. Each of the [four schedules](schedules.md) has a checked partial model.
 
 No regulation chapter under E-6.1 appears in the bilingual regulations export. Related instruments and independent legal review remain open.
