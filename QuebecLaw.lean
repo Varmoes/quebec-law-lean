@@ -1659,3 +1659,6 @@ import QuebecLaw.HistoricalTaxiTransport.Provisions133To197
 import QuebecLaw.HistoricalTaxiServices.Provisions001To063
 import QuebecLaw.HistoricalTaxiServices.Provisions064To126
 import QuebecLaw.HistoricalTaxiServices.Provisions127To188
+import QuebecLaw.HistoricalOffHighwayVehicles.Schedules
+import QuebecLaw.HistoricalOffHighwayVehicles.TrailSigns
+import QuebecLaw.RoadsAct.Schedules

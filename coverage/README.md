@@ -546,6 +546,6 @@ The [Act respecting transportation by taxi register](historical-taxi-transport/R
 
 The [Act respecting transportation services by taxi register](historical-taxi-services/README.md) accounts for all 188 numbered sections.
 
-The project has **31,600** partial models in total.
+The project has **31,612** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
