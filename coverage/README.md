@@ -672,8 +672,8 @@ The [Act respecting the forestry fund register](historical-forestry-fund/README.
 
 The [original 2017 forestry standards](forest-standards-2017/README.md) have 167 checked partial section models and thirteen checked partial schedule models.
 
-The [original 2018 forestry permits regulation](forestry-permits-2018/README.md) has 12 checked partial section models and 0 checked partial schedule models.
+The [original 2018 forestry permits regulation](forestry-permits-2018/README.md) has 36 checked partial section models and 2 checked partial schedule models.
 
-The project has **35,083** partial models in total.
+The project has **35,109** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

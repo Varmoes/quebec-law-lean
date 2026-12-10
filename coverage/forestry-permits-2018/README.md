@@ -9,4 +9,7 @@ Ministerial Order 2018-006 was published in the August 1, 2018 Gazette officiell
 | Topic | Checked partial models |
 | --- | ---: |
 | [Sections 1–12](sections-001-012.md) | 12 |
-| **Total** | **12 of 60 sections and 0 of 2 schedules** |
+| [Sections 13–24](sections-013-024.md) | 12 |
+| [Sections 25–36](sections-025-036.md) | 12 |
+| [Schedules](schedules.md) | 2 |
+| **Total** | **36 of 60 sections and 2 of 2 schedules** |
