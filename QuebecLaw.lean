@@ -1294,3 +1294,9 @@ import QuebecLaw.FarmLandAcquisition.Provisions024To046
 import QuebecLaw.FarmLandAcquisition.RegistrationAndSchedules
 import QuebecLaw.AgriculturalLand.AgriculturalLand2025Transitions
 import QuebecLaw.JamesBayLandRegime.RepealSchedule
+import QuebecLaw.JamesBayLandRegime.Provisions001To045
+import QuebecLaw.JamesBayLandRegime.Provisions046To090
+import QuebecLaw.JamesBayLandRegime.Provisions091To135
+import QuebecLaw.JamesBayLandRegime.Provisions136To180
+import QuebecLaw.JamesBayLandRegime.Provisions181To225
+import QuebecLaw.JamesBayLandRegime.Provisions226To279

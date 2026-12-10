@@ -123,8 +123,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting land use planning and development | 765 | 143 | 577 |
 | Act respecting the preservation of agricultural land and agricultural activities | 273 | 29 | 214 |
 | Act respecting the acquisition of farm land by non-residents | 46 | 1 | 43 |
-| Act respecting the land regime in the James Bay and New Québec territories | 279 | 0 | 0 |
-| **Total** | **22,087** | **2,311** | **17,525** |
+| Act respecting the land regime in the James Bay and New Québec territories | 279 | 0 | 277 |
+| **Total** | **22,087** | **2,311** | **17,802** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -258,8 +258,8 @@ The [non-resident farm land acquisition register](farm-land-acquisition/README.m
 
 Twelve checked partial models cover the original [2025 agricultural land transition and commencement clauses](agricultural-land/agricultural-land-2025-transitions.md).
 
-The [James Bay and New Québec land regime register](james-bay-land-regime/README.md) links the bilingual section inventory and a checked partial repeal schedule model.
+The [James Bay and New Québec land regime register](james-bay-land-regime/README.md) accounts for all 279 numbered entries and includes a checked partial repeal schedule model.
 
-The project has **22,422** partial models in total.
+The project has **22,699** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
