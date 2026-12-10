@@ -1521,3 +1521,4 @@ import QuebecLaw.LongueuilCharter.Provisions042To082
 import QuebecLaw.LongueuilCharter.Provisions083To123
 import QuebecLaw.LongueuilCharter.Provisions124To164
 import QuebecLaw.LongueuilCharter.Provisions165To205
+import QuebecLaw.LongueuilCharter.Schedules

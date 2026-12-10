@@ -1506,4 +1506,5 @@ roots = [
   "QuebecLaw.LongueuilCharter.Provisions083To123Examples",
   "QuebecLaw.LongueuilCharter.Provisions124To164Examples",
   "QuebecLaw.LongueuilCharter.Provisions165To205Examples",
+  "QuebecLaw.LongueuilCharter.SchedulesExamples",
 ]

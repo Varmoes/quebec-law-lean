@@ -372,6 +372,8 @@ The [urban agglomerations register](municipal-agglomerations/README.md) accounts
 
 The [Charter of Ville de Longueuil register](longueuil-charter/README.md) accounts for 205 of 205 numbered sections.
 
-The project has **28,155** partial models in total.
+The [Longueuil Charter schedule register](longueuil-charter/schedules.md) adds four checked partial schedule models.
+
+The project has **28,159** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
