@@ -1553,3 +1553,6 @@ import QuebecLaw.MunicipalEthics.Provisions037To071
 import QuebecLaw.MunicipalOfficerProtection.Provisions001To009
 import QuebecLaw.MunicipalRemuneration.Schedules
 import QuebecLaw.MunicipalIndustrialImmovables.Schedules
+import QuebecLaw.MunicipalRemuneration.Provisions001To036
+import QuebecLaw.MunicipalRemuneration.Provisions037To072
+import QuebecLaw.MunicipalRemuneration.Provisions073To108
