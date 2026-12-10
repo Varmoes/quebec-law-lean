@@ -2,7 +2,7 @@
 
 [Act index](README.md)
 
-The bilingual XML export contains one I-14.01 chapter entry. Both XML records are reference-only, redirect to the AMF, have no section or schedule elements and have a publisher date of July 3, 2017. That date is the archive metadata for the reference. The operative text and the broader regulation inventory require verification.
+The bilingual XML export contains one I-14.01 chapter entry. Both XML records are reference-only, redirect to the AMF, have no section or schedule elements and have a publisher date of July 3, 2017. That date is the archive metadata for the reference. The text of this instrument was verified separately from the original Gazette and the AMF consolidation. The broader regulation inventory remains to be reconciled.
 
 | Chapter | Instrument | Source coverage |
 | --- | --- | --- |
@@ -14,6 +14,7 @@ The AMF’s official French and English consolidations record amendments in forc
 
 | Version and scope | Partial models | Coverage |
 | --- | ---: | --- |
+| 2017 original, ss. 1–25 | 25 | [Customer collateral and intermediary obligations](customer-collateral-intermediaries.md) |
 | 2017 original, ss. 26–50 | 25 | [Clearing agency and collateral](clearing-agency-collateral.md) |
 | 2017 original, Appendix A and Forms F1/A1, F2/A2 and F3/A3 | 4 | [Appendix and reporting forms](original-customer-clearing-appendix-and-forms.md) |
 | 2022 amendment, M.O. I-14.01-2022-10 | 3 | [Quarterly reporting under s. 43 and Form F3/A3](customer-collateral-reporting-amendment.md), effective July 26, 2022 |

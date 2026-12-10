@@ -1050,3 +1050,4 @@ import QuebecLaw.Derivatives.ClearingAgencyCollateral
 import QuebecLaw.Derivatives.OriginalCustomerClearingAppendixAndForms
 import QuebecLaw.Derivatives.CustomerCollateralReportingAmendment
 import QuebecLaw.Derivatives.CustomerClearing2023Amendment
+import QuebecLaw.Derivatives.CustomerCollateralIntermediaries

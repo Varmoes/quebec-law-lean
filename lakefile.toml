@@ -1035,4 +1035,5 @@ roots = [
   "QuebecLaw.Derivatives.OriginalCustomerClearingAppendixAndFormsExamples",
   "QuebecLaw.Derivatives.CustomerCollateralReportingAmendmentExamples",
   "QuebecLaw.Derivatives.CustomerClearing2023AmendmentExamples",
+  "QuebecLaw.Derivatives.CustomerCollateralIntermediariesExamples",
 ]

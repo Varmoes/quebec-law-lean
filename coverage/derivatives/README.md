@@ -17,4 +17,4 @@ Both June 11, 2026 XML archives of I-14.01 contain 274 numbered entries and one 
 
 The 274 numbered entries also include 44 integrated amendments and four omissions. The [repeal schedule](repeal-schedule.md) has one checked partial model.
 
-The [regulation inventory](regulations.md) records the chapter’s single reference entry in the XML export.
+The [regulation inventory](regulations.md) links all 50 original Regulation 94-102 sections, its appendix and three forms, and five clauses of the two later amending orders.
