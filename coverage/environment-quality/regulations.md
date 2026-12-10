@@ -2,7 +2,7 @@
 
 [Act index](README.md) · [Archive and catalog sources](../../inventory/README.md#sources-and-remaining-inventory)
 
-The bilingual export contains 12 instruments classified under Q-2. The table records retained entries, including texts under historical citations. Paired values give French first. The applicable regulation and commencement notices require independent verification.
+The register accounts for all 650 numbered entries and 35 schedules in the 12 instruments classified under Q-2 in the bilingual export. It includes 563 checked partial models for numbered provisions and 21 for schedules. The table records retained entries, including texts under historical citations. Paired values give French first. The applicable regulation and commencement notices require independent verification.
 
 | Citation | Instrument | XML date | Numbered entries | Schedules | Catalog label | XML instrument disposition |
 | --- | --- | --- | ---: | ---: | --- | --- |
@@ -31,3 +31,7 @@ The [James Bay procedure and collection transition topic](james-bay-procedure-an
 - The [historical municipal recycling compensation](historical-municipal-recycling-compensation.md) topic accounts for all 47 r. 10 entries, with 40 historical partial models. The [original transition provisions](environmental-regulation-transitions.md) record the December 31, 2024 r. 10 repeal and saved obligations, plus the 2018 change from r. 21 to r. 4.01. They have eight checked partial models.
 - The [biomedical waste administration](biomedical-waste-administration.md) and [recordkeeping](biomedical-waste-recordkeeping.md) topics account for all 84 r. 12 entries, with 64 partial legal models, 19 revocations and one omission. The [schedule register](biomedical-waste-schedules.md) records three forms with outstanding PDF retrieval and one revoked schedule.
 - The [landfill offset eligibility](landfill-offset-eligibility.md) and [reporting](landfill-offset-reporting.md) topics account for all 64 r. 35.5 entries, with 62 partial models, one integrated amendment and one omission. The [appendix register](landfill-offset-schedules.md) has two additional partial models and two indexed PDF references.
+
+- The [water withdrawal authorizations](water-withdrawal-authorizations.md), [protection](water-withdrawal-protection.md) and [enforcement](water-withdrawal-enforcement.md) topics account for all 112 r. 35.2 entries, with 89 partial models, 22 revocations and one omission.
+- The [forest offset eligibility](forest-offset-eligibility.md), [accounting](forest-offset-accounting.md) and [reporting](forest-offset-reporting.md) topics account for all 121 r. 35.3.1 entries, with 120 partial models and one omission.
+- The [water and forest offset schedule register](water-and-forest-offset-schedules.md) accounts for all 13 schedules across rr. 35.2 and 35.3.1. Five have checked partial models. Eight are indexed pending source recovery or further modeling.

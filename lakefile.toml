@@ -1240,4 +1240,11 @@ roots = [
   "QuebecLaw.EnvironmentQuality.LandfillOffsetEligibilityExamples",
   "QuebecLaw.EnvironmentQuality.LandfillOffsetReportingExamples",
   "QuebecLaw.EnvironmentQuality.LandfillOffsetSchedulesExamples",
+  "QuebecLaw.EnvironmentQuality.WaterWithdrawalAuthorizationsExamples",
+  "QuebecLaw.EnvironmentQuality.WaterWithdrawalProtectionExamples",
+  "QuebecLaw.EnvironmentQuality.WaterWithdrawalEnforcementExamples",
+  "QuebecLaw.EnvironmentQuality.ForestOffsetEligibilityExamples",
+  "QuebecLaw.EnvironmentQuality.ForestOffsetAccountingExamples",
+  "QuebecLaw.EnvironmentQuality.ForestOffsetReportingExamples",
+  "QuebecLaw.EnvironmentQuality.WaterAndForestOffsetSchedulesExamples",
 ]
