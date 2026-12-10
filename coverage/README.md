@@ -596,6 +596,6 @@ The [Public Infrastructure Act register](public-infrastructure/README.md) accoun
 
 The [Public Administration Act register](public-administration/README.md) accounts for all 274 numbered sections.
 
-The project has **32,692** partial models in total.
+The project has **32,697** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

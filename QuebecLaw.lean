@@ -1701,3 +1701,5 @@ import QuebecLaw.PublicAdministration.Provisions001To046
 import QuebecLaw.PublicAdministration.Provisions047To092
 import QuebecLaw.PublicAdministration.Provisions093To138
 import QuebecLaw.PublicAdministration.Provisions231To274
+import QuebecLaw.FinancialAdministration.Schedules
+import QuebecLaw.HistoricalFinancialAdministration.Schedules

@@ -7,3 +7,5 @@ The paired March 1, 2002 XML editions of A-6 contain 160 numbered entries and on
 See also the [successor Financial Administration Act](../financial-administration/README.md).
 
 The regulation archive contains no entries filed under this chapter code.
+
+Both XML editions in this archive show disposition notices for every numbered entry. Earlier editions are needed to model the underlying numbered rules. The [repeal schedule](schedules.md) has a checked partial historical model.
