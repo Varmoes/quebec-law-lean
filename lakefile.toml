@@ -864,4 +864,11 @@ roots = [
   "QuebecLaw.HighwaySafety.VehicleMassAndExceptionsExamples",
   "QuebecLaw.HighwaySafety.HistoricalDriverHealthAssessmentsExamples",
   "QuebecLaw.AutomobileInsurance.SchedulesExamples",
+  "QuebecLaw.AutomobileInsurance.CoverageAndEntitlementExamples",
+  "QuebecLaw.AutomobileInsurance.IncomeReplacementExamples",
+  "QuebecLaw.AutomobileInsurance.CompensationAndDeathBenefitsExamples",
+  "QuebecLaw.AutomobileInsurance.BenefitsAndIndexationExamples",
+  "QuebecLaw.AutomobileInsurance.ClaimsAndPaymentsExamples",
+  "QuebecLaw.AutomobileInsurance.CoordinationAndReviewExamples",
+  "QuebecLaw.AutomobileInsurance.SubrogationAndOverlappingBenefitsExamples",
 ]

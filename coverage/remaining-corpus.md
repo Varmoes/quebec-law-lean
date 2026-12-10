@@ -58,7 +58,7 @@
 | Act respecting the Director of Criminal and Penal Prosecutions | Partial Lean models | The [public prosecutions wiki](public-prosecutions/README.md) accounts for all 103 numbered entries and all three schedules. |
 | Act respecting legal aid and the provision of certain other legal services | Partial Lean models | The [legal aid wiki](legal-aid/README.md) accounts for all 166 numbered entries and the Repeal Schedule. Both archived regulations are tracked, including their replacement notices. Successor regulations and independent legal review remain open. |
 | Highway Safety Code | Partial Lean models | The [Highway Safety Code wiki](highway-safety/README.md) accounts for all 1,251 numbered entries and the Repeal Schedules. The [regulation inventory](highway-safety/regulations.md) accounts for all 21 related chapters in the export. Applicable versions and independent legal review remain open. |
-| Automobile Insurance Act | Partial Lean models | The [automobile insurance wiki](automobile-insurance/README.md) links the 348-entry inventory and accounts for all four schedules. |
+| Automobile Insurance Act | Partial Lean models | The [automobile insurance wiki](automobile-insurance/README.md) accounts for 175 of 348 numbered entries and all four schedules. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

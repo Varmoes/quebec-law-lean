@@ -80,7 +80,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Director of Criminal and Penal Prosecutions | 103 | 0 | 54 |
 | Act respecting legal aid and the provision of certain other legal services | 166 | 12 | 153 |
 | Highway Safety Code | 1,251 | 166 | 1,058 |
-| **Total** | **12,230** | **979** | **10,460** |
+| Automobile Insurance Act | 348 | 10 | 153 |
+| **Total** | **12,578** | **989** | **10,613** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -134,6 +135,6 @@ All 21 archived Highway Safety Code regulations are accounted for, with 286 chec
 
 The Automobile Insurance Act has two checked partial schedule models and two repealed schedules.
 
-The project has **13,573** partial models in total.
+The project has **13,726** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
