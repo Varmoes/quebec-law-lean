@@ -15,11 +15,11 @@ example : oldAgeSecurityReductionWithinCap applicable True True 100 3500 :=
 example : ¬ section121ValuationDatePermitted applicable 20091214 :=
   fun h => (by decide : ¬ 20091214 < 20091214) h.2
 
-example : historicalDifferenceInstallment applicable True True 100 130 10 :=
-  ⟨trivial, trivial, trivial, by decide, by decide⟩
+example : historicalDifferenceInstallment applicable True 20170630 100 130 10 :=
+  ⟨trivial, by decide, by decide, trivial, by decide, by decide⟩
 
-example : ¬ historicalDifferenceInstallment applicable False True 100 130 10 :=
-  fun h => h.2.1
+example : ¬ historicalDifferenceInstallment applicable True 20181231 100 130 10 :=
+  fun h => (by decide : ¬ 20181231 < 20181231) h.2.2.1
 
 example : newPlanEarlierEffectiveDatePermitted applicable True True True 20160101 :=
   ⟨trivial, trivial, trivial, trivial, by decide, by decide⟩

@@ -367,19 +367,18 @@ def chapterXTransitionValuationRequired (c : Context)
 
 /-- Section 318.3. Captures initial 15-year bound. -/
 def olderDeficiencyAmortizationPeriodComplies (c : Context)
-    (technicalOrStabilization preDecember31_2016BeginsAtValuation fiscalYearEnd : Prop)
-    (yearsElapsed : Nat)
+    (technicalOrStabilization preDecember31_2016BeginsAtValuation endsAtFiscalYearEndWithin15Years : Prop)
     : Prop :=
   c.sectionApplies "318.3" ∧
-    (technicalOrStabilization ∧ preDecember31_2016BeginsAtValuation ∧ fiscalYearEnd ∧ yearsElapsed ≤ 15)
+    (technicalOrStabilization ∧ preDecember31_2016BeginsAtValuation ∧ endsAtFiscalYearEndWithin15Years)
 
 /-- Section 318.4. Captures exact one-third step in common monetary units. -/
 def historicalDifferenceInstallment (c : Context)
-    (beforeCessation qualifyingValuationAfterExclusions : Prop)
-    (previousRuleContributions adjustedContributions oneThirdDifference : Nat)
+    (qualifyingValuationAfterExclusions : Prop)
+    (applicableDateYYYYMMDD previousRuleContributions adjustedContributions oneThirdDifference : Nat)
     : Prop :=
   c.sectionApplies "318.4" ∧
-    (beforeCessation ∧ qualifyingValuationAfterExclusions ∧ previousRuleContributions < adjustedContributions ∧ 3 * oneThirdDifference = adjustedContributions - previousRuleContributions)
+    (20170101 ≤ applicableDateYYYYMMDD ∧ applicableDateYYYYMMDD < 20181231 ∧ qualifyingValuationAfterExclusions ∧ previousRuleContributions < adjustedContributions ∧ 3 * oneThirdDifference = adjustedContributions - previousRuleContributions)
 
 /-- Section 318.5. Captures general regulation-limited rule. -/
 def exemptPlan2016VersionApplies (c : Context)
