@@ -1964,3 +1964,4 @@ import QuebecLaw.HistoricalGovernmentAirService.Provisions021To040
 import QuebecLaw.HistoricalGovernmentAirService.Provisions041To060
 import QuebecLaw.HistoricalGovernmentCommunications.Schedules
 import QuebecLaw.HistoricalSharedServices.Schedules
+import QuebecLaw.HistoricalGovernmentCommunications.Provisions001To047
