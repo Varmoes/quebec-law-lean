@@ -91,8 +91,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting Access to documents held by public bodies and the Protection of personal information | 269 | 21 | 240 |
 | Act respecting the protection of personal information in the private sector | 179 | 4 | 155 |
 | Act respecting health and social services information | 283 | 18 | 184 |
-| Credit Assessment Agents Act | 116 | 2 | 3 |
-| **Total** | **14,072** | **1,108** | **11,924** |
+| Credit Assessment Agents Act | 116 | 2 | 57 |
+| **Total** | **14,072** | **1,108** | **11,978** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -162,6 +162,6 @@ Three implementation orders have checked partial models. [Health information ord
 
 The original health information application and governance regulations have 39 checked partial models. [Regulation coverage](health-information/regulations.md)
 
-The project has **15,267** partial models in total.
+The project has **15,321** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -7,6 +7,6 @@ Both April 2, 2026 XML snapshots for A-8.2 contain 116 numbered entries and no s
 | Topic | Entries recorded | Partial models | Repeals |
 | --- | ---: | ---: | ---: |
 | [Consequential amendments and administration](administration.md), ss. 107–116 | 10 | 3 | 2 |
-| **Total** | **10 / 116** | **3** | **2** |
+| **Total** | **64 / 116** | **57** | **2** |
 
 The register also accounts for four integrated amendments and one omission. No related regulation chapter appears under A-8.2 in the bilingual export. Verification of applicable versions, the subordinate instrument inventory, and independent legal review remain open.

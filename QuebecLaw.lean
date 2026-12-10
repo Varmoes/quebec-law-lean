@@ -982,3 +982,6 @@ import QuebecLaw.HealthInformation.ApplicationSafeguards
 import QuebecLaw.HealthInformation.GovernanceRegulationDuties
 import QuebecLaw.HealthInformation.GovernanceRegulationControls
 import QuebecLaw.CreditAssessment.Administration
+import QuebecLaw.CreditAssessment.DesignationAndProtectionMeasures
+import QuebecLaw.CreditAssessment.RequestsAndSupervision
+import QuebecLaw.CreditAssessment.ComplaintHandlingAndSupervision
