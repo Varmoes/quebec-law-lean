@@ -31,4 +31,6 @@ The December 2026 regulations archive contains C-19, r. 3, documented in the [le
 | [Business associations and municipal property and benefits](positions-701-735.md), positions 701–735 | 35 | 26 | 8 | 1 |
 | [Municipal benefits and joint damage insurance](positions-736-770.md), positions 736–770 | 35 | 20 | 15 | 0 |
 | [Intermunicipal agreements and former regional provisions](positions-771-805.md), positions 771–805 | 35 | 5 | 30 | 0 |
-| **Total** | **805 / 1291** | **312** | **486** | **7** |
+| [Intermunicipal agreements and management boards](positions-806-840.md), positions 806–840 | 35 | 34 | 1 | 0 |
+| [Intermunicipal management board finances and closure](positions-841-875.md), positions 841–875 | 35 | 34 | 1 | 0 |
+| **Total** | **875 / 1291** | **380** | **488** | **7** |

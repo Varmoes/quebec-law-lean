@@ -1384,4 +1384,6 @@ roots = [
   "QuebecLaw.CitiesAndTowns.Provisions701To735Examples",
   "QuebecLaw.CitiesAndTowns.Provisions736To770Examples",
   "QuebecLaw.CitiesAndTowns.Provisions771To805Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions806To840Examples",
+  "QuebecLaw.CitiesAndTowns.Provisions841To875Examples",
 ]
