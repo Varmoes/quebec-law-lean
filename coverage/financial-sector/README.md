@@ -28,4 +28,4 @@ The September 1, 2026 French and English XML archives of chapter E-6.1 each cont
 
 The register also accounts for 464 integrated amendments, 58 omissions, four replacements, and 14 inoperative amendments. Each of the [four schedules](schedules.md) has a checked partial model.
 
-No regulation chapter under E-6.1 appears in the bilingual regulations export. Related instruments and independent legal review remain open.
+No regulation chapter under E-6.1 appears in the bilingual regulations export. The [regulation inventory](regulations.md) records six instruments listed by the AMF. Applicable versions and independent legal review remain open.
