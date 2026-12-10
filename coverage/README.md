@@ -287,6 +287,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Civil Service Superannuation Plan (R-12)](civil-service-superannuation/README.md)
 - [Teachers Pension Plan (R-11)](teachers-pension/README.md)
 - [Government and Public Employees Retirement Plan](government-employees-retirement/README.md)
+- [Pension Plan of Management Personnel](management-personnel-pension/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -569,7 +570,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Civil Service Superannuation Plan (R-12) | 274 | 53 | 199 |
 | Teachers Pension Plan (R-11) | 199 | 24 | 162 |
 | Government and Public Employees Retirement Plan (R-10) | 627 | 115 | 463 |
-| **Total** | **54,516** | **7,343** | **40,122** |
+| Pension Plan of Management Personnel (R-12.1) | 552 | 0 | 0 |
+| **Total** | **55,068** | **7,343** | **40,122** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1249,6 +1251,8 @@ The [civil service pension schedules](civil-service-superannuation/schedules.md)
 
 The [R-10 schedules](government-employees-retirement/schedules.md) and [related regulation](government-employees-retirement/regulations.md) record eleven checked partial models.
 
-The project has **47,472** partial models in total.
+The [management personnel pension schedules](management-personnel-pension/schedules.md) and [supplementary benefits regulation](management-personnel-pension/regulations.md) record fifteen checked partial models.
+
+The project has **47,487** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
