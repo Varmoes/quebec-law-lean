@@ -2000,4 +2000,5 @@ roots = [
   "QuebecLaw.EducationMinistry.SchedulesExamples",
   "QuebecLaw.EducationMinistry.PreambleExamples",
   "QuebecLaw.UniversiteDuQuebec.SchedulesExamples",
+  "QuebecLaw.UniversityLevelInstitutions.Provisions001To018Examples",
 ]

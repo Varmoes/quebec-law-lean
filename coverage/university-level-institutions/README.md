@@ -9,3 +9,8 @@ Section 1(9) lists the Université du Québec and its constituent universities. 
 The [repeal schedule register](schedules.md) tracks the checked partial model.
 
 The regulations archive and paired catalogs contain no instrument filed under this chapter.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [University-level institutions, archive positions 1–18](positions-001-018.md), positions 1–18 | 18 | 13 | 0 | 5 |
+| **Total** | **18 / 18** | **13** | **0** | **5** |

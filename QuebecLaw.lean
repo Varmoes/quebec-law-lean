@@ -2015,3 +2015,4 @@ import QuebecLaw.UniversityLevelInstitutions.Schedules
 import QuebecLaw.EducationMinistry.Schedules
 import QuebecLaw.EducationMinistry.Preamble
 import QuebecLaw.UniversiteDuQuebec.Schedules
+import QuebecLaw.UniversityLevelInstitutions.Provisions001To018
