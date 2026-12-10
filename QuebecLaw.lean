@@ -871,3 +871,7 @@ import QuebecLaw.HighwaySafety.SwissAndAustrianLicenceExchange
 import QuebecLaw.HighwaySafety.LicenceAndBusReciprocity
 import QuebecLaw.HighwaySafety.DefenceDriverMemorandum
 import QuebecLaw.HighwaySafety.HistoricalLowSpeedPilot
+import QuebecLaw.HighwaySafety.VehicleLoadSchedules
+import QuebecLaw.HighwaySafety.VehicleDimensions
+import QuebecLaw.HighwaySafety.HistoricalDriverHealthScope
+import QuebecLaw.HighwaySafety.HistoricalDriverHealthConditions

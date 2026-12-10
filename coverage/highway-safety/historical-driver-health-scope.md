@@ -1,0 +1,34 @@
+# Former driver health standards and scope
+
+[Highway safety](README.md) · [Coverage home](../README.md)
+
+Archive positions 1–22 of C-24.2, r. 8 include 17 partial historical models and five revoked provisions. Both archive editions mark the regulation replaced effective October 18, 2015 by C-24.2, r. 40.1 under D. 511-2015 / O.C. 511-2015. The sections in this range carry the distinct publisher date September 1, 2012. The predicates require verification that this archived version governs the facts under any applicable transitional rules.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| C-24.2, r. 8, s. 1 | Partially modeled (historical) | `isNonArticulatedHeavyVehicle`. Models the non-articulated heavy vehicle definition. | `20120901` / `20120901` | `54166` / `54098` | Model articulated combinations and the private vehicle exclusion set. |
+| C-24.2, r. 8, s. 2 | Partially modeled (historical) | `isMostRestrictiveApplicableStandard`. Models priority over less restrictive applicable provisions. | `20120901` / `20120901` | `54167` / `54099` | Establish rankings and resolve tied restrictions. |
+| C-24.2, r. 8, s. 3 | Partially modeled (historical) | `visionAssessmentMeetsHistoricalStandard`. Models the two statutory assessment requirements as verified facts. | `20120901` / `20120901` | `54168` / `54100` | Link documentary proof to the specified historical methods. |
+| C-24.2, r. 8, s. 4 | Repealed | Both archived editions carry the revocation marker. | `20120901` / `20120901` | `54169` / `54101` | Recover the earlier operative provision if historical review requires it. |
+| C-24.2, r. 8, s. 5 | Partially modeled (historical) | `generalAcuityEssentiallyInconsistent`. Models the general road-vehicle acuity threshold. | `20120901` / `20120901` | `54170` / `54102` | Represent Snellen fractions and assessment evidence. |
+| C-24.2, r. 8, s. 6 | Partially modeled (historical) | `specifiedVehicleAcuityEssentiallyInconsistent`. Models the stricter threshold for enumerated vehicles. | `20120901` / `20120901` | `54171` / `54103` | Enumerate heavy vehicles, buses, emergency vehicles, minibuses and taxis. |
+| C-24.2, r. 8, s. 7 | Repealed | Both archived editions carry the revocation marker. | `20120901` / `20120901` | `54172` / `54104` | Recover the earlier operative provision if historical review requires it. |
+| C-24.2, r. 8, s. 8 | Partially modeled (historical) | `specifiedVehicleFieldEssentiallyInconsistent`. Models the three conjunctive limits for a covered vehicle. | `20120901` / `20120901` | `54173` / `54105` | Verify continuous fields in degrees and applicable vehicle classification. |
+| C-24.2, r. 8, s. 9 | Repealed | Both archived editions carry the revocation marker. | `20120901` / `20120901` | `54174` / `54106` | Recover the earlier operative provision if historical review requires it. |
+| C-24.2, r. 8, s. 10 | Partially modeled (historical) | `generalFieldEssentiallyInconsistent`. Models the combined horizontal and vertical threshold and the bilateral alternative. | `20120901` / `20120901` | `54175` / `54107` | Validate interpretation and support fractional degree values. |
+| C-24.2, r. 8, s. 11 | Repealed | Both archived editions carry the revocation marker. | `20120901` / `20120901` | `54176` / `54108` | Recover the earlier operative provision if historical review requires it. |
+| C-24.2, r. 8, s. 12 | Repealed | Both archived editions carry the revocation marker. | `20120901` / `20120901` | `54177` / `54109` | Recover the earlier operative provision if historical review requires it. |
+| C-24.2, r. 8, s. 13 | Partially modeled (historical) | `mustUseDrivingGlassesForFieldMeasurement`. Models the glasses requirement and private vehicle exception. | `20120901` / `20120901` | `54178` / `54110` | Verify historical power measurements and vehicle definitions. |
+| C-24.2, r. 8, s. 14 | Partially modeled (historical) | `colourVisionEssentiallyInconsistent`. Models the historical traffic-light recognition criterion. | `20120901` / `20120901` | `54179` / `54111` | Verify supporting assessment findings. |
+| C-24.2, r. 8, s. 15 | Partially modeled (historical) | `uncorrectedDiplopiaEssentiallyInconsistent`. Models the historical classification for uncorrected primary-position diplopia. | `20120901` / `20120901` | `54180` / `54112` | Verify assessment findings. English uses the unusual word “Incorrected”. French states “non corrigée”. |
+| C-24.2, r. 8, s. 16 | Partially modeled (historical) | `occludedDiplopiaEssentiallyInconsistent`. Models the alternative classification where the occluded eye is needed to meet the standards. | `20120901` / `20120901` | `54181` / `54113` | Link the class-specific vision requirements. |
+| C-24.2, r. 8, s. 17 | Partially modeled (historical) | `otherVisionReductionRelativelyInconsistent`. Models the residual relative inconsistency class. | `20120901` / `20120901` | `54182` / `54114` | Verify exclusion of conditions governed by earlier provisions. |
+| C-24.2, r. 8, s. 18 | Partially modeled (historical) | `hearingLossEssentiallyInconsistent`. Models the statutory threshold for the better ear and specified vehicles. | `20120901` / `20120901` | `54183` / `54115` | Link test evidence, frequencies and eligible vehicle classes. |
+| C-24.2, r. 8, s. 19 | Partially modeled (historical) | `severePeripheralVertigoEssentiallyInconsistent`. Models the legal consequence of the verified severe condition. | `20120901` / `20120901` | `54184` / `54116` | Verify professional assessment and governing licence consequence. |
+| C-24.2, r. 8, s. 20 | Partially modeled (historical) | `slightPeripheralVertigoRelativelyInconsistent`. Models the legal consequence of the verified slight condition. | `20120901` / `20120901` | `54185` / `54117` | Verify professional assessment and governing licence consequence. |
+| C-24.2, r. 8, s. 21 | Partially modeled (historical) | `fitsCardiacClassIII`. Models the statutory Class III characterization. | `20120901` / `20120901` | `54186` / `54118` | Model the other functional classes and supporting findings. |
+| C-24.2, r. 8, s. 22 | Partially modeled (historical) | `cardiacDisturbanceEssentiallyInconsistent`. Models legal classification based on verified Class IV disturbance. | `20120901` / `20120901` | `54187` / `54119` | Link to a verified functional assessment under section 21. |
+
+[Official French text](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-24.2,%20r.%208) · [Official English text](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-24.2,%20r.%208) · [Successor regulation](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-24.2,%20r.%2040.1) · [Lean model](../../QuebecLaw/HighwaySafety/HistoricalDriverHealthScope.lean) · [Checked examples](../../QuebecLaw/HighwaySafety/HistoricalDriverHealthScopeExamples.lean)
+
+Legal review remains open.

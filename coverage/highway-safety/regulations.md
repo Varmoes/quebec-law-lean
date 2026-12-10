@@ -28,4 +28,9 @@ The December 8, 2026 export contains 21 regulation chapters filed under C-24.2, 
 | C-24.2, r. 39.1.1 | [Former motorized mobility aid pilot](historical-mobility-aid-pilot.md) | 33 / 33 | 0 / 0 | Revoked in chapter notice |
 | C-24.2, r. 39.2 | [Former low-speed vehicle pilot](historical-low-speed-pilot.md) | 32 / 32 | 2 / 2 | Revoked in chapter notice |
 
-Nineteen chapters have provision-level coverage. They account for 193 numbered entries and 20 schedules across the bilingual archive. Of these, 178 numbered entries and 19 schedules have checked partial models.
+Nineteen chapters have coverage records for every archived provision. The two remaining chapters have initial coverage below. In total, the topic pages account for 257 numbered entries and all 26 schedules. Of these, 229 numbered entries and 23 schedules have checked partial models.
+
+## Vehicle load limits and former driver health standards
+
+- C-24.2, r. 31.1. [Vehicle dimensions](vehicle-dimensions.md) covers positions 1–20. [Load schedules](vehicle-load-and-health-schedules.md) covers all four schedules in part.
+- C-24.2, r. 8. [Driver health scope](historical-driver-health-scope.md) covers positions 1–22 and [driver health conditions](historical-driver-health-conditions.md) covers positions 23–44. Both revoked schedules are recorded on the [schedule page](vehicle-load-and-health-schedules.md).
