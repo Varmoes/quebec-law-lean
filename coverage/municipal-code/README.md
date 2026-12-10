@@ -21,4 +21,11 @@ Article 178.1 has a commencement-guarded partial model. Its row retains the defe
 | [Repealed provisions, archive positions 361–405](positions-361-405.md), positions 361–405 | 45 | 0 | 45 | 0 |
 | [Repealed provisions, archive positions 406–450](positions-406-450.md), positions 406–450 | 45 | 0 | 45 | 0 |
 | [Appointments and municipal notices](positions-451-495.md), positions 451–495 | 45 | 4 | 38 | 3 |
-| **Total** | **495 / 1575** | **165** | **323** | **7** |
+| [Municipal notices, permit enforcement and by-law adoption](positions-496-540.md), positions 496–540 | 45 | 41 | 4 | 0 |
+| [Municipal by-law enactment, effect and approval](positions-541-585.md), positions 541–585 | 45 | 13 | 32 | 0 |
+| [Municipal inspections and repealed by-law provisions](positions-586-630.md), positions 586–630 | 45 | 1 | 44 | 0 |
+| [Municipal mapping and repealed by-law provisions](positions-631-675.md), positions 631–675 | 45 | 1 | 44 | 0 |
+| [Intermunicipal agreements and management boards](positions-676-720.md), positions 676–720 | 45 | 17 | 28 | 0 |
+| [Intermunicipal management boards and financial reserves](positions-721-765.md), positions 721–765 | 45 | 43 | 2 | 0 |
+| [Management board finance, agreements and municipal twinning](positions-766-810.md), positions 766–810 | 45 | 28 | 17 | 0 |
+| **Total** | **810 / 1575** | **309** | **494** | **7** |
