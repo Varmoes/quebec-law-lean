@@ -1440,3 +1440,5 @@ import QuebecLaw.MunicipalCode.Provisions631To675
 import QuebecLaw.MunicipalCode.Provisions676To720
 import QuebecLaw.MunicipalCode.Provisions721To765
 import QuebecLaw.MunicipalCode.Provisions766To810
+import QuebecLaw.MunicipalCode.Provisions811To855
+import QuebecLaw.MunicipalCode.Provisions856To900

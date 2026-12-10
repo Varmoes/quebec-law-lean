@@ -28,4 +28,6 @@ Article 178.1 has a commencement-guarded partial model. Its row retains the defe
 | [Intermunicipal agreements and management boards](positions-676-720.md), positions 676–720 | 45 | 17 | 28 | 0 |
 | [Intermunicipal management boards and financial reserves](positions-721-765.md), positions 721–765 | 45 | 43 | 2 | 0 |
 | [Management board finance, agreements and municipal twinning](positions-766-810.md), positions 766–810 | 45 | 28 | 17 | 0 |
-| **Total** | **810 / 1575** | **309** | **494** | **7** |
+| [Commercial district associations and financing](positions-811-855.md), positions 811–855 | 45 | 43 | 1 | 1 |
+| [Regional county jurisdiction and municipal financing](positions-856-900.md), positions 856–900 | 45 | 20 | 25 | 0 |
+| **Total** | **900 / 1575** | **372** | **520** | **8** |
