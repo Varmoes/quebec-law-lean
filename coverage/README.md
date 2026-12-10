@@ -44,6 +44,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Consumer Protection Act](consumer-protection/README.md)
 - [Access to public documents and protection of personal information](access-and-privacy/README.md)
 - [Protection of personal information in the private sector](private-sector-privacy/README.md)
+- [Privacy regulations](privacy-regulations/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -149,6 +150,8 @@ The access and privacy register has three checked partial statutory schedule mod
 
 The archived access fees regulation accounts for all 17 numbered entries and three schedules, with 15 checked partial numbered models and three checked partial schedule models. [Fees regulation](access-and-privacy/access-fees-regulation.md)
 
-The project has **14,987** partial models in total.
+The original bilingual Gazette text of the anonymization regulation has ten checked partial models. [Privacy regulations](privacy-regulations/README.md)
+
+The project has **14,997** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
