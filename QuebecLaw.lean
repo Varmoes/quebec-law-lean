@@ -774,3 +774,5 @@ import QuebecLaw.PenalProcedure.ScopeAndService
 import QuebecLaw.PenalProcedure.ServiceAndWitnesses
 import QuebecLaw.PenalProcedure.Evidence
 import QuebecLaw.PenalProcedure.PenalAppealInitiation
+import QuebecLaw.PenalProcedure.ArrestAndWarrants
+import QuebecLaw.PenalProcedure.PenalAppealHearings

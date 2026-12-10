@@ -7,8 +7,11 @@ The December 2026 archive contains 496 numbered entries and two schedule entries
 - [Scope and service](scope-and-service.md), archive positions 1–30. 30 checked partial models.
 - [Service, applications and witnesses](service-and-witnesses.md), positions 31–60. 30 checked partial models.
 - [Witnesses, evidence and identification](evidence.md), positions 61–90. 29 checked partial models and one repeal.
+- [Arrest, custody and warrants](arrest-and-warrants.md), positions 91–120. 30 checked partial models.
 - [Compensatory work and repeal schedules](schedules.md). Two checked partial schedule models.
 
-The [penal appeal initiation and briefs](penal-appeal-initiation.md) page accounts for the first 41 of 82 numbered entries in C-25.1, r. 0.2, with 41 checked partial models.
+The Code pages account for 120 of 496 numbered entries, with 119 checked partial models and one repealed entry.
+
+The [appeal initiation and briefs](penal-appeal-initiation.md) and [appeal applications and hearings](penal-appeal-hearings.md) pages account for all 82 numbered entries in C-25.1, r. 0.2. Each entry has a checked partial model. Section 82 omits part of the commencement language and preserves the replacement provision.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-25.1) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-25.1)
