@@ -6,6 +6,8 @@ Both archived XML editions carry the publisher date April 2, 2026. Both publishe
 
 The [regulation inventory](regulations.md) links both archived regulations and records the older French-text placeholder for r. 15.2.
 
+All 52 numbered archive entries have coverage records, including 44 partial Lean models. Full rule coverage, historical applicability and independent legal review remain open.
+
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–52](positions-001-052.md) | 52 | 44 | 7 | 1 |

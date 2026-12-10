@@ -2432,4 +2432,5 @@ roots = [
   "QuebecLaw.NursesAct.Provisions001To052Examples",
   "QuebecLaw.NursesAct.Regulation1Examples",
   "QuebecLaw.NursesAct.Regulation15_2Examples",
+  "QuebecLaw.HealthInsuranceBoard.Provisions091To174Examples",
 ]

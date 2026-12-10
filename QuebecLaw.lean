@@ -2447,3 +2447,4 @@ import QuebecLaw.HealthInsuranceBoard.Provisions001To090
 import QuebecLaw.NursesAct.Provisions001To052
 import QuebecLaw.NursesAct.Regulation1
 import QuebecLaw.NursesAct.Regulation15_2
+import QuebecLaw.HealthInsuranceBoard.Provisions091To174
