@@ -488,8 +488,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State | 15 | 0 | 14 |
 | Act respecting the Ministère des Régions | 76 | 0 | 0 |
 | Act to ensure the occupancy and vitality of territories | 26 | 1 | 21 |
-| Act respecting the Ministère de la Métropole | 31 | 0 | 0 |
-| **Total** | **45,078** | **6,318** | **33,290** |
+| Act respecting the Ministère de la Métropole | 31 | 0 | 20 |
+| **Total** | **45,078** | **6,318** | **33,310** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1063,6 +1063,8 @@ The [Act respecting the Ministère des Relations internationales register](inter
 
 The [Act to ensure the occupancy and vitality of territories register](territorial-vitality/README.md) accounts for all 26 numbered sections.
 
-The project has **40,053** partial models in total.
+The [Act respecting the Ministère de la Métropole register](historical-greater-montreal-ministry/README.md) accounts for all 31 numbered sections.
+
+The project has **40,073** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

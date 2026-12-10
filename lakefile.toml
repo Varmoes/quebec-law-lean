@@ -1978,4 +1978,5 @@ roots = [
   "QuebecLaw.InternationalRelations.Provisions044To086Examples",
   "QuebecLaw.InternationalRelations.Provisions087To128Examples",
   "QuebecLaw.TerritorialVitality.Provisions001To026Examples",
+  "QuebecLaw.HistoricalGreaterMontrealMinistry.Provisions001To031Examples",
 ]
