@@ -951,3 +951,26 @@ The [A-7.02 bilingual index](2026-12-08/a-7.02-articles.csv) records 185 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-7.02 --chapter-only > /tmp/a-7.02-articles.csv
 cmp /tmp/a-7.02-articles.csv inventory/2026-12-08/a-7.02-articles.csv
 ```
+
+## Transport Act, guided land transport safety and transport ministry
+
+The [T-12 bilingual index](2026-12-08/t-12-articles.csv) records 279 numbered entries. The [chapter wiki](../coverage/transport-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-12 --chapter-only > /tmp/t-12-articles.csv
+cmp /tmp/t-12-articles.csv inventory/2026-12-08/t-12-articles.csv
+```
+
+The [S-3.3 bilingual index](2026-12-08/s-3.3-articles.csv) records 91 numbered entries. The [chapter wiki](../coverage/guided-land-transport-safety/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-3.3 --chapter-only > /tmp/s-3.3-articles.csv
+cmp /tmp/s-3.3-articles.csv inventory/2026-12-08/s-3.3-articles.csv
+```
+
+The [M-28 bilingual index](2026-12-08/m-28-articles.csv) records 99 numbered entries. The [chapter wiki](../coverage/transport-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-28 --chapter-only > /tmp/m-28-articles.csv
+cmp /tmp/m-28-articles.csv inventory/2026-12-08/m-28-articles.csv
+```
