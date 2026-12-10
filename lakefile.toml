@@ -1916,4 +1916,11 @@ roots = [
   "QuebecLaw.LandSurveyors.Provisions001To069Examples",
   "QuebecLaw.Engineers.Provisions001To038Examples",
   "QuebecLaw.LandSurvey.Provisions001To022Examples",
+  "QuebecLaw.Engineers.CessationOfPracticeExamples",
+  "QuebecLaw.Engineers.AccountArbitrationExamples",
+  "QuebecLaw.Engineers.RefresherTrainingExamples",
+  "QuebecLaw.LandSurveyors.OutOfProvincePermitsExamples",
+  "QuebecLaw.LandSurveyors.ContinuingEducationExamples",
+  "QuebecLaw.LandSurveyors.MarkersAndMonumentsExamples",
+  "QuebecLaw.LandSurveyors.PracticeOfficeExamples",
 ]

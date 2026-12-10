@@ -936,6 +936,8 @@ The [Engineers Act register](engineers/README.md) accounts for all 38 numbered s
 
 The [Act respecting land survey register](land-survey/README.md) accounts for all 22 numbered sections.
 
-The project has **39,223** partial models in total.
+The [engineering regulation register](engineers/regulations.md) and [land surveyor regulation register](land-surveyors/regulations.md) record 90 checked partial section models and one partial schedule model.
+
+The project has **39,314** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

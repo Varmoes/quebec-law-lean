@@ -1931,3 +1931,10 @@ import QuebecLaw.HistoricalPipingInstallations.Provisions001To034
 import QuebecLaw.LandSurveyors.Provisions001To069
 import QuebecLaw.Engineers.Provisions001To038
 import QuebecLaw.LandSurvey.Provisions001To022
+import QuebecLaw.Engineers.CessationOfPractice
+import QuebecLaw.Engineers.AccountArbitration
+import QuebecLaw.Engineers.RefresherTraining
+import QuebecLaw.LandSurveyors.OutOfProvincePermits
+import QuebecLaw.LandSurveyors.ContinuingEducation
+import QuebecLaw.LandSurveyors.MarkersAndMonuments
+import QuebecLaw.LandSurveyors.PracticeOffice
