@@ -352,6 +352,8 @@ The [Act respecting municipal taxation register](municipal-taxation/README.md) a
 
 The [compensations in lieu of taxes regulation](municipal-taxation/compensations-regulation.md) adds 34 applicability-guarded partial models.
 
-The project has **27,375** partial models in total.
+The [March 2026 municipal assessment amendments](municipal-taxation/assessment-amendments-2026.md) add nine checked Gazette clause models.
+
+The project has **27,384** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

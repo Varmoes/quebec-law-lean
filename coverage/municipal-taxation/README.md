@@ -26,3 +26,5 @@ The [schedule register](schedules.md) records two checked partial schedule model
 | [Sectoral rates, special taxes and assessment adjustments](positions-521-560.md), positions 521–560 | 40 | 39 | 0 | 1 |
 | [Tax credits, assessment averaging and abatements](positions-561-600.md), positions 561–600 | 40 | 18 | 22 | 0 |
 | **Total** | **600 / 1007** | **385** | **198** | **17** |
+
+The [2026 assessment amendments register](assessment-amendments-2026.md) records nine partial models of Gazette clauses amending r. 6.1 and r. 13. Both base regulations are absent from the December XML export and require separate source reconciliation.

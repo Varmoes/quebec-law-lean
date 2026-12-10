@@ -11,11 +11,11 @@ inductive Edition where
 
 /-- F-2.1, r. 3, s. 2. The editions phrase the fire-service exception differently. -/
 def vehicleFireException (edition : Edition)
-    (outsideServiceTerritory noOtherFinancingContribution preventedFire foughtFire : Prop) : Prop :=
+    (outsideServiceTerritory noOtherFinancingContribution actionAimedAtPrevention actionAimedAtFightingFire : Prop) : Prop :=
   outsideServiceTerritory ∧ noOtherFinancingContribution ∧
     match edition with
-    | .french => preventedFire ∨ foughtFire
-    | .english => preventedFire
+    | .french => actionAimedAtPrevention ∨ actionAimedAtFightingFire
+    | .english => actionAimedAtPrevention
 
 def emergencyRestrictionSatisfied
     (presentOrImminentDanger firstAppropriatePostEventRequest exceptionApplies : Prop) : Prop :=
