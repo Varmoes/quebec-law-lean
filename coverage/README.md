@@ -248,6 +248,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the National Student Ombudsman](national-student-ombudsman/README.md)
 - [The Education Act for Cree, Inuit and Naskapi Native Persons](cree-inuit-naskapi-education/README.md)
 - [Act respecting public elementary and secondary education](historical-public-elementary-secondary-education/README.md)
+- [Act respecting school elections](school-elections/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -515,7 +516,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the National Student Ombudsman | 103 | 0 | 72 |
 | The Education Act for Cree, Inuit and Naskapi Native Persons | 835 | 164 | 667 |
 | Act respecting public elementary and secondary education | 661 | 3 | 607 |
-| **Total** | **48,906** | **6,908** | **36,064** |
+| Act respecting school elections | 525 | 0 | 0 |
+| **Total** | **49,431** | **6,908** | **36,064** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1153,6 +1155,8 @@ The [Cree, Inuit and Naskapi education forms and schedules](cree-inuit-naskapi-e
 
 The [historical public elementary and secondary education register](historical-public-elementary-secondary-education/README.md) reviews positions 1–661 of 661 and links the bilingual index.
 
-The project has **43,120** partial models in total.
+The [school elections register](school-elections/README.md) indexes 525 numbered entries. Its [schedule page](school-elections/schedules.md) records two checked partial models across four schedule units.
+
+The project has **43,122** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
