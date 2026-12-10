@@ -2089,3 +2089,19 @@ The [U-1 bilingual index](2026-12-08/u-1-articles.csv) records 76 numbered entri
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument U-1 --chapter-only > /tmp/u-1-articles.csv
 cmp /tmp/u-1-articles.csv inventory/2026-12-08/u-1-articles.csv
 ```
+
+## General and vocational colleges and student financial assistance
+
+The [C-29 bilingual index](2026-12-08/c-29-articles.csv) records 124 numbered entries. The [chapter wiki](../coverage/general-and-vocational-colleges/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-29 --chapter-only > /tmp/c-29-articles.csv
+cmp /tmp/c-29-articles.csv inventory/2026-12-08/c-29-articles.csv
+```
+
+The [A-13.3 bilingual index](2026-12-08/a-13.3-articles.csv) records 77 numbered entries. The [chapter wiki](../coverage/student-financial-assistance/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-13.3 --chapter-only > /tmp/a-13.3-articles.csv
+cmp /tmp/a-13.3-articles.csv inventory/2026-12-08/a-13.3-articles.csv
+```

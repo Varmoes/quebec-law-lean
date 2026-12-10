@@ -240,6 +240,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting educational institutions at the university level](university-level-institutions/README.md)
 - [Act respecting the Ministère de l’Éducation, du Loisir et du Sport](education-ministry/README.md)
 - [Act respecting the Université du Québec](universite-du-quebec/README.md)
+- [General and Vocational Colleges Act](general-and-vocational-colleges/README.md)
+- [Act respecting financial assistance for education expenses](student-financial-assistance/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -499,7 +501,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting educational institutions at the university level | 18 | 0 | 13 |
 | Act respecting the Ministère de l’Éducation, du Loisir et du Sport | 55 | 11 | 40 |
 | Act respecting the Université du Québec | 76 | 1 | 74 |
-| **Total** | **45,648** | **6,425** | **33,571** |
+| General and Vocational Colleges Act | 124 | 0 | 0 |
+| Act respecting financial assistance for education expenses | 77 | 0 | 0 |
+| **Total** | **45,849** | **6,425** | **33,571** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
