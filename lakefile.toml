@@ -976,4 +976,7 @@ roots = [
   "QuebecLaw.CreditAssessment.ImplementationOrdersExamples",
   "QuebecLaw.CreditAssessment.InitialDesignationsExamples",
   "QuebecLaw.CreditAssessment.CostDistributionRegulationExamples",
+  "QuebecLaw.CreditAssessment.InformationSecurityRegulationExamples",
+  "QuebecLaw.CreditAssessment.ComplaintRegulationHandlingExamples",
+  "QuebecLaw.CreditAssessment.ComplaintRegulationResponsesExamples",
 ]

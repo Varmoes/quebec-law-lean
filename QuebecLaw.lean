@@ -991,3 +991,6 @@ import QuebecLaw.CreditAssessment.PenalProceedingsAndSentencing
 import QuebecLaw.CreditAssessment.ImplementationOrders
 import QuebecLaw.CreditAssessment.InitialDesignations
 import QuebecLaw.CreditAssessment.CostDistributionRegulation
+import QuebecLaw.CreditAssessment.InformationSecurityRegulation
+import QuebecLaw.CreditAssessment.ComplaintRegulationHandling
+import QuebecLaw.CreditAssessment.ComplaintRegulationResponses
