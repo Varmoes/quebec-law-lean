@@ -1054,4 +1054,11 @@ roots = [
   "QuebecLaw.DepositProtection.UnsecuredDebtsAndSharesExamples",
   "QuebecLaw.DepositProtection.ResolutionIndemnityRegulationExamples",
   "QuebecLaw.DepositProtection.OriginalSupervisoryInformationExamples",
+  "QuebecLaw.Insurers.InsurerScopeAndAuthorizationExamples",
+  "QuebecLaw.Insurers.AuthorizationAndCommercialPracticesExamples",
+  "QuebecLaw.Insurers.InsuranceContractAndPrudentialRulesExamples",
+  "QuebecLaw.Insurers.CompensationAndInternalGovernanceExamples",
+  "QuebecLaw.Insurers.AuditsAndAuthorizationReviewExamples",
+  "QuebecLaw.Insurers.AuthorizationReviewAndRevocationExamples",
+  "QuebecLaw.Insurers.PenalAndTransitionalRulesExamples",
 ]
