@@ -41,4 +41,10 @@ Section 84.1 is recorded as deferred and has a separate commencement-guarded par
 | [Municipal taxation collection and tax sales](positions-981-1015.md), positions 981–1015 | 35 | 34 | 1 | 0 |
 | [Tax-sale redemption and municipal borrowing](positions-1016-1050.md), positions 1016–1050 | 35 | 22 | 10 | 3 |
 | [Municipal borrowing, working funds and reserves](positions-1051-1085.md), positions 1051–1085 | 35 | 27 | 8 | 0 |
-| **Total** | **1085 / 1291** | **535** | **540** | **10** |
+| [Reserves, expropriation and acquisition of immovables](positions-1086-1120.md), positions 1086–1120 | 35 | 22 | 13 | 0 |
+| [Repealed municipal contracting provisions](positions-1121-1155.md), positions 1121–1155 | 35 | 0 | 35 | 0 |
+| [Contracting liability, municipal ombudsman and penal proceedings](positions-1156-1190.md), positions 1156–1190 | 35 | 12 | 23 | 0 |
+| [Municipal liability, judgment enforcement and protection](positions-1191-1225.md), positions 1191–1225 | 35 | 32 | 3 | 0 |
+| [Repealed municipal provisions](positions-1226-1260.md), positions 1226–1260 | 35 | 0 | 35 | 0 |
+| [Final repeals, replacements and cessation](positions-1261-1291.md), positions 1261–1291 | 31 | 0 | 23 | 8 |
+| **Total** | **1291 / 1291** | **601** | **672** | **18** |
