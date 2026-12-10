@@ -29,6 +29,8 @@ The [schedule register](schedules.md) records the repeal of Schedule I and a che
 | [Education Act historical dispositions, positions 901–950](positions-901-950.md) | 901–950 | 50 | 0 | 29 | 21 |
 | [Education Act historical dispositions, positions 951–1,000](positions-951-1000.md) | 951–1000 | 50 | 0 | 0 | 50 |
 | [Education Act historical dispositions, positions 1,001–1,050](positions-1001-1050.md) | 1001–1050 | 50 | 0 | 0 | 50 |
-| **Reviewed total** | **1–1,050** | **1,050 / 1,126** | **628** | **292** | **130** |
+| [Education Act amendments and interpretive transitions](positions-1051-1100.md) | 1051–1100 | 50 | 14 | 0 | 36 |
+| [Public education historical transitions and final provisions](positions-1101-1126.md) | 1101–1126 | 26 | 17 | 7 | 2 |
+| **Reviewed total** | **1–1,126** | **1,126 / 1,126** | **659** | **299** | **168** |
 
-Other dispositions recorded in the reviewed range include 115 integrated amendments, 6 omissions, 9 replacements. Positions 1,051–1,126 are indexed and await provision review.
+Other dispositions recorded in the reviewed range include 1 entries that ceased to have effect, 142 integrated amendments, 16 omissions, 9 replacements.
