@@ -1354,3 +1354,4 @@ import QuebecLaw.StateDomainLands.Provisions105To129
 import QuebecLaw.StateDomainLands.Schedules
 import QuebecLaw.StateDomainLands.RegistryFeeRepeal2026
 import QuebecLaw.StateDomainLands.DispositionAmendments2025
+import QuebecLaw.MunicipalAffairsMinistry.TrainingRegulation

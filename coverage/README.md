@@ -306,6 +306,8 @@ The [2026 State land registry fees repeal](state-domain-lands/registry-fee-repea
 
 The [2025 State land disposition amendment](state-domain-lands/disposition-amendments-2025.md) adds nine checked Gazette clause models.
 
-The project has **23,914** partial models in total.
+The [elected municipal officers training regulation](municipal-affairs-ministry/training-regulation.md) has eight checked partial section models and two checked partial schedule models.
+
+The project has **23,924** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
