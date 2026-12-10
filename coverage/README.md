@@ -1313,6 +1313,8 @@ The [health-system governance schedules](health-system-governance/schedules.md) 
 
 The [health-system transition regulation](health-system-governance/transition-regulation.md) records four checked partial models.
 
-The project has **59,176** partial models in total.
+The [Santé Québec employment regulation](health-system-governance/employment-regulation.md) records 20 checked partial models, including Schedule I.
+
+The project has **59,196** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

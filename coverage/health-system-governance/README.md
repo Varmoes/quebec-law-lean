@@ -4,7 +4,7 @@
 
 The paired French and English chapter XML editions carry a publisher date of October 1, 2026. Both status lists give code J and an update date of October 15, 2026. The paired inventory records 1,666 numbered entries in archive order, including inserted and editorial entries. Archive positions refer to the order in the CSV.
 
-The [transition regulation](transition-regulation.md) accounts for all five archived entries in r. 1.1. The export also includes the employment regulation, r. 1.01. The former employment regulation, r. 1, is named in the replacement provision of r. 1.01 and is absent from the paired current regulation XML export. Employment regulation modeling and historical sourcing remain open.
+The [transition regulation](transition-regulation.md) accounts for all five archived entries in r. 1.1. The [employment regulation](employment-regulation.md) accounts for all 20 numbered entries and Schedule I of r. 1.01. The former employment regulation, r. 1, is named in the replacement provision of r. 1.01 and is absent from the paired current regulation XML export. Historical sourcing and version applicability remain open.
 
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
