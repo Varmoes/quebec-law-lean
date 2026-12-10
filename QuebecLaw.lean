@@ -1713,3 +1713,6 @@ import QuebecLaw.PublicContracting.Schedules
 import QuebecLaw.PublicService.Provisions001To069
 import QuebecLaw.PublicService.Provisions070To138
 import QuebecLaw.PublicService.Provisions139To205
+import QuebecLaw.PublicContracting.Provisions001To082
+import QuebecLaw.PublicContracting.Provisions083To164
+import QuebecLaw.PublicContracting.Provisions165To244

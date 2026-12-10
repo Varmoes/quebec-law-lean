@@ -1698,4 +1698,7 @@ roots = [
   "QuebecLaw.PublicService.Provisions001To069Examples",
   "QuebecLaw.PublicService.Provisions070To138Examples",
   "QuebecLaw.PublicService.Provisions139To205Examples",
+  "QuebecLaw.PublicContracting.Provisions001To082Examples",
+  "QuebecLaw.PublicContracting.Provisions083To164Examples",
+  "QuebecLaw.PublicContracting.Provisions165To244Examples",
 ]

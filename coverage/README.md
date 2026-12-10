@@ -283,8 +283,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Financial Administration Act | 206 | 2 | 116 |
 | Financial Administration Act (historical) | 160 | 53 | 0 |
 | Public Service Act | 205 | 80 | 99 |
-| Act respecting contracting by public bodies | 244 | 0 | 0 |
-| **Total** | **36,958** | **5,030** | **27,591** |
+| Act respecting contracting by public bodies | 244 | 18 | 190 |
+| **Total** | **36,958** | **5,048** | **27,781** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -602,6 +602,8 @@ The [Financial Administration Act register](financial-administration/README.md) 
 
 The [Public Service Act register](public-service/README.md) accounts for all 205 numbered sections.
 
-The project has **32,921** partial models in total.
+The [Act respecting contracting by public bodies register](public-contracting/README.md) accounts for all 244 numbered sections.
+
+The project has **33,111** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

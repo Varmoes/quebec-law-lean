@@ -9,3 +9,10 @@ The regulation archive includes `C-65.1,R.2`, `C-65.1,R.5`, `C-65.1,R.7.01`, `C-
 The [schedule wiki](schedules.md) records the checked models and remaining schedule work.
 
 The [regulation wiki](regulations.md) indexes 315 numbered entries and eight schedules across the four archived instruments.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Public contracting, tender rules and enterprise eligibility](positions-001-082.md), positions 1–82 | 82 | 70 | 7 | 5 |
+| [Public contracts integrity, prompt payment and oversight](positions-083-164.md), positions 83–164 | 82 | 67 | 9 | 6 |
+| [Public contracting audits, penalties and transition](positions-165-244.md), positions 165–244 | 80 | 53 | 2 | 25 |
+| **Total** | **244 / 244** | **190** | **18** | **36** |
