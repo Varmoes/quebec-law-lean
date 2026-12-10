@@ -790,6 +790,8 @@ The [Petroleum Products Trade Act register](historical-petroleum-products-trade/
 
 The [Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine register](petroleum-exploration-cessation/README.md) accounts for all 78 numbered sections.
 
-The project has **36,560** partial models in total.
+The [archived land regulation register](natural-gas-storage-and-pipelines/land-regulation.md) records two checked partial schedule models.
+
+The project has **36,562** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

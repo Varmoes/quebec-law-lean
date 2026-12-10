@@ -1843,3 +1843,4 @@ import QuebecLaw.HistoricalMiningAct.Provisions301To356
 import QuebecLaw.HistoricalPetroleumProductsTrade.Provisions001To045
 import QuebecLaw.PetroleumExplorationCessation.Provisions001To039
 import QuebecLaw.PetroleumExplorationCessation.Provisions040To078
+import QuebecLaw.NaturalGasStorageAndPipelines.WellClassificationSchedules

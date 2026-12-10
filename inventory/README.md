@@ -1482,3 +1482,17 @@ The [C-31 bilingual index](2026-12-08/c-31-articles.csv) records 45 numbered ent
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-31 --chapter-only > /tmp/c-31-articles.csv
 cmp /tmp/c-31-articles.csv inventory/2026-12-08/c-31-articles.csv
 ```
+
+The [S-34.1,R.2 bilingual index](2026-12-08/s-34.1-r.2-articles.csv) records 336 regulation sections. The [regulation register](../coverage/natural-gas-storage-and-pipelines/land-regulation.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument S-34.1,R.2 --chapter-only > /tmp/s-34.1-r.2-articles.csv
+cmp /tmp/s-34.1-r.2-articles.csv inventory/2026-12-08/s-34.1-r.2-articles.csv
+```
+
+The [P-30.01,R.0.1 bilingual index](2026-12-08/p-30.01-r.0.1-articles.csv) records 16 regulation sections. The [regulation register](../coverage/petroleum-products/low-carbon-content-regulation.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument P-30.01,R.0.1 --chapter-only > /tmp/p-30.01-r.0.1-articles.csv
+cmp /tmp/p-30.01-r.0.1-articles.csv inventory/2026-12-08/p-30.01-r.0.1-articles.csv
+```

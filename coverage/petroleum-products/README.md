@@ -7,3 +7,5 @@ The paired April 1, 2026 XML editions of P-30.01 contain 118 numbered entries an
 The [repeal schedule register](../petroleum-archive/schedules.md) records a checked partial model.
 
 The paired U-1.1 records redirect to P-29.1, and the paired P-29.1 records redirect to P-30.01. Each predecessor archive pair contains no numbered entries or schedules. The status lists report repeal of U-1.1 on May 1, 2000 and P-29.1 on April 1, 2007. The [P-30.01 repeal schedule](../petroleum-archive/schedules.md) separately identifies a later P-29.1 snapshot in force on August 1, 2008. Applicable historical editions and dates remain open. [U-1.1 publisher record](https://www.legisquebec.gouv.qc.ca/en/document/cs/U-1.1) · [P-29.1 publisher record](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-29.1)
+
+The [low-carbon fuel content register](low-carbon-content-regulation.md) tracks the paired archived regulation.
