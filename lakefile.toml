@@ -1788,4 +1788,5 @@ roots = [
   "QuebecLaw.HistoricalForestryMerit.Provisions001To008Examples",
   "QuebecLaw.ForestryMerit.Provisions001To014Examples",
   "QuebecLaw.HistoricalPulpwoodPrice.Provisions001To005Examples",
+  "QuebecLaw.HistoricalForestryCorporation.Provisions001To041Examples",
 ]

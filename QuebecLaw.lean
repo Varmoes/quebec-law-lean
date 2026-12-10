@@ -1803,3 +1803,4 @@ import QuebecLaw.ForestryCredit.Provisions001To064
 import QuebecLaw.HistoricalForestryMerit.Provisions001To008
 import QuebecLaw.ForestryMerit.Provisions001To014
 import QuebecLaw.HistoricalPulpwoodPrice.Provisions001To005
+import QuebecLaw.HistoricalForestryCorporation.Provisions001To041

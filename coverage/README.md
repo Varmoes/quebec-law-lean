@@ -341,10 +341,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Forestry Merit Act (M-11.1) | 14 | 0 | 12 |
 | Forestry Schools and Research Act | 6 | 0 | 0 |
 | Forest Resources Utilization Act | 9 | 0 | 0 |
-| Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 0 | 0 |
+| Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 5 | 35 |
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 4 |
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 0 | 0 |
-| **Total** | **39,508** | **5,218** | **29,391** |
+| **Total** | **39,508** | **5,223** | **29,426** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -716,6 +716,8 @@ The [Forestry Merit Act (M-11.1) register](forestry-merit/README.md) accounts fo
 
 The [Act respecting the sales price of pulpwood sold by farmers register](historical-pulpwood-price/README.md) accounts for all 5 numbered sections.
 
-The project has **35,374** partial models in total.
+The [Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec register](historical-forestry-corporation/README.md) accounts for all 41 numbered sections.
+
+The project has **35,409** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
