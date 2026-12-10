@@ -1947,4 +1947,6 @@ roots = [
   "QuebecLaw.HistoricalGovernmentAirService.Provisions001To020Examples",
   "QuebecLaw.HistoricalGovernmentAirService.Provisions021To040Examples",
   "QuebecLaw.HistoricalGovernmentAirService.Provisions041To060Examples",
+  "QuebecLaw.HistoricalGovernmentCommunications.SchedulesExamples",
+  "QuebecLaw.HistoricalSharedServices.SchedulesExamples",
 ]

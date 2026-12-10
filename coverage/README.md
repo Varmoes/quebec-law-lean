@@ -1009,6 +1009,8 @@ The [government air service fund repeal schedule](historical-government-air-serv
 
 The [Act respecting the government air service fund register](historical-government-air-service/README.md) accounts for all 60 numbered sections.
 
-The project has **39,523** partial models in total.
+The [government supplies repeal schedule](historical-government-communications/schedules.md) and [shared services repeal schedule](historical-shared-services/schedules.md) each have a checked partial model.
+
+The project has **39,525** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
