@@ -14,4 +14,7 @@ The [repeal schedule](schedule.md) has a checked partial model for both clauses.
 | [Municipal powers over parking, housing, assistance and property](positions-106-140.md), positions 106–140 | 35 | 33 | 2 | 0 |
 | [Regional municipal powers, watercourses, energy and parks](positions-141-175.md), positions 141–175 | 35 | 35 | 0 | 0 |
 | [Regional development powers and integrated amendments](positions-176-210.md), positions 176–210 | 35 | 10 | 2 | 23 |
-| **Total** | **210 / 314** | **179** | **8** | **23** |
+| [Integrated Municipal Powers Act amendments](positions-211-245.md), positions 211–245 | 35 | 0 | 0 | 35 |
+| [Integrated Municipal Powers Act amendments](positions-246-280.md), positions 246–280 | 35 | 0 | 0 | 35 |
+| [Municipal Powers Act final amendments and transitional provisions](positions-281-314.md), positions 281–314 | 34 | 7 | 1 | 26 |
+| **Total** | **314 / 314** | **186** | **9** | **119** |
