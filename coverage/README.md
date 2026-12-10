@@ -431,8 +431,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting piping installations | 34 | 14 | 19 |
 | Engineers Act | 38 | 0 | 0 |
 | Act respecting land survey | 22 | 0 | 0 |
-| Land Surveyors Act | 69 | 0 | 0 |
-| **Total** | **43,903** | **6,176** | **32,476** |
+| Land Surveyors Act | 69 | 22 | 46 |
+| **Total** | **43,903** | **6,198** | **32,522** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -930,6 +930,8 @@ The [Master Pipe-Mechanics Act register](master-pipe-mechanics/README.md) accoun
 
 The [Act respecting piping installations register](historical-piping-installations/README.md) accounts for all 34 numbered sections.
 
-The project has **39,127** partial models in total.
+The [Land Surveyors Act register](land-surveyors/README.md) accounts for all 69 numbered sections.
+
+The project has **39,173** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

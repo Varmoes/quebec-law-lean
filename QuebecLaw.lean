@@ -1928,3 +1928,4 @@ import QuebecLaw.HistoricalBuildingContractorQualifications.Provisions049To096
 import QuebecLaw.MasterPipeMechanics.Provisions001To035
 import QuebecLaw.MasterPipeMechanics.Provisions036To069
 import QuebecLaw.HistoricalPipingInstallations.Provisions001To034
+import QuebecLaw.LandSurveyors.Provisions001To069
