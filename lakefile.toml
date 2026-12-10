@@ -1885,4 +1885,5 @@ roots = [
   "QuebecLaw.StationaryEnginemen.SchedulesExamples",
   "QuebecLaw.Architects.Provisions001To033Examples",
   "QuebecLaw.Architects.SchedulesExamples",
+  "QuebecLaw.BuildingAct.ApplicationRegulationExamples",
 ]

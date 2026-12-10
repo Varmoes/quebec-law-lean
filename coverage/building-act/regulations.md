@@ -6,7 +6,7 @@ This register covers both Building Act instruments supplied as paired XML in the
 
 | Instrument | Paired XML edition | Numbered entries | Schedules | Coverage |
 | --- | --- | ---: | ---: | --- |
-| B-1.1, r. 1, Regulation respecting the application of the Building Act | February 12, 2026 | 26 | 0 | [Bilingual inventory](../../inventory/2026-12-08/b-1.1-r.1-articles.csv) |
+| B-1.1, r. 1, Regulation respecting the application of the Building Act | February 12, 2026 | 26 | 0 | [Bilingual inventory](../../inventory/2026-12-08/b-1.1-r.1-articles.csv) · [Section coverage](application-regulation.md) with seven checked partial models. |
 | B-1.1, r. 8, Regulation respecting the guarantee plan for new residential buildings | January 1, 2026 | 176 | 2 | [Bilingual inventory](../../inventory/2026-12-08/b-1.1-r.8-articles.csv). Numbered provisions are indexed. |
 
 ## Residential building guarantee schedules

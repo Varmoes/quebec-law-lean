@@ -890,6 +890,8 @@ The [Stationary Enginemen Act register](stationary-enginemen/README.md) accounts
 
 The [Architects Act register](architects/README.md) accounts for all 33 numbered sections.
 
-The project has **38,333** partial models in total.
+The [Building Act application regulation](building-act/application-regulation.md) records seven checked partial section models. The [Architects Act repeal schedule](architects/schedules.md) adds one checked partial model.
+
+The project has **38,341** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
