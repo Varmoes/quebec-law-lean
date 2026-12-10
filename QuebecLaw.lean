@@ -878,3 +878,4 @@ import QuebecLaw.HighwaySafety.HistoricalDriverHealthConditions
 import QuebecLaw.HighwaySafety.AxleLoads
 import QuebecLaw.HighwaySafety.VehicleMassAndExceptions
 import QuebecLaw.HighwaySafety.HistoricalDriverHealthAssessments
+import QuebecLaw.AutomobileInsurance.Schedules

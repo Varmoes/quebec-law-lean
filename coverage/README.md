@@ -40,6 +40,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Director of Criminal and Penal Prosecutions](public-prosecutions/README.md)
 - [Legal aid and other legal services](legal-aid/README.md)
 - [Highway Safety Code](highway-safety/README.md)
+- [Automobile Insurance Act](automobile-insurance/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -131,6 +132,8 @@ The Highway Safety Code register accounts for all 1,251 numbered entries and has
 
 All 21 archived Highway Safety Code regulations are accounted for, with 286 checked numbered partial models and 23 checked partial schedule models. [Regulation inventory](highway-safety/regulations.md)
 
-The project has **13,571** partial models in total.
+The Automobile Insurance Act has two checked partial schedule models and two repealed schedules.
+
+The project has **13,573** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
