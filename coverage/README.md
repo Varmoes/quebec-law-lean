@@ -514,8 +514,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Education Act | 1126 | 299 | 659 |
 | Act respecting the National Student Ombudsman | 103 | 0 | 72 |
 | The Education Act for Cree, Inuit and Naskapi Native Persons | 835 | 164 | 667 |
-| Act respecting public elementary and secondary education | 661 | 0 | 420 |
-| **Total** | **48,906** | **6,905** | **35,877** |
+| Act respecting public elementary and secondary education | 661 | 2 | 564 |
+| **Total** | **48,906** | **6,907** | **36,021** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1151,8 +1151,8 @@ The [Cree, Inuit and Naskapi education register](cree-inuit-naskapi-education/RE
 
 The [Cree, Inuit and Naskapi education forms and schedules](cree-inuit-naskapi-education/schedules.md) have 15 checked partial models across the 26 archived units.
 
-The [historical public elementary and secondary education register](historical-public-elementary-secondary-education/README.md) reviews positions 1–420 of 661 and links the bilingual index.
+The [historical public elementary and secondary education register](historical-public-elementary-secondary-education/README.md) reviews positions 1–600 of 661 and links the bilingual index.
 
-The project has **42,933** partial models in total.
+The project has **43,077** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
