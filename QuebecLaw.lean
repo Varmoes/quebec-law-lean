@@ -1557,3 +1557,5 @@ import QuebecLaw.MunicipalRemuneration.Provisions001To036
 import QuebecLaw.MunicipalRemuneration.Provisions037To072
 import QuebecLaw.MunicipalRemuneration.Provisions073To108
 import QuebecLaw.MunicipalIndustrialImmovables.Provisions001To032
+import QuebecLaw.MunicipalAidProhibition.Provisions001To003
+import QuebecLaw.MunicipalAidProhibition.Schedules
