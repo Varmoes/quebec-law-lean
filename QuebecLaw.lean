@@ -875,3 +875,6 @@ import QuebecLaw.HighwaySafety.VehicleLoadSchedules
 import QuebecLaw.HighwaySafety.VehicleDimensions
 import QuebecLaw.HighwaySafety.HistoricalDriverHealthScope
 import QuebecLaw.HighwaySafety.HistoricalDriverHealthConditions
+import QuebecLaw.HighwaySafety.AxleLoads
+import QuebecLaw.HighwaySafety.VehicleMassAndExceptions
+import QuebecLaw.HighwaySafety.HistoricalDriverHealthAssessments

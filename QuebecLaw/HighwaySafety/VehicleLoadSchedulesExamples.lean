@@ -1,4 +1,5 @@
 import QuebecLaw.HighwaySafety.VehicleLoadSchedules
+import QuebecLaw.HighwaySafety.VehicleDimensions
 
 namespace QuebecLaw.HighwaySafety.VehicleLoadSchedules
 
@@ -21,5 +22,15 @@ example : loadedMassLimit 4 2500 = some 30000 := by decide
 example : loadedMassLimit 13 9500 = some 47000 := by decide
 example : loadedMassLimit 17 12000 = some 53500 := by decide
 example : loadedMassLimit 18 12000 = none := by decide
+
+private def semiMeasurements : VehicleDimensions.TractorSemiMeasurements :=
+  ⟨22000, 3000, 6201, 16000, 1800, 12470, 4000⟩
+
+example : ∃ limit, maximumSemiTrailerWheelbase semiMeasurements.tractorWheelbase = some limit ∧
+    VehicleDimensions.otherTypeOneSemiCompliant semiMeasurements limit :=
+  ⟨12470, rfl, by
+    unfold VehicleDimensions.otherTypeOneSemiCompliant
+      VehicleDimensions.TractorSemiMeasurements.commonLimits
+    decide⟩
 
 end QuebecLaw.HighwaySafety.VehicleLoadSchedules
