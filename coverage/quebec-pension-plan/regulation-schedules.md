@@ -44,4 +44,4 @@ Paired XML source records. The linked coverage pages record the article-level re
 | [Finland protocols](finland-schedules.md) | 26 | 26 |
 | **Total** | **389** | **389** |
 
-The Swiss protocol and arrangement account for 27 modeled clauses across 18 top-level points and articles. Finland’s protocols are sourced from the original bilingual Gazette publication of O.C. 991-98, referenced in O.C. 992-98. The current consolidation and treaty commencement remain open. The contributions schedule points to Gazette tables which require separate retrieval.
+The Swiss protocol and arrangement account for 27 modeled clauses across 18 top-level points and articles. Finland’s protocols are sourced from the original bilingual Gazette publication of O.C. 991-98, referenced in O.C. 992-98. The current consolidation and treaty commencement remain open. The contributions schedule links to the [paired Gazette transcription and Lean lookup](contribution-tables-2009.md).

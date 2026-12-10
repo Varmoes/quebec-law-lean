@@ -1275,6 +1275,8 @@ The [European](quebec-pension-plan/international-europe.md), [Barbados, Jamaica 
 
 The [Québec Pension Plan treaty schedule register](quebec-pension-plan/regulation-schedules.md) records 389 checked partial article, paragraph and clause models.
 
-The project has **49,334** partial models in total.
+The [2009 Gazette deduction tables](quebec-pension-plan/contribution-tables-2009.md) account for one checked partial schedule model backed by 39,935 numeric bands.
+
+The project has **49,335** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -25,4 +25,4 @@ The publisher catalogue describes the contributions regulation as revoked. Confi
 
 | Record | Coverage | Sources and remaining work |
 | --- | --- | --- |
-| R-9, r. 2, Schedule 1 | Source reference indexed | Both XML records carry February 17, 2016. French ID `22553`, English ID `22528`. The schedule refers to Tables A and B for deductions at source, citing 2008 G.O. 2, 5971 in French and 2008 G.O. 2, 5155 in English. Obtain and compare the Gazette tables before translating their rows, and establish the years for which the archived tables apply. |
+| R-9, r. 2, Schedule 1 | Partial | Both XML records carry February 17, 2016. French ID `22553`, English ID `22528`. The [historical deduction tables](contribution-tables-2009.md) record 39,935 matched numeric bands and the remaining application gaps. |
