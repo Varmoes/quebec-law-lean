@@ -161,10 +161,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Code of Québec | 1,575 | 875 | 679 |
 | Act respecting elections and referendums in municipalities | 1,093 | 32 | 855 |
 | Act respecting municipal taxation | 1,007 | 215 | 553 |
-| Act respecting duties on transfers of immovables | 61 | 0 | 0 |
-| Land Transfer Duties Act | 59 | 0 | 0 |
-| Municipal Tax Exemption Act | 6 | 0 | 0 |
-| **Total** | **29,637** | **4,250** | **22,395** |
+| Act respecting duties on transfers of immovables | 61 | 5 | 55 |
+| Land Transfer Duties Act | 59 | 1 | 57 |
+| Municipal Tax Exemption Act | 6 | 0 | 6 |
+| **Total** | **29,637** | **4,256** | **22,513** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -360,6 +360,8 @@ The [compensations in lieu of taxes regulation](municipal-taxation/compensations
 
 The [March 2026 municipal assessment amendments](municipal-taxation/assessment-amendments-2026.md) add nine checked Gazette clause models.
 
-The project has **27,552** partial models in total.
+The transfer and exemption registers account for 126 numbered entries and two repeal schedules across [D-15.1](immovable-transfer-duties/README.md), [D-17](historical-land-transfer/README.md), and [E-20](municipal-tax-exemptions/README.md).
+
+The project has **27,672** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

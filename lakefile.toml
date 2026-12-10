@@ -1486,4 +1486,12 @@ roots = [
   "QuebecLaw.MunicipalTaxation.Provisions881To920Examples",
   "QuebecLaw.MunicipalTaxation.Provisions921To960Examples",
   "QuebecLaw.MunicipalTaxation.Provisions961To1007Examples",
+  "QuebecLaw.ImmovableTransferDuties.Provisions001To021Examples",
+  "QuebecLaw.ImmovableTransferDuties.Provisions022To041Examples",
+  "QuebecLaw.ImmovableTransferDuties.Provisions042To061Examples",
+  "QuebecLaw.ImmovableTransferDuties.RepealScheduleExamples",
+  "QuebecLaw.HistoricalLandTransfer.Provisions001To030Examples",
+  "QuebecLaw.HistoricalLandTransfer.Provisions031To059Examples",
+  "QuebecLaw.HistoricalLandTransfer.RepealScheduleExamples",
+  "QuebecLaw.MunicipalTaxExemptions.Provisions001To006Examples",
 ]
