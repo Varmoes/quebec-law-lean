@@ -62,6 +62,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting land use planning and development](land-use-planning/README.md)
 - [Act respecting the preservation of agricultural land and agricultural activities](agricultural-land/README.md)
 - [Act respecting the acquisition of farm land by non-residents](farm-land-acquisition/README.md)
+- [James Bay Region Development Act](james-bay-development/README.md)
+- [Act respecting the James Bay Native Development Corporation](james-bay-native-development/README.md)
 - [Act respecting Northern villages and the Kativik Regional Government](northern-villages/README.md)
 - [The Cree Villages and the Naskapi Village Act](cree-naskapi-villages/README.md)
 - [Act respecting hunting and fishing rights in the James Bay and New Québec territories](james-bay-harvest-rights/README.md)
@@ -136,7 +138,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting hunting and fishing rights in the James Bay and New Québec territories | 157 | 1 | 154 |
 | The Cree Villages and the Naskapi Village Act | 71 | 2 | 67 |
 | Act respecting Northern villages and the Kativik Regional Government | 502 | 13 | 485 |
-| **Total** | **23,131** | **2,342** | **18,756** |
+| James Bay Region Development Act | 83 | 0 | 0 |
+| Act respecting the James Bay Native Development Corporation | 25 | 0 | 0 |
+| **Total** | **23,239** | **2,342** | **18,756** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -286,6 +290,8 @@ The [Cree and Naskapi village governance register](cree-naskapi-villages/README.
 
 The [Northern villages and Kativik Regional Government register](northern-villages/README.md) accounts for 502 of 502 numbered sections and includes a checked partial repeal schedule model.
 
-The project has **23,725** partial models in total.
+The [James Bay Native Development Corporation register](james-bay-native-development/README.md) indexes 25 numbered sections and has checked partial models for both schedules.
+
+The project has **23,727** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

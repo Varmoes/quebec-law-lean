@@ -578,3 +578,14 @@ The [bilingual section index](2026-12-08/v-6.1-articles.csv) lists all 502 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-6.1 --chapter-only > /tmp/v-6.1-articles.csv
 cmp /tmp/v-6.1-articles.csv inventory/2026-12-08/v-6.1-articles.csv
 ```
+
+## James Bay development section inventories
+
+The [James Bay Region Development Act index](2026-12-08/d-8.0.1-articles.csv) lists 83 sections. The [James Bay Native Development Corporation index](2026-12-08/s-9.1-articles.csv) lists 25. Both preserve the publisher's paired section IDs and dates. The [regional development wiki](../coverage/james-bay-development/README.md) and [native development corporation wiki](../coverage/james-bay-native-development/README.md) track models, dispositions and schedules.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-8.0.1 > /tmp/d-8.0.1-articles.csv
+cmp /tmp/d-8.0.1-articles.csv inventory/2026-12-08/d-8.0.1-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-9.1 > /tmp/s-9.1-articles.csv
+cmp /tmp/s-9.1-articles.csv inventory/2026-12-08/s-9.1-articles.csv
+```

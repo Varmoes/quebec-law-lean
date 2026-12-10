@@ -1324,4 +1324,5 @@ roots = [
   "QuebecLaw.NorthernVillages.Provisions397To432Examples",
   "QuebecLaw.NorthernVillages.Provisions433To468Examples",
   "QuebecLaw.NorthernVillages.Provisions469To502Examples",
+  "QuebecLaw.JamesBayNativeDevelopment.SchedulesExamples",
 ]
