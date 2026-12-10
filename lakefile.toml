@@ -1829,4 +1829,10 @@ roots = [
   "QuebecLaw.PetroleumExplorationCessation.Provisions001To039Examples",
   "QuebecLaw.PetroleumExplorationCessation.Provisions040To078Examples",
   "QuebecLaw.NaturalGasStorageAndPipelines.WellClassificationSchedulesExamples",
+  "QuebecLaw.NaturalGasStorageAndPipelines.Provisions001To051Examples",
+  "QuebecLaw.NaturalGasStorageAndPipelines.Provisions052To101Examples",
+  "QuebecLaw.NaturalGasStorageAndPipelines.Provisions102To151Examples",
+  "QuebecLaw.NaturalGasStorageAndPipelines.Provisions152To201Examples",
+  "QuebecLaw.NaturalGasStorageAndPipelines.Provisions202To251Examples",
+  "QuebecLaw.NaturalGasStorageAndPipelines.Provisions252To301Examples",
 ]

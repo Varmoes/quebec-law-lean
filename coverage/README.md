@@ -370,11 +370,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Mining Towns Act | 16 | 2 | 13 |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 16 |
 | Act respecting mineral exploration partnerships | 26 | 0 | 25 |
-| Act respecting natural gas storage and natural gas and oil pipelines | 301 | 0 | 0 |
+| Act respecting natural gas storage and natural gas and oil pipelines | 301 | 52 | 188 |
 | Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | 78 | 0 | 78 |
 | Petroleum Products Act | 118 | 0 | 0 |
 | Petroleum Products Trade Act | 45 | 2 | 42 |
-| **Total** | **41,406** | **5,573** | **30,553** |
+| **Total** | **41,406** | **5,625** | **30,741** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -792,6 +792,8 @@ The [Act ending exploration for petroleum and underground reservoirs and product
 
 The [archived land regulation register](natural-gas-storage-and-pipelines/land-regulation.md) records two checked partial schedule models.
 
-The project has **36,562** partial models in total.
+The [Act respecting natural gas storage and natural gas and oil pipelines register](natural-gas-storage-and-pipelines/README.md) accounts for all 301 numbered sections.
+
+The project has **36,750** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
