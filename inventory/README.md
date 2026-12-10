@@ -663,3 +663,16 @@ The [F-2.1 bilingual index](2026-12-08/f-2.1-articles.csv) lists all 1,007 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-2.1 --chapter-only > /tmp/f-2.1-articles.csv
 cmp /tmp/f-2.1-articles.csv inventory/2026-12-08/f-2.1-articles.csv
 ```
+
+## Transfer duties and municipal tax exemptions section inventories
+
+The bilingual indexes retain paired publisher IDs and dates for [D-15.1](2026-12-08/d-15.1-articles.csv) (61 entries), [D-17](2026-12-08/d-17-articles.csv) (59 entries), and [E-20](2026-12-08/e-20-articles.csv) (six entries). The [transfer duties wiki](../coverage/immovable-transfer-duties/README.md) records the M-39 predecessor notice separately.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-15.1 --chapter-only > /tmp/d-15.1-articles.csv
+cmp /tmp/d-15.1-articles.csv inventory/2026-12-08/d-15.1-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-17 --chapter-only > /tmp/d-17-articles.csv
+cmp /tmp/d-17-articles.csv inventory/2026-12-08/d-17-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-20 --chapter-only > /tmp/e-20-articles.csv
+cmp /tmp/e-20-articles.csv inventory/2026-12-08/e-20-articles.csv
+```
