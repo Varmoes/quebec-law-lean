@@ -2190,3 +2190,6 @@ import QuebecLaw.PublicWorkforceManagement.Provisions001To040
 import QuebecLaw.HistoricalPublicAccountability.Provisions001To010
 import QuebecLaw.PublicDigitalTransformation.Provisions001To013
 import QuebecLaw.HistoricalCivilService.Provisions001To079
+import QuebecLaw.CivilServiceAct1978.Schedules
+import QuebecLaw.NationalBargainingCoordination.Schedules
+import QuebecLaw.HistoricalPublicBargaining.Schedules
