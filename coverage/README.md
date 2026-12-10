@@ -1177,8 +1177,8 @@ The [referendum register](referendum/README.md) accounts for 54 of 54 numbered e
 
 The [referendum schedules register](referendum/schedules.md) records one checked partial repeal schedule model.
 
-The [referendum Appendix 2 register](referendum/appendix-2.md) indexes 265 adaptation-table rows and records 123 checked partial models separately from the numbered Act entries.
+The [referendum Appendix 2 register](referendum/appendix-2.md) indexes 265 adaptation-table rows and records 168 checked partial models separately from the numbered Act entries.
 
-The project has **44,744** partial models in total.
+The project has **44,789** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

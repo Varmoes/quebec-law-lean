@@ -2129,4 +2129,6 @@ roots = [
   "QuebecLaw.Referendum.Appendix2RevisionAndPollingPlacesExamples",
   "QuebecLaw.Referendum.Appendix2SupplementDetentionAndPollingExamples",
   "QuebecLaw.Referendum.Appendix2SupplementCountAndExpensesExamples",
+  "QuebecLaw.Referendum.Appendix2SupplementFinanceAndAdministrationExamples",
+  "QuebecLaw.Referendum.Appendix2SupplementPenaltiesAndProcedureExamples",
 ]

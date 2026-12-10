@@ -11,9 +11,9 @@ The selected models require verification of the applicable referendum, Appendix 
 Review the regulated-expense provisions against *Libman v. Quebec (Attorney General)*, [1997] 3 S.C.R. 569, and the later amendments before applying any expense model. The archive inventory records the table as published. The decisions and their temporal effects remain outside the checked scope.
 
 
-| Indexed positions | Rows | Partial models | Explicit adaptations awaiting models | Listed without explicit adaptation |
+| Indexed positions | Rows | Partial models | Explicit adaptations awaiting partial models | Listed without explicit adaptation |
 | --- | ---: | ---: | ---: | ---: |
 | [1–88](appendix-2-001-088.md) | 88 | 55 | 0 | 33 |
 | [89–176](appendix-2-089-176.md) | 88 | 49 | 0 | 39 |
-| [177–265](appendix-2-177-265.md) | 89 | 19 | 45 | 25 |
-| **Total** | **265** | **123** | **45** | **97** |
+| [177–265](appendix-2-177-265.md) | 89 | 64 | 0 | 25 |
+| **Total** | **265** | **168** | **0** | **97** |
