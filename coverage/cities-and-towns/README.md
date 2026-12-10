@@ -35,4 +35,10 @@ Section 84.1 is recorded as deferred and has a separate commencement-guarded par
 | [Intermunicipal agreements and former regional provisions](positions-771-805.md), positions 771–805 | 35 | 5 | 30 | 0 |
 | [Intermunicipal agreements and management boards](positions-806-840.md), positions 806–840 | 35 | 34 | 1 | 0 |
 | [Intermunicipal management board finances and closure](positions-841-875.md), positions 841–875 | 35 | 34 | 1 | 0 |
-| **Total** | **875 / 1291** | **380** | **488** | **7** |
+| [Intermunicipal agreements and municipal fiscal planning](positions-876-910.md), positions 876–910 | 35 | 18 | 17 | 0 |
+| [Budgets, spending and municipal taxation](positions-911-945.md), positions 911–945 | 35 | 26 | 9 | 0 |
+| [Municipal taxes, assessments and regulatory dues](positions-946-980.md), positions 946–980 | 35 | 28 | 7 | 0 |
+| [Municipal taxation collection and tax sales](positions-981-1015.md), positions 981–1015 | 35 | 34 | 1 | 0 |
+| [Tax-sale redemption and municipal borrowing](positions-1016-1050.md), positions 1016–1050 | 35 | 22 | 10 | 3 |
+| [Municipal borrowing, working funds and reserves](positions-1051-1085.md), positions 1051–1085 | 35 | 27 | 8 | 0 |
+| **Total** | **1085 / 1291** | **535** | **540** | **10** |

@@ -1,0 +1,43 @@
+# Municipal taxation collection and tax sales
+
+This topic covers 34 partial models and one repeal record for C-19 archive positions 981–1015 (§§500.11–532, including inserts), in both XML editions dated June 12, 2026. Legal review remains pending.
+
+[Lean models](../../QuebecLaw/CitiesAndTowns/Provisions981To1015.lean) · [Checked examples](../../QuebecLaw/CitiesAndTowns/Provisions981To1015Examples.lean) · [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-19) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-19)
+
+| Provision | Status | Scope and remaining work | XML code | French ID / date | English ID / date |
+| --- | --- | --- | --- | --- | --- |
+| C-19, s. 500.11 | Partial | `chargeMunicipalDuesWithinAuthority`. Personal exclusions and effective Québec prohibition; narrower collection restrictions and publication timing remain open. | `se:500_11` | `233655` / `20180101` | `233669` / `20180101` |
+| C-19, s. 501 | Partial | `specialCollectionRollRequired`. Special roll preparation trigger; annual general roll, merger and statutory exception remain open. | `se:501` | `192047` / `20260612` | `190795` / `20260612` |
+| C-19, s. 502 | Repealed | Both editions mark repeal and cite 1988, c. 84, §552. Historical text remains open. | `se:502` | `192048` / `19990401` | `190796` / `19990401` |
+| C-19, s. 503 | Partial | `collectionRollMayBeCompleted`. Earliest completion rule; notice and effect despite charter provisions remain open. | `se:503` | `192049` / `20031218` | `190797` / `20031218` |
+| C-19, s. 504 | Partial | `treasurerDemandMailedTimely`. Tax demand mailed within 60 days after notice; 30-day payment baseline and F-2.1 adjustments remain open. | `se:504` | `192050` / `19990401` | `190798` / `19990401` |
+| C-19, s. 505 | Partial | `movableTaxExecutionGate`. Tax enforcement prerequisites; process, costs and statutory dates remain external. | `se:505` | `192051` / `20160101` | `190799` / `20160101` |
+| C-19, s. 506 | Partial | `movableExecutionNoticeGate`. Institutional roles for tax execution notice; further execution, filing and liability details remain open. | `se:506` | `192052` / `20160101` | `190800` / `20160101` |
+| C-19, s. 507 | Partial | `seizingOfficerRequiresOrderForOpening`. Legal authorization and witness requirement for entry in tax execution; opening techniques remain outside scope. | `se:507` | `192053` / `19990401` | `190801` / `19990401` |
+| C-19, s. 508 | Partial | `movableTaxSaleSuspensionGate`. Movable-sale suspension by qualifying opposition and signed order; return deadline and grounds remain open. | `se:508` | `192054` / `20160101` | `190802` / `20160101` |
+| C-19, s. 509 | Partial | `municipalTaxActionAuthorized`. Municipal tax collection action; authority of special clerk and default formalities remain open. | `se:509` | `192055` / `20240606` | `190803` / `20240606` |
+| C-19, s. 510 | Partial | `municipalTaxFinalAppealThreshold`. Strict appeal threshold excluding interest; appellate procedure and other law remain open. | `se:510` | `192056` / `20100611` | `190804` / `20100611` |
+| C-19, s. 510.1 | Partial | `municipalityMayAgreeToTaxJudgmentInstallments`. Municipal instalment agreement under modified execution rules; municipal creditor duties and procedural details remain open. | `se:510_1` | `225198` / `20160610` | `225201` / `20160610` |
+| C-19, s. 511 | Partial | `treasurerMustListTaxDelinquentLand`. Treasurer statement after six months; dates and listed properties remain external. | `se:511` | `192057` / `19990401` | `190805` / `19990401` |
+| C-19, s. 512 | Partial | `councilMayOrderTaxAuction`. Council authority after examining statement; payment period, substitute process and remote bidding remain open. | `se:512` | `192058` / `20240606` | `190806` / `20240606` |
+| C-19, s. 512.1 | Partial | `secondBidderMayBeSubstituted`. Substitution when highest bidder defaults, subject to prescribed terms; further resale remains open. | `se:512_1` | `270547` / `20240606` | `270550` / `20240606` |
+| C-19, s. 513 | Partial | `taxAuctionNoticeTimely`. Public notice within 30 days; auction and municipal lot description particulars remain open. | `se:513` | `192059` / `20240606` | `190807` / `20240606` |
+| C-19, s. 514 | Partial | `taxAuctionPublicationGate`. Newspaper repetition and waiting period; notice to Land Registrar, exceptions and liability remain open. | `se:514` | `192060` / `20211108` | `190808` / `20211108` |
+| C-19, s. 515 | Partial | `taxAuctionRegisteredMailNoticeRequired`. Registered-mail duty for listed owner with known Québec domicile; same deadline as §513 remains separate. | `se:515` | `192061` / `20160101` | `190809` / `20160101` |
+| C-19, s. 516 | Partial | `civilProcedureNoticeSufficesForRescheduledTaxSale`. Rescheduled newspaper notice under art. 748; particulars and renewed sale procedure remain open. | `se:516` | `192062` / `20160101` | `190810` / `20160101` |
+| C-19, s. 517 | Partial | `taxAuctionHighestBidderSaleGate`. Scheduled auction sale to highest bidder after announced amounts; proving debt and bidder ranking remains external. | `se:517` | `192063` / `20240606` | `190811` / `20240606` |
+| C-19, s. 518 | Partial | `immovableTaxSaleSuspensionGate`. Suspension through opposition in competent district court; admissibility grounds and procedural rules remain open. | `se:518` | `192064` / `20160101` | `190812` / `20160101` |
+| C-19, s. 519 | Partial | `immediateTaxSalePaymentRequired`. Immediate payment in default of authorized period; resale or eight-day adjournment following default remains open. | `se:519` | `192065` / `20240606` | `190813` / `20240606` |
+| C-19, s. 520 | Partial | `taxAuctionCertificateDuty`. On payment clerk must sign a duplicate certificate and deliver a duplicate; certificate contents remain external. | `se:520` | `192066` / `19990401` | `190814` / `19990401` |
+| C-19, s. 521 | Partial | `taxSalePurchaserMayTakePossession`. Possession after adjudication subject to redemption and restrictions on removing timber or buildings; timing and covered property remain open. | `se:521` | `192067` / `19990401` | `190815` / `19990401` |
+| C-19, s. 522 | Partial | `postAdjudicationNoticesTimely`. Ten-day Land Registrar and owner/occupant notifications; contents and recipients remain classified. | `se:522` | `192068` / `20211108` | `190816` / `20211108` |
+| C-19, s. 523 | Partial | `taxAuctionProceedsDepositCompliant`. Deposit of proceeds for legal distribution; land records, certified statement threshold and distribution remain open. | `se:523` | `192069` / `20211108` | `190817` / `20211108` |
+| C-19, s. 524 | Partial | `purchaserBecomesAbsoluteOwner`. Absolute ownership after one year without redemption; date computation and legal redemption status remain external. | `se:524` | `192070` / `19990401` | `190818` / `19990401` |
+| C-19, s. 525 | Partial | `taxSaleDeedEntitlementAfterYear`. Ordinary deed entitlement at end of year; early consensual deed and creditor participation remain open. | `se:525` | `192071` / `19990401` | `190819` / `19991022` |
+| C-19, s. 526 | Partial | `taxSaleDeedFormCompliant`. Municipal name, authorized signatory and notarial deed; actual execution remains external. | `se:526` | `192072` / `19990401` | `190820` / `19990401` |
+| C-19, s. 527 | Partial | `taxPurchaserRightsPassToSuccessor`. Transmission of purchaser rights; proof of succession and scope remain open. | `se:527` | `192073` / `19990401` | `190821` / `19991022` |
+| C-19, s. 528 | Partial | `taxSaleConveysOwnership`. Conveyance effect of statutory sale; §§521,524–525 and other requirements remain separate. | `se:528` | `192074` / `19990401` | `190822` / `19990401` |
+| C-19, s. 529 | Partial | `taxSaleGeneralHypothecPurge`. General purging rule subject to statutory exceptions; priority claims and special tax effects remain open. | `se:529` | `192075` / `19991022` | `190823` / `19991022` |
+| C-19, s. 530 | Partial | `taxSaleIllegalityClaimPrescribed`. Twelve-month period for cancellation and invoking illegality; procedural calendar and other rules remain open. | `se:530` | `192076` / `19990401` | `190824` / `19990401` |
+| C-19, s. 531 | Partial | `taxSaleRedemptionTimely`. Eligibility and one-year window; purchase price, 10% interest, fractional-year rounding and vacant-land adjustments remain open. | `se:531` | `192077` / `19990401` | `190825` / `19990401` |
+| C-19, s. 532 | Partial | `redeemingOwnerOwnershipRestored`. Restoration through registration subject to remaining prior and hypothecary claims; notarial deed expenses and calculations remain open. | `se:532` | `192078` / `19991022` | `190826` / `19990401` |
