@@ -18,4 +18,6 @@ The [schedule register](schedules.md) records partial Lean models for the warden
 | [Territorial boundaries, legislative authority and regional names](positions-281-320.md), positions 281–320 | 40 | 40 | 0 | 0 |
 | [Regional county municipality governance and amalgamation](positions-321-360.md), positions 321–360 | 40 | 39 | 1 | 0 |
 | [Regional county division and territorial transfer](positions-361-400.md), positions 361–400 | 40 | 38 | 2 | 0 |
-| **Total** | **400 / 484** | **352** | **48** | **0** |
+| [Territorial transition rules and integrated amendments](positions-401-440.md), positions 401–440 | 40 | 7 | 0 | 33 |
+| [Final amendments and historical municipal transition](positions-441-484.md), positions 441–484 | 44 | 19 | 0 | 25 |
+| **Total** | **484 / 484** | **378** | **48** | **58** |

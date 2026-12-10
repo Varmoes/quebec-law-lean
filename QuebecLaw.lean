@@ -1421,3 +1421,5 @@ import QuebecLaw.MunicipalTerritory.Provisions241To280
 import QuebecLaw.MunicipalTerritory.Provisions281To320
 import QuebecLaw.MunicipalTerritory.Provisions321To360
 import QuebecLaw.MunicipalTerritory.Provisions361To400
+import QuebecLaw.MunicipalTerritory.Provisions401To440
+import QuebecLaw.MunicipalTerritory.Provisions441To484

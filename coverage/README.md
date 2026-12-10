@@ -151,8 +151,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Powers Act | 314 | 9 | 186 |
 | Act respecting contracting by municipal bodies | 266 | 0 | 133 |
 | Cities and Towns Act | 1,291 | 672 | 601 |
-| Act respecting municipal territorial organization | 484 | 48 | 352 |
-| **Total** | **25,836** | **3,128** | **20,282** |
+| Act respecting municipal territorial organization | 484 | 48 | 378 |
+| **Total** | **25,836** | **3,128** | **20,308** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -330,8 +330,8 @@ The [Cities and Towns Act register](cities-and-towns/README.md) accounts for 129
 
 The Cities and Towns Act also has a guarded partial model for deferred §84.1. [Section coverage](cities-and-towns/positions-141-175.md)
 
-The [Act respecting municipal territorial organization register](municipal-territory/README.md) accounts for 400 of 484 numbered sections and includes two checked partial schedule models.
+The [Act respecting municipal territorial organization register](municipal-territory/README.md) accounts for 484 of 484 numbered sections and includes two checked partial schedule models.
 
-The project has **25,382** partial models in total.
+The project has **25,408** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
