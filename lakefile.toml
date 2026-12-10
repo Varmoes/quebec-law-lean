@@ -2108,4 +2108,7 @@ roots = [
   "QuebecLaw.ProvincialElections.SchedulesExamples",
   "QuebecLaw.ProvincialElections.Provisions001To080Examples",
   "QuebecLaw.ProvincialElections.Provisions081To160Examples",
+  "QuebecLaw.ProvincialElections.Provisions161To240Examples",
+  "QuebecLaw.ProvincialElections.Provisions241To320Examples",
+  "QuebecLaw.ProvincialElections.Provisions321To400Examples",
 ]
