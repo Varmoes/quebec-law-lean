@@ -2167,4 +2167,5 @@ roots = [
   "QuebecLaw.PublicInquiryCommissions.Provisions001To020Examples",
   "QuebecLaw.HistoricalLegislature.Provisions052To102Examples",
   "QuebecLaw.HistoricalLegislature.Provisions103To153Examples",
+  "QuebecLaw.AssemblyEthics.CommissionerContractsExamples",
 ]

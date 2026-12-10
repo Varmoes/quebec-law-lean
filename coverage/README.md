@@ -1217,6 +1217,8 @@ The [National Assembly and related schedules](national-assembly/schedules.md) ha
 
 The [public inquiry repeal schedule](public-inquiry/schedules.md) has one checked partial model.
 
-The project has **46,283** partial models in total.
+The [Ethics Commissioner’s contracts regulation](assembly-ethics/commissioner-contracts.md) records 32 checked partial models.
+
+The project has **46,315** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
