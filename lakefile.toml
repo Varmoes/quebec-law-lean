@@ -1185,4 +1185,10 @@ roots = [
   "QuebecLaw.FinancialDistribution.HistoricalRepresentativeCertificateTransitionsExamples",
   "QuebecLaw.FinancialDistribution.RepresentativeCertificateAmendments2026Examples",
   "QuebecLaw.WildlifeConservation.RepealSchedulesExamples",
+  "QuebecLaw.WildlifeConservation.ScopeEnforcementAndProtectionExamples",
+  "QuebecLaw.WildlifeConservation.WildlifeActivitiesAndLicencesExamples",
+  "QuebecLaw.WildlifeConservation.OutfittingAndControlledZonesExamples",
+  "QuebecLaw.WildlifeConservation.ZoneAndSanctuaryAdministrationExamples",
+  "QuebecLaw.WildlifeConservation.PreservesHabitatsAndFoundationExamples",
+  "QuebecLaw.WildlifeConservation.HistoricalPapineauLabelleSanctuaryExamples",
 ]

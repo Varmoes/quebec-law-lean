@@ -24,3 +24,5 @@ The bilingual export contains 18 instruments under C-61.1. This table counts ret
 | C-61.1, r. 94 | Order in Council respecting the Frémont Controlled Zone | 20221214 | 3 | 1 | Replaced | replaced |
 | C-61.1, r. 104 | Order in Council respecting the Lièvre Controlled Zone | 20221214 | 3 | 1 | Replaced | replaced |
 | C-61.1, r. 130 | Order in Council respecting the Rivière-Saint-Jean-du-Saguenay Controlled Zone | 20140226 | 2 | 1 | Replaced | replaced |
+
+The [historical Papineau-Labelle order](historical-papineau-labelle-sanctuary.md) has two checked partial models based on the French archive body. Both language editions record its replacement on March 17, 2021. The register records the French omission and the annex plan reference.
