@@ -15,4 +15,7 @@ The paired XML chapter entries dated June 12, 2026 contain 765 numbered sections
 | [Municipal participation and planning programs](positions-271-315.md), positions 271–315 | 45 | 29 | 10 | 6 |
 | [Municipal planning programs and interim control](positions-316-360.md), positions 316–360 | 45 | 39 | 6 | 0 |
 | [Park contributions, permits and referendum procedure](positions-361-405.md), positions 361–405 | 45 | 33 | 5 | 7 |
-| **Total** | **405 / 765** | **320** | **63** | **22** |
+| [Planning by-laws, conformity and minor exemptions](positions-406-450.md), positions 406–450 | 45 | 30 | 6 | 9 |
+| [Development approvals, zoning and building maintenance](positions-451-495.md), positions 451–495 | 45 | 44 | 1 | 0 |
+| [Building maintenance, planning committees and demolition](positions-496-540.md), positions 496–540 | 45 | 43 | 2 | 0 |
+| **Total** | **540 / 765** | **437** | **72** | **31** |
