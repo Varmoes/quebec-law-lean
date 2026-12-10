@@ -7,7 +7,7 @@ Both archived chapter editions have the publisher date January 1, 2016. Each con
 | Record | Status | Publisher dates FR / EN | XML IDs FR / EN | Scope |
 | --- | --- | --- | --- | --- |
 | C-64.1, sc-nb:1 | Repealed | `19990401` / `19990401` | `156385` / `156327` | Appendix 1 consists of a repeal marker. Its history cites S.Q. 1978, c. 6, Appendix 1 and S.Q. 1981, c. 4, s. 17. Historical substantive text is absent from the paired archive. |
-| C-64.1, sc-nb:2 | Appendix boundary verified | `20011220` / `20011220` | `156386` / `156328` | Appendix 2 is the E-3.3 adaptation table under ss. 44–45. The table is stored as verbatim XML text with line breaks and an E-3.3 act cross-reference. Individual adapted provisions are tracked in the separate Appendix 2 topics. |
+| C-64.1, sc-nb:2 | Appendix boundary verified | `20011220` / `20011220` | `156386` / `156328` | Appendix 2 is the E-3.3 adaptation table under ss. 44–45. The table is stored as verbatim XML text with line breaks and an E-3.3 act cross-reference. Individual adapted provisions are tracked in the [Appendix 2 register](appendix-2.md). |
 | C-64.1, sc-nb:3 | Partial historical model | `19990401` / `19990401` | `156387` / `156329` | Under R-3, s. 17, the revised chapter's commencement repeals S.Q. 1978, c. 6 as in force on June 1, 1979. The June date identifies the predecessor version. The commencement trigger is an independently verified input. |
 
 ## Appendix 2 source boundary
