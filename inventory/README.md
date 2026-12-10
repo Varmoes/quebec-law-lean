@@ -1438,3 +1438,10 @@ The [S-26 bilingual index](2026-12-08/s-26-articles.csv) records 26 numbered ent
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-26 --chapter-only > /tmp/s-26-articles.csv
 cmp /tmp/s-26-articles.csv inventory/2026-12-08/s-26-articles.csv
 ```
+
+The [M-13.1, r. 0.2 bilingual index](2026-12-08/m-13.1-r.0.2-articles.csv) records four archived sections. The [related regulation register](../coverage/mining-act/schedules-and-delegation.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument M-13.1,R.0.2 --chapter-only > /tmp/m-13.1-r.0.2-articles.csv
+cmp /tmp/m-13.1-r.0.2-articles.csv inventory/2026-12-08/m-13.1-r.0.2-articles.csv
+```

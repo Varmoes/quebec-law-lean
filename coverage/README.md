@@ -746,6 +746,8 @@ The [Forestry Schools and Research Act register](historical-forestry-schools/REA
 
 The [Forest Resources Utilization Act register](historical-forest-resources-use/README.md) accounts for all 9 numbered sections.
 
-The project has **35,461** partial models in total.
+The [Mining Act schedules and delegation register](mining-act/schedules-and-delegation.md) records three checked partial models.
+
+The project has **35,464** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

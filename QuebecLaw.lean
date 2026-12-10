@@ -1807,3 +1807,4 @@ import QuebecLaw.HistoricalForestryCorporation.Provisions001To041
 import QuebecLaw.HistoricalFarmForestryLoanInsurance.Provisions001To064
 import QuebecLaw.HistoricalForestrySchools.Provisions001To006
 import QuebecLaw.HistoricalForestResourcesUse.Provisions001To009
+import QuebecLaw.MiningAct.ScheduleAndDelegation

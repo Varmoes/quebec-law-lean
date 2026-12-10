@@ -1792,4 +1792,5 @@ roots = [
   "QuebecLaw.HistoricalFarmForestryLoanInsurance.Provisions001To064Examples",
   "QuebecLaw.HistoricalForestrySchools.Provisions001To006Examples",
   "QuebecLaw.HistoricalForestResourcesUse.Provisions001To009Examples",
+  "QuebecLaw.MiningAct.ScheduleAndDelegationExamples",
 ]
