@@ -5,3 +5,8 @@
 Both archived XML editions carry the publisher date April 2, 2026. Both publisher status lists report code J and an update date of October 15, 2026. The catalogue labels the Act repealed. The paired chapter index records 52 numbered entries in archive order. Historical version and commencement require separate evidence.
 
 The archive includes regulations r. 1 and r. 15.2 under this chapter.
+
+| Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [1–52](positions-001-052.md) | 52 | 44 | 7 | 1 |
+| **Reviewed total** | **52 / 52** | **44** | **7** | **1** |
