@@ -1922,3 +1922,12 @@ The [R-3 bilingual index](2026-12-08/r-3-articles.csv) records 37 numbered entri
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-3 --chapter-only > /tmp/r-3-articles.csv
 cmp /tmp/r-3-articles.csv inventory/2026-12-08/r-3-articles.csv
 ```
+
+## Government air service fund
+
+The [F-3.2.2 bilingual index](2026-12-08/f-3.2.2-articles.csv) records 60 numbered entries. The [chapter wiki](../coverage/historical-government-air-service/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-3.2.2 --chapter-only > /tmp/f-3.2.2-articles.csv
+cmp /tmp/f-3.2.2-articles.csv inventory/2026-12-08/f-3.2.2-articles.csv
+```

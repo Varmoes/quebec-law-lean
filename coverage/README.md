@@ -219,6 +219,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Compilation of Québec Laws and Regulations](quebec-laws-compilation/README.md)
 - [Act respecting the official flag](historical-quebec-flag/README.md)
 - [Act respecting the consolidation of the statutes and regulations](historical-statutes-consolidation/README.md)
+- [Act respecting the government air service fund](historical-government-air-service/README.md)
+- [Former government services chapter S-6.1](historical-government-services/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -458,7 +460,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Compilation of Québec Laws and Regulations | 18 | 1 | 14 |
 | Act respecting the official flag | 3 | 0 | 2 |
 | Act respecting the consolidation of the statutes and regulations | 37 | 4 | 20 |
-| **Total** | **44,217** | **6,263** | **32,749** |
+| Act respecting the government air service fund | 60 | 0 | 0 |
+| **Total** | **44,277** | **6,263** | **32,749** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
