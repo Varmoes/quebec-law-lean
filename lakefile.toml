@@ -1748,4 +1748,5 @@ roots = [
   "QuebecLaw.SustainableForestDevelopment.HistoricalForestRoyaltiesEarlyExamples",
   "QuebecLaw.SustainableForestDevelopment.HistoricalForestRoyaltiesLateExamples",
   "QuebecLaw.SustainableForestDevelopment.HistoricalForestRoyaltiesSchedulesExamples",
+  "QuebecLaw.SustainableForestDevelopment.ForestProtectionOriginal2013Examples",
 ]

@@ -8,6 +8,8 @@ The December 8, 2026 publisher regulation archive contains two bilingual instrum
 
 The paired XML editions are dated July 18, 2013, the replacement date cited in O.C. 725-2013, 2013 G.O. 2, 1863 (English) and 2813 (French). The archive identifies chapter A-18.1, r. 10.1 as the successor. [Section inventory](../../inventory/2026-12-08/a-18.1-r.10-articles.csv) · [French successor](https://www.legisquebec.gouv.qc.ca/fr/document/rc/A-18.1,%20r.%2010.1) · [English successor](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2010.1)
 
+The [2013 successor register](protection-successor-2013.md) records ten checked partial models from the original bilingual Gazette decree, including the replacement and commencement provisions. The current consolidation remains unverified.
+
 Each modeled rule requires verified historical applicability. [Lean model](../../QuebecLaw/SustainableForestDevelopment/HistoricalForestProtection.lean) · [Checked examples](../../QuebecLaw/SustainableForestDevelopment/HistoricalForestProtectionExamples.lean)
 
 | Section | French XML ID | English XML ID | XML version dates (FR / EN) | Coverage |

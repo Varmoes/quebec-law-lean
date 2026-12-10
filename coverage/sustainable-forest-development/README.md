@@ -4,6 +4,8 @@
 
 The paired June 11, 2026 XML editions of A-18.1 contain 411 numbered entries and no schedules. The October 15, 2026 status lists record code J, while both December title catalogs append a replacement label. Applicable versions and the metadata discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-18.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-18.1)
 
+The [former Forest Act register](../historical-forest-act/README.md) links the archive for provisions that may remain relevant under section 371.
+
 The [regulations register](regulations.md) accounts for 34 historical sections and two schedules from the two paired archived instruments. It records 28 checked partial section models and two checked partial schedule models.
 
 | Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
