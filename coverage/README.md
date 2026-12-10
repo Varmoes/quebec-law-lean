@@ -76,8 +76,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Jurors Act | 61 | 1 | 59 |
 | Code of Penal Procedure | 496 | 3 | 490 |
 | Act respecting the Director of Criminal and Penal Prosecutions | 103 | 0 | 54 |
-| Act respecting legal aid and the provision of certain other legal services | 166 | 4 | 95 |
-| **Total** | **10,979** | **805** | **9,344** |
+| Act respecting legal aid and the provision of certain other legal services | 166 | 12 | 153 |
+| **Total** | **10,979** | **813** | **9,402** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -119,8 +119,8 @@ The court bailiff regulations add 80 checked numbered partial models and six che
 
 The Code of Penal Procedure accounts for all 496 numbered entries, including two omissions and one article marked not in force, and has two checked partial schedule models. Its penal appeal regulation adds 82 checked numbered partial models.
 
-The public prosecutions and legal aid Acts have four checked partial schedule models between them. The public prosecutions register also records 46 integrated amendments and three omissions.
+The public prosecutions and legal aid Acts have four checked partial schedule models between them. The public prosecutions register also records 46 integrated amendments and three omissions. The legal aid register records one article that ceased to have effect.
 
-The project has **12,021** partial models in total.
+The project has **12,079** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

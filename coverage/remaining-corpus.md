@@ -56,7 +56,7 @@
 | Jurors Act | Partial Lean models | The [jurors wiki](jurors/README.md) accounts for all 61 numbered entries and the Repeal Schedule, and links to the sheriff’s prescribed forms. |
 | Code of Penal Procedure | Partial Lean models | The [penal procedure wiki](penal-procedure/README.md) accounts for all 496 numbered entries and both schedules, and all 82 numbered entries of the penal appeal regulation. Historical applicability and legal review remain open. |
 | Act respecting the Director of Criminal and Penal Prosecutions | Partial Lean models | The [public prosecutions wiki](public-prosecutions/README.md) accounts for all 103 numbered entries and all three schedules. |
-| Act respecting legal aid and the provision of certain other legal services | Partial Lean models | The [legal aid wiki](legal-aid/README.md) accounts for 99 of 166 numbered entries and the Repeal Schedule. |
+| Act respecting legal aid and the provision of certain other legal services | Partial Lean models | The [legal aid wiki](legal-aid/README.md) accounts for all 166 numbered entries and the Repeal Schedule. Related regulations and independent legal review remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

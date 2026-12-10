@@ -798,3 +798,5 @@ import QuebecLaw.PublicProsecutions.Implementation
 import QuebecLaw.LegalAid.EligibilityServicesAndCosts
 import QuebecLaw.LegalAid.GovernanceAndRegionalCentres
 import QuebecLaw.LegalAid.RepresentationAndReview
+import QuebecLaw.LegalAid.RefusalReviewAndSpecialServices
+import QuebecLaw.LegalAid.SpecialServicesAndImplementation
