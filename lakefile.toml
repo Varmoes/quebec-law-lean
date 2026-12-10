@@ -2231,4 +2231,6 @@ roots = [
   "QuebecLaw.QuebecPensionPlan.Provisions289To360Examples",
   "QuebecLaw.QuebecPensionPlan.Provisions361To427Examples",
   "QuebecLaw.QuebecPensionPlan.PhasedRetirementExamples",
+  "QuebecLaw.QuebecPensionPlan.Contributions001To012Examples",
+  "QuebecLaw.QuebecPensionPlan.Contributions013To024Examples",
 ]

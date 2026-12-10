@@ -1269,8 +1269,8 @@ The [certain teachers pension schedules](certain-teachers-pension/schedules.md) 
 
 The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for 25 checked partial models.
 
-The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) and the [phased retirement regulation](quebec-pension-plan/phased-retirement.md) account for five checked partial models.
+The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) and the [phased retirement](quebec-pension-plan/phased-retirement.md) and [contributions](quebec-pension-plan/regulations.md) regulations account for 26 checked partial models.
 
-The project has **48,902** partial models in total.
+The project has **48,923** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

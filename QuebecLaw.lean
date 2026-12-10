@@ -2246,3 +2246,5 @@ import QuebecLaw.QuebecPensionPlan.Provisions217To288
 import QuebecLaw.QuebecPensionPlan.Provisions289To360
 import QuebecLaw.QuebecPensionPlan.Provisions361To427
 import QuebecLaw.QuebecPensionPlan.PhasedRetirement
+import QuebecLaw.QuebecPensionPlan.Contributions001To012
+import QuebecLaw.QuebecPensionPlan.Contributions013To024
