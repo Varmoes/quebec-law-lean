@@ -595,7 +595,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical supplemental pension plans (R-17) | 97 | 5 | 91 |
 | Voluntary retirement savings plans (R-17.0.1) | 176 | 2 | 163 |
 | Supplemental Pension Plans Act (R-15.1) | 687 | 82 | 566 |
-| Tax Administration Act (A-6.002) | 519 | 0 | 0 |
+| Tax Administration Act (A-6.002) | 519 | 70 | 448 |
 | Taxation Act (I-3) | 8,778 | 0 | 0 |
 | Act respecting the application of the Taxation Act (I-4) | 134 | 0 | 0 |
 | Act respecting the Québec sales tax (T-0.1) | 2,080 | 0 | 0 |
@@ -603,7 +603,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **69,018** | **7,598** | **42,385** |
+| **Total** | **69,018** | **7,668** | **42,833** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1303,6 +1303,6 @@ The [supplemental pension exemption regulation](supplemental-pensions/regulation
 
 The [tax statute schedule register](tax-statutory-schedules.md) records four checked partial repeal schedule models.
 
-The project has **50,356** partial models in total.
+The project has **50,804** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

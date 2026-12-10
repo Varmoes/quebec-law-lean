@@ -315,7 +315,7 @@
 | Historical supplemental pension plans (R-17) | Partial Lean models | The [coverage wiki](historical-supplemental-pensions/README.md) accounts for 97 of 97 numbered entries. Applicable historical versions remain open. |
 | Voluntary retirement savings plans (R-17.0.1) | Partial Lean models | The [coverage wiki](voluntary-retirement-savings/README.md) accounts for 176 of 176 numbered entries. Applicable historical versions remain open. |
 | Supplemental Pension Plans Act (R-15.1) | Partial Lean models | The [coverage wiki](supplemental-pensions/README.md) accounts for 687 of 687 numbered entries. Applicable historical versions remain open. |
-| Tax Administration Act (A-6.002) | Indexed | The [coverage wiki](tax-administration/README.md) links the paired inventory of 519 numbered entries and the repeal schedule. |
+| Tax Administration Act (A-6.002) | Partial Lean models | The [coverage wiki](tax-administration/README.md) accounts for 519 of 519 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Taxation Act (I-3) | Indexed | The [coverage wiki](taxation-act/README.md) links the paired inventory of 8,778 numbered entries and the repeal schedule. |
 | Act respecting the application of the Taxation Act (I-4) | Indexed | The [coverage wiki](taxation-application/README.md) links the paired inventory of 134 numbered entries and the repeal schedule. |
 | Act respecting the Québec sales tax (T-0.1) | Indexed | The [coverage wiki](quebec-sales-tax/README.md) links the paired inventory of 2,080 numbered entries and the repeal schedule. |

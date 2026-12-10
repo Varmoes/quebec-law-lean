@@ -2267,4 +2267,10 @@ roots = [
   "QuebecLaw.SupplementalPensions.Provisions576To687Examples",
   "QuebecLaw.SupplementalPensions.Exemptions119To170Examples",
   "QuebecLaw.TaxAdministration.ConsolidationSchedulesExamples",
+  "QuebecLaw.TaxAdministration.Provisions001To087Examples",
+  "QuebecLaw.TaxAdministration.Provisions088To174Examples",
+  "QuebecLaw.TaxAdministration.Provisions175To261Examples",
+  "QuebecLaw.TaxAdministration.Provisions262To348Examples",
+  "QuebecLaw.TaxAdministration.Provisions349To435Examples",
+  "QuebecLaw.TaxAdministration.Provisions436To519Examples",
 ]
