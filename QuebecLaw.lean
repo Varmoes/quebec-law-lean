@@ -1957,3 +1957,4 @@ import QuebecLaw.QuebecFlagAndEmblems.Provisions001To016
 import QuebecLaw.HistoricalQuebecFlag.Schedules
 import QuebecLaw.HistoricalStatutesConsolidation.Schedules
 import QuebecLaw.HistoricalQuebecFlag.Provisions001To003
+import QuebecLaw.HistoricalStatutesConsolidation.Provisions001To037
