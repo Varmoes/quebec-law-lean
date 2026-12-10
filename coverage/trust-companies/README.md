@@ -11,7 +11,13 @@ The April 2, 2026 French and English XML archives of S-29.02 each contain 329 nu
 | [Investments and governance](investments-and-governance.md), positions 61–90 | 30 | 30 | 0 |
 | [Restricted parties and audit](restricted-parties-and-audit.md), positions 91–120 | 30 | 30 | 0 |
 | [Authorization review and revocation](authorization-review-and-revocation.md), positions 121–150 | 30 | 30 | 0 |
+| [Revocation, confidentiality and organization](revocation-confidentiality-and-organization.md), positions 151–180 | 30 | 30 | 0 |
+| [Corporate capital and governance](corporate-capital-and-governance.md), positions 181–210 | 30 | 30 | 0 |
+| [Corporate continuance and amalgamation](corporate-continuance-and-amalgamation.md), positions 211–240 | 30 | 30 | 0 |
+| [Amalgamation and supervisory orders](amalgamation-and-supervisory-orders.md), positions 241–270 | 30 | 30 | 0 |
+| [Rulemaking and administrative penalties](rulemaking-and-administrative-penalties.md), positions 271–300 | 28 | 28 | 0 |
+| [Penalty enforcement and transition](penalty-enforcement-and-transition.md), positions 301–329 | 28 | 28 | 0 |
 | [Archive repeals](dispositions.md) | 3 | 0 | 3 |
-| **Total** | **153 / 329** | **150** | **3** |
+| **Total** | **329 / 329** | **326** | **3** |
 
-The local bilingual regulation XML archive contains no files under S-29.02. The AMF lists two instruments under that chapter, an application regulation (r. 1) and the [supervisory information regulation](original-supervisory-information.md) (r. 3). All three sections of the latter’s original text have checked partial Lean models. [French AMF index](https://lautorite.qc.ca/professionnels/reglementation-et-obligations/assurances-et-institutions-de-depots/reglements) · [English AMF index](https://lautorite.qc.ca/en/professionals/regulations-and-obligations/insurance-and-deposit-institutions/regulations)
+The [regulation inventory](regulations.md) records the two instruments listed by the AMF. Three original sections of the supervisory information regulation have checked partial Lean models.

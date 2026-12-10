@@ -1120,4 +1120,10 @@ roots = [
   "QuebecLaw.TrustCompanies.RestrictedPartiesAndAuditExamples",
   "QuebecLaw.TrustCompanies.AuthorizationReviewAndRevocationExamples",
   "QuebecLaw.TrustCompanies.OriginalSupervisoryInformationExamples",
+  "QuebecLaw.TrustCompanies.RevocationConfidentialityAndOrganizationExamples",
+  "QuebecLaw.TrustCompanies.CorporateCapitalAndGovernanceExamples",
+  "QuebecLaw.TrustCompanies.CorporateContinuanceAndAmalgamationExamples",
+  "QuebecLaw.TrustCompanies.AmalgamationAndSupervisoryOrdersExamples",
+  "QuebecLaw.TrustCompanies.RulemakingAndAdministrativePenaltiesExamples",
+  "QuebecLaw.TrustCompanies.PenaltyEnforcementAndTransitionExamples",
 ]
