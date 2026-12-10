@@ -942,3 +942,8 @@ import QuebecLaw.AccessAndPrivacy.InterBodyCommunications
 import QuebecLaw.AccessAndPrivacy.AuthorizedCommunications
 import QuebecLaw.AccessAndPrivacy.DisclosureAgreements
 import QuebecLaw.AccessAndPrivacy.Schedules
+import QuebecLaw.AccessAndPrivacy.InformationLifecycle
+import QuebecLaw.AccessAndPrivacy.PersonalInformationFiles
+import QuebecLaw.AccessAndPrivacy.IndividualAccessAndCorrection
+import QuebecLaw.AccessAndPrivacy.PersonalRequestDecisions
+import QuebecLaw.AccessAndPrivacy.CommissionGovernanceAndReporting

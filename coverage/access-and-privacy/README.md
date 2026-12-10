@@ -18,6 +18,11 @@ The April 2, 2026 [French](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2
 | [Police communications and privacy safeguards](inter-body-communications.md), ss. 61–66 | 24 | 23 | 1 |
 | [Authorized communications](authorized-communications.md), ss. 67–67.4 | 8 | 8 | 0 |
 | [Disclosure agreements](disclosure-agreements.md), ss. 68–68.1 | 2 | 1 | 1 |
-| **Total** | **110 / 269** | **106** | **4** |
+| [Information lifecycle](information-lifecycle.md), ss. 69–74 | 7 | 4 | 3 |
+| [Personal information files](personal-information-files.md), ss. 75–83 | 9 | 7 | 2 |
+| [Individual access and correction](individual-access-and-correction.md), ss. 84–93 | 16 | 16 | 0 |
+| [Personal request decisions](personal-request-decisions.md), ss. 94–103 | 11 | 9 | 2 |
+| [Commission governance and reporting](commission-governance-and-reporting.md), ss. 104–119 | 22 | 21 | 1 |
+| **Total** | **175 / 269** | **163** | **12** |
 
 The [statutory schedules](schedules.md) have three checked partial models. Other numbered entries await review. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.

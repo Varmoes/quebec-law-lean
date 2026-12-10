@@ -1,0 +1,22 @@
+# Individual access and correction
+
+Both LégisQuébec XML archives are dated April 2, 2026. All 16 entries from sections 84 through 93, including inserts, have partial Lean models in `QuebecLaw.AccessAndPrivacy.IndividualAccessAndCorrection`. No separate deferred commencement or nested repeal markers appear in this range.
+
+| Provision | Status and scope | Publisher dates FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| A-2.1, s. 84 | Partial Lean model. Ordinary release, written transcripts, structured data portability and accommodations. | `20240922` / `20240922` | `186812` / `186570` (`se:84`) | Resolve practical difficulty, authorization to collect, usual formats, accommodations and E-20.1 policy. |
+| A-2.1, s. 84.1 | Partial Lean model. Listed bodies' duty to provide qualified assistance on request when releasing a person's medical or social information. | `20160101` / `20160101` | `186813` / `186571` (`se:84_1`) | Determine qualifications, statutory institution status and successor references to CSST. |
+| A-2.1, s. 85 | Partial Lean model. Cost ceiling and prior estimate for regulated charges. | `20061217` / `20061217` | `186814` / `186572` (`se:85`) | Resolve charge schedules, exemptions and disability policy. |
+| A-2.1, s. 86 | Partial Lean model. Discretionary withholding or nonconfirmation for confidential files. | `20060614` / `20060614` | `186815` / `186573` (`se:86`) | Determine confidential-file status. |
+| A-2.1, s. 86.1 | Partial Lean model. Discretionary withholding of personal information in an authorized opinion or recommendation before final decision. | `20060614` / `20060614` | `186816` / `186574` (`se:86_1`) | Classify author and competence, and verify decision status. |
+| A-2.1, s. 87 | Partial Lean model. Discretionary withholding or nonconfirmation to the extent release would disclose protected information, subject to section 86.1. | `20070914` / `20070914` | `186817` / `186575` (`se:87`) | Resolve Chapter II, Division II and Professional Code sections 108.3–108.4. |
+| A-2.1, s. 87.1 | Partial Lean model. Separate serious-health-harm tests for listed and other bodies. | `20160101` / `20160101` | `186818` / `186576` (`se:87_1`) | Model follow-up determination and notice based on physician recommendation and the exclusivity of medical-information grounds. |
+| A-2.1, s. 88 | Partial Lean model. Mandatory third-person privacy refusal and exceptions for written consent or section 59(4). | `20060614` / `20060614` | `186819` / `186577` (`se:88`) | Assess likelihood of disclosure, serious harm and statutory exception. |
+| A-2.1, s. 88.0.1 | Partial Lean model. Permitted bereavement access for spouses and close relatives unless a written refusal was recorded. | `20230922` / `20230922` | `260630` / `260637` (`se:88_0_1`) | Verify relationship, recorded refusal and potential benefit in grieving. |
+| A-2.1, s. 88.1 | Partial Lean model. Mandatory refusal for listed role holders unless role interests or rights are affected or section 88.0.1 applies. | `20230922` / `20230922` | `186820` / `186578` (`se:88_1`) | Verify role, probate or beneficiary evidence and interests. |
+| A-2.1, s. 89 | Partial Lean model. Grounds to request correction after confirmation of personal information. | `20060614` / `20060614` | `186821` / `186579` (`se:89`) | Assess quality and legal authority for collection, disclosure or retention. |
+| A-2.1, s. 89.1 | Partial Lean model. Mandatory correction-request refusal where specified role interests or rights are unaffected. | `20060614` / `20060614` | `186822` / `186580` (`se:89_1`) | Verify standing and the effect of correction. |
+| A-2.1, s. 90 | Partial Lean model. Proof burden in contested correction and exception for provenance or consent. | `19990401` / `19990401` | `186823` / `186581` (`se:90`) | Determine source, consent and what proves correction unnecessary. |
+| A-2.1, s. 91 | Partial Lean model. Right to demand recording after total or partial refusal. | `19990401` / `19990401` | `186824` / `186582` (`se:91`) | Verify recording and its contents. |
+| A-2.1, s. 92 | Partial Lean model. Free copy of changes or additions, or an attestation of deletion. | `20060614` / `20060614` | `186825` / `186583` (`se:92`) | Compose outputs when a request includes multiple changes. |
+| A-2.1, s. 93 | Partial Lean model. On-demand transmission of correction or refusal record to qualified bodies. | `19990401` / `19990401` | `186826` / `186584` (`se:93`) | Trace provenance, possible disclosure by agreement and delivery. |
