@@ -1395,4 +1395,7 @@ roots = [
   "QuebecLaw.CitiesAndTowns.Provisions1086To1120Examples",
   "QuebecLaw.CitiesAndTowns.Provisions1156To1190Examples",
   "QuebecLaw.CitiesAndTowns.Provisions1191To1225Examples",
+  "QuebecLaw.MunicipalTerritory.SchedulesExamples",
+  "QuebecLaw.MunicipalTerritory.Provisions001To040Examples",
+  "QuebecLaw.MunicipalTerritory.Provisions041To080Examples",
 ]
