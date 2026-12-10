@@ -232,6 +232,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Ministère des Relations internationales (former chapter M-25.1)](historical-international-relations/README.md)
 - [Act respecting the Ministère des Relations internationales](international-relations/README.md)
 - [Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State](quebec-rights-and-prerogatives/README.md)
+- [Act respecting the Ministère des Régions](historical-regions-ministry/README.md)
+- [Act to ensure the occupancy and vitality of territories](territorial-vitality/README.md)
+- [Act respecting the Ministère de la Métropole](historical-greater-montreal-ministry/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -483,7 +486,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère des Relations internationales (former chapter M-25.1) | 38 | 3 | 34 |
 | Act respecting the Ministère des Relations internationales | 128 | 14 | 61 |
 | Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State | 15 | 0 | 14 |
-| **Total** | **44,945** | **6,317** | **33,269** |
+| Act respecting the Ministère des Régions | 76 | 0 | 0 |
+| Act to ensure the occupancy and vitality of territories | 26 | 0 | 0 |
+| Act respecting the Ministère de la Métropole | 31 | 0 | 0 |
+| **Total** | **45,078** | **6,317** | **33,269** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

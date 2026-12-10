@@ -2020,3 +2020,26 @@ The [E-20.2 bilingual index](2026-12-08/e-20.2-articles.csv) records 15 numbered
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-20.2 --chapter-only > /tmp/e-20.2-articles.csv
 cmp /tmp/e-20.2-articles.csv inventory/2026-12-08/e-20.2-articles.csv
 ```
+
+## Regions, territorial vitality and the former metropolitan ministry
+
+The [M-25.001 bilingual index](2026-12-08/m-25.001-articles.csv) records 76 numbered entries. The [chapter wiki](../coverage/historical-regions-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-25.001 --chapter-only > /tmp/m-25.001-articles.csv
+cmp /tmp/m-25.001-articles.csv inventory/2026-12-08/m-25.001-articles.csv
+```
+
+The [O-1.3 bilingual index](2026-12-08/o-1.3-articles.csv) records 26 numbered entries. The [chapter wiki](../coverage/territorial-vitality/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument O-1.3 --chapter-only > /tmp/o-1.3-articles.csv
+cmp /tmp/o-1.3-articles.csv inventory/2026-12-08/o-1.3-articles.csv
+```
+
+The [M-19.1.1 bilingual index](2026-12-08/m-19.1.1-articles.csv) records 31 numbered entries. The [chapter wiki](../coverage/historical-greater-montreal-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-19.1.1 --chapter-only > /tmp/m-19.1.1-articles.csv
+cmp /tmp/m-19.1.1-articles.csv inventory/2026-12-08/m-19.1.1-articles.csv
+```
