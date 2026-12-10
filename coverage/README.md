@@ -394,6 +394,6 @@ The [Charter of Ville de Gatineau register](gatineau-charter/README.md) accounts
 
 The [Charter of Ville de Lévis register](levis-charter/README.md) accounts for all 178 numbered sections and records partial historical models for the schedules.
 
-The project has **28,966** partial models in total.
+The project has **28,967** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
