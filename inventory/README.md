@@ -560,3 +560,12 @@ The [bilingual section index](2026-12-08/d-13.1-articles.csv) lists all 157 numb
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-13.1 > /tmp/d-13.1-articles.csv
 cmp /tmp/d-13.1-articles.csv inventory/2026-12-08/d-13.1-articles.csv
 ```
+
+## Cree Villages and Naskapi Village section inventory
+
+The [bilingual section index](2026-12-08/v-5.1-articles.csv) lists 71 numbered chapter sections with publisher IDs, dates and links. The [coverage wiki](../coverage/cree-naskapi-villages/README.md) also tracks the embedded C-19 adaptations and the schedule.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-5.1 --chapter-only > /tmp/v-5.1-articles.csv
+cmp /tmp/v-5.1-articles.csv inventory/2026-12-08/v-5.1-articles.csv
+```

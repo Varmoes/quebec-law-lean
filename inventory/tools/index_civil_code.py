@@ -10,7 +10,7 @@ from zipfile import ZipFile
 LANGUAGES = ("FR", "EN")
 
 
-def articles(archive, instrument, language, include_unpaired=False):
+def articles(archive, instrument, language, include_unpaired=False, chapter_only=False):
     member = f"Statutes/{instrument}/{language}/{instrument}_{language}.xml"
     candidates = [name for name in archive.namelist() if name.replace("\\", "/") == member]
     if len(candidates) != 1:
@@ -19,6 +19,9 @@ def articles(archive, instrument, language, include_unpaired=False):
     body = ET.fromstring(archive.read(candidates[0])).find("./Statute/Body")
     if body is None:
         raise ValueError(f"Missing statute body in {member}")
+
+    def included(section):
+        return not chapter_only or "-am-se:" not in section.attrib["Code"]
 
     result = {}
     section_count = 0
@@ -33,7 +36,7 @@ def articles(archive, instrument, language, include_unpaired=False):
             section_book = 0
         else:
             continue
-        for section in sections:
+        for section in filter(included, sections):
             code = section.attrib["Code"]
             label = section.findtext("Label")
             if (code in result and not include_unpaired) or not code.startswith("se:") or not label:
@@ -43,7 +46,7 @@ def articles(archive, instrument, language, include_unpaired=False):
             )
             section_count += 1
 
-    if section_count != len(body.findall(".//Section")) or not result:
+    if section_count != sum(included(section) for section in body.iter("Section")) or not result:
         raise ValueError(f"Some articles were skipped in {member}")
     return result
 
@@ -69,10 +72,12 @@ def main():
     parser.add_argument("--instrument", default="CCQ-1991", help="publisher instrument code")
     parser.add_argument("--include-unpaired", action="store_true",
                         help="retain unmatched editions and reconcile repeated codes by date")
+    parser.add_argument("--chapter-only", action="store_true",
+                        help="exclude adapted provisions embedded within numbered chapter sections")
     args = parser.parse_args()
     with ZipFile(args.archive) as archive:
         french, english = [
-            articles(archive, args.instrument, language, args.include_unpaired)
+            articles(archive, args.instrument, language, args.include_unpaired, args.chapter_only)
             for language in LANGUAGES
         ]
 
