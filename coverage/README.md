@@ -45,6 +45,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Access to public documents and protection of personal information](access-and-privacy/README.md)
 - [Protection of personal information in the private sector](private-sector-privacy/README.md)
 - [Privacy regulations](privacy-regulations/README.md)
+- [Health and social services information](health-information/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -88,7 +89,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Consumer Protection Act | 647 | 29 | 604 |
 | Act respecting Access to documents held by public bodies and the Protection of personal information | 269 | 21 | 240 |
 | Act respecting the protection of personal information in the private sector | 179 | 4 | 155 |
-| **Total** | **13,673** | **1,088** | **11,737** |
+| Act respecting health and social services information | 283 | 18 | 71 |
+| **Total** | **13,956** | **1,106** | **11,808** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -152,6 +154,6 @@ The archived access fees regulation accounts for all 17 numbered entries and thr
 
 The original bilingual Gazette texts of the anonymization regulation, confidentiality incidents regulation and Commission procedure rules have 48 checked partial models. One partial model covers commencement under the 2021 amending Act. [Privacy regulations](privacy-regulations/README.md)
 
-The project has **15,036** partial models in total.
+The project has **15,109** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

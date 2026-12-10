@@ -968,3 +968,7 @@ import QuebecLaw.PrivacyRegulations.Law25Commencement
 import QuebecLaw.PrivacyRegulations.CommissionReviewApplications
 import QuebecLaw.PrivacyRegulations.CommissionReviewHearings
 import QuebecLaw.PrivacyRegulations.CommissionEvidenceAndDecisions
+import QuebecLaw.HealthInformation.ConsentAndIndividualAccess
+import QuebecLaw.HealthInformation.AccessRequestsAndResearch
+import QuebecLaw.HealthInformation.TransitionalProvisions
+import QuebecLaw.HealthInformation.Schedules

@@ -953,4 +953,8 @@ roots = [
   "QuebecLaw.PrivacyRegulations.CommissionReviewApplicationsExamples",
   "QuebecLaw.PrivacyRegulations.CommissionReviewHearingsExamples",
   "QuebecLaw.PrivacyRegulations.CommissionEvidenceAndDecisionsExamples",
+  "QuebecLaw.HealthInformation.ConsentAndIndividualAccessExamples",
+  "QuebecLaw.HealthInformation.AccessRequestsAndResearchExamples",
+  "QuebecLaw.HealthInformation.TransitionalProvisionsExamples",
+  "QuebecLaw.HealthInformation.SchedulesExamples",
 ]
