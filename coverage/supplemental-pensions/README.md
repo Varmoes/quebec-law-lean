@@ -8,4 +8,8 @@ The paired XML editions carry the publisher date 2026-01-01. Both status lists r
 | --- | ---: | ---: | ---: | ---: |
 | [1–115](positions-001-115.md) | 115 | 107 | 8 | 0 |
 | [116–230](positions-116-230.md) | 115 | 99 | 4 | 12 |
-| **Reviewed total** | **230 / 687** | **206** | **12** | **12** |
+| [231–345](positions-231-345.md) | 115 | 114 | 1 | 0 |
+| [346–460](positions-346-460.md) | 115 | 102 | 10 | 3 |
+| [461–575](positions-461-575.md) | 115 | 60 | 33 | 22 |
+| [576–687](positions-576-687.md) | 112 | 84 | 26 | 2 |
+| **Reviewed total** | **687 / 687** | **566** | **82** | **39** |

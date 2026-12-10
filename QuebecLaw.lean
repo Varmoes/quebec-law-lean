@@ -2276,3 +2276,7 @@ import QuebecLaw.SupplementalPensions.Provisions116To230
 import QuebecLaw.SupplementalPensions.Exemptions001To012
 import QuebecLaw.SupplementalPensions.Exemptions013To065
 import QuebecLaw.SupplementalPensions.Exemptions066To118
+import QuebecLaw.SupplementalPensions.Provisions231To345
+import QuebecLaw.SupplementalPensions.Provisions346To460
+import QuebecLaw.SupplementalPensions.Provisions461To575
+import QuebecLaw.SupplementalPensions.Provisions576To687

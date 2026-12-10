@@ -590,12 +590,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical municipal retirement plans (R-16) | 65 | 38 | 26 |
 | Historical supplemental pension plans (R-17) | 97 | 5 | 91 |
 | Voluntary retirement savings plans (R-17.0.1) | 176 | 2 | 163 |
-| Supplemental Pension Plans Act (R-15.1) | 687 | 12 | 206 |
+| Supplemental Pension Plans Act (R-15.1) | 687 | 82 | 566 |
 | Québec Pension Plan (R-9) | 427 | 88 | 320 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **57,507** | **7,528** | **42,025** |
+| **Total** | **57,507** | **7,598** | **42,385** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1293,6 +1293,6 @@ The [pension statute schedule register](pension-statutory-schedules.md) records 
 
 The [supplemental pension exemption regulation](supplemental-pensions/regulations.md) records 73 checked partial models.
 
-The project has **49,940** partial models in total.
+The project has **50,300** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
