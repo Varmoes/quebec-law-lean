@@ -11,6 +11,14 @@ example : interposedPartnershipAmount verified True False False False
     (1 / 2) 100 10 [1 / 5] :=
   ⟨trivial, trivial, id, id, id, by decide, by decide⟩
 
+example : indexedDeductionBaseWithRounding verified True 2015
+    (List.replicate 12 105) (List.replicate 12 100) 400000 420000 :=
+  ⟨trivial, by decide, trivial, rfl, rfl, by decide, by decide, by decide, by decide⟩
+
+example : indexedDeductionBaseWithRounding verified True 2015
+    (List.replicate 12 100) (List.replicate 12 100) (5 / 2) 3 :=
+  ⟨trivial, by decide, trivial, rfl, rfl, by decide, by decide, by decide, by decide⟩
+
 example : childCareBenefitOrdinaryInclusion verified true 100 100 60 40 60 :=
   ⟨trivial, rfl⟩
 

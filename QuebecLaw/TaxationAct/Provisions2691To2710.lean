@@ -59,6 +59,25 @@ def indexedDeductionBaseBeforeDollarRounding (c : Context)
   c.sectionApplies "693.5" ∧ 2014 < taxationYear ∧ verifiedIndexingFactor ∧
     updatedBase = priorUnroundedBase + priorUnroundedBase * factor
 
+/-- Section 693.5, averaging the twelve monthly Canadian CPI values before rounding. -/
+def twelveMonthCpi (monthlyIndices : List Rat) : Rat :=
+  monthlyIndices.foldl (· + ·) 0 / 12
+
+private def roundNonnegativeToThousandth (amount : Rat) : Rat :=
+  Std.Internal.mkRat (1000 * amount + 1 / 2).floor 1000
+
+/-- Positive CPI and nonnegative indexing factor branch of the prescribed rounding rules. -/
+def indexedDeductionBaseWithRounding (c : Context)
+    (verifiedCanadianMonthlyIndices : Prop) (taxationYear : Nat)
+    (currentMonths previousMonths : List Rat) (priorUnroundedBase : Rat) (roundedBase : Int) : Prop :=
+  let currentIndex := roundNonnegativeToThousandth (twelveMonthCpi currentMonths)
+  let previousIndex := roundNonnegativeToThousandth (twelveMonthCpi previousMonths)
+  let factor := roundNonnegativeToThousandth (rawIndexingFactor currentIndex previousIndex)
+  c.sectionApplies "693.5" ∧ 2014 < taxationYear ∧ verifiedCanadianMonthlyIndices ∧
+    currentMonths.length = 12 ∧ previousMonths.length = 12 ∧ 0 < previousIndex ∧
+    previousIndex ≤ currentIndex ∧ 0 ≤ priorUnroundedBase ∧
+    roundedBase = (priorUnroundedBase + priorUnroundedBase * factor + 1 / 2).floor
+
 def priorFederalDeductionDeemedGranted (c : Context)
     (priorYear federalDeductionGranted noQuebecPartTaxLiability correspondingProvision : Prop) : Prop :=
   c.sectionApplies "694" ∧ priorYear ∧ federalDeductionGranted ∧
