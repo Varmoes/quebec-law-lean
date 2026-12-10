@@ -84,8 +84,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Highway Safety Code | 1,251 | 166 | 1,058 |
 | Automobile Insurance Act | 348 | 55 | 278 |
 | Consumer Protection Act | 647 | 29 | 604 |
-| Act respecting Access to documents held by public bodies and the Protection of personal information | 269 | 12 | 163 |
-| **Total** | **13,494** | **1,075** | **11,505** |
+| Act respecting Access to documents held by public bodies and the Protection of personal information | 269 | 21 | 240 |
+| **Total** | **13,494** | **1,084** | **11,582** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -145,6 +145,6 @@ The Consumer Protection Act register accounts for all 647 numbered entries, incl
 
 The access and privacy register has three checked partial statutory schedule models. [Schedule coverage](access-and-privacy/schedules.md)
 
-The project has **14,736** partial models in total.
+The project has **14,813** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

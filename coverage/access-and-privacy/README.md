@@ -23,6 +23,12 @@ The April 2, 2026 [French](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2
 | [Individual access and correction](individual-access-and-correction.md), ss. 84–93 | 16 | 16 | 0 |
 | [Personal request decisions](personal-request-decisions.md), ss. 94–103 | 11 | 9 | 2 |
 | [Commission governance and reporting](commission-governance-and-reporting.md), ss. 104–119 | 22 | 21 | 1 |
-| **Total** | **175 / 269** | **163** | **12** |
+| [Oversight and investigations](oversight-and-investigations.md), ss. 120–131 | 23 | 17 | 6 |
+| [Commission reporting and review applications](commission-reporting-and-review-applications.md), ss. 132–137 | 10 | 9 | 1 |
+| [Review procedure and execution](review-procedure-and-execution.md), ss. 137.1–145 | 15 | 15 | 0 |
+| [Access appeals and regulations](access-appeals-and-regulations.md), ss. 146–157 | 15 | 13 | 1 |
+| [Penalties and civil remedies](penalties-and-civil-remedies.md), ss. 158–169 | 16 | 11 | 1 |
+| [Final provisions and implementation](final-provisions-and-implementation.md), ss. 170–183 | 15 | 12 | 0 |
+| **Total** | **269 / 269** | **240** | **21** |
 
-The [statutory schedules](schedules.md) have three checked partial models. Other numbered entries await review. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.
+The [statutory schedules](schedules.md) have three checked partial models. The 269 numbered entries also include five replacements, one integrated amendment, one omission and one provision that ceased to have effect. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.
