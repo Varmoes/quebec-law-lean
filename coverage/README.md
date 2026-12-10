@@ -892,6 +892,8 @@ The [Architects Act register](architects/README.md) accounts for all 33 numbered
 
 The [Building Act application regulation](building-act/application-regulation.md) records seven checked partial section models. The [Architects Act repeal schedule](architects/schedules.md) adds one checked partial model.
 
-The project has **38,341** partial models in total.
+The [residential guarantee regulation register](building-act/regulations.md#residential-building-guarantee-provisions) records 171 checked partial section models.
+
+The project has **38,512** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

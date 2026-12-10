@@ -1,0 +1,40 @@
+# Residential construction guarantee eligibility, coverage and claims
+
+[Chapter coverage](README.md) · [Lean models](../../QuebecLaw/ResidentialGuarantee/Provisions001To030.lean) · [Checked examples](../../QuebecLaw/ResidentialGuarantee/Provisions001To030Examples.lean)
+
+The paired January 1, 2026 XML editions match all 30 entries in the chapter-only inventory, from section 1 through section 27 with insertions. All 30 entries have partial models. Both editions record nested revocations in section 2 and a replacement in section 18. No deferred commencement markers were found. Calendar intervals are supplied from verified dates. The models require verified applicability of the provision version, and independent legal review remains open.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML identifiers FR / EN | Remaining work |
+|---|---|---|---|---|---|---|
+| B-1.1, r. 8, s. 1 | Partial | Approval definition requires compliance and Board approval. | `20150101` / `20150101` | `44287` / `44108` | Other definitions and contextual exceptions remain open. |
+| B-1.1, r. 8, s. 2 | Partial | Coverage for specified new residential classes, qualifying contract, unit counts and subsidy exception. | `20150101` / `20150101` | `44288` / `44109` | Verify classification, title and special acquisitions. Both editions revoke paragraphs 1(c) and 2(c). |
+| B-1.1, r. 8, s. 3 | Partial | Board approval for guarantee plans. | `20120901` / `20120901` | `44289` / `44110` | Applicable standards and process remain open. |
+| B-1.1, r. 8, s. 4 | Partial | Plan amendments must meet regulatory criteria. | `20120901` / `20120901` | `44290` / `44111` | Verify amended terms and approval process. |
+| B-1.1, r. 8, s. 5 | Partial | Irreconcilable provision invalid. | `20120901` / `20120901` | `44291` / `44112` | Evaluate the actual conflict. |
+| B-1.1, r. 8, s. 6 | Partial | Covered contractor must join a qualifying plan. | `20120901` / `20120901` | `44292` / `44113` | Division I procedure and membership evidence remain open. |
+| B-1.1, r. 8, s. 7 | Partial | Guaranteed contractor obligations to the prescribed extent. | `20120901` / `20120901` | `44293` / `44114` | Verify contract, obligations and applicable coverage. |
+| B-1.1, r. 8, s. 8 | Partial | Beneficiary declares acceptance of building ready for its intended purpose and indicates remaining work. | `20120901` / `20120901` | `44294` / `44115` | The end-of-work and completion definitions remain open. |
+| B-1.1, r. 8, s. 9 | Partial | Pre-acceptance failure, sale/enterprise alternatives and qualified relocation route. | `20150101` / `20150101` | `44295` / `44116` | Eligibility, election of remedy, amounts and benefit findings remain supplied. |
+| B-1.1, r. 8, s. 10 | Partial | Acceptance-day or three-day notice, alternate bilingual non-apparent defect wording, and latent and serious defect routes. | `20150101` / `20150101` | `44296` / `44117` | English paragraph 3 uses “or” and French uses “et”. The model preserves the text variants without resolving their legal effect. Reasonableness, corrective-work losses and underlying Civil Code predicates remain supplied. |
+| B-1.1, r. 8, s. 11 | Partial | Balance retained by financial institution or held in authorized trust for final work payment. | `20120901` / `20120901` | `44297` / `44118` | Verify payment and written additional work documents. |
+| B-1.1, r. 8, s. 12 | Partial | Listed exclusions and special noncompliance exception for paragraphs 2 and 5. | `20150101` / `20150101` | `44298` / `44119` | Identify exclusion category, negative land slope exception and applicable standards. |
+| B-1.1, r. 8, s. 13 | Partial | Single-family dollar caps and eligible water-supply damages. | `20150101` / `20150101` | `44299` / `44120` | Verify contract, vouchers, reasonable amounts and qualification per address. |
+| B-1.1, r. 8, s. 14 | Partial | Multifamily caps per building, including units multiplier, contract cap and water-supply damages. | `20150101` / `20150101` | `44300` / `44121` | Verify units, contract and reasonable relocation vouchers. |
+| B-1.1, r. 8, s. 15 | Partial | Acceptance within 24 months for building without beneficiary at completion. | `20120901` / `20120901` | `44301` / `44122` | Remaining serious-defect term and as-completed agreement exception remain open. |
+| B-1.1, r. 8, s. 16 | Partial | Subsequent purchaser benefits for remaining term. | `20120901` / `20120901` | `44302` / `44123` | Verify purchaser and guarantee dates. |
+| B-1.1, r. 8, s. 17 | Partial | Joint inspection with checklist and agreed completion/correction period of no more than six months. | `20150101` / `20150101` | `44303` / `44124` | No beneficiary deferral, assistance and evidence of inspection remain open. |
+| B-1.1, r. 8, s. 17.1 | Partial | Pre-acceptance relocation claim sent within six months with vouchers and copied to manager. | `20150101` / `20150101` | `44304` / `44125` | Manager decision clock and advance-payment/completion routes remain open. |
+| B-1.1, r. 8, s. 18 | Partial | Written defect notice, copying manager, escalation after fifteen days, opening fee and refund grounds. | `20150101` / `20150101` | `44305` / `44126` | Remaining manager inspection, decision and remediation timetable remain open. Both editions mark paragraph 7 replaced. |
+| B-1.1, r. 8, s. 19 | Partial | Thirty-day arbitration clock from manager’s decision or qualifying failed mediation advice. | `20120901` / `20120901` | `44306` / `44127` | Verify registered mail, timely mediation agreement and approved mediator. |
+| B-1.1, r. 8, s. 19.1 | Partial | Failed listed obligations and representations determine when delay cannot be set up against beneficiary. | `20150101` / `20150101` | `44307` / `44128` | Verify elapsed time, adverse effect and representations. |
+| B-1.1, r. 8, s. 20 | Partial | Arbitration decision immediately binds parties. | `20120901` / `20120901` | `44308` / `44129` | Finality and appeal rules remain separately documented by statute. |
+| B-1.1, r. 8, s. 21 | Partial | Arbitration fee allocation keyed to claimant and outcome. | `20120901` / `20120901` | `44309` / `44130` | Verify procedural status, applicable forum and fees. |
+| B-1.1, r. 8, s. 22 | Partial | Plaintiff expert fees on success in whole or part, subject to relevance and reasonableness. | `20150101` / `20150101` | `44310` / `44131` | Specific joint reimbursement to beneficiary who need not be plaintiff remains open. |
+| B-1.1, r. 8, s. 23 | Partial | Each party bears its expenses apart from special allocations. | `20120901` / `20120901` | `44311` / `44132` | Verify expense and fee category. |
+| B-1.1, r. 8, s. 24 | Partial | Subrogation cap at amount paid. | `20120901` / `20120901` | `44312` / `44133` | Verify rights transferred and payment. |
+| B-1.1, r. 8, s. 25 | Partial | Professional acceptance of common portions with notice and copies to affected parties. | `20150101` / `20150101` | `44313` / `44134` | Phased buildings, private portions and definitions of work remain open. |
+| B-1.1, r. 8, s. 25.1 | Partial | Deemed common portion acceptance after six months of qualifying notice and without reason for non-acceptance. | `20150101` / `20150101` | `44314` / `44135` | Verify notice timing and independent syndicate. |
+| B-1.1, r. 8, s. 26 | Partial | Pre-acceptance condominium coverage shares the section 9 remedy gates. | `20150101` / `20150101` | `44315` / `44136` | Verify class, title, party and procedural facts. |
+| B-1.1, r. 8, s. 27 | Partial | Private and common portion notice distinction, conjunctive one-year non-apparent rule and shared latent/serious-defect gates. | `20150101` / `20150101` | `44316` / `44137` | Verify relevant end-of-work anchor and written reasonable notice. Restoration, relocation and detailed contractor claims remain open. |
+
+[French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/B-1.1,%20r.%208) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cr/B-1.1,%20r.%208)

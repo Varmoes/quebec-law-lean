@@ -1901,3 +1901,9 @@ import QuebecLaw.StationaryEnginemen.Schedules
 import QuebecLaw.Architects.Provisions001To033
 import QuebecLaw.Architects.Schedules
 import QuebecLaw.BuildingAct.ApplicationRegulation
+import QuebecLaw.ResidentialGuarantee.Provisions001To030
+import QuebecLaw.ResidentialGuarantee.Provisions031To060
+import QuebecLaw.ResidentialGuarantee.Provisions061To089
+import QuebecLaw.ResidentialGuarantee.Provisions090To118
+import QuebecLaw.ResidentialGuarantee.Provisions119To147
+import QuebecLaw.ResidentialGuarantee.Provisions148To176

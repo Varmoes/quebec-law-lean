@@ -1886,4 +1886,10 @@ roots = [
   "QuebecLaw.Architects.Provisions001To033Examples",
   "QuebecLaw.Architects.SchedulesExamples",
   "QuebecLaw.BuildingAct.ApplicationRegulationExamples",
+  "QuebecLaw.ResidentialGuarantee.Provisions001To030Examples",
+  "QuebecLaw.ResidentialGuarantee.Provisions031To060Examples",
+  "QuebecLaw.ResidentialGuarantee.Provisions061To089Examples",
+  "QuebecLaw.ResidentialGuarantee.Provisions090To118Examples",
+  "QuebecLaw.ResidentialGuarantee.Provisions119To147Examples",
+  "QuebecLaw.ResidentialGuarantee.Provisions148To176Examples",
 ]
