@@ -15,3 +15,15 @@ example : ¬ carryoverAvailable True True True True False True := by simp [carry
 example : planDeemedConsistent True False True := by simp [planDeemedConsistent]
 
 example : ¬ agencyDivisionRoute True True True False := by simp [agencyDivisionRoute]
+
+example : experimentalForestEstablishmentAvailable True True 500 := by
+  simp [experimentalForestEstablishmentAvailable]
+
+example : ¬ experimentalForestEstablishmentAvailable True True 501 := by
+  simp [experimentalForestEstablishmentAvailable]
+
+example : allowableCutMethodRequired True True 800 := by
+  simp [allowableCutMethodRequired]
+
+example : ¬ allowableCutMethodRequired True True 799 := by
+  simp [allowableCutMethodRequired]

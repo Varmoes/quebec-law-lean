@@ -24,7 +24,7 @@ Both archive editions pair the 70 numbered entries from section 102 through sect
 | F-4.1, s. 105.1 | Repealed | Both editions mark the entry repealed. | `20010627` / `20010627` | `135489` / `134923` | Retrieve historical predecessor wording if needed. |
 | F-4.1, s. 106 | Partial | Ordinary harvested volume and unit rate route, with exclusions. | `20031218` / `20031218` | `135490` / `134924` | Payment in money or work and rates. |
 | F-4.1, s. 106.1 | Partial | Multi-contractor arbitration on application. | `19990401` / `19990401` | `135491` / `134925` | Agreement contents, municipal delegation and arbitration effects. |
-| F-4.1, s. 107 | Partial | Experimental forest purpose and 500-hectare maximum. | `19990401` / `19990401` | `135492` / `134926` | Establishment decision and area measurement. |
+| F-4.1, s. 107 | Partial | Experimental forest purpose and 500-hectare maximum. | `19990401` / `19990401` | `135492` / `134926` | Establishment decision and area measurement. The model takes whole hectares. |
 | F-4.1, s. 108 | Partial | Purpose and conditional ministerial authorization. | `19990401` / `19990401` | `135493` / `134927` | Displaced provisions and standards. |
 | F-4.1, s. 109 | Partial | Consent step for experimental forest in management unit. | `20010627` / `20010627` | `135494` / `134928` | Identify appropriate agreement holder. |
 | F-4.1, s. 110 | Repealed | Both editions mark the entry repealed. | `20010627` / `20010627` | `135495` / `134929` | Retrieve historical predecessor wording if needed. |
@@ -75,4 +75,4 @@ Both archive editions pair the 70 numbered entries from section 102 through sect
 | F-4.1, s. 124.21.1 | Partial | Revision duty on Minister’s request. | `20061213` / `20061213` | `135785` / `135219` | Own-initiative revision and initial preparation conditions. |
 | F-4.1, s. 124.22 | Partial | Revision within 90 days after applicable initial or revised plan takes effect. | `20021219` / `20021219` | `135535` / `134969` | Calendar and applicable plan evidence. |
 | F-4.1, s. 124.23 | Partial | Consistency amendment within 90 days of municipal request. | `20021219` / `20021219` | `135536` / `134970` | Calendar and suggested revisions. |
-| F-4.1, s. 124.24 | Partial | Allowable-cut method required for qualifying single block. | `19990401` / `19990401` | `135537` / `134971` | Agency bylaw form and content and actual method. |
+| F-4.1, s. 124.24 | Partial | Allowable-cut method required for qualifying single block. | `19990401` / `19990401` | `135537` / `134971` | Agency bylaw form and content and actual method. The model takes whole hectares. |
