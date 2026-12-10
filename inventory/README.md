@@ -2066,3 +2066,26 @@ The [M-30.01, r. 2.1 provision index](2026-12-08/m-30.01-r.2.1-articles.csv) pre
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument M-30.01,R.2.1 --regulation --chapter-only --include-unpaired > /tmp/m-30.01-r.2.1-articles.csv
 cmp /tmp/m-30.01-r.2.1-articles.csv inventory/2026-12-08/m-30.01-r.2.1-articles.csv
 ```
+
+## University-level institutions, education ministry and Université du Québec
+
+The [E-14.1 bilingual index](2026-12-08/e-14.1-articles.csv) records 18 numbered entries. The [chapter wiki](../coverage/university-level-institutions/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-14.1 --chapter-only > /tmp/e-14.1-articles.csv
+cmp /tmp/e-14.1-articles.csv inventory/2026-12-08/e-14.1-articles.csv
+```
+
+The [M-15 bilingual index](2026-12-08/m-15-articles.csv) records 55 numbered entries. The [chapter wiki](../coverage/education-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-15 --chapter-only > /tmp/m-15-articles.csv
+cmp /tmp/m-15-articles.csv inventory/2026-12-08/m-15-articles.csv
+```
+
+The [U-1 bilingual index](2026-12-08/u-1-articles.csv) records 76 numbered entries. The [chapter wiki](../coverage/universite-du-quebec/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument U-1 --chapter-only > /tmp/u-1-articles.csv
+cmp /tmp/u-1-articles.csv inventory/2026-12-08/u-1-articles.csv
+```
