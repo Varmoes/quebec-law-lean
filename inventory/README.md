@@ -705,3 +705,19 @@ The [C-11.5 bilingual index](2026-12-08/c-11.5-articles.csv) records 252 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.5 --chapter-only > /tmp/c-11.5-articles.csv
 cmp /tmp/c-11.5-articles.csv inventory/2026-12-08/c-11.5-articles.csv
 ```
+
+## Gatineau and Lévis charters
+
+The [Gatineau bilingual index](2026-12-08/c-11.1-articles.csv) records 177 numbered sections. The [Gatineau wiki](../coverage/gatineau-charter/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.1 --chapter-only > /tmp/c-11.1-articles.csv
+cmp /tmp/c-11.1-articles.csv inventory/2026-12-08/c-11.1-articles.csv
+```
+
+The [Lévis bilingual index](2026-12-08/c-11.2-articles.csv) records 178 numbered sections. The [Lévis wiki](../coverage/levis-charter/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.2 --chapter-only > /tmp/c-11.2-articles.csv
+cmp /tmp/c-11.2-articles.csv inventory/2026-12-08/c-11.2-articles.csv
+```
