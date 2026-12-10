@@ -1347,6 +1347,8 @@ The [Public Health Act repeal schedules](public-health/repeal-schedules.md) reco
 
 The [Health Insurance Act repeal schedules](health-insurance/repeal-schedules.md) record one checked partial model.
 
-The project has **61,526** partial models in total.
+The [insured hearing-aid tariff register](health-insurance/hearing-aid-tariff.md) records one checked partial model and indexes one external schedule.
+
+The project has **61,527** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
