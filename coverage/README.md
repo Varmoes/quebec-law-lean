@@ -1113,6 +1113,8 @@ The [education financial assistance regulation schedules](student-financial-assi
 
 The [education financial assistance regulation](student-financial-assistance/regulation.md) records 123 numbered entries and 113 checked partial models.
 
-The project has **40,672** partial models in total.
+The [former private education repeal schedule](historical-private-education/schedules.md) and [private education repeal schedule](private-education/schedules.md) each have a checked partial model covering two clauses.
+
+The project has **40,674** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

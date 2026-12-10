@@ -3,3 +3,7 @@
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/e-9.1-articles.csv)
 
 The paired June 11, 2026 XML editions of E-9.1 contain 243 numbered entries and one schedule. Both October 2026 publisher status lists report that the chapter was updated to October 15, 2026. The applicable version and any later changes require separate verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-9.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-9.1)
+
+This Act replaced [former chapter E-9](../historical-private-education/README.md) on July 1, 1993. The [schedule register](schedules.md) records two predecessor consolidation clauses. Both December title catalogs append a repeal label to E-9.1, while the October status lists report an update and neither chapter XML has a chapter-wide repeal notice. Date-specific applicability remains open.
+
+The [private schools regulation index](../../inventory/2026-12-08/e-9.1-r.3-articles.csv) records 17 numbered entries. The paired September 1, 2012 editions contain one schedule. The December catalogs label the regulation revoked, while neither paired XML has an instrument-wide revocation notice. The schedule, current status and regulation models remain open.

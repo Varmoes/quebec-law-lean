@@ -2018,4 +2018,6 @@ roots = [
   "QuebecLaw.StudentFinancialAssistance.Regulation051To075Examples",
   "QuebecLaw.StudentFinancialAssistance.Regulation076To099Examples",
   "QuebecLaw.StudentFinancialAssistance.Regulation100To123Examples",
+  "QuebecLaw.HistoricalPrivateEducation.SchedulesExamples",
+  "QuebecLaw.PrivateEducation.SchedulesExamples",
 ]

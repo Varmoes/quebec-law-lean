@@ -2033,3 +2033,5 @@ import QuebecLaw.StudentFinancialAssistance.Regulation026To050
 import QuebecLaw.StudentFinancialAssistance.Regulation051To075
 import QuebecLaw.StudentFinancialAssistance.Regulation076To099
 import QuebecLaw.StudentFinancialAssistance.Regulation100To123
+import QuebecLaw.HistoricalPrivateEducation.Schedules
+import QuebecLaw.PrivateEducation.Schedules

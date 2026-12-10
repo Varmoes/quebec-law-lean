@@ -2131,3 +2131,10 @@ The [E-9.1 bilingual index](2026-12-08/e-9.1-articles.csv) records 243 numbered 
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-9.1 --chapter-only > /tmp/e-9.1-articles.csv
 cmp /tmp/e-9.1-articles.csv inventory/2026-12-08/e-9.1-articles.csv
 ```
+
+The [E-9.1, r. 3 bilingual index](2026-12-08/e-9.1-r.3-articles.csv) records 17 numbered entries of the Regulation respecting private educational institutions at the preschool, elementary school and secondary school levels.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument E-9.1,R.3 --regulation --chapter-only > /tmp/e-9.1-r.3-articles.csv
+cmp /tmp/e-9.1-r.3-articles.csv inventory/2026-12-08/e-9.1-r.3-articles.csv
+```
