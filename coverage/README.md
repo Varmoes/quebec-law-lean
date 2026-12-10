@@ -64,6 +64,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the acquisition of farm land by non-residents](farm-land-acquisition/README.md)
 - [Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire](municipal-affairs-ministry/README.md)
 - [Act respecting contracting by municipal bodies](municipal-contracts/README.md)
+- [Cities and Towns Act](cities-and-towns/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -148,7 +149,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 17 | 84 |
 | Municipal Powers Act | 314 | 9 | 186 |
 | Act respecting contracting by municipal bodies | 266 | 0 | 133 |
-| **Total** | **24,061** | **2,408** | **19,329** |
+| Cities and Towns Act | 1,291 | 0 | 0 |
+| **Total** | **25,352** | **2,408** | **19,329** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -322,6 +324,8 @@ The [municipal contracting Act register](municipal-contracts/README.md) accounts
 
 The [March 2026 municipal contracting regulation register](municipal-contracts/regulations.md) adds 40 checked partial models across five Gazette instruments.
 
-The project has **24,425** partial models in total.
+The [Cities and Towns Act register](cities-and-towns/README.md) indexes 1,291 numbered entries and records 38 repealed forms and a checked partial repeal schedule.
+
+The project has **24,426** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -618,3 +618,12 @@ The [C-65.01 bilingual index](2026-12-08/c-65.01-articles.csv) lists 266 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-65.01 > /tmp/c-65.01-articles.csv
 cmp /tmp/c-65.01-articles.csv inventory/2026-12-08/c-65.01-articles.csv
 ```
+
+## Cities and Towns Act section inventory
+
+The [C-19 bilingual index](2026-12-08/c-19-articles.csv) lists all 1,291 numbered entries with paired publisher IDs and dates. The [Cities and Towns Act wiki](../coverage/cities-and-towns/README.md) tracks disposition, forms, schedules and related regulations.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-19 --chapter-only > /tmp/c-19-articles.csv
+cmp /tmp/c-19-articles.csv inventory/2026-12-08/c-19-articles.csv
+```

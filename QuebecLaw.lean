@@ -1381,3 +1381,4 @@ import QuebecLaw.MunicipalContracts.TerritorialQualification2026
 import QuebecLaw.MunicipalContracts.TerritorialLargeContracts2026
 import QuebecLaw.MunicipalContracts.InvitationAndDirectAwards2026
 import QuebecLaw.MunicipalContracts.SupplyAmendments2026
+import QuebecLaw.CitiesAndTowns.RepealSchedule
