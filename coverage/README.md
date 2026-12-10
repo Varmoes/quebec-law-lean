@@ -218,9 +218,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to enable municipalities to tax hospital centres and reception centres | 7 | 0 | 0 |
 | Act respecting municipal contribution to the construction of roads | 3 | 0 | 0 |
 | Act respecting municipal contribution to railway crossing protection | 3 | 0 | 0 |
-| Act respecting municipal and school tax payment | 2 | 0 | 0 |
+| Act respecting municipal and school tax payment | 2 | 0 | 2 |
 | Act respecting municipal and intermunicipal transit authorities | 149 | 0 | 0 |
-| **Total** | **31,984** | **4,523** | **24,220** |
+| **Total** | **31,984** | **4,523** | **24,222** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -462,6 +462,8 @@ The [Act to promote the regrouping of municipalities register](municipal-regroup
 
 The [Act respecting municipal debts and loans register](municipal-debts/README.md) accounts for all 68 numbered sections.
 
-The project has **29,428** partial models in total.
+The [Act respecting municipal and school tax payment register](municipal-school-tax-payment/README.md) accounts for all 2 numbered sections.
+
+The project has **29,430** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
