@@ -211,6 +211,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting complementary social benefits plans in the construction industry](construction-complementary-benefits/README.md)
 - [Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada](interprovincial-trade-and-mobility/README.md)
 - [Act to promote housing construction](historical-housing-construction/README.md)
+- [Act to proclaim Nelson Mandela Day](nelson-mandela-day/README.md)
+- [Act to proclaim Québec Perinatal Bereavement Awareness Day](perinatal-bereavement/README.md)
+- [Act respecting the floral emblem](floral-emblem/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -442,7 +445,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting complementary social benefits plans in the construction industry | 6 | 0 | 5 |
 | Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada | 15 | 0 | 14 |
 | Act to promote housing construction | 30 | 0 | 0 |
-| **Total** | **44,104** | **6,258** | **32,668** |
+| Act to proclaim Nelson Mandela Day | 2 | 0 | 0 |
+| Act to proclaim Québec Perinatal Bereavement Awareness Day | 2 | 0 | 0 |
+| Act respecting the floral emblem | 2 | 0 | 0 |
+| **Total** | **44,110** | **6,258** | **32,668** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

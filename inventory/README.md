@@ -1860,3 +1860,26 @@ The [D-8.3, r. 8 union index](2026-12-08/d-8.3-r.8-articles.csv) records two his
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --chapter-only --include-unpaired --instrument D-8.3,R.8 > /tmp/d-8.3-r.8-articles.csv
 cmp /tmp/d-8.3-r.8-articles.csv inventory/2026-12-08/d-8.3-r.8-articles.csv
 ```
+
+## Commemorative days and historical floral emblem
+
+The [J-1.02 bilingual index](2026-12-08/j-1.02-articles.csv) records 2 numbered entries. The [chapter wiki](../coverage/nelson-mandela-day/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument J-1.02 --chapter-only > /tmp/j-1.02-articles.csv
+cmp /tmp/j-1.02-articles.csv inventory/2026-12-08/j-1.02-articles.csv
+```
+
+The [J-1.03 bilingual index](2026-12-08/j-1.03-articles.csv) records 2 numbered entries. The [chapter wiki](../coverage/perinatal-bereavement/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument J-1.03 --chapter-only > /tmp/j-1.03-articles.csv
+cmp /tmp/j-1.03-articles.csv inventory/2026-12-08/j-1.03-articles.csv
+```
+
+The [E-5 bilingual index](2026-12-08/e-5-articles.csv) records 2 numbered entries. The [chapter wiki](../coverage/floral-emblem/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-5 --chapter-only > /tmp/e-5-articles.csv
+cmp /tmp/e-5-articles.csv inventory/2026-12-08/e-5-articles.csv
+```
