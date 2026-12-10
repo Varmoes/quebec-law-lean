@@ -2401,3 +2401,4 @@ import QuebecLaw.InuitNaskapiHealthServices.BoardElections
 import QuebecLaw.InuitNaskapiHealthServices.MonitoringMechanisms
 import QuebecLaw.InuitNaskapiHealthServices.SeniorsResidence
 import QuebecLaw.CreeHealthServices.Provisions201To302
+import QuebecLaw.CreeHealthServices.Provisions101To200
