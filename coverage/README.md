@@ -750,7 +750,7 @@ The [Mining Act schedules and delegation register](mining-act/schedules-and-dele
 
 The [Mining Act (M-13.1) register](mining-act/README.md) accounts for all 520 numbered sections.
 
-The [geologists and mining companies schedule register](mining-archive/schedules.md) records two checked partial models.
+The [mining professions, companies and settlements schedule register](mining-archive/schedules.md) records four checked partial models.
 
 The [Geologists Act register](geologists/README.md) accounts for all 25 numbered sections.
 
@@ -762,6 +762,6 @@ The [Act respecting transparency measures in the mining, oil and gas industries 
 
 The [mining tax schedule and historical allowance register](mining-tax/schedule-and-historical-allowance.md) records six checked partial models.
 
-The project has **35,878** partial models in total.
+The project has **35,880** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

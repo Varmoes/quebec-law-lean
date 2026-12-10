@@ -11,4 +11,19 @@ def miningCompaniesConsolidationRepeals (verifiedScheduleApplies namedPredecesso
     revisedChapterInForce : Prop) : Prop :=
   verifiedScheduleApplies ∧ namedPredecessorProvision ∧ revisedChapterInForce
 
+/-- The V-6 and V-7 repeal schedules apply to different predecessor chapters
+    of the Revised Statutes, 1964, as in force on December 31, 1977. -/
+inductive MiningSettlementSchedule
+  | villages | towns
+
+def MiningSettlementSchedule.predecessorChapter : MiningSettlementSchedule → Nat
+  | .villages => 195
+  | .towns => 194
+
+def miningSettlementConsolidationRepeals (schedule : MiningSettlementSchedule)
+    (verifiedScheduleApplies provisionInNamedVersion revisedChapterInForce : Prop)
+    (predecessorChapter : Nat) : Prop :=
+  verifiedScheduleApplies ∧ provisionInNamedVersion ∧ revisedChapterInForce ∧
+    predecessorChapter = schedule.predecessorChapter
+
 end QuebecLaw.MiningArchive

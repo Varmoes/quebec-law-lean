@@ -14,4 +14,13 @@ example : miningCompaniesConsolidationRepeals True True True := by
 example : ¬ miningCompaniesConsolidationRepeals True True False := by
   simp [miningCompaniesConsolidationRepeals]
 
+example : miningSettlementConsolidationRepeals .villages True True True 195 := by
+  simp [miningSettlementConsolidationRepeals, MiningSettlementSchedule.predecessorChapter]
+
+example : ¬ miningSettlementConsolidationRepeals .towns True True True 195 := by
+  simp [miningSettlementConsolidationRepeals, MiningSettlementSchedule.predecessorChapter]
+
+example : ¬ miningSettlementConsolidationRepeals .towns True True False 194 := by
+  simp [miningSettlementConsolidationRepeals, MiningSettlementSchedule.predecessorChapter]
+
 end QuebecLaw.MiningArchive
