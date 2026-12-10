@@ -2133,4 +2133,8 @@ roots = [
   "QuebecLaw.Referendum.Appendix2SupplementPenaltiesAndProcedureExamples",
   "QuebecLaw.HistoricalProvincialElections.SchedulesExamples",
   "QuebecLaw.HistoricalProvincialElections.Provisions001To068Examples",
+  "QuebecLaw.HistoricalProvincialElections.Provisions069To136Examples",
+  "QuebecLaw.HistoricalProvincialElections.Provisions137To204Examples",
+  "QuebecLaw.HistoricalProvincialElections.Provisions205To272Examples",
+  "QuebecLaw.HistoricalProvincialElections.Provisions273To338Examples",
 ]

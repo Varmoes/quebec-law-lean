@@ -7,6 +7,10 @@ The paired April 1, 1999 XML editions contain 338 numbered entries, one schedule
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–68](positions-001-068.md) | 68 | 68 | 0 | 0 |
-| **Reviewed total** | **68 / 338** | **68** | **0** | **0** |
+| [69–136](positions-069-136.md) | 68 | 68 | 0 | 0 |
+| [137–204](positions-137-204.md) | 68 | 66 | 2 | 0 |
+| [205–272](positions-205-272.md) | 68 | 57 | 1 | 10 |
+| [273–338](positions-273-338.md) | 66 | 6 | 1 | 59 |
+| **Reviewed total** | **338 / 338** | **265** | **4** | **69** |
 
-Applicable versions and legal review remain open. 270 numbered entries await review.
+Applicable versions and legal review remain open.
