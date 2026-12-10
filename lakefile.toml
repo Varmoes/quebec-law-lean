@@ -1629,4 +1629,10 @@ roots = [
   "QuebecLaw.HeavyVehicles.Provisions001To066Examples",
   "QuebecLaw.HeavyVehicles.Provisions067To132Examples",
   "QuebecLaw.HeavyVehicles.Provisions133To198Examples",
+  "QuebecLaw.RemuneratedPassengerTransport.Provisions001To054Examples",
+  "QuebecLaw.RemuneratedPassengerTransport.Provisions055To108Examples",
+  "QuebecLaw.RemuneratedPassengerTransport.Provisions109To162Examples",
+  "QuebecLaw.RemuneratedPassengerTransport.Provisions163To216Examples",
+  "QuebecLaw.RemuneratedPassengerTransport.Provisions217To270Examples",
+  "QuebecLaw.RemuneratedPassengerTransport.Provisions271To323Examples",
 ]
