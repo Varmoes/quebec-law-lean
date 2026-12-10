@@ -29,4 +29,6 @@ The December 2026 regulations archive contains C-19, r. 3, documented in the [le
 | [Repealed municipal by-law provisions](positions-631-665.md), positions 631–665 | 35 | 0 | 35 | 0 |
 | [Commercial district associations, registration and dissolution](positions-666-700.md), positions 666–700 | 35 | 21 | 14 | 0 |
 | [Business associations and municipal property and benefits](positions-701-735.md), positions 701–735 | 35 | 26 | 8 | 1 |
-| **Total** | **735 / 1291** | **287** | **441** | **7** |
+| [Municipal benefits and joint damage insurance](positions-736-770.md), positions 736–770 | 35 | 20 | 15 | 0 |
+| [Intermunicipal agreements and former regional provisions](positions-771-805.md), positions 771–805 | 35 | 5 | 30 | 0 |
+| **Total** | **805 / 1291** | **312** | **486** | **7** |

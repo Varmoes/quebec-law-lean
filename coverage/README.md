@@ -149,8 +149,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 17 | 84 |
 | Municipal Powers Act | 314 | 9 | 186 |
 | Act respecting contracting by municipal bodies | 266 | 0 | 133 |
-| Cities and Towns Act | 1,291 | 441 | 287 |
-| **Total** | **25,352** | **2,849** | **19,616** |
+| Cities and Towns Act | 1,291 | 486 | 312 |
+| **Total** | **25,352** | **2,894** | **19,641** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -324,8 +324,8 @@ The [municipal contracting Act register](municipal-contracts/README.md) accounts
 
 The [March 2026 municipal contracting regulation register](municipal-contracts/regulations.md) adds 40 checked partial models across five Gazette instruments.
 
-The [Cities and Towns Act register](cities-and-towns/README.md) accounts for 735 of 1,291 numbered sections and includes a checked partial repeal schedule model.
+The [Cities and Towns Act register](cities-and-towns/README.md) accounts for 805 of 1,291 numbered sections and includes a checked partial repeal schedule model.
 
-The project has **24,713** partial models in total.
+The project has **24,738** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
