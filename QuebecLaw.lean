@@ -1076,3 +1076,9 @@ import QuebecLaw.Insurers.CompensationAndInternalGovernance
 import QuebecLaw.Insurers.AuditsAndAuthorizationReview
 import QuebecLaw.Insurers.AuthorizationReviewAndRevocation
 import QuebecLaw.Insurers.PenalAndTransitionalRules
+import QuebecLaw.Insurers.InsurerFundsAndOrganization
+import QuebecLaw.Insurers.InsuranceOrganization
+import QuebecLaw.Insurers.CorporateFinanceAndMutualShares
+import QuebecLaw.Insurers.CorporateGovernanceAndMembership
+import QuebecLaw.Insurers.ArticlesAndContinuance
+import QuebecLaw.Insurers.ContinuanceAmalgamationAndLiquidation

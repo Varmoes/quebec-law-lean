@@ -12,8 +12,14 @@ The April 2, 2026 French and English XML archives of A-32.1 each contain 577 num
 | [Compensation and internal governance](compensation-and-internal-governance.md), positions 91–120 | 30 | 30 | 0 |
 | [Audits and authorization review](audits-and-authorization-review.md), positions 121–150 | 30 | 30 | 0 |
 | [Authorization review and revocation](authorization-review-and-revocation.md), positions 151–180 | 30 | 30 | 0 |
+| [Insurer funds and organization](insurer-funds-and-organization.md), positions 181–210 | 30 | 30 | 0 |
+| [Insurance organization](insurance-organization.md), positions 211–240 | 30 | 30 | 0 |
+| [Corporate finance and mutual shares](corporate-finance-and-mutual-shares.md), positions 241–270 | 30 | 30 | 0 |
+| [Corporate governance and membership](corporate-governance-and-membership.md), positions 271–300 | 30 | 30 | 0 |
+| [Articles and continuance](articles-and-continuance.md), positions 301–330 | 30 | 30 | 0 |
+| [Continuance, amalgamation and liquidation](continuance-amalgamation-and-liquidation.md), positions 331–360 | 30 | 30 | 0 |
 | [Penal proceedings and transitional rules](penal-and-transitional-rules.md), positions 541–577 | 37 | 36 | 1 |
-| **Total** | **217 / 577** | **214** | **2** |
+| **Total** | **397 / 577** | **394** | **2** |
 
 Section 72.1 is marked as awaiting commencement in both archived editions. The register preserves the marker and the date placeholders.
 

@@ -101,8 +101,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Securities Act | 645 | 172 | 369 |
 | Derivatives Act | 274 | 10 | 216 |
 | Deposit Institutions and Deposit Protection Act | 360 | 58 | 300 |
-| Insurers Act | 577 | 2 | 214 |
-| **Total** | **16,866** | **1,424** | **13,453** |
+| Insurers Act | 577 | 2 | 394 |
+| **Total** | **16,866** | **1,424** | **13,633** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -188,6 +188,6 @@ The Deposit Institutions and Deposit Protection Act register accounts for all 36
 
 The deposit protection regulation register includes 96 checked partial models across the 2020 application regulation amendment and four original Gazette regulations. [Regulation coverage](deposit-protection/regulations.md)
 
-The project has **17,261** partial models in total.
+The project has **17,441** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

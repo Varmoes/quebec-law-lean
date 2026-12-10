@@ -1,0 +1,42 @@
+# Corporate governance and membership
+
+[Insurers](README.md) · [Coverage home](../README.md)
+
+The archived French and English editions of the [Insurers Act](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-32.1) contain 30 partially modeled sections at positions 271–300, from sections 264 through 290, including sections 288.1–288.3. The editions carry publisher date 2026-04-02. Neither edition marks a section or nested provision in this range as deferred or repealed.
+
+[Lean models](../../QuebecLaw/Insurers/CorporateGovernanceAndMembership.lean) · [Checked examples](../../QuebecLaw/Insurers/CorporateGovernanceAndMembershipExamples.lean)
+
+Corporate classification, financial condition, procedural facts and by-law or contract terms are supplied as facts. Board counts are assumed to refer to actual members or validly elected directors. Bilingual source comparison was performed. Independent legal review remains pending.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| A-32.1, s. 264 | Partially modeled | `interestProhibited`. Payment or declaration bar where reasonable grounds support current or prospective inadequacy. | `20190613` / `20190613` | `237386` / `236831` | Resolve assets, capital, and sustainability under section 74. |
+| A-32.1, s. 265 | Partially modeled | `ordinaryRedemptionProhibited`. Ordinary redemption bar and death or cessation exception. | `20190613` / `20190613` | `237387` / `236832` | Model the exceptional payment bar, indebtedness, timing and subordination. |
+| A-32.1, s. 266 | Partially modeled | `quebecResidencyThresholdMet`. Ordinary Québec majority and special one-third threshold. | `20250604` / `20250604` | `237388` / `236833` | Determine corporate eligibility, Canadian majority and strict premium thresholds. |
+| A-32.1, s. 267 | Partially modeled | `directorCountDecisionComplies`. Special resolution and by-law route for a private-act insurer. | `20240509` / `20240509` | `237389` / `236834` | Verify statutory incorporation and fixed or minimum and maximum numbers. |
+| A-32.1, s. 268 | Partially modeled | `memberElectedDirectorsComply`. One or more directors elected exclusively by nonshareholder members within the one-third ceiling. | `20190613` / `20190613` | `237390` / `236835` | Model the meeting, qualifying ownership and licensed class and verify by-law count. |
+| A-32.1, s. 269 | Partially modeled | `directorDisqualified`. Civil Code and dishonesty conviction routes, with pardon exception. | `20240509` / `20240509` | `237391` / `236836` | Identify covered offences and recognize a qualifying pardon. |
+| A-32.1, s. 270 | Partially modeled | `directorRemovalGrounds`. Authority’s discretionary removal grounds. | `20240509` / `20240509` | `237392` / `236837` | Link the disqualification and notice procedures. |
+| A-32.1, s. 271 | Partially modeled | `removalNoticeComplies`. Written notice to both recipients and ten-day minimum. | `20240509` / `20240509` | `237393` / `236838` | Model J-3 section 5 content and chronology. |
+| A-32.1, s. 272 | Partially modeled | `removalChallengeTimely`. Thirty-day contest deadline. | `20190613` / `20190613` | `237394` / `236839` | Link to section 270 decisions, Tribunal jurisdiction and the confirm-or-quash limit. |
+| A-32.1, s. 273 | Partially modeled | `regulatedDirectorDisqualified`. Insurer ineligibility or voting bar under either specified order. | `20190613` / `20190613` | `237395` / `236840` | Link sections 252 and 253 and verify which shares are covered. |
+| A-32.1, s. 274 | Partially modeled | `mutualBoardCompositionComplies`. At least half of board members are mutual members. | `20190613` / `20190613` | `237396` / `236841` | Verify actual membership at the relevant date. |
+| A-32.1, s. 275 | Partially modeled | `minimumMembershipConditionMet`. Optional tenure condition and ninety-day cap. | `20190613` / `20190613` | `237397` / `236842` | Connect the by-law condition to candidacy and nomination. |
+| A-32.1, s. 276 | Partially modeled | `federatedMutualEmployeeDisqualified`. Bar on employees of member mutual companies and affiliated groups. | `20190613` / `20190613` | `237398` / `236843` | Verify employment and affiliation on the election date. |
+| A-32.1, s. 277 | Partially modeled | `boardQuorumMet`. Minimum board quorum is a strict majority of directors in office. | `20240509` / `20240509` | `237399` / `236844` | Check any higher governing threshold and valid attendees. |
+| A-32.1, s. 278 | Partially modeled | `actuaryPowerNondelegable`. Nondelegable appointment, dismissal and compensation powers. | `20240509` / `20240509` | `237400` / `236845` | Link the federation exception and Business Corporations Act nondelegable powers. |
+| A-32.1, s. 279 | Partially modeled | `actuaryRestrictionAppliesToMutual`. Section 278’s mutual-company exception for federation-supplied service. | `20190613` / `20190613` | `237401` / `236846` | Verify the institution, membership and service terms. |
+| A-32.1, s. 280 | Partially modeled | `adaptedDistributionReferences`. Identifies the two adapted paragraphs of S-31.1 section 156. | `20190613` / `20190613` | `237402` / `236847` | Give typed reference substitutions to sections 245 and 247 and link liability consequences. |
+| A-32.1, s. 281 | Partially modeled | `directorsRestorationGrounds`. Assent, unrecovered money and four routes to solidary restoration. | `20190613` / `20190613` | `237403` / `236848` | Quantify restoration and integrate the cross-referenced conditions. |
+| A-32.1, s. 282 | Partially modeled | `adaptedRecoveryReference`. Identifies the omitted and substituted references in S-31.1 sections 157–158. | `20190613` / `20190613` | `237404` / `236849` | Encode removal of section 155 and replacement of section 156 by section 281. |
+| A-32.1, s. 283 | Partially modeled | `insurerMembership`. Corporate, mutual and association membership and temporary deemed membership. | `20240509` / `20240509` | `237405` / `236850` | Expand group insurance, subrogation and authorization-date facts. |
+| A-32.1, s. 284 | Partially modeled | `memberRegisterComplies`. Registers and their required contents. | `20240509` / `20240509` | `237406` / `236851` | Identify the three entity classes and their distinct register populations. |
+| A-32.1, s. 285 | Partially modeled | `mutualMemberVotes`. One vote per mutual member in that capacity. | `20190613` / `20190613` | `237407` / `236852` | Integrate voting through proxies and other voting capacities. |
+| A-32.1, s. 286 | Partially modeled | `mutualMeetingMayProceed`. Quorum route and reconvened-meeting route with preserved agenda. | `20190613` / `20190613` | `237408` / `236853` | Link by-laws, first failed quorum, and repeated notice. |
+| A-32.1, s. 287 | Partially modeled | `mutualProxyComplies`. By-law authorization and one-person proxy ceiling. | `20190613` / `20190613` | `237409` / `236854` | Resolve the Business Corporations Act formalities. |
+| A-32.1, s. 288 | Partially modeled | `mutualMeetingAdaptation`. Identifies the two adapted S-31.1 meeting rules and federation condition. | `20190613` / `20190613` | `237410` / `236855` | Encode the removed first-meeting phrase and by-law priority. |
+| A-32.1, s. 288.1 | Partially modeled | `associationDefaultVote`. Default one-vote rule applies absent contrary terms. | `20240509` / `20240509` | `270174` / `270218` | Resolve terms and verify member voting status. |
+| A-32.1, s. 288.2 | Partially modeled | `associationMeetingMayProceed`. Quorum and reconvened meeting under the association contract. | `20240509` / `20240509` | `270175` / `270219` | Check original quorum shortfall, second call and agenda evidence. |
+| A-32.1, s. 288.3 | Partially modeled | `associationMandateComplies`. The constituting contract and single-member ceiling for mandataries. | `20240509` / `20240509` | `270176` / `270220` | Verify contract authority and actual representation. |
+| A-32.1, s. 289 | Partially modeled | `federationPaysProfessionalMeetingCosts`. Federation’s cost responsibility for a supplied professional called to a meeting. | `20240509` / `20240509` | `237411` / `236856` | Model member call power and the imported S-31.1 section 166 procedure. |
+| A-32.1, s. 290 | Partially modeled | `nonshareholderHasFinancialStatementRights`. Nonshareholder members receive the same financial statement rights as shareholders. | `20190613` / `20190613` | `237412` / `236857` | Enumerate and link underlying shareholder rights. |

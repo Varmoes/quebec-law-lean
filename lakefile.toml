@@ -1061,4 +1061,10 @@ roots = [
   "QuebecLaw.Insurers.AuditsAndAuthorizationReviewExamples",
   "QuebecLaw.Insurers.AuthorizationReviewAndRevocationExamples",
   "QuebecLaw.Insurers.PenalAndTransitionalRulesExamples",
+  "QuebecLaw.Insurers.InsurerFundsAndOrganizationExamples",
+  "QuebecLaw.Insurers.InsuranceOrganizationExamples",
+  "QuebecLaw.Insurers.CorporateFinanceAndMutualSharesExamples",
+  "QuebecLaw.Insurers.CorporateGovernanceAndMembershipExamples",
+  "QuebecLaw.Insurers.ArticlesAndContinuanceExamples",
+  "QuebecLaw.Insurers.ContinuanceAmalgamationAndLiquidationExamples",
 ]
