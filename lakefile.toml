@@ -1303,4 +1303,10 @@ roots = [
   "QuebecLaw.JamesBayHarvestRights.Provisions098To127Examples",
   "QuebecLaw.JamesBayHarvestRights.Provisions128To157Examples",
   "QuebecLaw.JamesBayHarvestRights.SchedulesExamples",
+  "QuebecLaw.CreeNaskapiVillages.Provisions001To026Examples",
+  "QuebecLaw.CreeNaskapiVillages.Provisions027To052Examples",
+  "QuebecLaw.CreeNaskapiVillages.Provisions053To078Examples",
+  "QuebecLaw.CreeNaskapiVillages.Provisions079To104Examples",
+  "QuebecLaw.CreeNaskapiVillages.Provisions105To129Examples",
+  "QuebecLaw.CreeNaskapiVillages.ScheduleExamples",
 ]

@@ -1318,3 +1318,9 @@ import QuebecLaw.JamesBayHarvestRights.Provisions068To097
 import QuebecLaw.JamesBayHarvestRights.Provisions098To127
 import QuebecLaw.JamesBayHarvestRights.Provisions128To157
 import QuebecLaw.JamesBayHarvestRights.Schedules
+import QuebecLaw.CreeNaskapiVillages.Provisions001To026
+import QuebecLaw.CreeNaskapiVillages.Provisions027To052
+import QuebecLaw.CreeNaskapiVillages.Provisions053To078
+import QuebecLaw.CreeNaskapiVillages.Provisions079To104
+import QuebecLaw.CreeNaskapiVillages.Provisions105To129
+import QuebecLaw.CreeNaskapiVillages.Schedule
