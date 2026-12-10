@@ -1273,3 +1273,89 @@ The [F-3.2.1.1.1 bilingual index](2026-12-08/f-3.2.1.1.1-articles.csv) records 2
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-3.2.1.1.1 --chapter-only > /tmp/f-3.2.1.1.1-articles.csv
 cmp /tmp/f-3.2.1.1.1-articles.csv inventory/2026-12-08/f-3.2.1.1.1-articles.csv
 ```
+
+## Forestry credit, administration and professions
+
+The [C-42 bilingual index](2026-12-08/c-42-articles.csv) records 70 numbered entries. The [chapter wiki](../coverage/timber-driving-companies/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-42 --chapter-only > /tmp/c-42-articles.csv
+cmp /tmp/c-42-articles.csv inventory/2026-12-08/c-42-articles.csv
+```
+
+The [C-78.1 bilingual index](2026-12-08/c-78.1-articles.csv) records 73 numbered entries. The [chapter wiki](../coverage/private-forestry-credit/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-78.1 --chapter-only > /tmp/c-78.1-articles.csv
+cmp /tmp/c-78.1-articles.csv inventory/2026-12-08/c-78.1-articles.csv
+```
+
+The [C-78 bilingual index](2026-12-08/c-78-articles.csv) records 64 numbered entries. The [chapter wiki](../coverage/forestry-credit/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-78 --chapter-only > /tmp/c-78-articles.csv
+cmp /tmp/c-78-articles.csv inventory/2026-12-08/c-78-articles.csv
+```
+
+The [T-9 bilingual index](2026-12-08/t-9-articles.csv) records 169 numbered entries. The [chapter wiki](../coverage/historical-lands-and-forests/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-9 --chapter-only > /tmp/t-9-articles.csv
+cmp /tmp/t-9-articles.csv inventory/2026-12-08/t-9-articles.csv
+```
+
+The [I-10 bilingual index](2026-12-08/i-10-articles.csv) records 15 numbered entries. The [chapter wiki](../coverage/forest-engineers/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-10 --chapter-only > /tmp/i-10-articles.csv
+cmp /tmp/i-10-articles.csv inventory/2026-12-08/i-10-articles.csv
+```
+
+The [M-11 bilingual index](2026-12-08/m-11-articles.csv) records 8 numbered entries. The [chapter wiki](../coverage/historical-forestry-merit/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-11 --chapter-only > /tmp/m-11-articles.csv
+cmp /tmp/m-11-articles.csv inventory/2026-12-08/m-11-articles.csv
+```
+
+The [M-11.1 bilingual index](2026-12-08/m-11.1-articles.csv) records 14 numbered entries. The [chapter wiki](../coverage/forestry-merit/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-11.1 --chapter-only > /tmp/m-11.1-articles.csv
+cmp /tmp/m-11.1-articles.csv inventory/2026-12-08/m-11.1-articles.csv
+```
+
+The [R-1 bilingual index](2026-12-08/r-1-articles.csv) records 6 numbered entries. The [chapter wiki](../coverage/historical-forestry-schools/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-1 --chapter-only > /tmp/r-1-articles.csv
+cmp /tmp/r-1-articles.csv inventory/2026-12-08/r-1-articles.csv
+```
+
+The [U-2 bilingual index](2026-12-08/u-2-articles.csv) records 9 numbered entries. The [chapter wiki](../coverage/historical-forest-resources-use/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument U-2 --chapter-only > /tmp/u-2-articles.csv
+cmp /tmp/u-2-articles.csv inventory/2026-12-08/u-2-articles.csv
+```
+
+The [S-12 bilingual index](2026-12-08/s-12-articles.csv) records 41 numbered entries. The [chapter wiki](../coverage/historical-forestry-corporation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-12 --chapter-only > /tmp/s-12-articles.csv
+cmp /tmp/s-12-articles.csv inventory/2026-12-08/s-12-articles.csv
+```
+
+The [P-25 bilingual index](2026-12-08/p-25-articles.csv) records 5 numbered entries. The [chapter wiki](../coverage/historical-pulpwood-price/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-25 --chapter-only > /tmp/p-25-articles.csv
+cmp /tmp/p-25-articles.csv inventory/2026-12-08/p-25-articles.csv
+```
+
+The [A-29.1 bilingual index](2026-12-08/a-29.1-articles.csv) records 64 numbered entries. The [chapter wiki](../coverage/historical-farm-forestry-loan-insurance/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-29.1 --chapter-only > /tmp/a-29.1-articles.csv
+cmp /tmp/a-29.1-articles.csv inventory/2026-12-08/a-29.1-articles.csv
+```

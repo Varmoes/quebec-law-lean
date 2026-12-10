@@ -150,6 +150,18 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act to establish the Northern Plan Fund](northern-plan-fund/README.md)
 - [Original 2018 forestry permits regulation](forestry-permits-2018/README.md)
 - [Original 2017 forestry standards](forest-standards-2017/README.md)
+- [Timber-Driving Companies Act](timber-driving-companies/README.md)
+- [Act to promote forest credit by private institutions](private-forestry-credit/README.md)
+- [Forestry Credit Act](forestry-credit/README.md)
+- [Lands and Forests Act](historical-lands-and-forests/README.md)
+- [Forest Engineers Act](forest-engineers/README.md)
+- [Forestry Merit Act (M-11)](historical-forestry-merit/README.md)
+- [Forestry Merit Act (M-11.1)](forestry-merit/README.md)
+- [Forestry Schools and Research Act](historical-forestry-schools/README.md)
+- [Forest Resources Utilization Act](historical-forest-resources-use/README.md)
+- [Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec](historical-forestry-corporation/README.md)
+- [Act respecting the sales price of pulpwood sold by farmers](historical-pulpwood-price/README.md)
+- [Act respecting farm-loan insurance and forestry-loan insurance](historical-farm-forestry-loan-insurance/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -320,7 +332,19 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Forest Act | 563 | 58 | 472 |
 | Act respecting the forestry fund | 10 | 0 | 9 |
 | Act to establish the Northern Plan Fund | 28 | 2 | 12 |
-| **Total** | **38,970** | **5,207** | **29,163** |
+| Timber-Driving Companies Act | 70 | 0 | 0 |
+| Act to promote forest credit by private institutions | 73 | 0 | 0 |
+| Forestry Credit Act | 64 | 0 | 0 |
+| Lands and Forests Act | 169 | 0 | 0 |
+| Forest Engineers Act | 15 | 0 | 0 |
+| Forestry Merit Act (M-11) | 8 | 0 | 0 |
+| Forestry Merit Act (M-11.1) | 14 | 0 | 0 |
+| Forestry Schools and Research Act | 6 | 0 | 0 |
+| Forest Resources Utilization Act | 9 | 0 | 0 |
+| Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 0 | 0 |
+| Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 0 |
+| Act respecting farm-loan insurance and forestry-loan insurance | 64 | 0 | 0 |
+| **Total** | **39,508** | **5,207** | **29,163** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
