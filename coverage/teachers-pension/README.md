@@ -8,4 +8,5 @@ Both XML editions identify June 6, 2025 as their document date and contain 199 n
 | --- | ---: | ---: | ---: | ---: |
 | [1–67](positions-001-067.md) | 67 | 58 | 4 | 5 |
 | [68–134](positions-068-134.md) | 67 | 51 | 9 | 7 |
-| **Reviewed total** | **134 / 199** | **109** | **13** | **12** |
+| [135–199](positions-135-199.md) | 65 | 53 | 11 | 1 |
+| **Reviewed total** | **199 / 199** | **162** | **24** | **13** |
