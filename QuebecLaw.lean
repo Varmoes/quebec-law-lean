@@ -1833,3 +1833,4 @@ import QuebecLaw.HistoricalMineDiseaseIndemnities.Schedules
 import QuebecLaw.HistoricalMineralExplorationPartnerships.Provisions001To026
 import QuebecLaw.HistoricalMineralExplorationPartnerships.Schedules
 import QuebecLaw.HistoricalMiningAct.Schedules
+import QuebecLaw.PetroleumArchive.Schedules

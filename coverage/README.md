@@ -782,6 +782,8 @@ The [Act respecting mineral exploration partnerships register](historical-minera
 
 The [historical Mining Act schedule register](historical-mining-act/schedules.md) records two checked partial models.
 
-The project has **36,106** partial models in total.
+The [petroleum trade and products schedule register](petroleum-archive/schedules.md) records two checked partial models.
+
+The project has **36,108** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
