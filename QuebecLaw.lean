@@ -2128,3 +2128,6 @@ import QuebecLaw.ProvincialElections.Provisions241To320
 import QuebecLaw.ProvincialElections.Provisions321To400
 import QuebecLaw.ProvincialElections.RecountCosts
 import QuebecLaw.ProvincialElections.ElectionOfficerRemuneration
+import QuebecLaw.ProvincialElections.Provisions401To490
+import QuebecLaw.ProvincialElections.Provisions491To580
+import QuebecLaw.ProvincialElections.Provisions581To670
