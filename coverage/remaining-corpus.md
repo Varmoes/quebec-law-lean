@@ -186,7 +186,7 @@
 | Act respecting transparency measures in the mining, oil and gas industries | Partial Lean models | The [coverage wiki](extractive-transparency/README.md) accounts for all 55 numbered sections. Applicable versions remain open. |
 | Mining Companies Act | Partial Lean models | The [coverage wiki](mining-companies/README.md) accounts for all 25 numbered sections. Applicable versions remain open. |
 | Geologists Act | Partial Lean models | The [coverage wiki](geologists/README.md) accounts for all 25 numbered sections. Applicable versions remain open. |
-| Mining Villages Act | Indexed | The [coverage wiki](historical-mining-villages/README.md) links the bilingual inventory of 11 numbered entries. Modeling and applicability remain open. |
+| Mining Villages Act | Partial Lean models | The [coverage wiki](historical-mining-villages/README.md) accounts for all 11 numbered sections. Applicable versions remain open. |
 | Mining Towns Act | Indexed | The [coverage wiki](historical-mining-towns/README.md) links the bilingual inventory of 16 numbered entries. Modeling and applicability remain open. |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | Indexed | The [coverage wiki](historical-mine-disease-indemnities/README.md) links the bilingual inventory of 16 numbered entries. Modeling and applicability remain open. |
 | Act respecting mineral exploration partnerships | Indexed | The [coverage wiki](historical-mineral-exploration-partnerships/README.md) links the bilingual inventory of 26 numbered entries. Modeling and applicability remain open. |
