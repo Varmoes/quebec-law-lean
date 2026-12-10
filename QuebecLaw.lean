@@ -2069,3 +2069,6 @@ import QuebecLaw.PublicEducation.TransportAmendment2025
 import QuebecLaw.PublicEducation.SchoolComplaintRegulation
 import QuebecLaw.PublicEducation.LocalNeedsFinancing2022
 import QuebecLaw.PublicEducation.SchoolTaxYield2009
+import QuebecLaw.NationalStudentOmbudsman.Provisions001To026
+import QuebecLaw.NationalStudentOmbudsman.Provisions027To052
+import QuebecLaw.NationalStudentOmbudsman.Preamble

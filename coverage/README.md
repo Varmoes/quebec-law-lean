@@ -510,8 +510,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting private education (former chapter E-9) | 89 | 1 | 87 |
 | Act respecting private education | 243 | 5 | 216 |
 | Education Act | 1126 | 299 | 659 |
-| Act respecting the National Student Ombudsman | 103 | 0 | 0 |
-| **Total** | **47,410** | **6,741** | **34,718** |
+| Act respecting the National Student Ombudsman | 103 | 0 | 52 |
+| **Total** | **47,410** | **6,741** | **34,770** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1135,6 +1135,8 @@ The [student transportation regulation](public-education/student-transportation-
 
 The [2022–2023 local needs financing regulation](public-education/local-needs-financing-2022.md) and [historical 2009–2010 school tax yield regulation](public-education/school-tax-yield-2009.md) add 13 checked partial models, including the latter regulation’s schedule.
 
-The project has **41,722** partial models in total.
+The [National Student Ombudsman Act register](national-student-ombudsman/README.md) accounts for 52 of 103 numbered entries.
+
+The project has **41,774** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
