@@ -1904,4 +1904,5 @@ roots = [
   "QuebecLaw.FireSafety.Provisions135To200Examples",
   "QuebecLaw.FireSafety.MunicipalFunctionsExamples",
   "QuebecLaw.FireSafety.TuitionFeesExamples",
+  "QuebecLaw.FireSafety.PolicyPlanAppendixExamples",
 ]
