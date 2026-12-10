@@ -934,3 +934,6 @@ import QuebecLaw.AccessAndPrivacy.AccessConditions
 import QuebecLaw.AccessAndPrivacy.IntergovernmentalAndEconomicRecords
 import QuebecLaw.AccessAndPrivacy.ThirdPartyAndEnforcementRecords
 import QuebecLaw.AccessAndPrivacy.RequestProcedure
+import QuebecLaw.AccessAndPrivacy.AdministrationAndPublicSafetyRecords
+import QuebecLaw.AccessAndPrivacy.RequestProcessing
+import QuebecLaw.AccessAndPrivacy.PersonalInformation

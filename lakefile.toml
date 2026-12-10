@@ -919,4 +919,7 @@ roots = [
   "QuebecLaw.AccessAndPrivacy.IntergovernmentalAndEconomicRecordsExamples",
   "QuebecLaw.AccessAndPrivacy.ThirdPartyAndEnforcementRecordsExamples",
   "QuebecLaw.AccessAndPrivacy.RequestProcedureExamples",
+  "QuebecLaw.AccessAndPrivacy.AdministrationAndPublicSafetyRecordsExamples",
+  "QuebecLaw.AccessAndPrivacy.RequestProcessingExamples",
+  "QuebecLaw.AccessAndPrivacy.PersonalInformationExamples",
 ]

@@ -10,7 +10,10 @@ The April 2, 2026 [French](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2
 | [Access conditions](access-conditions.md), ss. 11–17 | 8 | 8 | 0 |
 | [Intergovernmental and economic records](intergovernmental-and-economic-records.md), ss. 18–22 | 5 | 5 | 0 |
 | [Third-party and enforcement records](third-party-and-enforcement-records.md), ss. 23–31 | 12 | 11 | 1 |
+| [Administration and public safety records](administration-and-public-safety-records.md), ss. 32–41.3 | 13 | 13 | 0 |
 | [Request procedure](request-procedure.md), ss. 42–47 | 6 | 5 | 1 |
-| **Total** | **45 / 269** | **43** | **2** |
+| [Request processing](request-processing.md), ss. 48–52.2 | 7 | 7 | 0 |
+| [Personal information](personal-information.md), ss. 53–58 | 7 | 7 | 0 |
+| **Total** | **72 / 269** | **70** | **2** |
 
 Other numbered entries and all three schedules await review. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.
