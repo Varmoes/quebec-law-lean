@@ -4,6 +4,8 @@
 
 Both archived XML editions carry the publisher date January 1, 2026. The publisher status lists give code J and an update date of October 15, 2026. Both XML roots carry the marker `in-force="true"`. The catalogue labels the Act repealed. Confirm operative provisions and commencement independently when applying the models. The paired inventory records 2,080 numbered entries in archive order.
 
+Every numbered entry in the paired archive has a coverage record. The 74 other dispositions consist of 70 integrated amendments and four omissions. The batch pages record the amendment destinations and the rules modeled for substantive provisions. Full rule coverage, operative versions and independent legal review remain open.
+
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–85](positions-001-085.md) | 85 | 71 | 14 | 0 |
@@ -24,4 +26,5 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [1521–1660](positions-1521-1660.md) | 140 | 130 | 10 | 0 |
 | [1661–1800](positions-1661-1800.md) | 140 | 102 | 38 | 0 |
 | [1801–1940](positions-1801-1940.md) | 140 | 58 | 9 | 73 |
-| **Reviewed total** | **1940 / 2,080** | **1585** | **282** | **73** |
+| [1941–2080](positions-1941-2080.md) | 140 | 137 | 2 | 1 |
+| **Reviewed total** | **2080 / 2,080** | **1722** | **284** | **74** |
