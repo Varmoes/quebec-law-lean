@@ -1545,3 +1545,6 @@ import QuebecLaw.LevisCharter.Provisions001To060
 import QuebecLaw.LevisCharter.Provisions061To120
 import QuebecLaw.LevisCharter.Provisions121To178
 import QuebecLaw.MunicipalCommission.Schedules
+import QuebecLaw.MunicipalCommission.Provisions001To050
+import QuebecLaw.MunicipalCommission.Provisions051To100
+import QuebecLaw.MunicipalCommission.Provisions101To147

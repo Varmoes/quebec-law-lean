@@ -1530,4 +1530,7 @@ roots = [
   "QuebecLaw.LevisCharter.Provisions061To120Examples",
   "QuebecLaw.LevisCharter.Provisions121To178Examples",
   "QuebecLaw.MunicipalCommission.SchedulesExamples",
+  "QuebecLaw.MunicipalCommission.Provisions001To050Examples",
+  "QuebecLaw.MunicipalCommission.Provisions051To100Examples",
+  "QuebecLaw.MunicipalCommission.Provisions101To147Examples",
 ]

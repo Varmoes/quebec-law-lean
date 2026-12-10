@@ -178,9 +178,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Charter of Ville de Québec, national capital of Québec | 252 | 46 | 206 |
 | Charter of Ville de Gatineau | 177 | 25 | 152 |
 | Charter of Ville de Lévis | 178 | 16 | 162 |
-| Act respecting the Commission municipale | 147 | 0 | 0 |
+| Act respecting the Commission municipale | 147 | 18 | 128 |
 | Municipal Ethics and Good Conduct Act | 71 | 0 | 0 |
-| **Total** | **31,330** | **4,457** | **23,771** |
+| **Total** | **31,330** | **4,475** | **23,899** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -394,6 +394,8 @@ The [Charter of Ville de Gatineau register](gatineau-charter/README.md) accounts
 
 The [Charter of Ville de Lévis register](levis-charter/README.md) accounts for all 178 numbered sections and records partial historical models for the schedules.
 
-The project has **28,967** partial models in total.
+The [Act respecting the Commission municipale register](municipal-commission/README.md) accounts for all 147 numbered sections.
+
+The project has **29,095** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
