@@ -922,6 +922,8 @@ The [fire safety regulation register](fire-safety/regulations.md) records 70 che
 
 The [Act respecting the protection of persons and property in the event of disaster register](historical-disaster-protection/README.md) accounts for all 64 numbered sections.
 
-The project has **38,963** partial models in total.
+The [professional repeal schedule register](professional-archive/schedules.md) records six checked partial models.
+
+The project has **38,969** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
