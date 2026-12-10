@@ -2154,4 +2154,6 @@ roots = [
   "QuebecLaw.HistoricalPoliticalFinancing.Provisions001To049Examples",
   "QuebecLaw.HistoricalPoliticalFinancing.Provisions050To098Examples",
   "QuebecLaw.HistoricalPoliticalFinancing.Provisions099To146Examples",
+  "QuebecLaw.HistoricalElectoralDistricts.Provisions001To035Examples",
+  "QuebecLaw.HistoricalElectoralDistricts.Provisions036To070Examples",
 ]
