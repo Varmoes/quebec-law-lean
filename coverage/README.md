@@ -214,6 +214,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act to proclaim Nelson Mandela Day](nelson-mandela-day/README.md)
 - [Act to proclaim Québec Perinatal Bereavement Awareness Day](perinatal-bereavement/README.md)
 - [Act respecting the floral emblem](floral-emblem/README.md)
+- [Act respecting the flag and emblems of Québec](quebec-flag-and-emblems/README.md)
+- [Regulations Act](regulations-act/README.md)
+- [Act respecting the Compilation of Québec Laws and Regulations](quebec-laws-compilation/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -448,7 +451,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to proclaim Nelson Mandela Day | 2 | 0 | 1 |
 | Act to proclaim Québec Perinatal Bereavement Awareness Day | 2 | 0 | 1 |
 | Act respecting the floral emblem | 2 | 0 | 1 |
-| **Total** | **44,110** | **6,258** | **32,671** |
+| Act respecting the flag and emblems of Québec | 16 | 0 | 0 |
+| Regulations Act | 33 | 0 | 0 |
+| Act respecting the Compilation of Québec Laws and Regulations | 18 | 0 | 0 |
+| **Total** | **44,177** | **6,258** | **32,671** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

@@ -1883,3 +1883,26 @@ The [E-5 bilingual index](2026-12-08/e-5-articles.csv) records 2 numbered entrie
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-5 --chapter-only > /tmp/e-5-articles.csv
 cmp /tmp/e-5-articles.csv inventory/2026-12-08/e-5-articles.csv
 ```
+
+## Québec emblems, regulation-making and official compilation
+
+The [D-12.1 bilingual index](2026-12-08/d-12.1-articles.csv) records 16 numbered entries. The [chapter wiki](../coverage/quebec-flag-and-emblems/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-12.1 --chapter-only > /tmp/d-12.1-articles.csv
+cmp /tmp/d-12.1-articles.csv inventory/2026-12-08/d-12.1-articles.csv
+```
+
+The [R-18.1 bilingual index](2026-12-08/r-18.1-articles.csv) records 33 numbered entries. The [chapter wiki](../coverage/regulations-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-18.1 --chapter-only > /tmp/r-18.1-articles.csv
+cmp /tmp/r-18.1-articles.csv inventory/2026-12-08/r-18.1-articles.csv
+```
+
+The [R-2.2.0.0.2 bilingual index](2026-12-08/r-2.2.0.0.2-articles.csv) records 18 numbered entries. The [chapter wiki](../coverage/quebec-laws-compilation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-2.2.0.0.2 --chapter-only > /tmp/r-2.2.0.0.2-articles.csv
+cmp /tmp/r-2.2.0.0.2-articles.csv inventory/2026-12-08/r-2.2.0.0.2-articles.csv
+```
