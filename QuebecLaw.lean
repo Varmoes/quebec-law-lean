@@ -1628,3 +1628,5 @@ import QuebecLaw.TransportAct.Provisions095To141
 import QuebecLaw.TransportAct.Provisions142To188
 import QuebecLaw.TransportAct.Provisions189To235
 import QuebecLaw.TransportAct.Provisions236To279
+import QuebecLaw.GuidedLandTransportSafety.Schedules
+import QuebecLaw.TransportMinistry.Schedules

@@ -5,3 +5,5 @@
 The paired December 5, 2024 XML editions of S-3.3 contain 91 numbered entries and one schedule. Both October 15, 2026 status lists show code J, while both December title catalogs append a repeal label. Applicable versions and the publisher metadata discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/S-3.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/S-3.3)
 
 The December 2026 title catalogs list `S-3.3,R.2`, Regulation respecting rail safety, labeled replaced. Both XML editions are present in the regulation archive.
+
+The [repeal schedule](schedules.md) has a checked partial historical model.
