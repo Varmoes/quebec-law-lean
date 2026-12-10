@@ -12,3 +12,5 @@ The [repeal schedule](schedules.md) records the effect of revised chapter F-3.2.
 | [Historical Government Air Service Fund finances and amendments](positions-021-040.md), positions 21–40 | 20 | 6 | 8 | 6 |
 | [Historical Government Air Service Fund amendments and transitions](positions-041-060.md), positions 41–60 | 20 | 4 | 0 | 16 |
 | **Total** | **60 / 60** | **20** | **18** | **22** |
+
+The [transition register](transition.md) tracks the 2006 renumbering, the 2011 chapter repeal and the later transportation ministry provisions.
