@@ -760,6 +760,8 @@ The [Act respecting the Institut national des mines register](mining-institute/R
 
 The [Act respecting transparency measures in the mining, oil and gas industries register](extractive-transparency/README.md) accounts for all 55 numbered sections.
 
-The project has **35,872** partial models in total.
+The [mining tax schedule and historical allowance register](mining-tax/schedule-and-historical-allowance.md) records six checked partial models.
+
+The project has **35,878** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

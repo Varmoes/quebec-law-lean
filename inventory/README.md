@@ -1445,3 +1445,10 @@ The [M-13.1, r. 0.2 bilingual index](2026-12-08/m-13.1-r.0.2-articles.csv) recor
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument M-13.1,R.0.2 --chapter-only > /tmp/m-13.1-r.0.2-articles.csv
 cmp /tmp/m-13.1-r.0.2-articles.csv inventory/2026-12-08/m-13.1-r.0.2-articles.csv
 ```
+
+The [I-0.4, r. 1 bilingual index](2026-12-08/i-0.4-r.1-articles.csv) records five archived sections. The [related regulation register](../coverage/mining-tax/schedule-and-historical-allowance.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument I-0.4,R.1 --chapter-only > /tmp/i-0.4-r.1-articles.csv
+cmp /tmp/i-0.4-r.1-articles.csv inventory/2026-12-08/i-0.4-r.1-articles.csv
+```

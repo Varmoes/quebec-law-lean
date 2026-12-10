@@ -1819,3 +1819,4 @@ import QuebecLaw.Geologists.Provisions001To025
 import QuebecLaw.MiningCompanies.Provisions001To025
 import QuebecLaw.MiningInstitute.Provisions001To037
 import QuebecLaw.ExtractiveTransparency.Provisions001To055
+import QuebecLaw.MiningTax.ScheduleAndHistoricalAllowance
