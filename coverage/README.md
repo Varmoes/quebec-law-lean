@@ -414,7 +414,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 82 |
 | Master Electricians Act | 70 | 19 | 48 |
 | Building Act | 488 | 80 | 346 |
-| Public Buildings Safety Act | 50 | 0 | 0 |
+| Public Buildings Safety Act | 50 | 23 | 25 |
 | Act respecting civil protection to promote disaster resilience | 98 | 0 | 96 |
 | Civil Protection Act (P-33) | 7 | 0 | 7 |
 | Architects Act | 33 | 5 | 27 |
@@ -424,7 +424,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Stationary Enginemen Act | 26 | 2 | 23 |
 | Act respecting the protection of persons and property in the event of disaster | 64 | 0 | 0 |
 | Act respecting emergency communication centres | 219 | 0 | 0 |
-| **Total** | **43,740** | **5,935** | **32,045** |
+| **Total** | **43,740** | **5,958** | **32,070** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -902,6 +902,8 @@ The [Civil Protection Act (P-33) register](historical-civil-protection/README.md
 
 The [Act respecting civil protection to promote disaster resilience register](civil-protection/README.md) accounts for all 98 numbered sections.
 
-The project has **38,615** partial models in total.
+The [Public Buildings Safety Act register](historical-public-building-safety/README.md) accounts for all 50 numbered sections.
+
+The project has **38,641** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

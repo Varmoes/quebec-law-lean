@@ -1910,3 +1910,5 @@ import QuebecLaw.ResidentialGuarantee.Provisions148To176
 import QuebecLaw.HistoricalCivilProtection.Provisions001To007
 import QuebecLaw.CivilProtection.Provisions001To049
 import QuebecLaw.CivilProtection.Provisions050To098
+import QuebecLaw.HistoricalPublicBuildingSafety.Provisions001To050
+import QuebecLaw.HistoricalPublicBuildingSafety.Schedules
