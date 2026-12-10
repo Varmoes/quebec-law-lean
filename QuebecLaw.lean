@@ -2405,3 +2405,5 @@ import QuebecLaw.CreeHealthServices.Provisions101To200
 import QuebecLaw.CreeHealthServices.Provisions001To100
 import QuebecLaw.PublicHealth.RepealSchedules
 import QuebecLaw.HealthInsurance.RepealSchedules
+import QuebecLaw.PublicHealth.Provisions001To048
+import QuebecLaw.PublicHealth.Provisions097To144
