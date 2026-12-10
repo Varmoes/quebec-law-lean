@@ -1135,3 +1135,33 @@ The [C-65.1 bilingual index](2026-12-08/c-65.1-articles.csv) records 244 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-65.1 --chapter-only > /tmp/c-65.1-articles.csv
 cmp /tmp/c-65.1-articles.csv inventory/2026-12-08/c-65.1-articles.csv
 ```
+
+## Sustainable development and environmental oversight
+
+The [D-8.1.1 bilingual index](2026-12-08/d-8.1.1-articles.csv) records 38 numbered entries. The [chapter wiki](../coverage/sustainable-development/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-8.1.1 --chapter-only > /tmp/d-8.1.1-articles.csv
+cmp /tmp/d-8.1.1-articles.csv inventory/2026-12-08/d-8.1.1-articles.csv
+```
+
+The [M-30.001 bilingual index](2026-12-08/m-30.001-articles.csv) records 171 numbered entries. The [chapter wiki](../coverage/environment-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-30.001 --chapter-only > /tmp/m-30.001-articles.csv
+cmp /tmp/m-30.001-articles.csv inventory/2026-12-08/m-30.001-articles.csv
+```
+
+The [M-11.6 bilingual index](2026-12-08/m-11.6-articles.csv) records 98 numbered entries. The [chapter wiki](../coverage/environmental-enforcement/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-11.6 --chapter-only > /tmp/m-11.6-articles.csv
+cmp /tmp/m-11.6-articles.csv inventory/2026-12-08/m-11.6-articles.csv
+```
+
+The [P-9.02 bilingual index](2026-12-08/p-9.02-articles.csv) records 32 numbered entries. The [chapter wiki](../coverage/buildings-environmental-performance/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-9.02 --chapter-only > /tmp/p-9.02-articles.csv
+cmp /tmp/p-9.02-articles.csv inventory/2026-12-08/p-9.02-articles.csv
+```

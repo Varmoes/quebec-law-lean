@@ -1,0 +1,5 @@
+# Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs
+
+[Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/m-30.001-articles.csv)
+
+The paired June 11, 2026 XML editions of M-30.001 contain 171 numbered entries and one schedule. Both October 15, 2026 status lists show code J, while both December title catalogs append a repeal label. Applicable versions and the publisher metadata discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/M-30.001) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/M-30.001)

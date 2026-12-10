@@ -132,6 +132,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Financial Administration Act (historical)](historical-financial-administration/README.md)
 - [Public Service Act](public-service/README.md)
 - [Act respecting contracting by public bodies](public-contracting/README.md)
+- [Sustainable Development Act](sustainable-development/README.md)
+- [Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs](environment-ministry/README.md)
+- [Act respecting certain measures enabling the enforcement of environmental and dam safety legislation](environmental-enforcement/README.md)
+- [Act respecting the environmental performance of buildings](buildings-environmental-performance/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -284,7 +288,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Financial Administration Act (historical) | 160 | 53 | 0 |
 | Public Service Act | 205 | 80 | 99 |
 | Act respecting contracting by public bodies | 244 | 18 | 190 |
-| **Total** | **36,958** | **5,048** | **27,781** |
+| Sustainable Development Act | 38 | 0 | 0 |
+| Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs | 171 | 0 | 0 |
+| Act respecting certain measures enabling the enforcement of environmental and dam safety legislation | 98 | 0 | 0 |
+| Act respecting the environmental performance of buildings | 32 | 0 | 0 |
+| **Total** | **37,297** | **5,048** | **27,781** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
