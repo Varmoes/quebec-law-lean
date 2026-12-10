@@ -212,7 +212,7 @@
 | Regulation respecting the guarantee plan for new residential buildings | Partial Lean models | The [regulation register](building-act/regulations.md) accounts for all 176 numbered entries and both schedules. Applicable versions and independent legal review remain open. |
 | Building Act | Partial Lean models | The [coverage wiki](building-act/README.md) accounts for all 488 numbered sections. Applicable versions remain open. |
 | Public Buildings Safety Act | Indexed | The [coverage wiki](historical-public-building-safety/README.md) links the bilingual inventory of 50 numbered entries. Modeling and applicability remain open. |
-| Act respecting civil protection to promote disaster resilience | Indexed | The [coverage wiki](civil-protection/README.md) links the bilingual inventory of 98 numbered entries. Modeling and applicability remain open. |
+| Act respecting civil protection to promote disaster resilience | Partial Lean models | The [coverage wiki](civil-protection/README.md) accounts for all 98 numbered sections. Applicable versions remain open. |
 | Civil Protection Act (P-33) | Partial Lean models | The [coverage wiki](historical-civil-protection/README.md) accounts for all 7 numbered sections. Applicable versions remain open. |
 | Architects Act | Partial Lean models | The [coverage wiki](architects/README.md) accounts for all 33 numbered sections. Applicable versions remain open. |
 | Master Pipe-Mechanics Act | Indexed | The [coverage wiki](master-pipe-mechanics/README.md) links the bilingual inventory of 69 numbered entries. Modeling and applicability remain open. |
