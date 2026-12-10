@@ -300,6 +300,8 @@ The [State domain lands register](state-domain-lands/README.md) accounts for 129
 
 The [2026 State land registry fees repeal](state-domain-lands/registry-fee-repeal-2026.md) adds two checked clause models.
 
-The project has **23,905** partial models in total.
+The [2025 State land disposition amendment](state-domain-lands/disposition-amendments-2025.md) adds nine checked Gazette clause models.
+
+The project has **23,914** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
