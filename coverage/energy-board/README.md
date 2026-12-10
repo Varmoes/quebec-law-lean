@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/r-6.01-articles.csv)
 
-The paired October 1, 2026 XML editions of R-6.01 contain 275 numbered entries and 3 schedules. Both October 2026 status lists report an update to October 15, 2026. The XML contains 21 additional numbered records embedded in chapter provisions. Those records are excluded from the chapter-only inventory and should be traced through their host provisions. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-6.01) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/R-6.01)
+The paired October 1, 2026 XML editions of R-6.01 contain 275 numbered entries and 3 schedules. Both October 2026 status lists report an update to October 15, 2026. Schedule II contains 21 numbered reporting entries, including item 10.1 and repealed item 14. The chapter-only inventory counts the 275 numbered body entries. The [schedule register](schedules.md) tracks the reporting schedule separately. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/R-6.01) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/R-6.01)
 
 The [schedule register](schedules.md) records two checked partial models and one repealed schedule.
 
