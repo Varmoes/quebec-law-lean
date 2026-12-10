@@ -8,10 +8,14 @@ The French and English XML archives of chapter R-22.1 are dated June 11, 2026 an
 | --- | ---: | ---: | ---: |
 | [Consent and individual access](consent-and-individual-access.md), positions 1–29 | 29 | 29 | 0 |
 | [Access requests and research](access-requests-and-research.md), positions 30–58 | 29 | 29 | 0 |
+| [Internal use and authorized communication](internal-use-and-authorized-communication.md), positions 59–87 | 29 | 29 | 0 |
+| [Governance, certification and protection](governance-certification-and-protection.md), positions 88–116 | 29 | 28 | 0 |
+| [Oversight, investigations and review](oversight-investigations-and-review.md), positions 117–145 | 29 | 29 | 0 |
+| [Appeal and penal responsibility](appeal-and-penal-responsibility.md), positions 146–174 | 29 | 27 | 0 |
 | [Consequential amendments](consequential-amendments.md), positions 175–261 | 87 | 0 | 10 |
 | [Transitional and final provisions](transitional-provisions.md), positions 262–283 | 22 | 13 | 8 |
-| **Total** | **167 / 283** | **71** | **18** |
+| **Total** | **283 / 283** | **184** | **18** |
 
-The 167 numbered entries include 66 integrated amendments, 11 entries marked not in force, and one omission. Both [schedules](schedules.md) have checked partial models.
+The 283 numbered entries include 68 integrated amendments, 12 entries marked not in force, and one omission. Two paragraphs of section 90 are separately marked not in force within an otherwise partially modeled provision. Both [schedules](schedules.md) have checked partial models.
 
 No regulation chapter filed under R-22.1 appears in the bilingual regulations export. The live subordinate instrument list remains to be reconciled.
