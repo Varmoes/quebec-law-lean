@@ -815,3 +815,7 @@ import QuebecLaw.HighwaySafety.RegistrationCompliance
 import QuebecLaw.HighwaySafety.Licensing
 import QuebecLaw.HighwaySafety.LicenceConditions
 import QuebecLaw.HighwaySafety.LearnerRestrictionsAndLicenceReplacement
+import QuebecLaw.HighwaySafety.DriverAssessmentsAndRecords
+import QuebecLaw.HighwaySafety.LicenceSuspensions
+import QuebecLaw.HighwaySafety.SuspensionReviews
+import QuebecLaw.HighwaySafety.ImpoundmentNoticeAndCustody

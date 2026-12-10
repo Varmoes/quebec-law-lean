@@ -11,8 +11,12 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Licensing](licensing.md), positions 109–135. 20 checked partial models and seven repeals.
 - [Licence conditions](licence-conditions.md), positions 136–162. 23 checked partial models and four repeals.
 - [Learner restrictions and licence replacement](learner-restrictions-and-licence-replacement.md), positions 163–175. 12 checked partial models and one repeal.
+- [Demerit points and restricted licences](driver-assessments-and-records.md), positions 176–202. 19 checked partial models and eight repeals.
+- [Vehicle recyclers, dealers and accident duties](licence-suspensions.md), positions 230–256. 17 checked partial models and ten repeals.
+- [Licence sanctions and travel restrictions](suspension-reviews.md), positions 257–283. 21 checked partial models and six repeals.
+- [Impoundment notice and custody](impoundment-notice-and-custody.md), positions 338–349. 12 checked partial models.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for 175 numbered entries, including 151 checked partial models and 24 repeals. Independent legal review remains open.
+The topic pages account for 268 numbered entries, including 220 checked partial models and 48 repeals. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)
