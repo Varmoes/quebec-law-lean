@@ -242,7 +242,7 @@
 | Act respecting the government air service fund | Partial Lean models | The [coverage wiki](historical-government-air-service/README.md) accounts for all 60 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère des Approvisionnements et Services | Partial Lean models | The [coverage wiki](historical-government-communications/README.md) accounts for all 47 numbered sections. Applicable versions remain open. |
 | Act respecting the Centre de services partagés du Québec | Partial Lean models | The [coverage wiki](historical-shared-services/README.md) accounts for all 111 numbered sections. Applicable versions remain open. |
-| Act respecting the Centre d’acquisitions gouvernementales | Indexed | The [coverage wiki](government-procurement-centre/README.md) links the bilingual inventory of 66 numbered entries. Modeling and applicability remain open. |
+| Act respecting the Centre d’acquisitions gouvernementales | Partial Lean models | The [coverage wiki](government-procurement-centre/README.md) accounts for all 66 numbered sections. Applicable versions remain open. |
 | Act respecting Infrastructures technologiques Québec | Partial Lean models | The [coverage wiki](historical-technology-infrastructure/README.md) accounts for all 42 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère de la Cybersécurité et du Numérique | Indexed | The [coverage wiki](cybersecurity-and-digital-ministry/README.md) links the bilingual inventory of 38 numbered entries. Modeling and applicability remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |

@@ -468,10 +468,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the government air service fund | 60 | 18 | 20 |
 | Act respecting the Ministère des Approvisionnements et Services | 47 | 0 | 36 |
 | Act respecting the Centre de services partagés du Québec | 111 | 0 | 66 |
-| Act respecting the Centre d’acquisitions gouvernementales | 66 | 0 | 0 |
+| Act respecting the Centre d’acquisitions gouvernementales | 66 | 2 | 64 |
 | Act respecting Infrastructures technologiques Québec | 42 | 0 | 42 |
 | Act respecting the Ministère de la Cybersécurité et du Numérique | 38 | 0 | 0 |
-| **Total** | **44,581** | **6,281** | **32,913** |
+| **Total** | **44,581** | **6,283** | **32,977** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1023,6 +1023,8 @@ The [Act respecting the Centre de services partagés du Québec register](histor
 
 The [Act respecting Infrastructures technologiques Québec register](historical-technology-infrastructure/README.md) accounts for all 42 numbered sections.
 
-The project has **39,670** partial models in total.
+The [Act respecting the Centre d’acquisitions gouvernementales register](government-procurement-centre/README.md) accounts for all 66 numbered sections.
+
+The project has **39,734** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
