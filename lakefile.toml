@@ -1812,4 +1812,5 @@ roots = [
   "QuebecLaw.MiningTax.Provisions181To225Examples",
   "QuebecLaw.MiningTax.Provisions226To269Examples",
   "QuebecLaw.HistoricalMiningVillages.Provisions001To011Examples",
+  "QuebecLaw.HistoricalMiningTowns.Provisions001To016Examples",
 ]
