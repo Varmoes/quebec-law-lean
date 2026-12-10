@@ -2342,3 +2342,4 @@ import QuebecLaw.TaxationAct.Provisions3011To3210
 import QuebecLaw.TaxationAct.Provisions3611To3810
 import QuebecLaw.TaxationAct.Provisions3811To4010
 import QuebecLaw.TaxationAct.Provisions4011To4210
+import QuebecLaw.TaxationAct.Provisions3211To3410
