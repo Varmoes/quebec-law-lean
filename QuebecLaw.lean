@@ -867,3 +867,7 @@ import QuebecLaw.HighwaySafety.HistoricalMobilityAidPilot
 import QuebecLaw.HighwaySafety.HistoricalBicycleRacksAndPhotoRadar
 import QuebecLaw.HighwaySafety.HistoricalLowSpeedAccess
 import QuebecLaw.HighwaySafety.LaterLowSpeedAccess
+import QuebecLaw.HighwaySafety.SwissAndAustrianLicenceExchange
+import QuebecLaw.HighwaySafety.LicenceAndBusReciprocity
+import QuebecLaw.HighwaySafety.DefenceDriverMemorandum
+import QuebecLaw.HighwaySafety.HistoricalLowSpeedPilot

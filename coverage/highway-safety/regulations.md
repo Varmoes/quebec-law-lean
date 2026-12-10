@@ -15,17 +15,17 @@ The December 8, 2026 export contains 21 regulation chapters filed under C-24.2, 
 | C-24.2, r. 5 | [Former photo radar approvals](historical-bicycle-racks-and-photo-radar.md) | 5 / 5 | 0 / 0 | Replaced in chapter notice |
 | C-24.2, r. 8 | Former driver health standards | 65 / 65 | 2 / 2 | Replaced in chapter notice |
 | C-24.2, r. 9.001 | [Motorcycle and moped sound emissions](motorcycle-sound-emissions.md) | 11 / 11 | 0 / 0 | In force flag in archive |
-| C-24.2, r. 15 | Swiss licence exchange | 3 / 3 | 1 / 1 | No chapter status marker |
-| C-24.2, r. 15.1 | Austrian licence recognition | 3 / 3 | 1 / 1 | No chapter status marker |
-| C-24.2, r. 18 | UK licence exchange | 3 / 3 | 1 / 1 | No chapter status marker |
-| C-24.2, r. 19 | New York bus inspection agreement | 2 / 2 | 1 / 1 | No chapter status marker |
-| C-24.2, r. 21 | Defence driver memorandum | 2 / 2 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 15 | [Swiss licence exchange](swiss-and-austrian-licence-exchange.md) | 3 / 3 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 15.1 | [Austrian licence recognition](swiss-and-austrian-licence-exchange.md) | 3 / 3 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 18 | [Great Britain licence exchange](licence-and-bus-reciprocity.md) | 3 / 3 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 19 | [New York bus inspection agreement](licence-and-bus-reciprocity.md) | 2 / 2 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 21 | [Defence driver memorandum](defence-driver-memorandum.md) | 2 / 2 | 1 / 1 | No chapter status marker |
 | C-24.2, r. 25 | [Former pre-departure inspection exemptions](equipment-orders.md) | 3 / 3 | 0 / 0 | Replaced in chapter notice |
 | C-24.2, r. 25.1 | [Flashing green lights](flashing-green-lights.md) | 9 / 9 | 1 / 1 | In force flag in archive |
 | C-24.2, r. 29.1 | [Reserved-lane stopping](reserved-lane-stopping.md) | 8 / 8 | 0 / 0 | In force flag in archive |
 | C-24.2, r. 31.1 | Vehicle load and size limits | 61 / 61 | 4 / 4 | In force flag in archive |
 | C-24.2, r. 39.1 | [Former bicycle rack pilot](historical-bicycle-racks-and-photo-radar.md) | 5 / 5 | 0 / 0 | Revoked in chapter notice |
 | C-24.2, r. 39.1.1 | [Former motorized mobility aid pilot](historical-mobility-aid-pilot.md) | 33 / 33 | 0 / 0 | Revoked in chapter notice |
-| C-24.2, r. 39.2 | Former low-speed vehicle pilot | 32 / 32 | 2 / 2 | Revoked in chapter notice |
+| C-24.2, r. 39.2 | [Former low-speed vehicle pilot](historical-low-speed-pilot.md) | 32 / 32 | 2 / 2 | Revoked in chapter notice |
 
-Thirteen chapters have provision-level coverage. They account for 148 numbered entries and 13 schedules across the bilingual archive. Of these, 138 numbered entries and 12 schedules have checked partial models.
+Nineteen chapters have provision-level coverage. They account for 193 numbered entries and 20 schedules across the bilingual archive. Of these, 178 numbered entries and 19 schedules have checked partial models.
