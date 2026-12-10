@@ -25,8 +25,14 @@ The October 5, 2026 French and English XML snapshots each contain 647 numbered e
 - [Prohibited practices, trust accounts and warranty reserves](oversight-and-permits.md), positions 458–484. 22 checked partial models and five repeals.
 - [Provisional administration, vehicle dealers and remedies](enforcement-and-remedies.md), positions 485–511. 25 checked partial models and two repeals.
 - [Remedies and administrative penalties](remedies-and-administrative-penalties.md), positions 512–523. Nine checked partial models and three repeals.
+- [Administrative penalty review](administrative-penalty-review.md), positions 524–542. 16 checked partial models and three repeals.
+- [Offences and penalties](offences-and-penalties.md), positions 543–561. 18 checked partial models and one repeal.
+- [Consumer Protection Office](consumer-protection-office.md), positions 562–580. 18 checked partial models and one repeal.
+- [Investigations and permits](investigations-and-permits.md), positions 581–599. 19 checked partial models.
+- [Permit review and regulations](permit-review-and-regulations.md), positions 600–618. 13 checked partial models and six repeals.
+- [Final provisions](final-provisions.md), positions 638–647. Five checked partial models, three integrated amendments, one omission and one provision that ceased to have effect.
 - [Statutory schedules](schedules.md). Fifteen repealed schedules and one checked partial repeal schedule model.
 
-The topic pages account for the first 523 numbered entries, including 507 checked partial models and 16 repeals. Independent legal review and contract-specific applicability remain open.
+The topic pages account for 628 numbered entries, including 596 checked partial models, 27 repeals, three integrated amendments, one omission and one provision that ceased to have effect. Independent legal review and contract-specific applicability remain open.
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1)
