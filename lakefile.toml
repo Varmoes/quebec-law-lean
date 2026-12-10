@@ -1565,4 +1565,5 @@ roots = [
   "QuebecLaw.MunicipalDebts.RegulationsExamples",
   "QuebecLaw.MunicipalSchoolTaxPayment.Provisions001To002Examples",
   "QuebecLaw.MunicipalEducationTaxes.Provisions001To007Examples",
+  "QuebecLaw.MunicipalHospitalTaxes.Provisions001To007Examples",
 ]
