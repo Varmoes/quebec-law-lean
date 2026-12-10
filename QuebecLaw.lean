@@ -1786,3 +1786,5 @@ import QuebecLaw.ForestStandards2017.PeakFlowSchedules
 import QuebecLaw.ForestStandards2017.RoundConduitSchedules
 import QuebecLaw.ForestStandards2017.OutletCulvertSchedule
 import QuebecLaw.ForestStandards2017.WoodenCulvertAndBridgeSchedules
+import QuebecLaw.ForestStandards2017.VegetationAndSoilSchedules
+import QuebecLaw.ForestStandards2017.RoadClassesAndWorkPeriods

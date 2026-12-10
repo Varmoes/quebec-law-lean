@@ -1771,4 +1771,6 @@ roots = [
   "QuebecLaw.ForestStandards2017.RoundConduitSchedulesExamples",
   "QuebecLaw.ForestStandards2017.OutletCulvertScheduleExamples",
   "QuebecLaw.ForestStandards2017.WoodenCulvertAndBridgeSchedulesExamples",
+  "QuebecLaw.ForestStandards2017.VegetationAndSoilSchedulesExamples",
+  "QuebecLaw.ForestStandards2017.RoadClassesAndWorkPeriodsExamples",
 ]
