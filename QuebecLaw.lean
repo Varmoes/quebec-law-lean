@@ -929,3 +929,8 @@ import QuebecLaw.ConsumerProtection.InvestigationsAndPermits
 import QuebecLaw.ConsumerProtection.PermitReviewAndRegulations
 import QuebecLaw.ConsumerProtection.FinalProvisions
 import QuebecLaw.ConsumerProtection.RegulationAndTransition
+import QuebecLaw.AccessAndPrivacy.ScopeAndAccess
+import QuebecLaw.AccessAndPrivacy.AccessConditions
+import QuebecLaw.AccessAndPrivacy.IntergovernmentalAndEconomicRecords
+import QuebecLaw.AccessAndPrivacy.ThirdPartyAndEnforcementRecords
+import QuebecLaw.AccessAndPrivacy.RequestProcedure

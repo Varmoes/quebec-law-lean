@@ -914,4 +914,9 @@ roots = [
   "QuebecLaw.ConsumerProtection.PermitReviewAndRegulationsExamples",
   "QuebecLaw.ConsumerProtection.FinalProvisionsExamples",
   "QuebecLaw.ConsumerProtection.RegulationAndTransitionExamples",
+  "QuebecLaw.AccessAndPrivacy.ScopeAndAccessExamples",
+  "QuebecLaw.AccessAndPrivacy.AccessConditionsExamples",
+  "QuebecLaw.AccessAndPrivacy.IntergovernmentalAndEconomicRecordsExamples",
+  "QuebecLaw.AccessAndPrivacy.ThirdPartyAndEnforcementRecordsExamples",
+  "QuebecLaw.AccessAndPrivacy.RequestProcedureExamples",
 ]
