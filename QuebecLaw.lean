@@ -2134,3 +2134,6 @@ import QuebecLaw.ProvincialElections.Provisions581To670
 import QuebecLaw.ProvincialElections.Provisions671To760
 import QuebecLaw.ProvincialElections.Provisions761To850
 import QuebecLaw.ProvincialElections.Provisions851To939
+import QuebecLaw.Referendum.Provisions001To027
+import QuebecLaw.Referendum.Provisions028To054
+import QuebecLaw.Referendum.Schedules

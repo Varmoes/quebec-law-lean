@@ -522,8 +522,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting school elections | 525 | 27 | 441 |
 | Act respecting elections in certain municipalities | 191 | 7 | 181 |
 | Québec Election Act | 939 | 42 | 806 |
-| Québec Referendum Act | 54 | 0 | 0 |
-| **Total** | **50,615** | **6,984** | **37,492** |
+| Québec Referendum Act | 54 | 15 | 34 |
+| **Total** | **50,615** | **6,999** | **37,526** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1173,8 +1173,10 @@ The [provincial election regulation register](provincial-elections/regulations.m
 
 The [provincial election schedules](provincial-elections/schedules.md) have five checked partial models and one integrated amendment disposition.
 
-The [referendum register](referendum/README.md) indexes 54 numbered entries.
+The [referendum register](referendum/README.md) accounts for 54 of 54 numbered entries.
 
-The project has **44,586** partial models in total.
+The [referendum schedules register](referendum/schedules.md) records one checked partial repeal schedule model.
+
+The project has **44,621** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
