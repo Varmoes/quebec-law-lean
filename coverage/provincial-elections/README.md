@@ -14,6 +14,9 @@ The paired XML editions of E-3.3 identify September 12, 2026 as their document d
 | [401–490](positions-401-490.md) | 90 | 75 | 3 | 12 |
 | [491–580](positions-491-580.md) | 90 | 78 | 7 | 5 |
 | [581–670](positions-581-670.md) | 90 | 89 | 0 | 1 |
-| **Reviewed total** | **670 / 939** | **575** | **33** | **62** |
+| [671–760](positions-671-760.md) | 90 | 85 | 5 | 0 |
+| [761–850](positions-761-850.md) | 90 | 90 | 0 | 0 |
+| [851–939](positions-851-939.md) | 89 | 56 | 4 | 29 |
+| **Reviewed total** | **939 / 939** | **806** | **42** | **91** |
 
-Applicable versions and legal review remain open. 269 numbered entries await review.
+Applicable versions and legal review remain open.
