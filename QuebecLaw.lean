@@ -1796,3 +1796,4 @@ import QuebecLaw.ForestryPermits2018.Provisions037To048
 import QuebecLaw.ForestryPermits2018.Provisions049To060
 import QuebecLaw.ForestEngineers.Provisions001To015
 import QuebecLaw.HistoricalLandsAndForests.Provisions086To169
+import QuebecLaw.ForestryArchive.Schedules

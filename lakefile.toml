@@ -1781,4 +1781,5 @@ roots = [
   "QuebecLaw.ForestryPermits2018.Provisions049To060Examples",
   "QuebecLaw.ForestEngineers.Provisions001To015Examples",
   "QuebecLaw.HistoricalLandsAndForests.Provisions086To169Examples",
+  "QuebecLaw.ForestryArchive.SchedulesExamples",
 ]

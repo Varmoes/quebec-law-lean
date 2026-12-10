@@ -702,6 +702,8 @@ The [Forest Engineers Act register](forest-engineers/README.md) accounts for all
 
 The [Lands and Forests Act register](historical-lands-and-forests/README.md) accounts for all 169 numbered sections.
 
-The project has **35,143** partial models in total.
+The [forestry archive schedule register](forestry-archive/schedules.md) records 13 checked partial schedule models.
+
+The project has **35,156** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
