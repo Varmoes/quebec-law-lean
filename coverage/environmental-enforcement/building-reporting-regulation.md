@@ -31,3 +31,5 @@ Both July 8, 2026 XML editions record 25 numbered entries. The reporting phases,
 | s. 23 | Indexed | 251194 / 20260708 | 251168 / 20260708 | Review the numbered rule and commencement. |
 | s. 24 | Indexed | 251195 / 20260708 | 251169 / 20260708 | Review the numbered rule and commencement. |
 | s. 25 | Indexed | 251196 / 20260708 | 251170 / 20260708 | Review the numbered rule and commencement. |
+
+The archived regulation cites M-11.6, sections 30 and 45, and [P-9.02, section 4](../buildings-environmental-performance/README.md) as enabling provisions.
