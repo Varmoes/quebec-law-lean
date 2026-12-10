@@ -11,3 +11,9 @@ Former sections 13.1, 13.3, 13.4 and 13.7 were renumbered as sections 17–20 of
 | [Education Ministry powers and education information governance](positions-001-027.md), positions 1–27 | 27 | 27 | 0 | 0 |
 | [Education ministry information safeguards and administration](positions-028-055.md), positions 28–55 | 28 | 13 | 11 | 4 |
 | **Total** | **55 / 55** | **40** | **11** | **4** |
+
+The [repeal schedule register](schedules.md) tracks the checked partial model.
+
+The regulations archive and paired catalogs contain no instrument filed under this chapter.
+
+The [preamble register](preamble.md) traces the four recitals.

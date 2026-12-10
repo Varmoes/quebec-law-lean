@@ -1089,6 +1089,8 @@ The [Act respecting the Ministère de l’Enseignement supérieur, de la Recherc
 
 The [Act respecting the Ministère de l’Éducation, du Loisir et du Sport register](education-ministry/README.md) accounts for all 55 numbered sections.
 
-The project has **40,267** partial models in total.
+The education statute batch has checked partial models for the [university-level institutions repeal schedule](university-level-institutions/schedules.md), [education ministry repeal schedule](education-ministry/schedules.md), [education ministry preamble](education-ministry/preamble.md) and [Université du Québec repeal schedule](universite-du-quebec/schedules.md).
+
+The project has **40,271** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

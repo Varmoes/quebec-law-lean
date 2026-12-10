@@ -2011,3 +2011,7 @@ import QuebecLaw.HigherEducationMinistry.Provisions149To185
 import QuebecLaw.HigherEducationMinistry.Provisions186To221
 import QuebecLaw.EducationMinistry.Provisions001To027
 import QuebecLaw.EducationMinistry.Provisions028To055
+import QuebecLaw.UniversityLevelInstitutions.Schedules
+import QuebecLaw.EducationMinistry.Schedules
+import QuebecLaw.EducationMinistry.Preamble
+import QuebecLaw.UniversiteDuQuebec.Schedules
