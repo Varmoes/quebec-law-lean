@@ -848,3 +848,5 @@ import QuebecLaw.HighwaySafety.HeavyVehicleCompliance
 import QuebecLaw.HighwaySafety.CarrierEnforcement
 import QuebecLaw.HighwaySafety.ImpoundmentAndCompliance
 import QuebecLaw.HighwaySafety.RebuiltVehicleCompliance
+import QuebecLaw.HighwaySafety.HeavyVehicleOperations
+import QuebecLaw.HighwaySafety.ProceedingsAndResponsibilities

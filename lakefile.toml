@@ -833,4 +833,6 @@ roots = [
   "QuebecLaw.HighwaySafety.CarrierEnforcementExamples",
   "QuebecLaw.HighwaySafety.ImpoundmentAndComplianceExamples",
   "QuebecLaw.HighwaySafety.RebuiltVehicleComplianceExamples",
+  "QuebecLaw.HighwaySafety.HeavyVehicleOperationsExamples",
+  "QuebecLaw.HighwaySafety.ProceedingsAndResponsibilitiesExamples",
 ]

@@ -40,12 +40,14 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Traffic enforcement](traffic-enforcement.md), positions 833–859. 25 checked partial models, one repeal and one provision marked not in force.
 - [Heavy vehicle circle checks](heavy-vehicle-circle-checks.md), positions 860–870. 11 checked partial models.
 - [Heavy vehicle defects](heavy-vehicle-defects.md), positions 871–897. 21 checked partial models, four repeals and two replacements.
+- [Heavy vehicle operations](heavy-vehicle-operations.md), positions 898–924. 25 checked partial models, one repeal and one replacement.
 - [Heavy vehicle compliance](heavy-vehicle-compliance.md), positions 925–951. 16 checked partial models, ten repeals and one replacement.
 - [Carrier enforcement](carrier-enforcement.md), positions 952–978. 25 checked partial models, one replacement and one provision marked not in force.
 - [Impoundment and compliance](impoundment-and-compliance.md), positions 979–1005. 26 checked partial models and one provision marked not in force.
+- [Preventive maintenance and vehicle appraisal](proceedings-and-responsibilities.md), positions 1006–1032. 25 checked partial models, one repeal and one provision marked not in force.
 - [Rebuilt vehicle compliance and evidence](rebuilt-vehicle-compliance.md), positions 1033–1044. 11 checked partial models and one repeal.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for 990 numbered entries, including 873 checked partial models, 106 repeals, five replacements and six provisions marked not in force. Prospective models for the six provisions require verified commencement and are outside the tally. Independent legal review remains open.
+The topic pages account for the first 1,044 numbered entries, including 923 checked partial models, 108 repeals, six replacements and seven provisions marked not in force. Any prospective models require verified commencement and are outside the tally. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)
