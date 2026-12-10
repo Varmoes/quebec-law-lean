@@ -396,13 +396,13 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting energy efficiency and energy conservation standards for certain products | 73 | 36 | 21 |
 | Gas, Water and Electricity Companies Act | 102 | 7 | 93 |
 | Act respecting the mode of payment for electric and gas service in certain buildings | 27 | 1 | 25 |
-| Act respecting the energy efficiency of electrical or hydrocarbon-fuelled appliances | 22 | 0 | 0 |
+| Act respecting the energy efficiency of electrical or hydrocarbon-fuelled appliances | 22 | 0 | 21 |
 | Act respecting the examination of complaints from customers of electricity distributors | 34 | 1 | 32 |
 | Act respecting electrical installations | 56 | 0 | 0 |
 | Act respecting the conservation of energy in buildings | 28 | 1 | 24 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 82 |
 | Master Electricians Act | 70 | 19 | 48 |
-| **Total** | **42,390** | **5,835** | **31,483** |
+| **Total** | **42,390** | **5,835** | **31,504** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -858,6 +858,8 @@ The [Act respecting the examination of complaints from customers of electricity 
 
 The [Act respecting the conservation of energy in buildings register](historical-building-energy/README.md) accounts for all 28 numbered sections.
 
-The project has **37,871** partial models in total.
+The [Act respecting the energy efficiency of electrical or hydrocarbon-fuelled appliances register](historical-appliance-efficiency/README.md) accounts for all 22 numbered sections.
+
+The project has **37,892** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
