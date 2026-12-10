@@ -22,11 +22,11 @@ Section 1 of the Barbados regulation extends Québec Pension Plan benefits to co
 
 | Treaty material | Status | Publisher date FR / EN | XML ID FR / EN |
 | --- | --- | --- | --- |
-| R-9, r. 10, Schedule I (`sc-nb:1`) | Pending. Barbados understanding. | `20120901` / `20120901` | `157675` / `157669` |
-| R-9, r. 10, Schedule II (`sc-nb:2`) | Pending. Barbados administrative arrangement. | `20120901` / `20120901` | `157676` / `157670` |
-| R-9, r. 25, Schedule 1 (`sc-nb:1`) | Pending. Jamaica understanding. | `20120901` / `20120901` | `157843` / `157837` |
-| R-9, r. 25, Schedule 2 (`sc-nb:2`) | Pending. Jamaica administrative arrangement. | `20120901` / `20120901` | `157844` / `157838` |
-| R-9, r. 32, Schedule I (`sc-nb:1`) | Pending. Philippines understanding. | `20120901` / `20120901` | `157925` / `157919` |
-| R-9, r. 32, Schedule II (`sc-nb:2`) | Pending. Philippines administrative arrangement. | `20120901` / `20120901` | `157926` / `157920` |
+| R-9, r. 10, Schedule I (`sc-nb:1`) | Barbados understanding. [Partial schedule coverage](barbados-schedules.md). | `20120901` / `20120901` | `157675` / `157669` |
+| R-9, r. 10, Schedule II (`sc-nb:2`) | Barbados administrative arrangement. [Partial schedule coverage](barbados-schedules.md). | `20120901` / `20120901` | `157676` / `157670` |
+| R-9, r. 25, Schedule 1 (`sc-nb:1`) | Jamaica understanding. [Partial schedule coverage](jamaica-schedules.md). | `20120901` / `20120901` | `157843` / `157837` |
+| R-9, r. 25, Schedule 2 (`sc-nb:2`) | Jamaica administrative arrangement. [Partial schedule coverage](jamaica-schedules.md). | `20120901` / `20120901` | `157844` / `157838` |
+| R-9, r. 32, Schedule I (`sc-nb:1`) | Philippines understanding. [Partial schedule coverage](philippines-schedules.md). | `20120901` / `20120901` | `157925` / `157919` |
+| R-9, r. 32, Schedule II (`sc-nb:2`) | Philippines administrative arrangement. [Partial schedule coverage](philippines-schedules.md). | `20120901` / `20120901` | `157926` / `157920` |
 
 [Barbados FR](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-9,%20r.%2010) · [Barbados EN](https://www.legisquebec.gouv.qc.ca/en/document/cr/R-9,%20r.%2010) · [Jamaica FR](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-9,%20r.%2025) · [Jamaica EN](https://www.legisquebec.gouv.qc.ca/en/document/cr/R-9,%20r.%2025) · [Philippines FR](https://www.legisquebec.gouv.qc.ca/fr/document/rc/R-9,%20r.%2032) · [Philippines EN](https://www.legisquebec.gouv.qc.ca/en/document/cr/R-9,%20r.%2032)

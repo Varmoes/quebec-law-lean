@@ -2254,3 +2254,7 @@ import QuebecLaw.QuebecPensionPlan.InternationalOther
 import QuebecLaw.QuebecPensionPlan.AustriaSchedules
 import QuebecLaw.QuebecPensionPlan.JamaicaSchedules
 import QuebecLaw.QuebecPensionPlan.BarbadosSchedules
+import QuebecLaw.QuebecPensionPlan.CroatiaSchedules
+import QuebecLaw.QuebecPensionPlan.FranceSchedules
+import QuebecLaw.QuebecPensionPlan.IrelandSchedules
+import QuebecLaw.QuebecPensionPlan.PhilippinesSchedules

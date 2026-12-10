@@ -24,12 +24,12 @@ This page covers the 13 paired numbered entries, with eight partial models and f
 
 | Provision | Archived contents | XML code | Publisher date FR / EN | XML identifiers FR / EN | Status |
 |---|---|---|---|---|---|
-| R-9, r. 14, Schedule I | Social security Understanding | `sc-nb:1` | `20120901` / `20120901` | `157709` / `157703` | Treaty-level coverage pending |
-| R-9, r. 14, Schedule II | Implementing Administrative Arrangement | `sc-nb:2` | `20120901` / `20120901` | `157710` / `157704` | Treaty-level coverage pending |
-| R-9, r. 20.1, Schedule 1 | First Amendment to the Agreement | `sc-nb:1` | `20171201` / `20171201` | `205922` / `205916` | Treaty-level coverage pending |
-| R-9, r. 20.1, Schedule 2 | First Amendment to the Administrative Arrangement | `sc-nb:2` | `20171201` / `20171201` | `205923` / `205917` | Treaty-level coverage pending |
-| R-9, r. 23, Schedule I | Social security Understanding | `sc-nb:1` | `20120901` / `20120901` | `157823` / `157817` | Treaty-level coverage pending |
-| R-9, r. 23, Schedule II | Implementing Administrative Arrangement | `sc-nb:2` | `20120901` / `20120901` | `157824` / `157818` | Treaty-level coverage pending |
+| R-9, r. 14, Schedule I | Social security Understanding | `sc-nb:1` | `20120901` / `20120901` | `157709` / `157703` | [Partial schedule coverage](croatia-schedules.md) |
+| R-9, r. 14, Schedule II | Implementing Administrative Arrangement | `sc-nb:2` | `20120901` / `20120901` | `157710` / `157704` | [Partial schedule coverage](croatia-schedules.md) |
+| R-9, r. 20.1, Schedule 1 | First Amendment to the Agreement | `sc-nb:1` | `20171201` / `20171201` | `205922` / `205916` | [Partial schedule coverage](france-schedules.md) |
+| R-9, r. 20.1, Schedule 2 | First Amendment to the Administrative Arrangement | `sc-nb:2` | `20171201` / `20171201` | `205923` / `205917` | [Partial schedule coverage](france-schedules.md) |
+| R-9, r. 23, Schedule I | Social security Understanding | `sc-nb:1` | `20120901` / `20120901` | `157823` / `157817` | [Partial schedule coverage](ireland-schedules.md) |
+| R-9, r. 23, Schedule II | Implementing Administrative Arrangement | `sc-nb:2` | `20120901` / `20120901` | `157824` / `157818` | [Partial schedule coverage](ireland-schedules.md) |
 
 Both Finnish editions point to the schedule to S-2.1, r. 21 for the two 1995 amendments. The R-9, r. 19 archive contains neither amendment as a local schedule. [French destination](https://www.legisquebec.gouv.qc.ca/fr/document/rc/S-2.1,%20r.%2021) · [English destination](https://www.legisquebec.gouv.qc.ca/en/document/cr/S-2.1,%20r.%2021)
 

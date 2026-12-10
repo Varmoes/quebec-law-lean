@@ -1,6 +1,6 @@
 # Québec pension agreements with Germany, Austria and Switzerland
 
-The paired official XML archives contain 11 numbered entries across these three implementing regulations. Eight are partially modeled and three record publisher omissions. The eight schedules listed separately remain open for treaty-level formalization. The model requires verified applicability of the regulation edition and independently established treaty coverage. The dates in the metadata columns are the publisher’s `date-eev` values.
+The paired official XML archives contain 11 numbered entries across these three implementing regulations. Eight are partially modeled and three record publisher omissions. The schedule index links the available article-level coverage. The model requires verified applicability of the regulation edition and independently established treaty coverage. The dates in the metadata columns are the publisher’s `date-eev` values.
 
 - [Regulation inventory](regulations.md)
 - [Lean model](../../QuebecLaw/QuebecPensionPlan/InternationalEurope.lean)
@@ -26,7 +26,9 @@ The paired official XML archives contain 11 numbered entries across these three 
 | R-9, r. 40, s. 2 | Partial model. Application follows the agreement, final protocol and administrative arrangement. Section 1 locates the agreement in Schedule I. Schedules II and III contain the protocol and arrangement respectively. | `20120901` / `20120901` | `158038` / `158031` | Formalize each schedule. |
 | R-9, r. 40, s. 3 | Omitted in both editions. | `20120901` / `20120901` | `158039` / `158032` | Consult D. / O.C. 918-95 for original omitted text and any commencement terms. |
 
-## Schedules pending
+## Schedules
+
+See [Austria schedule coverage](austria-schedules.md). Germany and Switzerland schedule models remain open.
 
 | Regulation and schedule | Scope | XML code | XML date-eev FR / EN | XML full-id FR / EN |
 | --- | --- | --- | --- | --- |

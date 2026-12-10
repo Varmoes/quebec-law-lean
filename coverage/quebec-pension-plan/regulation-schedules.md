@@ -35,3 +35,10 @@ Paired XML source records. The linked coverage pages record the article-level re
 | [Austria](austria-schedules.md) | 43 | 17 |
 | [Barbados](barbados-schedules.md) | 38 | 38 |
 | [Jamaica](jamaica-schedules.md) | 35 | 35 |
+| [Croatia](croatia-schedules.md) | 37 | 37 |
+| [France](france-schedules.md) | 27 | 27 |
+| [Ireland](ireland-schedules.md) | 35 | 35 |
+| [Philippines](philippines-schedules.md) | 36 | 36 |
+| **Total** | **251** | **225** |
+
+The six Germany and Switzerland schedules still need article-level indexing and models. Finland’s implementing regulation refers to the schedule under S-2.1, r. 21. The contributions schedule points to Gazette tables which require separate retrieval.
