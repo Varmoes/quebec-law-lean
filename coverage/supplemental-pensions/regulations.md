@@ -4,4 +4,8 @@
 
 | Regulation | Paired XML edition | Numbered entries | Coverage |
 | --- | --- | ---: | --- |
-| Regulation respecting the exemption of certain categories of pension plans from the application of provisions of the Supplemental Pension Plans Act (R-15.1, r. 7) | November 21, 2024 | 170 | [Paired numbered inventory](../../inventory/2026-12-08/r-15.1-r.7-articles.csv). The catalogue labels the regulation revoked. The applicable effective dates and formalization remain open. |
+| Regulation respecting the exemption of certain categories of pension plans from the application of provisions of the Supplemental Pension Plans Act (R-15.1, r. 7) | November 21, 2024 | 170 | [Paired numbered inventory](../../inventory/2026-12-08/r-15.1-r.7-articles.csv). The catalogue labels the regulation revoked. The applicable effective dates remain open. |
+
+| Archive positions | Entries reviewed | Partial Lean models | Revocations | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [1–12](exemptions-001-012.md) | 12 | 9 | 3 | 0 |

@@ -2271,3 +2271,6 @@ import QuebecLaw.HistoricalMunicipalRetirement.Provisions001To065
 import QuebecLaw.HistoricalSupplementalPensions.Provisions001To097
 import QuebecLaw.VoluntaryRetirementSavings.Provisions001To088
 import QuebecLaw.VoluntaryRetirementSavings.Provisions089To176
+import QuebecLaw.SupplementalPensions.Provisions001To115
+import QuebecLaw.SupplementalPensions.Provisions116To230
+import QuebecLaw.SupplementalPensions.Exemptions001To012
