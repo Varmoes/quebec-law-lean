@@ -1622,3 +1622,9 @@ import QuebecLaw.MetropolitanTransportAgency.Provisions063To124
 import QuebecLaw.MetropolitanTransportAgency.Provisions125To185
 import QuebecLaw.TransportAct.Schedules
 import QuebecLaw.TransportAct.ForestTransportContracts
+import QuebecLaw.TransportAct.Provisions001To047
+import QuebecLaw.TransportAct.Provisions048To094
+import QuebecLaw.TransportAct.Provisions095To141
+import QuebecLaw.TransportAct.Provisions142To188
+import QuebecLaw.TransportAct.Provisions189To235
+import QuebecLaw.TransportAct.Provisions236To279

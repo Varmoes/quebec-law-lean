@@ -125,7 +125,7 @@
 | Act respecting the Réseau électrique métropolitain | Partial Lean models | The [coverage wiki](rem-statute/README.md) accounts for all 93 numbered sections. Applicable versions remain open. |
 | Act respecting the Réseau structurant de transport en commun de la Ville de Québec | Partial Lean models | The [coverage wiki](quebec-city-transit-network/README.md) accounts for all 31 numbered sections. Applicable versions remain open. |
 | Act respecting the Agence métropolitaine de transport | Partial Lean models | The [coverage wiki](metropolitan-transport-agency/README.md) accounts for all 185 numbered sections. Applicable versions remain open. |
-| Transport Act | Indexed | The [coverage wiki](transport-act/README.md) links the bilingual inventory of 279 numbered entries. Modeling and applicability remain open. |
+| Transport Act | Partial Lean models | The [coverage wiki](transport-act/README.md) accounts for all 279 numbered sections. Applicable versions remain open. |
 | Act to ensure safety in guided land transport | Indexed | The [coverage wiki](guided-land-transport-safety/README.md) links the bilingual inventory of 91 numbered entries. Modeling and applicability remain open. |
 | Act respecting the Ministère des Transports | Indexed | The [coverage wiki](transport-ministry/README.md) links the bilingual inventory of 99 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |

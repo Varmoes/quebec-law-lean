@@ -1607,4 +1607,10 @@ roots = [
   "QuebecLaw.MetropolitanTransportAgency.Provisions125To185Examples",
   "QuebecLaw.TransportAct.SchedulesExamples",
   "QuebecLaw.TransportAct.ForestTransportContractsExamples",
+  "QuebecLaw.TransportAct.Provisions001To047Examples",
+  "QuebecLaw.TransportAct.Provisions048To094Examples",
+  "QuebecLaw.TransportAct.Provisions095To141Examples",
+  "QuebecLaw.TransportAct.Provisions142To188Examples",
+  "QuebecLaw.TransportAct.Provisions189To235Examples",
+  "QuebecLaw.TransportAct.Provisions236To279Examples",
 ]
