@@ -13,7 +13,7 @@ Review the regulated-expense provisions against *Libman v. Quebec (Attorney Gene
 
 | Indexed positions | Rows | Partial models | Explicit adaptations awaiting models | Listed without explicit adaptation |
 | --- | ---: | ---: | ---: | ---: |
-| [1–88](appendix-2-001-088.md) | 88 | 17 | 38 | 33 |
-| [89–176](appendix-2-089-176.md) | 88 | 18 | 31 | 39 |
+| [1–88](appendix-2-001-088.md) | 88 | 55 | 0 | 33 |
+| [89–176](appendix-2-089-176.md) | 88 | 49 | 0 | 39 |
 | [177–265](appendix-2-177-265.md) | 89 | 19 | 45 | 25 |
-| **Total** | **265** | **54** | **114** | **97** |
+| **Total** | **265** | **123** | **45** | **97** |

@@ -2140,3 +2140,7 @@ import QuebecLaw.Referendum.Schedules
 import QuebecLaw.Referendum.Appendix2Positions001To088
 import QuebecLaw.Referendum.Appendix2Positions089To176
 import QuebecLaw.Referendum.Appendix2Positions177To265
+import QuebecLaw.Referendum.Appendix2SupplementEarly
+import QuebecLaw.Referendum.Appendix2RevisionAndPollingPlaces
+import QuebecLaw.Referendum.Appendix2SupplementDetentionAndPolling
+import QuebecLaw.Referendum.Appendix2SupplementCountAndExpenses
