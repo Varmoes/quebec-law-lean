@@ -50,6 +50,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting health services and social services for the Inuit and Naskapi (S-4.2)](inuit-naskapi-health-services/README.md)
 - [Act respecting health services and social services for Cree Native persons (S-5)](cree-health-services/README.md)
 - [Health Insurance Act (A-29)](health-insurance/README.md)
+- [Pharmacy Act (P-10)](pharmacy-act/README.md)
+- [Medical Act (M-9)](medical-act/README.md)
+- [Act respecting prescription drug insurance (A-29.01)](prescription-drug-insurance/README.md)
 - [Public Health Act (S-2.2)](public-health/README.md)
 - [Credit Assessment Agents Act](credit-assessment/README.md)
 - [Regulation of the financial sector](financial-sector/README.md)
@@ -357,6 +360,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting health services and social services for the Inuit and Naskapi (S-4.2) | 1,278 | 185 | 1026 |
 | Act respecting health services and social services for Cree Native persons (S-5) | 302 | 60 | 241 |
 | Health Insurance Act (A-29) | 234 | 37 | 183 |
+| Pharmacy Act (P-10) | 43 | 0 | 0 |
+| Medical Act (M-9) | 51 | 0 | 0 |
+| Act respecting prescription drug insurance (A-29.01) | 187 | 0 | 0 |
 | Public Health Act (S-2.2) | 189 | 17 | 146 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
@@ -613,7 +619,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **72,687** | **10,809** | **53,477** |
+| **Total** | **72,968** | **10,809** | **53,477** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1349,6 +1355,12 @@ The [Health Insurance Act repeal schedules](health-insurance/repeal-schedules.md
 
 The [insured hearing-aid tariff register](health-insurance/hearing-aid-tariff.md) records two checked partial models, including Schedule I from the paired RAMQ tariff PDFs.
 
-The project has **61,711** partial models in total.
+The [Act respecting prescription drug insurance repeal schedule](prescription-drug-insurance/repeal-schedule.md) records one checked partial model.
+
+The [Medical Act repeal schedule](medical-act/repeal-schedule.md) records one checked partial model.
+
+The [Pharmacy Act repeal schedule](pharmacy-act/repeal-schedule.md) records one checked partial model.
+
+The project has **61,714** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

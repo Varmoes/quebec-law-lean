@@ -1,0 +1,5 @@
+# Medical Act (M-9)
+
+[Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/m-9-articles.csv) · [Repeal schedule](repeal-schedule.md)
+
+Both archived XML editions carry the publisher date December 1, 2024. Both publisher status lists report code J and an update date of October 15, 2026. The catalogue labels the Act repealed. The paired chapter index records 51 numbered entries in archive order. Historical version and commencement require separate evidence.

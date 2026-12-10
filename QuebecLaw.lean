@@ -2413,3 +2413,6 @@ import QuebecLaw.HealthInsurance.HearingAidTariff
 import QuebecLaw.HealthInsurance.Provisions001To117
 import QuebecLaw.HealthInsurance.Provisions118To234
 import QuebecLaw.HealthInsurance.HearingAidTariffSchedule
+import QuebecLaw.PrescriptionDrugInsurance.RepealSchedule
+import QuebecLaw.MedicalAct.RepealSchedule
+import QuebecLaw.PharmacyAct.RepealSchedule
