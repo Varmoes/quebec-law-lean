@@ -253,12 +253,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting owners, operators and drivers of heavy vehicles | 198 | 9 | 67 |
 | Act respecting remunerated passenger transportation by automobile | 323 | 2 | 250 |
 | Act respecting truck transportation | 131 | 8 | 95 |
-| Act respecting transportation services by taxi | 188 | 0 | 0 |
+| Act respecting transportation services by taxi | 188 | 18 | 154 |
 | Act respecting transportation by taxi | 197 | 37 | 137 |
 | Former Act respecting off-highway vehicles | 166 | 0 | 0 |
 | Act respecting off-highway vehicles | 152 | 0 | 0 |
 | Act respecting roads | 83 | 0 | 0 |
-| **Total** | **35,052** | **4,811** | **26,161** |
+| **Total** | **35,052** | **4,829** | **26,315** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -544,6 +544,8 @@ The [Act respecting remunerated passenger transportation by automobile register]
 
 The [Act respecting transportation by taxi register](historical-taxi-transport/README.md) accounts for all 197 numbered sections.
 
-The project has **31,446** partial models in total.
+The [Act respecting transportation services by taxi register](historical-taxi-services/README.md) accounts for all 188 numbered sections.
+
+The project has **31,600** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

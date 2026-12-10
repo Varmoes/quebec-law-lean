@@ -1641,4 +1641,7 @@ roots = [
   "QuebecLaw.HistoricalTaxiTransport.Provisions001To066Examples",
   "QuebecLaw.HistoricalTaxiTransport.Provisions067To132Examples",
   "QuebecLaw.HistoricalTaxiTransport.Provisions133To197Examples",
+  "QuebecLaw.HistoricalTaxiServices.Provisions001To063Examples",
+  "QuebecLaw.HistoricalTaxiServices.Provisions064To126Examples",
+  "QuebecLaw.HistoricalTaxiServices.Provisions127To188Examples",
 ]

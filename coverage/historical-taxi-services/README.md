@@ -9,3 +9,10 @@ Both publisher status lists record repeal on October 10, 2020. See the [paid pas
 The [schedule wiki](schedules.md) records the checked historical repeal model.
 
 The [tariff regulation wiki](regulations.md) records 17 historical entries and nine partial models.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Historical taxi service and permit rules](positions-001-063.md), positions 1–63 | 63 | 48 | 14 | 1 |
+| [Former taxi operations, enforcement and review](positions-064-126.md), positions 64–126 | 63 | 56 | 2 | 5 |
+| [Historical taxi offences, proceedings and transition](positions-127-188.md), positions 127–188 | 62 | 50 | 2 | 10 |
+| **Total** | **188 / 188** | **154** | **18** | **16** |

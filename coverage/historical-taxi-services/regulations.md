@@ -16,7 +16,7 @@ Both March 14, 2013 XML editions of S-6.01, r. 5 contain 17 numbered entries and
 | s. 8 | Indexed historical | 168653 / 20120901 | 168635 / 20120901 | Special tariff or procedure remains open. |
 | s. 9 | Indexed historical | 168654 / 20120901 | 168636 / 20120901 | Special tariff or procedure remains open. |
 | s. 10 | Partial historical | 168655 / 20120901 | 168637 / 20120901 | Montréal airport minimum. |
-| s. 11 | Indexed historical | 168656 / 20120901 | 168638 / 20120901 | Special tariff or procedure remains open. |
+| s. 11 | Indexed historical | 168656 / 20120901 | 168638 / 20120901 | Both editions give a $34.25 total, while the French QST line is $2.97 and the English line is $9.97. Reconcile the discrepancy before formalizing the fare. |
 | s. 12 | Indexed historical | 168657 / 20120901 | 168639 / 20120901 | Special tariff or procedure remains open. |
 | s. 13 | Indexed historical | 168658 / 20120901 | 168640 / 20120901 | Special tariff or procedure remains open. |
 | s. 14 | Indexed historical | 168659 / 20120901 | 168641 / 20120901 | Special tariff or procedure remains open. |

@@ -131,7 +131,7 @@
 | Act respecting owners, operators and drivers of heavy vehicles | Partial Lean models | The [coverage wiki](heavy-vehicles/README.md) accounts for all 198 numbered sections. Applicable versions remain open. |
 | Act respecting remunerated passenger transportation by automobile | Partial Lean models | The [coverage wiki](remunerated-passenger-transport/README.md) accounts for all 323 numbered sections. Applicable versions remain open. |
 | Act respecting truck transportation | Partial Lean models | The [coverage wiki](historical-truck-transport/README.md) accounts for all 131 numbered sections. Applicable versions remain open. |
-| Act respecting transportation services by taxi | Indexed | The [coverage wiki](historical-taxi-services/README.md) links the bilingual inventory of 188 numbered entries. Modeling and applicability remain open. |
+| Act respecting transportation services by taxi | Partial Lean models | The [coverage wiki](historical-taxi-services/README.md) accounts for all 188 numbered sections. Applicable versions remain open. |
 | Act respecting transportation by taxi | Partial Lean models | The [coverage wiki](historical-taxi-transport/README.md) accounts for all 197 numbered sections. Applicable versions remain open. |
 | Former Act respecting off-highway vehicles | Indexed | The [coverage wiki](historical-off-highway-vehicles/README.md) links the bilingual inventory of 166 numbered entries. Modeling and applicability remain open. |
 | Act respecting off-highway vehicles | Indexed | The [coverage wiki](off-highway-vehicles/README.md) links the bilingual inventory of 152 numbered entries. Modeling and applicability remain open. |
