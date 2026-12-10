@@ -1673,3 +1673,4 @@ import QuebecLaw.RoadsAct.Provisions043To083
 import QuebecLaw.ColonizationRoads.Schedules
 import QuebecLaw.RoadsideAdvertising.Schedules
 import QuebecLaw.ColonizationRoads.Provisions001To017
+import QuebecLaw.RoadsideAdvertising.Provisions001To039

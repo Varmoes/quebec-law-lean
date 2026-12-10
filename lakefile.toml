@@ -1658,4 +1658,5 @@ roots = [
   "QuebecLaw.ColonizationRoads.SchedulesExamples",
   "QuebecLaw.RoadsideAdvertising.SchedulesExamples",
   "QuebecLaw.ColonizationRoads.Provisions001To017Examples",
+  "QuebecLaw.RoadsideAdvertising.Provisions001To039Examples",
 ]
