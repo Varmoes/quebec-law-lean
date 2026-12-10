@@ -2441,3 +2441,5 @@ import QuebecLaw.NursesAct.Schedules
 import QuebecLaw.HealthMinistry.Schedules
 import QuebecLaw.MentalStateProtection.Schedules
 import QuebecLaw.HealthInsuranceBoard.Schedules
+import QuebecLaw.HealthMinistry.Provisions001To042
+import QuebecLaw.MentalStateProtection.Provisions001To061

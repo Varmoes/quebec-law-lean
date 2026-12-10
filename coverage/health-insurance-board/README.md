@@ -1,5 +1,5 @@
 # Act respecting the Régie de l’assurance maladie du Québec (R-5)
 
-[Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/r-5-articles.csv) · [Schedules](schedules.md)
+[Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/r-5-articles.csv) · [Schedules](schedules.md) · [Source dates](source-dates.md)
 
 Both archived XML editions carry the publisher date June 11, 2026. Both publisher status lists report code J and an update date of October 15, 2026. The catalogue labels the Act repealed. The paired chapter index records 174 numbered entries in archive order. Historical version and commencement require separate evidence.
