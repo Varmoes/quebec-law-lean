@@ -1381,6 +1381,8 @@ The [P-10, r. 5 coverage register](pharmacy-act/external-authorizations.md) reco
 
 The [P-10, r. 18.3 coverage register](pharmacy-act/laboratory-authorization.md) records 5 checked partial models.
 
-The project has **61,972** partial models in total.
+The [M-9, r. 25.1 coverage register](medical-act/prescription-standards.md) records 26 checked partial models.
+
+The project has **61,998** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

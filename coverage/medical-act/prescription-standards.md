@@ -1,0 +1,41 @@
+# Physician prescription standards
+
+[Medical Act coverage](README.md)
+
+The archive contains 27 numbered entries and no schedules. The French consolidation is dated December 1, 2024. The English file is flagged as a placeholder, refers readers to the French edition, and reproduces French operative text from October 22, 2015. The Lean models use the French consolidation. Section 2 is the only numbered text or date difference after normalizing punctuation and whitespace, and its institutional references differ materially. Neither archive has a whole-instrument replacement notice.
+
+The 26 partial models cover legal form, documentation, authorization, communication, confidentiality, and review. Section 27 is omitted. Applicability depends on the verified edition, related professional rules, and factual scope. Clinical and laboratory procedures remain outside scope.
+
+[Lean models](../../QuebecLaw/MedicalAct/PrescriptionStandards.lean) · [Checked examples](../../QuebecLaw/MedicalAct/PrescriptionStandardsExamples.lean)
+
+| Provision | Status and modeled scope | Publisher date FR / EN | XML ID FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| M-9, r. 25.1, s. 1 | Partial Lean model. Coverage of individual and collective physician prescriptions. `prescriptionScope`. | `20151022` / `20151022` | `120792` / `199847` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 2 | Partial Lean model. Current French institutional chapter references in this archive and whole-protocol incorporation duty. `institutionUnderFrench2024`, `protocolReference`. | `20241201` / `20151022` | `120793` / `199848` | The earlier placeholder references S-4.2 under its former title and S-5. It lacks the later G-1.021 and renamed S-4.2 references. Use the 2024 French text for this modeled institutional branch. |
+| M-9, r. 25.1, s. 3 | Partial Lean model. Prohibition on brand identifiers and technology-based promotion. `noPromotion`. | `20151022` / `20151022` | `120794` / `199849` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 4 | Partial Lean model. Selected identification, drafting date and signature fields. `individualCore`. | `20151022` / `20151022` | `120795` / `199850` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 5 | Partial Lean model. Institutional-stay exception for contact particulars. `mayOmitContactParticulars`. | `20151022` / `20151022` | `120796` / `199851` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 6 | Partial Lean model. Default unlimited validity absent exception or prescriber limit. `noOrdinaryTimeLimit`. | `20151022` / `20151022` | `120797` / `199852` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 7 | Partial Lean model. Legibility and marking of unused paper space. `paperForm`. | `20151022` / `20151022` | `120798` / `199853` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 8 | Partial Lean model. Prohibition on vague substitute remarks. `noVagueNotation`. | `20151022` / `20151022` | `120799` / `199854` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 9 | Partial Lean model. Full medication name and duration or quantity as required record fields. `medicationRecordFields`. | `20151022` / `20151022` | `120800` / `199855` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 10 | Partial Lean model. Authority to indicate no prolongation. `mayIncludeNoProlongation`. | `20151022` / `20151022` | `120801` / `199856` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 11 | Partial Lean model. Ordinary 24-month maximum from signature and prescriber-specified alternative. `medicationValidityMonths`. | `20151022` / `20151022` | `120802` / `199857` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 12 | Partial Lean model. Gateway for institutional pharmacist documentation exception. `institutionalMedicationException`. | `20151022` / `20151022` | `120803` / `199858` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 13 | Partial Lean model. Selected identity, signature and professional-use notation requirements. `professionalUseDocumentation`. | `20151022` / `20151022` | `120804` / `199859` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 14 | Partial Lean model. Examination nature and necessary information must appear on request. `examinationDocumentation`. | `20151022` / `20151022` | `120805` / `199860` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 15 | Partial Lean model. Non-nominative order limited to covered program and linkable patient identifier. `nonNominativeOrder`. | `20151022` / `20151022` | `120806` / `199861` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 16 | Partial Lean model. Treatment nature and required information fields. `treatmentDocumentation`. | `20151022` / `20151022` | `120807` / `199862` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 17 | Partial Lean model. Required description and information for covered devices. `deviceDocumentation`. | `20151022` / `20151022` | `120808` / `199863` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 18 | Partial Lean model. Regulated lens documentation and conditional additional fields. `lensDocumentation`. | `20151022` / `20151022` | `120809` / `199864` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 19 | Partial Lean model. Written form and identification of executor for initiation or adjustment orders. `initiationOrAdjustmentOrder`. | `20151022` / `20151022` | `120810` / `199865` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 20 | Partial Lean model. Verbal prescription identification, recording and planned text classification. `verbalDocumentation`, `plannedTextIsVerbal`. | `20151022` / `20151022` | `120811` / `199866` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 21 | Partial Lean model. Single qualified intermediary and written onward transmission. `verbalIntermediary`. | `20151022` / `20151022` | `120812` / `199867` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 22 | Partial Lean model. Fax routing, identifiability, authentication and records. `faxAdministration`. | `20151022` / `20151022` | `120813` / `199868` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 23 | Partial Lean model. Confidential technology and digital-signature capability. `electronicTransmission`. | `20151022` / `20151022` | `120814` / `199869` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 24 | Partial Lean model. Selected collective-order writing, identification and oversight requirements. `collectiveDocumentation`. | `20151022` / `20151022` | `120815` / `199870` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 25 | Partial Lean model. Maximum 36-month review interval for collective content. `collectiveReviewOnTime`. | `20151022` / `20151022` | `120816` / `199871` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 26 | Partial Lean model. Express replacement of M-9, r. 25. `predecessor`. | `20151022` / `20151022` | `120817` / `199872` | Verify applicable edition and remaining conditions and document fields. |
+| M-9, r. 25.1, s. 27 | Omitted in both archive files. | `20151022` / `20151022` | `120818` / `199873` | Consult original decision if commencement wording is needed. |
+
+[French publisher record](https://www.legisquebec.gouv.qc.ca/fr/document/rc/M-9,%20r.%2025.1) · [English publisher record](https://www.legisquebec.gouv.qc.ca/en/document/cr/M-9,%20r.%2025.1)

@@ -2,7 +2,7 @@
 
 [Chapter coverage](README.md) · [Provincial inventory](../../inventory/README.md)
 
-The December 8, 2026 export contains French and English XML members for each regulation below. The table reports archive dates and counts separately because the available text differs between editions. Provision-level review and applicable versions remain open.
+The December 8, 2026 export contains French and English XML members for each regulation below. The table reports archive dates and counts separately because the available text differs between editions. The English members for r. 5 and r. 21 are marked as placeholders and reproduce French text. The r. 5 placeholder predates the 2026 French amendment. Applicable versions remain open.
 
 | Instrument | Catalogue title and annotation | FR XML date | EN XML date | Numbered entries FR / EN | Schedules FR / EN |
 | --- | --- | --- | --- | ---: | ---: |

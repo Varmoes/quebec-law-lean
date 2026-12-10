@@ -2431,3 +2431,4 @@ import QuebecLaw.MedicalAct.TrainingSupervision
 import QuebecLaw.PharmacyAct.InsuranceFund
 import QuebecLaw.PharmacyAct.ExternalAuthorizations
 import QuebecLaw.PharmacyAct.LaboratoryAuthorization
+import QuebecLaw.MedicalAct.PrescriptionStandards
