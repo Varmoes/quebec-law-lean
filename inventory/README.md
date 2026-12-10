@@ -2115,3 +2115,19 @@ python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument C-29,R.3 --regulation --chapter-only > /tmp/c-29-r.3-articles.csv
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument A-13.3,R.1 --regulation --chapter-only > /tmp/a-13.3-r.1-articles.csv
 ```
+
+## Former and current private education statutes
+
+The [E-9 bilingual index](2026-12-08/e-9-articles.csv) records 89 numbered entries. The [chapter wiki](../coverage/historical-private-education/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-9 --chapter-only > /tmp/e-9-articles.csv
+cmp /tmp/e-9-articles.csv inventory/2026-12-08/e-9-articles.csv
+```
+
+The [E-9.1 bilingual index](2026-12-08/e-9.1-articles.csv) records 243 numbered entries. The [chapter wiki](../coverage/private-education/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-9.1 --chapter-only > /tmp/e-9.1-articles.csv
+cmp /tmp/e-9.1-articles.csv inventory/2026-12-08/e-9.1-articles.csv
+```
