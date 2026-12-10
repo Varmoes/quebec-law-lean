@@ -18,8 +18,14 @@ The April 2, 2026 French and English XML archives of A-32.1 each contain 577 num
 | [Corporate governance and membership](corporate-governance-and-membership.md), positions 271–300 | 30 | 30 | 0 |
 | [Articles and continuance](articles-and-continuance.md), positions 301–330 | 30 | 30 | 0 |
 | [Continuance, amalgamation and liquidation](continuance-amalgamation-and-liquidation.md), positions 331–360 | 30 | 30 | 0 |
+| [Association liquidation and insurance funds](association-liquidation-and-insurance-funds.md), positions 361–390 | 30 | 30 | 0 |
+| [Federation formation and governance](federation-formation-and-governance.md), positions 391–420 | 30 | 30 | 0 |
+| [Federation membership and funds](federation-membership-and-funds.md), positions 421–450 | 30 | 30 | 0 |
+| [Federation supervision and liquidation](federation-supervision-and-liquidation.md), positions 451–480 | 30 | 30 | 0 |
+| [Supervisory powers and restrictions](supervisory-powers-and-restrictions.md), positions 481–510 | 30 | 27 | 3 |
+| [Administrative penalties and offences](administrative-penalties-and-offences.md), positions 511–540 | 30 | 30 | 0 |
 | [Penal proceedings and transitional rules](penal-and-transitional-rules.md), positions 541–577 | 37 | 36 | 1 |
-| **Total** | **397 / 577** | **394** | **2** |
+| **Total** | **577 / 577** | **571** | **5** |
 
 Section 72.1 is marked as awaiting commencement in both archived editions. The register preserves the marker and the date placeholders.
 
