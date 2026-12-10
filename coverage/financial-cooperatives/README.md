@@ -32,6 +32,9 @@ The April 2, 2026 French and English XML archives of C-67.3 each contain 955 num
 | [Group intervention and winding-up](group-intervention-and-winding-up.md), positions 691–720 | 30 | 30 | 0 | 0 |
 | [Winding-up and supervisory powers](winding-up-and-supervisory-powers.md), positions 721–750 | 30 | 30 | 0 | 0 |
 | [Authority orders and evidence](authority-orders-and-evidence.md), positions 751–780 | 18 | 18 | 0 | 0 |
+| [Administration costs and penalties](administration-costs-and-penalties.md), positions 781–810 | 27 | 27 | 0 | 0 |
+| [Penalty recovery and prosecution](penalty-recovery-and-prosecution.md), positions 811–840 | 26 | 26 | 0 | 0 |
+| [Desjardins formation and carryover](desjardins-formation-and-carryover.md), positions 841–925 | 19 | 19 | 0 | 0 |
 | [Desjardins transition and final provisions](desjardins-transition-and-final-provisions.md), positions 926–955 | 27 | 27 | 0 | 0 |
 | [Dispositions, positions 181–360](dispositions-181-360.md) | 4 | 0 | 4 | 0 |
 | [Dispositions, positions 361–540](dispositions-361-540.md) | 20 | 0 | 20 | 0 |
@@ -39,8 +42,8 @@ The April 2, 2026 French and English XML archives of C-67.3 each contain 955 num
 | [Dispositions, positions 721–840](dispositions-721-840.md) | 19 | 0 | 15 | 4 |
 | [Dispositions, positions 841–925](dispositions-841-925.md) | 66 | 0 | 0 | 66 |
 | [Dispositions, positions 926–955](dispositions-926-955.md) | 3 | 0 | 1 | 2 |
-| **Total** | **883 / 955** | **727** | **83** | **73** |
+| **Total** | **955 / 955** | **799** | **83** | **73** |
 
 Other dispositions include 67 integrated amendments, three inoperative provisions, two omissions and one conflicting bilingual notice. Section 472 is labelled repealed in French and replaced in English. The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model.
 
-The remaining 72 numbered entries, applicability by date and independent legal review remain open. The [regulation inventory](regulations.md) tracks the four instruments listed by the AMF.
+All numbered entries have a coverage record. Applicability by date and independent legal review remain open. The [regulation inventory](regulations.md) tracks the four instruments listed by the AMF.
