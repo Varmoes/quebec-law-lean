@@ -12,4 +12,7 @@ The [schedule register](schedules.md) records partial Lean models for the warden
 | [Constitution of a municipality from unorganized territory](positions-041-080.md), positions 41–80 | 40 | 39 | 1 | 0 |
 | [Constitution and amalgamation of municipalities](positions-081-120.md), positions 81–120 | 40 | 39 | 1 | 0 |
 | [Amalgamation succession, assessment and transition](positions-121-160.md), positions 121–160 | 40 | 14 | 26 | 0 |
-| **Total** | **160 / 484** | **129** | **31** | **0** |
+| [Municipal annexation procedure and apportionment](positions-161-200.md), positions 161–200 | 40 | 27 | 13 | 0 |
+| [Annexation effects and amalgamation labour transition](positions-201-240.md), positions 201–240 | 40 | 39 | 1 | 0 |
+| [Labour transitions, boundary rectification and act validation](positions-241-280.md), positions 241–280 | 40 | 40 | 0 | 0 |
+| **Total** | **280 / 484** | **235** | **45** | **0** |

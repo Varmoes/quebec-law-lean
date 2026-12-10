@@ -1400,4 +1400,7 @@ roots = [
   "QuebecLaw.MunicipalTerritory.Provisions041To080Examples",
   "QuebecLaw.MunicipalTerritory.Provisions081To120Examples",
   "QuebecLaw.MunicipalTerritory.Provisions121To160Examples",
+  "QuebecLaw.MunicipalTerritory.Provisions161To200Examples",
+  "QuebecLaw.MunicipalTerritory.Provisions201To240Examples",
+  "QuebecLaw.MunicipalTerritory.Provisions241To280Examples",
 ]
