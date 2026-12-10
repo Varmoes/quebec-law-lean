@@ -317,8 +317,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Sustainable Forest Development Act | 411 | 18 | 310 |
 | Forest Act | 563 | 0 | 0 |
 | Act respecting the forestry fund | 10 | 0 | 0 |
-| Act to establish the Northern Plan Fund | 28 | 0 | 0 |
-| **Total** | **38,970** | **5,147** | **28,670** |
+| Act to establish the Northern Plan Fund | 28 | 2 | 12 |
+| **Total** | **38,970** | **5,149** | **28,682** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -664,6 +664,8 @@ The [historical forestry regulation register](sustainable-forest-development/reg
 
 The [former Forest Act schedules](historical-forest-act/schedules.md) have two checked partial models.
 
-The project has **34,398** partial models in total.
+The [Act to establish the Northern Plan Fund register](northern-plan-fund/README.md) accounts for all 28 numbered sections.
+
+The project has **34,410** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

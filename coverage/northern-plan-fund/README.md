@@ -5,3 +5,8 @@
 The paired January 1, 2023 XML editions contain 28 numbered entries and no schedules. Both status lists report an update to October 15, 2026. Differences between the indexed editions and the applicable text require separate verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/F-3.2.1.1.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/F-3.2.1.1.1)
 
 The entries are indexed. Lean modeling and legal review are pending.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Northern Plan Fund financing, administration and transition](positions-001-028.md), positions 1–28 | 28 | 12 | 2 | 14 |
+| **Total** | **28 / 28** | **12** | **2** | **14** |

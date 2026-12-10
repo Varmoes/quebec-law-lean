@@ -164,7 +164,7 @@
 | Wild-life Conservation Act | Indexed | The [coverage wiki](historical-wildlife-conservation/README.md) links the bilingual inventory of 96 numbered entries. Modeling and applicability remain open. |
 | Forest Act | Indexed | The [coverage wiki](historical-forest-act/README.md) links the bilingual inventory of 563 numbered entries. Modeling and applicability remain open. |
 | Act respecting the forestry fund | Indexed | The [coverage wiki](historical-forestry-fund/README.md) links the bilingual inventory of 10 numbered entries. Modeling and applicability remain open. |
-| Act to establish the Northern Plan Fund | Indexed | The [coverage wiki](northern-plan-fund/README.md) links the bilingual inventory of 28 numbered entries. Modeling and applicability remain open. |
+| Act to establish the Northern Plan Fund | Partial Lean models | The [coverage wiki](northern-plan-fund/README.md) accounts for all 28 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
