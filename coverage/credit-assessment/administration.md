@@ -6,7 +6,7 @@ These entries use the April 2, 2026 French and English XML archives. Applicable 
 
 | Provision | Status | French / English XML IDs · publisher date | Scope and gaps |
 | --- | --- | --- | --- |
-| A-8.2, s. 107 | Integrated | 249675 / 249558 · 20210201 | Both editions mark the amendment integrated into E-6.1, Schedule 1. Historical versions remain open. |
+| A-8.2, s. 107 | Integrated | 249675 / 249558 · 20210201 | Both editions mark the amendment integrated into E-6.1, Schedule 1. Historical versions remain open. [Destination coverage](../financial-sector/schedules.md) |
 | A-8.2, s. 108 | Integrated | 249676 / 249559 · 20230201 | Both editions mark the amendment integrated into P-39.1, s. 8.4. O.C. 509-2022 fixes commencement at February 1, 2023. The timing of this provision also controls the amendment to P-39.1, s. 91(3) under 2021, c. 25, s. 175(4). [Destination coverage](../private-sector-privacy/scope-and-collection.md) · [Commencement coverage](../privacy-regulations/law-25-commencement.md) |
 | A-8.2, s. 109 | Integrated | 249677 / 249560 · 20210201 | Both editions mark the amendment integrated into P-39.1, s. 19. Earlier versions remain open. [Destination coverage](../private-sector-privacy/information-use-and-disclosure.md) |
 | A-8.2, s. 110 | Integrated | 249678 / 249561 · 20210201 | Both editions mark the amendment integrated into P-39.1, s. 19.1. Earlier versions remain open. [Destination coverage](../private-sector-privacy/information-use-and-disclosure.md) |

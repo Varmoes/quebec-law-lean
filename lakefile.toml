@@ -979,4 +979,11 @@ roots = [
   "QuebecLaw.CreditAssessment.InformationSecurityRegulationExamples",
   "QuebecLaw.CreditAssessment.ComplaintRegulationHandlingExamples",
   "QuebecLaw.CreditAssessment.ComplaintRegulationResponsesExamples",
+  "QuebecLaw.FinancialSector.AuthorityAndInvestigationsExamples",
+  "QuebecLaw.FinancialSector.DisclosuresAndReceivershipExamples",
+  "QuebecLaw.FinancialSector.BoardAndExecutiveAuthorityExamples",
+  "QuebecLaw.FinancialSector.AuthorityLiabilityAndFinanceExamples",
+  "QuebecLaw.FinancialSector.CompensationFundAndConsumerCouncilExamples",
+  "QuebecLaw.FinancialSector.SelfRegulatoryOrganizationsExamples",
+  "QuebecLaw.FinancialSector.SchedulesExamples",
 ]

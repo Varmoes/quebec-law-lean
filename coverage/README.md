@@ -47,6 +47,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Privacy regulations](privacy-regulations/README.md)
 - [Health and social services information](health-information/README.md)
 - [Credit Assessment Agents Act](credit-assessment/README.md)
+- [Regulation of the financial sector](financial-sector/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -92,7 +93,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the protection of personal information in the private sector | 179 | 4 | 155 |
 | Act respecting health and social services information | 283 | 18 | 184 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
-| **Total** | **14,072** | **1,110** | **12,028** |
+| Act respecting the regulation of the financial sector | 938 | 67 | 163 |
+| **Total** | **15,010** | **1,177** | **12,191** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -164,6 +166,8 @@ The original health information application and governance regulations have 39 c
 
 The credit assessment register also includes 54 partial models from three original bilingual Gazette regulations, two implementation orders and two initial designations. [Related instruments](credit-assessment/regulations.md)
 
-The project has **15,429** partial models in total.
+The financial sector register includes four checked partial schedule models. [Schedule coverage](financial-sector/schedules.md)
+
+The project has **15,596** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
