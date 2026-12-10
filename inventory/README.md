@@ -461,10 +461,10 @@ The [wildlife conservation coverage wiki](../coverage/wildlife-conservation/READ
 
 ## Environment Quality Act section inventory
 
-The [bilingual section index](2026-12-08/q-2-articles.csv) lists all 781 numbered entries in XML order with publisher IDs, dates and links.
+The [bilingual section index](2026-12-08/q-2-articles.csv) lists all 781 numbered records with publisher IDs, dates and links. The English archive contains a second §114.2 row for a historical repeal, paired editions are matched by date for that repeated code.
 
 ```sh
-python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument Q-2 > /tmp/q-2-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument Q-2 --include-unpaired > /tmp/q-2-articles.csv
 cmp /tmp/q-2-articles.csv inventory/2026-12-08/q-2-articles.csv
 ```
 
