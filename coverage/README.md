@@ -456,9 +456,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the flag and emblems of Québec | 16 | 0 | 13 |
 | Regulations Act | 33 | 0 | 29 |
 | Act respecting the Compilation of Québec Laws and Regulations | 18 | 1 | 14 |
-| Act respecting the official flag | 3 | 0 | 0 |
+| Act respecting the official flag | 3 | 0 | 2 |
 | Act respecting the consolidation of the statutes and regulations | 37 | 0 | 0 |
-| **Total** | **44,217** | **6,259** | **32,727** |
+| **Total** | **44,217** | **6,259** | **32,729** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -994,6 +994,8 @@ The [Act respecting the flag and emblems of Québec register](quebec-flag-and-em
 
 The [historical official flag repeal schedule](historical-quebec-flag/schedules.md) and [historical consolidation repeal schedule](historical-statutes-consolidation/schedules.md) each have a checked partial model.
 
-The project has **39,480** partial models in total.
+The [Act respecting the official flag register](historical-quebec-flag/README.md) accounts for all 3 numbered sections.
+
+The project has **39,482** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
