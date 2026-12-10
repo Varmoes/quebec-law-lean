@@ -1788,3 +1788,4 @@ import QuebecLaw.ForestStandards2017.OutletCulvertSchedule
 import QuebecLaw.ForestStandards2017.WoodenCulvertAndBridgeSchedules
 import QuebecLaw.ForestStandards2017.VegetationAndSoilSchedules
 import QuebecLaw.ForestStandards2017.RoadClassesAndWorkPeriods
+import QuebecLaw.ForestryPermits2018.Provisions001To012
