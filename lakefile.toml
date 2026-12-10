@@ -1973,4 +1973,5 @@ roots = [
   "QuebecLaw.HistoricalInternationalRelations.SchedulesExamples",
   "QuebecLaw.InternationalRelations.SchedulesExamples",
   "QuebecLaw.QuebecRightsAndPrerogatives.SchedulesExamples",
+  "QuebecLaw.QuebecRightsAndPrerogatives.PreambleExamples",
 ]

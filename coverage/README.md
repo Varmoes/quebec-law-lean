@@ -1051,6 +1051,8 @@ The [Act respecting the exercise of the fundamental rights and prerogatives of t
 
 The [former international relations schedules](historical-international-relations/schedules.md), [current international relations schedules](international-relations/schedules.md) and [Québec prerogatives schedule](quebec-rights-and-prerogatives/schedules.md) contain three checked partial repeal models and five integrated amendment schedules.
 
-The project has **39,970** partial models in total.
+The [Québec rights and prerogatives preamble](quebec-rights-and-prerogatives/preamble.md) has a checked partial model.
+
+The project has **39,971** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

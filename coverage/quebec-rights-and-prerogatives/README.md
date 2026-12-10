@@ -12,3 +12,5 @@ The [repeal schedule](schedules.md) has a checked partial historical model.
 | --- | ---: | ---: | ---: | ---: |
 | [Québec rights and prerogatives archive positions 001–015](positions-001-015.md), positions 1–15 | 15 | 14 | 0 | 1 |
 | **Total** | **15 / 15** | **14** | **0** | **1** |
+
+The [preamble register](preamble.md) traces all 15 recitals and keeps the enactment formula separate.

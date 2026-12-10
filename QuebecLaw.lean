@@ -1988,3 +1988,4 @@ import QuebecLaw.QuebecRightsAndPrerogatives.Provisions001To015
 import QuebecLaw.HistoricalInternationalRelations.Schedules
 import QuebecLaw.InternationalRelations.Schedules
 import QuebecLaw.QuebecRightsAndPrerogatives.Schedules
+import QuebecLaw.QuebecRightsAndPrerogatives.Preamble
