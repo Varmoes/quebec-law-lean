@@ -2380,3 +2380,4 @@ import QuebecLaw.HealthSystemGovernance.Provisions101To190
 import QuebecLaw.HealthSystemGovernance.Provisions191To278
 import QuebecLaw.HealthSystemGovernance.Provisions1391To1666
 import QuebecLaw.HealthSystemGovernance.Provisions696To834
+import QuebecLaw.HealthSystemGovernance.Provisions279To556
