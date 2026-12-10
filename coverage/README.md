@@ -588,6 +588,6 @@ The [Railway Act register](railways/README.md) accounts for all 60 numbered sect
 
 The [Public Infrastructure Act register](public-infrastructure/README.md) accounts for all 179 numbered sections.
 
-The project has **32,574** partial models in total.
+The project has **32,582** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

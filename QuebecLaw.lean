@@ -1695,3 +1695,5 @@ import QuebecLaw.Railways.Schedules
 import QuebecLaw.PublicInfrastructure.Provisions001To060
 import QuebecLaw.PublicInfrastructure.Provisions061To120
 import QuebecLaw.PublicInfrastructure.Provisions121To179
+import QuebecLaw.PublicAdministration.Schedules
+import QuebecLaw.PublicAdministration.SigningRegulation

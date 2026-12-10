@@ -1680,4 +1680,6 @@ roots = [
   "QuebecLaw.PublicInfrastructure.Provisions001To060Examples",
   "QuebecLaw.PublicInfrastructure.Provisions061To120Examples",
   "QuebecLaw.PublicInfrastructure.Provisions121To179Examples",
+  "QuebecLaw.PublicAdministration.SchedulesExamples",
+  "QuebecLaw.PublicAdministration.SigningRegulationExamples",
 ]
