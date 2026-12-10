@@ -1890,3 +1890,9 @@ import QuebecLaw.HistoricalApplianceEfficiency.Provisions001To022
 import QuebecLaw.HistoricalElectricalInstallations.Provisions001To056
 import QuebecLaw.BuildingAct.Schedules
 import QuebecLaw.BuildingAct.ResidentialGuaranteeSchedule
+import QuebecLaw.BuildingAct.Provisions001To082
+import QuebecLaw.BuildingAct.Provisions083To164
+import QuebecLaw.BuildingAct.Provisions165To245
+import QuebecLaw.BuildingAct.Provisions246To326
+import QuebecLaw.BuildingAct.Provisions327To407
+import QuebecLaw.BuildingAct.Provisions408To488

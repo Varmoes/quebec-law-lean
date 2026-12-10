@@ -411,7 +411,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the conservation of energy in buildings | 28 | 1 | 24 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 82 |
 | Master Electricians Act | 70 | 19 | 48 |
-| Building Act | 488 | 0 | 0 |
+| Building Act | 488 | 80 | 346 |
 | Public Buildings Safety Act | 50 | 0 | 0 |
 | Act respecting civil protection to promote disaster resilience | 98 | 0 | 0 |
 | Civil Protection Act (P-33) | 7 | 0 | 0 |
@@ -420,7 +420,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Fire Safety Act | 200 | 0 | 0 |
 | Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
 | Stationary Enginemen Act | 26 | 0 | 0 |
-| **Total** | **43,457** | **5,848** | **31,546** |
+| **Total** | **43,457** | **5,928** | **31,892** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -884,6 +884,8 @@ The [Building Act repeal schedule register](building-act/schedules.md) records o
 
 The [residential guarantee schedule register](building-act/regulations.md) records one checked partial model.
 
-The project has **37,936** partial models in total.
+The [Building Act register](building-act/README.md) accounts for all 488 numbered sections.
+
+The project has **38,282** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
