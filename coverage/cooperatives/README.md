@@ -11,10 +11,15 @@ The paired chapter XML entries dated February 24, 2026 contain 557 numbered entr
 | [Membership and general meetings](membership-and-general-meetings.md), positions 71–105 | 35 | 34 | 1 | 0 |
 | [Board eligibility and decisions](board-eligibility-and-decisions.md), positions 106–140 | 35 | 35 | 0 | 0 |
 | [Conflicts, committees and corporate records](conflicts-committees-and-corporate-records.md), positions 141–175 | 35 | 31 | 4 | 0 |
+| [Reporting, audit and surplus](reporting-audit-and-surplus.md), positions 176–210 | 32 | 32 | 0 | 0 |
+| [Rebates and amalgamation](rebates-and-amalgamation.md), positions 211–245 | 35 | 35 | 0 | 0 |
+| [Amalgamation, inspection and winding-up](amalgamation-inspection-and-winding-up.md), positions 246–280 | 34 | 34 | 0 | 0 |
+| [Dissolution and producer cooperatives](dissolution-and-producer-cooperatives.md), positions 281–315 | 30 | 30 | 0 | 0 |
+| [Agricultural, consumer and housing cooperatives](agricultural-consumer-and-housing.md), positions 316–350 | 21 | 21 | 0 | 0 |
 | [Archive dispositions, positions 176–280](dispositions-176-280.md) | 4 | 0 | 4 | 0 |
 | [Archive dispositions, positions 281–385](dispositions-281-385.md) | 26 | 0 | 26 | 0 |
 | [Archive dispositions, positions 386–490](dispositions-386-490.md) | 14 | 0 | 13 | 1 |
 | [Archive dispositions, positions 491–557](dispositions-491-557.md) | 54 | 0 | 11 | 43 |
-| **Total** | **273 / 557** | **158** | **71** | **44** |
+| **Total** | **425 / 557** | **310** | **71** | **44** |
 
 The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model. The [regulation inventory](regulations.md) records the instrument in the bilingual XML export.

@@ -1139,4 +1139,11 @@ roots = [
   "QuebecLaw.Cooperatives.ConflictsCommitteesAndCorporateRecordsExamples",
   "QuebecLaw.Cooperatives.RepealSchedulesExamples",
   "QuebecLaw.RealEstateBrokerage.OriginalBrokerLicenceRulesExamples",
+  "QuebecLaw.Cooperatives.ReportingAuditAndSurplusExamples",
+  "QuebecLaw.Cooperatives.RebatesAndAmalgamationExamples",
+  "QuebecLaw.Cooperatives.AmalgamationInspectionAndWindingUpExamples",
+  "QuebecLaw.Cooperatives.DissolutionAndProducerCooperativesExamples",
+  "QuebecLaw.Cooperatives.AgriculturalConsumerAndHousingExamples",
+  "QuebecLaw.RealEstateBrokerage.OriginalLicenceMaintenanceRulesExamples",
+  "QuebecLaw.RealEstateBrokerage.OriginalLicenceCommitteeAndExamsExamples",
 ]

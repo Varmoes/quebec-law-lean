@@ -11,7 +11,7 @@ Order in Council 295-2010 of March 31, 2010 approved the Regulation respecting t
 | C-73.2, r. 8, s. 3 | Original 2010 text partially modeled. Residential transaction and property classifications, including the fewer-than-five-dwellings limit. | 1283 / 813 | Resolve Civil Code agreement or declaration and add the separate lender introduction power. |
 | C-73.2, r. 8, s. 4 | Original 2010 text partially modeled. Three activity routes and residential exclusions for the first route. | 1283 / 813 | Integrate the 2010 Act references and use the section 3 classification to establish covered exclusions. |
 
-Both Gazette language editions support the modeled rules. Sections 5–51, legal review, later amendments, and applicability of successive versions remain open.
+Both Gazette language editions support the modeled rules. The remaining original sections have [licence maintenance](original-licence-maintenance-rules.md) and [committee and examinations](original-licence-committee-and-exams.md) coverage through §36. Sections 37–51, legal review, later amendments and applicability of successive versions remain open.
 
 - [French official Gazette](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1015-F.pdf) · [English official Gazette](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1015-A.pdf)
 - [French OACIQ index](https://www.oaciq.com/fr/oaciq/gouvernance/publication/publications-lois-et-reglements/) · [English OACIQ index](https://www.oaciq.com/en/oaciq/governance/publication/act-by-laws-and-regulations/)
