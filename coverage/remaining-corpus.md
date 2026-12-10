@@ -175,7 +175,7 @@
 | Forestry Merit Act (M-11) | Partial Lean models | The [coverage wiki](historical-forestry-merit/README.md) accounts for all 8 numbered sections. Applicable versions remain open. |
 | Forestry Merit Act (M-11.1) | Partial Lean models | The [coverage wiki](forestry-merit/README.md) accounts for all 14 numbered sections. Applicable versions remain open. |
 | Forestry Schools and Research Act | Partial Lean models | The [coverage wiki](historical-forestry-schools/README.md) accounts for all 6 numbered sections. Applicable versions remain open. |
-| Forest Resources Utilization Act | Indexed | The [coverage wiki](historical-forest-resources-use/README.md) links the bilingual inventory of 9 numbered entries. Modeling and applicability remain open. |
+| Forest Resources Utilization Act | Partial Lean models | The [coverage wiki](historical-forest-resources-use/README.md) accounts for all 9 numbered sections. Applicable versions remain open. |
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | Partial Lean models | The [coverage wiki](historical-forestry-corporation/README.md) accounts for all 41 numbered sections. Applicable versions remain open. |
 | Act respecting the sales price of pulpwood sold by farmers | Partial Lean models | The [coverage wiki](historical-pulpwood-price/README.md) accounts for all 5 numbered sections. Applicable versions remain open. |
 | Act respecting farm-loan insurance and forestry-loan insurance | Partial Lean models | The [coverage wiki](historical-farm-forestry-loan-insurance/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
