@@ -830,6 +830,8 @@ The [Régie de l’énergie Act schedule register](energy-board/schedules.md) re
 
 The [Act respecting the Régie de l’énergie register](energy-board/README.md) accounts for all 275 numbered sections.
 
-The project has **37,354** partial models in total.
+The [electric power schedule register](electric-power-archive/schedules.md) records three checked partial models.
+
+The project has **37,357** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
