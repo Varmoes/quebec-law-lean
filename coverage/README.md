@@ -46,6 +46,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Protection of personal information in the private sector](private-sector-privacy/README.md)
 - [Privacy regulations](privacy-regulations/README.md)
 - [Health and social services information](health-information/README.md)
+- [Act respecting the governance of the health and social services system (G-1.021)](health-system-governance/README.md)
 - [Credit Assessment Agents Act](credit-assessment/README.md)
 - [Regulation of the financial sector](financial-sector/README.md)
 - [Securities Act](securities/README.md)
@@ -348,6 +349,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting Access to documents held by public bodies and the Protection of personal information | 269 | 21 | 240 |
 | Act respecting the protection of personal information in the private sector | 179 | 4 | 155 |
 | Act respecting health and social services information | 283 | 18 | 184 |
+| Act respecting the governance of the health and social services system (G-1.021) | 1,666 | 1 | 0 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
 | Securities Act | 645 | 172 | 369 |
@@ -603,7 +605,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **69,018** | **10,501** | **50,893** |
+| **Total** | **70,684** | **10,502** | **50,893** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1307,6 +1309,8 @@ The [beer container identification register](quebec-sales-tax/beer-container-ide
 
 The [international tax exemption regulation](tax-administration/international-exemptions.md) and its [schedules](tax-administration/international-exemption-schedules.md) record 37 checked partial models.
 
-The project has **58,916** partial models in total.
+The [health-system governance schedules](health-system-governance/schedules.md) record two checked partial models.
+
+The project has **58,918** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

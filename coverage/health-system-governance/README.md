@@ -1,0 +1,12 @@
+# Act respecting the governance of the health and social services system (G-1.021)
+
+[Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/g-1.021-articles.csv) · [Schedules](schedules.md)
+
+The paired French and English chapter XML editions carry a publisher date of October 1, 2026. Both status lists give code J and an update date of October 15, 2026. The paired inventory records 1,666 numbered entries in archive order, including inserted and editorial entries. Archive positions refer to the order in the CSV.
+
+The regulation export includes G-1.021, r. 1.01 and r. 1.1. The former employment regulation, r. 1, is named in the replacement provision of r. 1.01 and is absent from the paired current regulation XML export. Regulation modeling and historical sourcing remain open.
+
+| Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [1113–1390](positions-1113-1390.md) | 278 | 0 | 1 | 277 |
+| **Reviewed total** | **278 / 1,666** | **0** | **1** | **277** |
