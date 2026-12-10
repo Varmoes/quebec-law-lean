@@ -654,3 +654,12 @@ The [E-2.2 bilingual index](2026-12-08/e-2.2-articles.csv) lists all 1,093 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-2.2 --chapter-only > /tmp/e-2.2-articles.csv
 cmp /tmp/e-2.2-articles.csv inventory/2026-12-08/e-2.2-articles.csv
 ```
+
+## Municipal taxation section inventory
+
+The [F-2.1 bilingual index](2026-12-08/f-2.1-articles.csv) lists all 1,007 numbered entries with paired publisher IDs and dates. The [municipal taxation wiki](../coverage/municipal-taxation/README.md) tracks the chapter, schedules and companion regulations.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-2.1 --chapter-only > /tmp/f-2.1-articles.csv
+cmp /tmp/f-2.1-articles.csv inventory/2026-12-08/f-2.1-articles.csv
+```
