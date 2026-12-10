@@ -20,6 +20,8 @@ The [schedule register](schedules.md) records the repeal of Schedule I and a che
 | [Education Act archive positions 451–500](positions-451-500.md) | 451–500 | 50 | 48 | 2 | 0 |
 | [School service centre finance, transportation and taxation](positions-501-550.md) | 501–550 | 50 | 43 | 7 | 0 |
 | [School taxes, enforcement and sale](positions-551-600.md) | 551–600 | 50 | 35 | 15 | 0 |
-| **Reviewed total** | **1–600** | **600 / 1,126** | **503** | **88** | **9** |
+| [Public education by-laws, public notices and Montréal school tax committee](positions-601-650.md) | 601–650 | 50 | 9 | 41 | 0 |
+| [Montréal school tax management committee](positions-651-700.md) | 651–700 | 50 | 21 | 29 | 0 |
+| **Reviewed total** | **1–700** | **700 / 1,126** | **533** | **158** | **9** |
 
-Other dispositions recorded in the reviewed range include 9 replaced. Positions 601–1,126 are indexed and await provision review.
+Other dispositions recorded in the reviewed range include 9 replaced. Positions 701–1,126 are indexed and await provision review.

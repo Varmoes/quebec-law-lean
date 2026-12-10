@@ -2056,3 +2056,5 @@ import QuebecLaw.PublicEducation.Provisions401To450
 import QuebecLaw.PublicEducation.Provisions451To500
 import QuebecLaw.PublicEducation.Provisions501To550
 import QuebecLaw.PublicEducation.Provisions551To600
+import QuebecLaw.PublicEducation.Provisions601To650
+import QuebecLaw.PublicEducation.Provisions651To700
