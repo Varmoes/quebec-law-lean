@@ -415,12 +415,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Public Buildings Safety Act | 50 | 0 | 0 |
 | Act respecting civil protection to promote disaster resilience | 98 | 0 | 0 |
 | Civil Protection Act (P-33) | 7 | 0 | 0 |
-| Architects Act | 33 | 0 | 0 |
+| Architects Act | 33 | 5 | 27 |
 | Master Pipe-Mechanics Act | 69 | 0 | 0 |
 | Fire Safety Act | 200 | 0 | 0 |
 | Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
 | Stationary Enginemen Act | 26 | 2 | 23 |
-| **Total** | **43,457** | **5,930** | **31,915** |
+| **Total** | **43,457** | **5,935** | **31,942** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -888,6 +888,8 @@ The [Building Act register](building-act/README.md) accounts for all 488 numbere
 
 The [Stationary Enginemen Act register](stationary-enginemen/README.md) accounts for all 26 numbered sections.
 
-The project has **38,306** partial models in total.
+The [Architects Act register](architects/README.md) accounts for all 33 numbered sections.
+
+The project has **38,333** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

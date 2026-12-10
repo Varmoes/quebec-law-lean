@@ -213,7 +213,7 @@
 | Public Buildings Safety Act | Indexed | The [coverage wiki](historical-public-building-safety/README.md) links the bilingual inventory of 50 numbered entries. Modeling and applicability remain open. |
 | Act respecting civil protection to promote disaster resilience | Indexed | The [coverage wiki](civil-protection/README.md) links the bilingual inventory of 98 numbered entries. Modeling and applicability remain open. |
 | Civil Protection Act (P-33) | Indexed | The [coverage wiki](historical-civil-protection/README.md) links the bilingual inventory of 7 numbered entries. Modeling and applicability remain open. |
-| Architects Act | Indexed | The [coverage wiki](architects/README.md) links the bilingual inventory of 33 numbered entries. Modeling and applicability remain open. |
+| Architects Act | Partial Lean models | The [coverage wiki](architects/README.md) accounts for all 33 numbered sections. Applicable versions remain open. |
 | Master Pipe-Mechanics Act | Indexed | The [coverage wiki](master-pipe-mechanics/README.md) links the bilingual inventory of 69 numbered entries. Modeling and applicability remain open. |
 | Fire Safety Act | Indexed | The [coverage wiki](fire-safety/README.md) links the bilingual inventory of 200 numbered entries. Modeling and applicability remain open. |
 | Act respecting building contractors vocational qualifications | Indexed | The [coverage wiki](historical-building-contractor-qualifications/README.md) links the bilingual inventory of 96 numbered entries. Modeling and applicability remain open. |
