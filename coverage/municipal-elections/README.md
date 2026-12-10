@@ -31,4 +31,11 @@ The [schedule register](schedules.md) records three checked partial models. Its 
 | [Referendum administration, tariffs and offences](positions-721-760.md), positions 721–760 | 40 | 38 | 2 | 0 |
 | [Referendum and election financing offences](positions-761-800.md), positions 761–800 | 40 | 40 | 0 | 0 |
 | [Offences, fines and prosecution](positions-801-840.md), positions 801–840 | 40 | 35 | 5 | 0 |
-| **Total** | **840 / 1093** | **805** | **30** | **5** |
+| [Election administration, privacy and consequential amendments](positions-841-880.md), positions 841–880 | 40 | 21 | 1 | 18 |
+| [Amendment dispositions, archive positions 881–920](positions-881-920.md), positions 881–920 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 921–960](positions-921-960.md), positions 921–960 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 961–1000](positions-961-1000.md), positions 961–1000 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 1001–1040](positions-1001-1040.md), positions 1001–1040 | 40 | 0 | 0 | 40 |
+| [Historical transition and legislative coordination](positions-1041-1080.md), positions 1041–1080 | 40 | 18 | 0 | 22 |
+| [Transitional continuity and final provisions](positions-1081-1093.md), positions 1081–1093 | 13 | 11 | 1 | 1 |
+| **Total** | **1093 / 1093** | **855** | **32** | **206** |

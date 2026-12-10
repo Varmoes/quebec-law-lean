@@ -1474,3 +1474,6 @@ import QuebecLaw.MunicipalElections.Provisions681To720
 import QuebecLaw.MunicipalElections.Provisions721To760
 import QuebecLaw.MunicipalElections.Provisions761To800
 import QuebecLaw.MunicipalElections.Provisions801To840
+import QuebecLaw.MunicipalElections.Provisions841To880
+import QuebecLaw.MunicipalElections.Provisions1041To1080
+import QuebecLaw.MunicipalElections.Provisions1081To1093

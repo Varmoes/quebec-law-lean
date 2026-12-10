@@ -155,8 +155,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Cities and Towns Act | 1,291 | 672 | 601 |
 | Act respecting municipal territorial organization | 484 | 48 | 378 |
 | Municipal Code of Québec | 1,575 | 875 | 679 |
-| Act respecting elections and referendums in municipalities | 1,093 | 30 | 805 |
-| **Total** | **28,504** | **4,033** | **21,792** |
+| Act respecting elections and referendums in municipalities | 1,093 | 32 | 855 |
+| **Total** | **28,504** | **4,035** | **21,842** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -342,8 +342,8 @@ The Municipal Code has an additional commencement-guarded model for deferred art
 
 The [municipal elections schedule register](municipal-elections/schedules.md) has three checked partial schedule models.
 
-The [Act respecting elections and referendums in municipalities register](municipal-elections/README.md) accounts for 840 of 1,093 numbered sections and includes three checked partial schedule models.
+The [Act respecting elections and referendums in municipalities register](municipal-elections/README.md) accounts for 1093 of 1,093 numbered sections and includes three checked partial schedule models.
 
-The project has **26,897** partial models in total.
+The project has **26,947** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
