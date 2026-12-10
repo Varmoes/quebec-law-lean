@@ -93,6 +93,13 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting municipal regulation of public buildings](municipal-public-buildings/README.md)
 - [Act respecting municipal organization of certain territories](municipal-territory-special/README.md)
 - [Act to promote the regrouping of municipalities](municipal-regrouping/README.md)
+- [Act respecting intermunicipal boards of transport in the area of Montréal](municipal-montreal-transit/README.md)
+- [Act to enable municipalities to tax certain educational establishments](municipal-education-taxes/README.md)
+- [Act to enable municipalities to tax hospital centres and reception centres](municipal-hospital-taxes/README.md)
+- [Act respecting municipal contribution to the construction of roads](municipal-road-contributions/README.md)
+- [Act respecting municipal contribution to railway crossing protection](municipal-railway-crossings/README.md)
+- [Act respecting municipal and school tax payment](municipal-school-tax-payment/README.md)
+- [Act respecting municipal and intermunicipal transit authorities](municipal-transit-authorities/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -206,7 +213,14 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal regulation of public buildings | 8 | 0 | 7 |
 | Act respecting municipal organization of certain territories | 22 | 1 | 17 |
 | Act to promote the regrouping of municipalities | 29 | 2 | 26 |
-| **Total** | **31,676** | **4,523** | **24,220** |
+| Act respecting intermunicipal boards of transport in the area of Montréal | 137 | 0 | 0 |
+| Act to enable municipalities to tax certain educational establishments | 7 | 0 | 0 |
+| Act to enable municipalities to tax hospital centres and reception centres | 7 | 0 | 0 |
+| Act respecting municipal contribution to the construction of roads | 3 | 0 | 0 |
+| Act respecting municipal contribution to railway crossing protection | 3 | 0 | 0 |
+| Act respecting municipal and school tax payment | 2 | 0 | 0 |
+| Act respecting municipal and intermunicipal transit authorities | 149 | 0 | 0 |
+| **Total** | **31,984** | **4,523** | **24,220** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

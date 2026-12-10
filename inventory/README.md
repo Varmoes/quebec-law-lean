@@ -838,3 +838,54 @@ The [R-19 bilingual index](2026-12-08/r-19-articles.csv) records 29 numbered ent
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-19 --chapter-only > /tmp/r-19-articles.csv
 cmp /tmp/r-19-articles.csv inventory/2026-12-08/r-19-articles.csv
 ```
+
+## Municipal tax, infrastructure and transit statutes
+
+The [C-60.1 bilingual index](2026-12-08/c-60.1-articles.csv) records 137 numbered entries. The [chapter wiki](../coverage/municipal-montreal-transit/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-60.1 --chapter-only > /tmp/c-60.1-articles.csv
+cmp /tmp/c-60.1-articles.csv inventory/2026-12-08/c-60.1-articles.csv
+```
+
+The [M-40 bilingual index](2026-12-08/m-40-articles.csv) records 7 numbered entries. The [chapter wiki](../coverage/municipal-education-taxes/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-40 --chapter-only > /tmp/m-40-articles.csv
+cmp /tmp/m-40-articles.csv inventory/2026-12-08/m-40-articles.csv
+```
+
+The [M-41 bilingual index](2026-12-08/m-41-articles.csv) records 7 numbered entries. The [chapter wiki](../coverage/municipal-hospital-taxes/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-41 --chapter-only > /tmp/m-41-articles.csv
+cmp /tmp/m-41-articles.csv inventory/2026-12-08/m-41-articles.csv
+```
+
+The [C-66 bilingual index](2026-12-08/c-66-articles.csv) records 3 numbered entries. The [chapter wiki](../coverage/municipal-road-contributions/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-66 --chapter-only > /tmp/c-66-articles.csv
+cmp /tmp/c-66-articles.csv inventory/2026-12-08/c-66-articles.csv
+```
+
+The [A-15 bilingual index](2026-12-08/a-15-articles.csv) records 3 numbered entries. The [chapter wiki](../coverage/municipal-railway-crossings/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-15 --chapter-only > /tmp/a-15-articles.csv
+cmp /tmp/a-15-articles.csv inventory/2026-12-08/a-15-articles.csv
+```
+
+The [P-3 bilingual index](2026-12-08/p-3-articles.csv) records 2 numbered entries. The [chapter wiki](../coverage/municipal-school-tax-payment/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-3 --chapter-only > /tmp/p-3-articles.csv
+cmp /tmp/p-3-articles.csv inventory/2026-12-08/p-3-articles.csv
+```
+
+The [S-30.1 bilingual index](2026-12-08/s-30.1-articles.csv) records 149 numbered entries. The [chapter wiki](../coverage/municipal-transit-authorities/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-30.1 --chapter-only > /tmp/s-30.1-articles.csv
+cmp /tmp/s-30.1-articles.csv inventory/2026-12-08/s-30.1-articles.csv
+```
