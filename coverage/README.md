@@ -419,8 +419,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Master Pipe-Mechanics Act | 69 | 0 | 0 |
 | Fire Safety Act | 200 | 0 | 0 |
 | Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
-| Stationary Enginemen Act | 26 | 0 | 0 |
-| **Total** | **43,457** | **5,928** | **31,892** |
+| Stationary Enginemen Act | 26 | 2 | 23 |
+| **Total** | **43,457** | **5,930** | **31,915** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -886,6 +886,8 @@ The [residential guarantee schedule register](building-act/regulations.md) recor
 
 The [Building Act register](building-act/README.md) accounts for all 488 numbered sections.
 
-The project has **38,282** partial models in total.
+The [Stationary Enginemen Act register](stationary-enginemen/README.md) accounts for all 26 numbered sections.
+
+The project has **38,306** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

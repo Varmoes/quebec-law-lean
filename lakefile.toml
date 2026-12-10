@@ -1881,4 +1881,6 @@ roots = [
   "QuebecLaw.BuildingAct.Provisions246To326Examples",
   "QuebecLaw.BuildingAct.Provisions327To407Examples",
   "QuebecLaw.BuildingAct.Provisions408To488Examples",
+  "QuebecLaw.StationaryEnginemen.Provisions001To026Examples",
+  "QuebecLaw.StationaryEnginemen.SchedulesExamples",
 ]

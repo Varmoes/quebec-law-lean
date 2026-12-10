@@ -1896,3 +1896,5 @@ import QuebecLaw.BuildingAct.Provisions165To245
 import QuebecLaw.BuildingAct.Provisions246To326
 import QuebecLaw.BuildingAct.Provisions327To407
 import QuebecLaw.BuildingAct.Provisions408To488
+import QuebecLaw.StationaryEnginemen.Provisions001To026
+import QuebecLaw.StationaryEnginemen.Schedules
