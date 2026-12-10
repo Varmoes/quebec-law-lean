@@ -2384,4 +2384,5 @@ roots = [
   "QuebecLaw.InuitNaskapiHealthServices.PermitsRegulationExamples",
   "QuebecLaw.InuitNaskapiHealthServices.BoardElectionsExamples",
   "QuebecLaw.InuitNaskapiHealthServices.MonitoringMechanismsExamples",
+  "QuebecLaw.InuitNaskapiHealthServices.SeniorsResidenceExamples",
 ]

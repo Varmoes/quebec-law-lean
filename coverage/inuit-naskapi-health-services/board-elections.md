@@ -1,6 +1,6 @@
 # Historical public elections to institutional boards
 
-The bilingual publisher inventory labels S-4.2, r. 11 repealed. Both archived regulation XML roots are dated `20151021` and carry an `Nif` value of October 21, 2015. The numbered sections and schedules have separate publisher metadata listed below. The exact repeal instrument and any savings require independent verification. The 36 numbered sections include 35 partial Lean models and one publisher omission. All ten archival schedule forms have partial models. Every model requires verified historical applicability. Legal review remains pending.
+The bilingual publisher inventory labels S-4.2, r. 11 repealed. Both archived regulation XML roots are dated `20151021` and carry an `Nif` value of October 21, 2015. The numbered sections and schedules have separate publisher metadata listed below. The bilingual archive names instrument 2015-017, effective October 21, 2015, and cites the 2015 Gazette officielle du Québec, Part 2, p. 4042 in French and p. 2874 in English. Verification against the original instrument and any savings remains open. The 36 numbered sections include 35 partial Lean models and one publisher omission. All ten archival schedule forms have partial models. Every model requires verified historical applicability. Legal review remains pending.
 
 - [Lean model](../../QuebecLaw/InuitNaskapiHealthServices/BoardElections.lean)
 - [Checked examples](../../QuebecLaw/InuitNaskapiHealthServices/BoardElectionsExamples.lean)
