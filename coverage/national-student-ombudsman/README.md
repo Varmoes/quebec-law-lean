@@ -10,6 +10,8 @@ The [enacting formula](preamble.md) is transcribed in both languages. The XML pr
 
 The [commencement register](commencement-2023.md) records the original Act’s two commencement exceptions and the date assignments in O.C. 1307-2022 and O.C. 621-2023, including the separately commenced paragraphs.
 
+The [recruitment and selection regulation](recruitment-and-selection-regulation.md) is sourced directly from the January 25, 2023 Gazette. Its 31 French and 28 English numbered sections are cross-referenced in the regulation register.
+
 | Topic | Numbered entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [National Student Ombudsman appointments and initial complaints](positions-001-026.md), positions 1–26 | 26 | 26 | 0 | 0 |

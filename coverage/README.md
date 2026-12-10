@@ -1139,6 +1139,8 @@ The [National Student Ombudsman Act register](national-student-ombudsman/README.
 
 The [Ombudsman Act commencement register](national-student-ombudsman/commencement-2023.md) has five checked partial models for the original Act’s commencement exceptions and the two commencement orders.
 
-The project has **41,799** partial models in total.
+The [regional student ombudsman recruitment and selection regulation](national-student-ombudsman/recruitment-and-selection-regulation.md) has 31 French-led partial models with corresponding English provisions and source discrepancies recorded.
+
+The project has **41,830** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
