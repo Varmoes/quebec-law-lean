@@ -1283,3 +1283,9 @@ import QuebecLaw.LandUsePlanning.Provisions721To765
 import QuebecLaw.LandUsePlanning.RevitalizationEnactment
 import QuebecLaw.LandUsePlanning.FormerRevitalizationPrograms
 import QuebecLaw.AgriculturalLand.TerritorialAndRepealSchedules
+import QuebecLaw.AgriculturalLand.Provisions001To045
+import QuebecLaw.AgriculturalLand.Provisions046To090
+import QuebecLaw.AgriculturalLand.Provisions091To135
+import QuebecLaw.AgriculturalLand.Provisions136To180
+import QuebecLaw.AgriculturalLand.Provisions181To225
+import QuebecLaw.AgriculturalLand.Provisions226To273

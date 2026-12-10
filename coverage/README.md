@@ -119,8 +119,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the conservation and development of wildlife | 340 | 34 | 289 |
 | Environment Quality Act | 781 | 179 | 521 |
 | Act respecting land use planning and development | 765 | 143 | 577 |
-| Act respecting the preservation of agricultural land and agricultural activities | 273 | 0 | 0 |
-| **Total** | **21,762** | **2,281** | **17,268** |
+| Act respecting the preservation of agricultural land and agricultural activities | 273 | 29 | 214 |
+| **Total** | **21,762** | **2,310** | **17,482** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -248,8 +248,8 @@ The [land use planning register](land-use-planning/README.md) accounts for all 7
 
 Two checked partial models cover the original [2023 revitalization transition clauses](land-use-planning/former-revitalization-programs.md).
 
-The [agricultural land register](agricultural-land/README.md) links the bilingual index and three checked partial schedule models.
+The [agricultural land register](agricultural-land/README.md) accounts for all 273 numbered entries and includes three checked partial schedule models.
 
-The project has **22,148** partial models in total.
+The project has **22,362** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
