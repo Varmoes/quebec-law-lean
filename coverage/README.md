@@ -260,11 +260,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting transportation by taxi | 197 | 37 | 137 |
 | Former Act respecting off-highway vehicles | 166 | 1 | 143 |
 | Act respecting off-highway vehicles | 152 | 0 | 134 |
-| Act respecting roads | 83 | 0 | 0 |
+| Act respecting roads | 83 | 3 | 60 |
 | Roads Act (historical) | 119 | 0 | 0 |
 | Colonization Roads Act | 17 | 0 | 0 |
 | Roadside Advertising Act | 39 | 0 | 0 |
-| **Total** | **35,227** | **4,830** | **26,592** |
+| **Total** | **35,227** | **4,833** | **26,652** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -556,6 +556,8 @@ The [Act respecting off-highway vehicles register](off-highway-vehicles/README.m
 
 The [Former Act respecting off-highway vehicles register](historical-off-highway-vehicles/README.md) accounts for all 166 numbered sections.
 
-The project has **31,889** partial models in total.
+The [Act respecting roads register](roads-act/README.md) accounts for all 83 numbered sections.
+
+The project has **31,949** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
