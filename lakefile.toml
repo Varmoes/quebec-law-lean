@@ -939,4 +939,5 @@ roots = [
   "QuebecLaw.AccessAndPrivacy.PenaltiesAndCivilRemediesExamples",
   "QuebecLaw.AccessAndPrivacy.FinalProvisionsAndImplementationExamples",
   "QuebecLaw.AccessAndPrivacy.AccessFeesExamples",
+  "QuebecLaw.PrivateSectorPrivacy.FinalProvisionsExamples",
 ]

@@ -954,3 +954,4 @@ import QuebecLaw.AccessAndPrivacy.AccessAppealsAndRegulations
 import QuebecLaw.AccessAndPrivacy.PenaltiesAndCivilRemedies
 import QuebecLaw.AccessAndPrivacy.FinalProvisionsAndImplementation
 import QuebecLaw.AccessAndPrivacy.AccessFees
+import QuebecLaw.PrivateSectorPrivacy.FinalProvisions
