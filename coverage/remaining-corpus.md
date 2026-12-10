@@ -192,7 +192,7 @@
 | Act respecting mineral exploration partnerships | Partial Lean models | The [coverage wiki](historical-mineral-exploration-partnerships/README.md) accounts for all 26 numbered sections. Applicable versions remain open. |
 | Act respecting natural gas storage and natural gas and oil pipelines | Partial Lean models | The [coverage wiki](natural-gas-storage-and-pipelines/README.md) accounts for all 301 numbered sections. Applicable versions remain open. |
 | Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | Partial Lean models | The [coverage wiki](petroleum-exploration-cessation/README.md) accounts for all 78 numbered sections. Applicable versions remain open. |
-| Petroleum Products Act | Indexed | The [coverage wiki](petroleum-products/README.md) links the bilingual inventory of 118 numbered entries. Modeling and applicability remain open. |
+| Petroleum Products Act | Partial Lean models | The [coverage wiki](petroleum-products/README.md) accounts for all 118 numbered sections. Applicable versions remain open. |
 | Petroleum Products Trade Act | Partial Lean models | The [coverage wiki](historical-petroleum-products-trade/README.md) accounts for all 45 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |

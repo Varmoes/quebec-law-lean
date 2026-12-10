@@ -372,9 +372,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting mineral exploration partnerships | 26 | 0 | 25 |
 | Act respecting natural gas storage and natural gas and oil pipelines | 301 | 52 | 188 |
 | Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | 78 | 0 | 78 |
-| Petroleum Products Act | 118 | 0 | 0 |
+| Petroleum Products Act | 118 | 76 | 42 |
 | Petroleum Products Trade Act | 45 | 2 | 42 |
-| **Total** | **41,406** | **5,625** | **30,741** |
+| **Total** | **41,406** | **5,701** | **30,783** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -794,6 +794,10 @@ The [archived land regulation register](natural-gas-storage-and-pipelines/land-r
 
 The [Act respecting natural gas storage and natural gas and oil pipelines register](natural-gas-storage-and-pipelines/README.md) accounts for all 301 numbered sections.
 
-The project has **36,751** partial models in total.
+The [Petroleum Products Act register](petroleum-products/README.md) accounts for all 118 numbered sections.
+
+The [low-carbon fuel content regulation register](petroleum-products/low-carbon-content-regulation.md) records 15 checked partial section models.
+
+The project has **36,808** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

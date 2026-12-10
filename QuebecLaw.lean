@@ -1850,3 +1850,6 @@ import QuebecLaw.NaturalGasStorageAndPipelines.Provisions102To151
 import QuebecLaw.NaturalGasStorageAndPipelines.Provisions152To201
 import QuebecLaw.NaturalGasStorageAndPipelines.Provisions202To251
 import QuebecLaw.NaturalGasStorageAndPipelines.Provisions252To301
+import QuebecLaw.PetroleumProducts.Provisions001To059
+import QuebecLaw.PetroleumProducts.Provisions060To118
+import QuebecLaw.PetroleumProducts.LowCarbonRegulation

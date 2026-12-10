@@ -1835,4 +1835,7 @@ roots = [
   "QuebecLaw.NaturalGasStorageAndPipelines.Provisions152To201Examples",
   "QuebecLaw.NaturalGasStorageAndPipelines.Provisions202To251Examples",
   "QuebecLaw.NaturalGasStorageAndPipelines.Provisions252To301Examples",
+  "QuebecLaw.PetroleumProducts.Provisions001To059Examples",
+  "QuebecLaw.PetroleumProducts.Provisions060To118Examples",
+  "QuebecLaw.PetroleumProducts.LowCarbonRegulationExamples",
 ]
