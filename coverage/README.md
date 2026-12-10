@@ -143,6 +143,8 @@ The three archived automobile insurance regulations account for 110 numbered ent
 
 The Consumer Protection Act register accounts for all 647 numbered entries, including eight replacements, three integrated amendments, two omissions and one provision that ceased to have effect. It also records one checked partial repeal schedule model and 15 repealed schedules.
 
-The project has **14,676** partial models in total.
+The access and privacy register has three checked partial statutory schedule models. [Schedule coverage](access-and-privacy/schedules.md)
+
+The project has **14,679** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

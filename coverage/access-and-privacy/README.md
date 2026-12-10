@@ -20,4 +20,4 @@ The April 2, 2026 [French](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2
 | [Disclosure agreements](disclosure-agreements.md), ss. 68–68.1 | 2 | 1 | 1 |
 | **Total** | **110 / 269** | **106** | **4** |
 
-Other numbered entries and all three schedules await review. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.
+The [statutory schedules](schedules.md) have three checked partial models. Other numbered entries await review. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.

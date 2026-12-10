@@ -941,3 +941,4 @@ import QuebecLaw.AccessAndPrivacy.DisclosureWithoutConsent
 import QuebecLaw.AccessAndPrivacy.InterBodyCommunications
 import QuebecLaw.AccessAndPrivacy.AuthorizedCommunications
 import QuebecLaw.AccessAndPrivacy.DisclosureAgreements
+import QuebecLaw.AccessAndPrivacy.Schedules
