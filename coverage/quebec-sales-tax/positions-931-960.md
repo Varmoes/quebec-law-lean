@@ -1,0 +1,38 @@
+# Québec sales tax Act archive positions 931–960
+
+[Chapter coverage](README.md) · [Lean models](../../QuebecLaw/QuebecSalesTax/Provisions931To960.lean) · [Checked examples](../../QuebecLaw/QuebecSalesTax/Provisions931To960Examples.lean)
+
+Both archived editions are dated January 1, 2026. Section 350.0.5 has different publisher dates in the two editions. The model uses the discretionary authority expressed in both. No entry carries a nested commencement marker. The models require verification of the applicable version, classifications and underlying facts. Independent legal review remains open.
+
+| Provision | Status | Publisher dates FR / EN | XML IDs FR / EN | Modeled scope and remaining work |
+| --- | --- | --- | --- | --- |
+| T-0.1, s. 350.0.2 | Partial | `20251028` / `20251028` | `176044` / `174095` | `reportingInstitution`. Financial institution and registration gates plus the prorated $2 million threshold. Verify the prescribed exclusions and underlying income calculation. |
+| T-0.1, s. 350.0.3 | Partial | `20220608` / `20220608` | `176045` / `174096` | `informationReturnOnTime`. Prescribed return and six-month deadline. Compute the calendar date and verify the required content. |
+| T-0.1, s. 350.0.4 | Partial | `20121207` / `20121207` | `176046` / `174097` | `reportingEstimateRequired`. Reasonable estimate for a non-actual amount that cannot reasonably be ascertained by the deadline. Verify the estimate and Ministerial relief. |
+| T-0.1, s. 350.0.5 | Partial | `20220608` / `20121207` | `176047` / `174098` | `reportingReliefAvailable`. Common discretionary power to exempt prescribed information or allow estimates of actual amounts. Reconcile the differing publisher dates. |
+| T-0.1, s. 350.1 | Partial | `20130101` / `20130101` | `174955` / `173006` | `couponDefinition`, `couponTaxFraction`. Excludes gift certificates and barter units and preserves the exact tax fraction. Verify instrument classification. |
+| T-0.1, s. 350.2 | Partial | `19990401` / `19990401` | `174956` / `173007` | `reimbursableCouponTax`. Collectible tax, deemed collection and recipient payable amount. Verify expected redemption and the section 425 limit. |
+| T-0.1, s. 350.3 | Partial | `19990401` / `19990401` | `174957` / `173008` | `nonReimbursableCouponRefund`. Partial cash treatment and tax fraction refund. Verify the mandatory reduction branch and link the incorporated section 350.2 consequences. |
+| T-0.1, s. 350.4 | Partial | `20011220` / `20011220` | `174958` / `173009` | `reducedCouponConsideration`. Subtracts discount or exchange value when the section 350.2 rules do not apply. Verify the exchange or reduction right. |
+| T-0.1, s. 350.5 | Partial | `20151021` / `20151021` | `174959` / `173010` | `thirdPartyCouponRefund`. Registered redeemer’s refund with section 449 and prescribed-registration exclusions. Model the consideration and financial-service deeming rules. |
+| T-0.1, s. 350.6 | Partial | `20130101` / `20130101` | `174960` / `173011` | `supplierRebateRefund`. Supplier’s tax fraction refund. Formalize the recipient’s deemed supply and collected tax calculation. |
+| T-0.1, s. 350.7 | Partial | `19990401` / `19990401` | `174961` / `173012` | `giftCertificateIssueDeemedNotSupply`, `giftCertificateDeemedMoney`. Issuance and tender deeming rules. Verify a payment is a qualifying gift certificate. |
+| T-0.1, s. 350.7.1 | Partial | `20011220` / `20011220` | `175660` / `173711` | `barterExchangeNetwork`. Written agreement, usable credits and one administrator. Formalize the member and account relationships. |
+| T-0.1, s. 350.7.2 | Partial | `20011220` / `20011220` | `175661` / `173712` | `barterDesignationApplication`. Administrator’s application in prescribed form and manner. Verify the applicable form and information. |
+| T-0.1, s. 350.7.3 | Partial | `20011220` / `20011220` | `175662` / `173713` | `barterDesignationNoticeRequired`. Notice duty after designation. Verify written notice and the effective date. |
+| T-0.1, s. 350.7.4 | Partial | `20011220` / `20011220` | `175663` / `173714` | `barterMemberNoticeRequired`. Administrator’s member notification duty. Verify written form, effective date and reasonable time. |
+| T-0.1, s. 350.7.5 | Partial | `20011220` / `20011220` | `175664` / `173715` | `designatedBarterUnitConsiderationNil`. Nil deemed consideration during an effective designation. Verify the network and value exchanged. |
+| T-0.1, s. 350.7.6 | Partial | `20011220` / `20011220` | `175665` / `173716` | `barterActivityNotFinancialService`. All four categories of non-financial-service activity. Verify the relevant account and service classification. |
+| T-0.1, s. 350.8 | Partial | `20011220` / `20011220` | `174962` / `173013` | `issuerDistributor`. Four distributor routes. Formalize gaming machine, issuer and qualifying supply classifications. |
+| T-0.1, s. 350.9 | Partial | `19990401` / `19990401` | `174963` / `173014` | `distributorTaxDeemedNotPayable`. No-tax deeming in the taxable branch. Model the separate bar on distributor rebates. |
+| T-0.1, s. 350.10 | Partial | `19990401` / `19990401` | `174964` / `173015` | `distributorSupplyAttributedToIssuer`. Attribution for a recipient outside the issuer and distributor routes. Model the other two routes and deemed collection. |
+| T-0.1, s. 350.11 | Partial | `20011220` / `20011220` | `174965` / `173016` | `qualifyingDistributorMachineSupplyDisregarded`. Disregards a distributor’s specified gaming machine supply. Model the remaining service categories. |
+| T-0.1, s. 350.12 | Partial | `19990401` / `19990401` | `174966` / `173017` | `gamingAmountNotConsideration`. Promotional bonuses or prizes and property damage payments. Verify the required link between payment, rights and parties. |
+| T-0.1, s. 350.12.1 | Partial | `20241205` / `20241205` | `271601` / `271610` | `cryptoassetDefinition`. Digital value at a public ledger address and prescribed-property exclusion. Model mining activities, groups, operators and payments. |
+| T-0.1, s. 350.12.2 | Partial | `20241205` / `20241205` | `271602` / `271611` | `miningAcquisitionDeemedNonCommercial`. Acquisitions and importation for mining use, with the statutory exception. Verify the extent of mining use. |
+| T-0.1, s. 350.12.3 | Partial | `20241205` / `20241205` | `271603` / `271612` | `miningUseDeemedNonCommercial`. Non-commercial deeming of mining consumption, use and supply. Verify the section 350.12.5 exception. |
+| T-0.1, s. 350.12.4 | Partial | `20241205` / `20241205` | `271604` / `271613` | `miningActivityAndPaymentDeemedNotSupplies`. Deems activity and payment outside supplies. Model the separate input tax refund restriction. |
+| T-0.1, s. 350.12.5 | Partial | `20241205` / `20241205` | `271605` / `271614` | `miningException`. Known customer, operator exclusion and downstream requirements for a non-resident non-arm’s-length customer. Verify every downstream supply and recipient. |
+| T-0.1, s. 350.13 | Partial | `19990401` / `19990401` | `174967` / `173018` | `passThroughSupply`. Taxable supply of goods or service for matching upstream consideration. Model the original supplier and ultimate recipient relationships. |
+| T-0.1, s. 350.14 | Partial | `19990401` / `19990401` | `174968` / `173019` | `buyerDesignationApplication`. Application form, qualifying ordinary supplies, direct delivery or service and direct payment. Verify each underlying transaction. |
+| T-0.1, s. 350.15 | Partial | `19990401` / `19990401` | `174969` / `173020` | `buyerDesignationNoticeRequired`. Written notification required upon designation. Verify Ministerial conditions, the date and notification particulars. |
