@@ -397,12 +397,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Gas, Water and Electricity Companies Act | 102 | 7 | 93 |
 | Act respecting the mode of payment for electric and gas service in certain buildings | 27 | 1 | 25 |
 | Act respecting the energy efficiency of electrical or hydrocarbon-fuelled appliances | 22 | 0 | 0 |
-| Act respecting the examination of complaints from customers of electricity distributors | 34 | 0 | 0 |
+| Act respecting the examination of complaints from customers of electricity distributors | 34 | 1 | 32 |
 | Act respecting electrical installations | 56 | 0 | 0 |
 | Act respecting the conservation of energy in buildings | 28 | 0 | 0 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 82 |
 | Master Electricians Act | 70 | 19 | 48 |
-| **Total** | **42,390** | **5,833** | **31,427** |
+| **Total** | **42,390** | **5,834** | **31,459** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -854,6 +854,8 @@ The [Régie mediation rules register](energy-board/mediation-rules.md) records 1
 
 The [Master Electricians Act register](master-electricians/README.md) accounts for all 70 numbered sections.
 
-The project has **37,815** partial models in total.
+The [Act respecting the examination of complaints from customers of electricity distributors register](historical-electricity-complaints/README.md) accounts for all 34 numbered sections.
+
+The project has **37,847** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

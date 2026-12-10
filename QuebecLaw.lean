@@ -1884,3 +1884,4 @@ import QuebecLaw.UtilityCompanies.Provisions052To102
 import QuebecLaw.EconomyInnovationEnergyMinistry.Provisions001To082
 import QuebecLaw.EnergyBoard.MediationRules
 import QuebecLaw.MasterElectricians.Provisions001To070
+import QuebecLaw.HistoricalElectricityComplaints.Provisions001To034
