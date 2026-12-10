@@ -12,9 +12,14 @@ Both June 4, 2025 XML editions of I-13.2.2 contain 360 numbered entries and one 
 | [Investment and governance](investment-and-governance.md), positions 91–120 | 30 | 30 | 0 |
 | [Audits and authorization review](audits-and-authorization-review.md), positions 121–150 | 30 | 30 | 0 |
 | [Authorization review and revocation](authorization-review-and-revocation.md), positions 151–180 | 30 | 29 | 1 |
+| [Guarantee and confidentiality](guarantee-and-confidentiality.md), positions 181–210 | 30 | 17 | 13 |
+| [Premiums and resolution](premiums-and-resolution.md), positions 211–240 | 30 | 26 | 4 |
+| [Cooperative resolution transactions](cooperative-resolution-transactions.md), positions 241–270 | 30 | 30 | 0 |
+| [Reporting and enforcement](reporting-and-enforcement.md), positions 271–300 | 30 | 28 | 2 |
+| [Rulemaking and penalty recovery](rulemaking-and-penalty-recovery.md), positions 301–330 | 30 | 29 | 1 |
 | [Penal proceedings and fund administration](penal-and-fund-administration.md), positions 331–360 | 30 | 25 | 4 |
-| **Total** | **210 / 360** | **170** | **38** |
+| **Total** | **360 / 360** | **300** | **58** |
 
 The numbered register also records section 20’s conflicting French replacement and English repeal notices and one section that ceased to have effect. The [repeal schedule](repeal-schedule.md) has a checked partial model.
 
-No regulation chapter under I-13.2.2 appears in the local bilingual XML export. The related instrument inventory remains to be reconciled.
+No regulation chapter under I-13.2.2 appears in the local bilingual XML export. The [regulation inventory](regulations.md) records five AMF-listed regulations and their original Gazette source leads.

@@ -1043,4 +1043,9 @@ roots = [
   "QuebecLaw.DepositProtection.AuditsAndAuthorizationReviewExamples",
   "QuebecLaw.DepositProtection.AuthorizationReviewAndRevocationExamples",
   "QuebecLaw.DepositProtection.PenalAndFundAdministrationExamples",
+  "QuebecLaw.DepositProtection.GuaranteeAndConfidentialityExamples",
+  "QuebecLaw.DepositProtection.PremiumsAndResolutionExamples",
+  "QuebecLaw.DepositProtection.CooperativeResolutionTransactionsExamples",
+  "QuebecLaw.DepositProtection.ReportingAndEnforcementExamples",
+  "QuebecLaw.DepositProtection.RulemakingAndPenaltyRecoveryExamples",
 ]

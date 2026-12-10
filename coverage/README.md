@@ -99,8 +99,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
 | Securities Act | 645 | 172 | 369 |
 | Derivatives Act | 274 | 10 | 216 |
-| Deposit Institutions and Deposit Protection Act | 360 | 38 | 170 |
-| **Total** | **16,289** | **1,402** | **13,109** |
+| Deposit Institutions and Deposit Protection Act | 360 | 58 | 300 |
+| **Total** | **16,289** | **1,422** | **13,239** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -182,8 +182,8 @@ The Derivatives Act register accounts for all 274 numbered entries and includes 
 
 The derivatives regulation register includes 59 checked partial models from the original customer-clearing regulation and two amendments. [Regulation coverage](derivatives/regulations.md)
 
-The Deposit Institutions and Deposit Protection Act register includes a checked partial repeal schedule model. [Schedule coverage](deposit-protection/repeal-schedule.md)
+The Deposit Institutions and Deposit Protection Act register accounts for all 360 numbered entries and includes a checked partial repeal schedule model. [Schedule coverage](deposit-protection/repeal-schedule.md)
 
-The project has **16,821** partial models in total.
+The project has **16,951** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
