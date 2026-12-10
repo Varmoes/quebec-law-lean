@@ -1841,3 +1841,5 @@ import QuebecLaw.HistoricalMiningAct.Provisions181To240
 import QuebecLaw.HistoricalMiningAct.Provisions241To300
 import QuebecLaw.HistoricalMiningAct.Provisions301To356
 import QuebecLaw.HistoricalPetroleumProductsTrade.Provisions001To045
+import QuebecLaw.PetroleumExplorationCessation.Provisions001To039
+import QuebecLaw.PetroleumExplorationCessation.Provisions040To078

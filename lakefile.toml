@@ -1826,4 +1826,6 @@ roots = [
   "QuebecLaw.HistoricalMiningAct.Provisions241To300Examples",
   "QuebecLaw.HistoricalMiningAct.Provisions301To356Examples",
   "QuebecLaw.HistoricalPetroleumProductsTrade.Provisions001To045Examples",
+  "QuebecLaw.PetroleumExplorationCessation.Provisions001To039Examples",
+  "QuebecLaw.PetroleumExplorationCessation.Provisions040To078Examples",
 ]
