@@ -910,8 +910,8 @@ The [Act respecting emergency communication centres register](emergency-communic
 
 The [Fire Safety Act register](fire-safety/README.md) accounts for all 200 numbered sections.
 
-The [fire safety regulation register](fire-safety/regulations.md) records 16 checked partial models across municipal functions and tuition fees, plus one partial fire safety policy appendix model.
+The [fire safety regulation register](fire-safety/regulations.md) records 70 checked partial section models across municipal functions, tuition fees and the training plan, plus one partial fire safety policy appendix model.
 
-The project has **38,865** partial models in total.
+The project has **38,919** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

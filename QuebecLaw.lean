@@ -1920,3 +1920,4 @@ import QuebecLaw.FireSafety.Provisions135To200
 import QuebecLaw.FireSafety.MunicipalFunctions
 import QuebecLaw.FireSafety.TuitionFees
 import QuebecLaw.FireSafety.PolicyPlanAppendix
+import QuebecLaw.FireSafety.TrainingPlanRegulation
