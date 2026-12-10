@@ -19,4 +19,10 @@ The [schedule register](schedules.md) records three checked partial models. Its 
 | [Ballot preparation, polling and identity verification](positions-241-280.md), positions 241–280 | 40 | 40 | 0 | 0 |
 | [Ballot counting, election declarations and recounts](positions-281-320.md), positions 281–320 | 40 | 39 | 1 | 0 |
 | [Recounts, campaign conduct and election contests](positions-321-360.md), positions 321–360 | 40 | 40 | 0 | 0 |
-| **Total** | **360 / 1093** | **348** | **8** | **4** |
+| [Council disqualification, provisional incapacity and term transitions](positions-361-400.md), positions 361–400 | 40 | 39 | 1 | 0 |
+| [Council vacancies, election leave and pecuniary interests](positions-401-440.md), positions 401–440 | 40 | 37 | 3 | 0 |
+| [Municipal political financing, authorization and officers](positions-441-480.md), positions 441–480 | 40 | 33 | 7 | 0 |
+| [Political authorization, party mergers and contributions](positions-481-520.md), positions 481–520 | 40 | 38 | 2 | 0 |
+| [Contributions, financing and election expenses](positions-521-560.md), positions 521–560 | 40 | 38 | 1 | 1 |
+| [Election expenses, reimbursement and financial reporting](positions-561-600.md), positions 561–600 | 40 | 40 | 0 | 0 |
+| **Total** | **600 / 1093** | **573** | **22** | **5** |
