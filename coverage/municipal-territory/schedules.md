@@ -1,6 +1,6 @@
 # Warden-election adaptations and repeal schedules
 
-The January 1, 2026 French and English editions of O-9 contain two paired schedule records. Both have partial models. Schedule I modifies provisions of the *Act respecting elections and referendums in municipalities*, E-2.2, for the warden election under O-9 §210.29.2. The table maps all 34 schedule items and identifies the selected modeled rules. Consolidated application of each adaptation to the relevant version of E-2.2 and legal review remain open.
+The January 1, 2026 French and English editions of O-9 contain two paired schedule records. Both have partial models. Schedule I modifies provisions of the *Act respecting elections and referendums in municipalities*, E-2.2, for the warden election under O-9 §210.29.2. The [municipal elections wiki](../municipal-elections/README.md) tracks the base Act. The table maps all 34 schedule items and identifies the selected modeled rules. Consolidated application of each adaptation to the relevant version of E-2.2 and legal review remain open.
 
 [Lean models](../../QuebecLaw/MunicipalTerritory/Schedules.lean) · [Checked examples](../../QuebecLaw/MunicipalTerritory/SchedulesExamples.lean) · [French O-9](https://www.legisquebec.gouv.qc.ca/fr/document/lc/O-9) · [English O-9](https://www.legisquebec.gouv.qc.ca/en/document/cs/O-9) · [English E-2.2](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-2.2)
 

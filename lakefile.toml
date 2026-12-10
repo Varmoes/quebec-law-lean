@@ -1453,4 +1453,10 @@ roots = [
   "QuebecLaw.MunicipalElections.Provisions481To520Examples",
   "QuebecLaw.MunicipalElections.Provisions521To560Examples",
   "QuebecLaw.MunicipalElections.Provisions561To600Examples",
+  "QuebecLaw.MunicipalElections.Provisions601To640Examples",
+  "QuebecLaw.MunicipalElections.Provisions641To680Examples",
+  "QuebecLaw.MunicipalElections.Provisions681To720Examples",
+  "QuebecLaw.MunicipalElections.Provisions721To760Examples",
+  "QuebecLaw.MunicipalElections.Provisions761To800Examples",
+  "QuebecLaw.MunicipalElections.Provisions801To840Examples",
 ]

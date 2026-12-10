@@ -25,4 +25,10 @@ The [schedule register](schedules.md) records three checked partial models. Its 
 | [Political authorization, party mergers and contributions](positions-481-520.md), positions 481–520 | 40 | 38 | 2 | 0 |
 | [Contributions, financing and election expenses](positions-521-560.md), positions 521–560 | 40 | 38 | 1 | 1 |
 | [Election expenses, reimbursement and financial reporting](positions-561-600.md), positions 561–600 | 40 | 40 | 0 | 0 |
-| **Total** | **600 / 1093** | **573** | **22** | **5** |
+| [Campaign returns, leadership financing and attendance consequences](positions-601-640.md), positions 601–640 | 40 | 40 | 0 | 0 |
+| [Private intervenors and referendum qualification](positions-641-680.md), positions 641–680 | 40 | 39 | 1 | 0 |
+| [Municipal referendum lists and registration](positions-681-720.md), positions 681–720 | 40 | 40 | 0 | 0 |
+| [Referendum administration, tariffs and offences](positions-721-760.md), positions 721–760 | 40 | 38 | 2 | 0 |
+| [Referendum and election financing offences](positions-761-800.md), positions 761–800 | 40 | 40 | 0 | 0 |
+| [Offences, fines and prosecution](positions-801-840.md), positions 801–840 | 40 | 35 | 5 | 0 |
+| **Total** | **840 / 1093** | **805** | **30** | **5** |
