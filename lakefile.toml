@@ -1024,4 +1024,7 @@ roots = [
   "QuebecLaw.Securities.AccessAndExtraProvincialDelegationExamples",
   "QuebecLaw.Securities.RecognitionAndDecisionProcedureExamples",
   "QuebecLaw.Securities.ReviewAndFinalRulesExamples",
+  "QuebecLaw.Derivatives.MarketScopeAndRecognitionExamples",
+  "QuebecLaw.Derivatives.MarketOversightAndRegistrationExamples",
+  "QuebecLaw.Derivatives.RulemakingAndTransitionExamples",
 ]

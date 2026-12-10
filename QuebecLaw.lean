@@ -1039,3 +1039,6 @@ import QuebecLaw.Securities.SanctionsRecoveryAndAuthority
 import QuebecLaw.Securities.AccessAndExtraProvincialDelegation
 import QuebecLaw.Securities.RecognitionAndDecisionProcedure
 import QuebecLaw.Securities.ReviewAndFinalRules
+import QuebecLaw.Derivatives.MarketScopeAndRecognition
+import QuebecLaw.Derivatives.MarketOversightAndRegistration
+import QuebecLaw.Derivatives.RulemakingAndTransition

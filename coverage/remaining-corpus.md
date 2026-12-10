@@ -66,6 +66,7 @@
 | Credit Assessment Agents Act | Partial Lean models | The [credit assessment wiki](credit-assessment/README.md) accounts for all 116 numbered entries. The [related instruments register](credit-assessment/regulations.md) tracks the regulations, commencement and costs orders, and initial designations. Applicable versions remain open. |
 | Act respecting the regulation of the financial sector | Partial Lean models | The [financial sector wiki](financial-sector/README.md) accounts for all 938 numbered entries and all four schedule entries. The [regulation inventory](financial-sector/regulations.md) tracks six AMF-listed instruments absent from the export. Applicable versions remain open. |
 | Securities Act | Partial Lean models | The [securities wiki](securities/README.md) accounts for all 645 numbered entries and the repeal schedule. [Related instrument inventory](securities/regulations.md) |
+| Derivatives Act | Partial Lean models | The [derivatives wiki](derivatives/README.md) records 134 of 274 numbered entries and the repeal schedule. [Regulation inventory](derivatives/regulations.md) |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
