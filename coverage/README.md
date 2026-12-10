@@ -850,6 +850,8 @@ The [Gas, Water and Electricity Companies Act register](utility-companies/README
 
 The [Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie register](economy-innovation-energy-ministry/README.md) accounts for all 82 numbered sections.
 
-The project has **37,752** partial models in total.
+The [Régie mediation rules register](energy-board/mediation-rules.md) records 15 checked partial section models.
+
+The project has **37,767** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

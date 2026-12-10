@@ -1882,3 +1882,4 @@ import QuebecLaw.ElectricAndGasPayment.Schedules
 import QuebecLaw.UtilityCompanies.Provisions001To051
 import QuebecLaw.UtilityCompanies.Provisions052To102
 import QuebecLaw.EconomyInnovationEnergyMinistry.Provisions001To082
+import QuebecLaw.EnergyBoard.MediationRules
