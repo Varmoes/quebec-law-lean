@@ -127,8 +127,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the acquisition of farm land by non-residents | 46 | 1 | 43 |
 | Act respecting the land regime in the James Bay and New Québec territories | 279 | 0 | 277 |
 | Act respecting Cree, Inuit and Naskapi Native persons | 67 | 4 | 61 |
-| Act respecting the Cree Nation Government | 145 | 0 | 0 |
-| **Total** | **22,299** | **2,315** | **17,863** |
+| Act respecting the Cree Nation Government | 145 | 11 | 132 |
+| **Total** | **22,299** | **2,326** | **17,995** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -266,6 +266,8 @@ The [James Bay and New Québec land regime register](james-bay-land-regime/READM
 
 The [beneficiaries register](james-bay-beneficiaries/README.md) accounts for all 67 numbered entries and includes a checked partial repeal schedule model.
 
-The project has **22,761** partial models in total.
+The [Cree Nation Government register](cree-nation-government/README.md) accounts for all 145 numbered entries and includes checked partial models for both schedules.
+
+The project has **22,895** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

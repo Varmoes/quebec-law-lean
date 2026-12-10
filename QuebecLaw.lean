@@ -1303,3 +1303,8 @@ import QuebecLaw.JamesBayLandRegime.Provisions226To279
 import QuebecLaw.JamesBayBeneficiaries.RepealSchedule
 import QuebecLaw.JamesBayBeneficiaries.Provisions001To034
 import QuebecLaw.JamesBayBeneficiaries.Provisions035To067
+import QuebecLaw.CreeNationGovernment.Provisions001To037
+import QuebecLaw.CreeNationGovernment.Provisions038To074
+import QuebecLaw.CreeNationGovernment.Provisions075To111
+import QuebecLaw.CreeNationGovernment.Provisions112To145
+import QuebecLaw.CreeNationGovernment.Schedules
