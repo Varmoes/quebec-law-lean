@@ -1650,3 +1650,6 @@ import QuebecLaw.RemuneratedPassengerTransport.Provisions109To162
 import QuebecLaw.RemuneratedPassengerTransport.Provisions163To216
 import QuebecLaw.RemuneratedPassengerTransport.Provisions217To270
 import QuebecLaw.RemuneratedPassengerTransport.Provisions271To323
+import QuebecLaw.HistoricalTaxiServices.Schedules
+import QuebecLaw.HistoricalTaxiTransport.Schedules
+import QuebecLaw.HistoricalTaxiServices.PrivateTaxiTariffs

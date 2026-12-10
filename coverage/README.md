@@ -542,6 +542,6 @@ The [Act respecting owners, operators and drivers of heavy vehicles register](he
 
 The [Act respecting remunerated passenger transportation by automobile register](remunerated-passenger-transport/README.md) accounts for all 323 numbered sections.
 
-The project has **31,298** partial models in total.
+The project has **31,309** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
