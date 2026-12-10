@@ -106,6 +106,10 @@
 | Municipal Officers Dismissal Act | Partial Lean models | The [coverage wiki](municipal-officer-dismissal/README.md) accounts for all 13 numbered sections. Applicable versions remain open. |
 | Municipal Franchises Act | Partial Lean models | The [coverage wiki](municipal-franchises/README.md) accounts for all 5 numbered sections. Applicable versions remain open. |
 | Act respecting municipal bribery and corruption | Partial Lean models | The [coverage wiki](municipal-bribery/README.md) accounts for all 30 numbered sections. Applicable versions remain open. |
+| Act respecting municipal debts and loans | Indexed | The [coverage wiki](municipal-debts/README.md) links the bilingual inventory of 68 numbered entries. Modeling and applicability remain open. |
+| Act respecting municipal regulation of public buildings | Indexed | The [coverage wiki](municipal-public-buildings/README.md) links the bilingual inventory of 8 numbered entries. Modeling and applicability remain open. |
+| Act respecting municipal organization of certain territories | Indexed | The [coverage wiki](municipal-territory-special/README.md) links the bilingual inventory of 22 numbered entries. Modeling and applicability remain open. |
+| Act to promote the regrouping of municipalities | Indexed | The [coverage wiki](municipal-regrouping/README.md) links the bilingual inventory of 29 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
 | James Bay Region Development Act | Partial Lean models | The [regional development wiki](james-bay-development/README.md) accounts for 83 numbered sections and two schedules. Historical applicability remains open. |

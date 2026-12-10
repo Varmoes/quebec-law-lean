@@ -89,6 +89,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Municipal Officers Dismissal Act](municipal-officer-dismissal/README.md)
 - [Municipal Franchises Act](municipal-franchises/README.md)
 - [Act respecting municipal bribery and corruption](municipal-bribery/README.md)
+- [Act respecting municipal debts and loans](municipal-debts/README.md)
+- [Act respecting municipal regulation of public buildings](municipal-public-buildings/README.md)
+- [Act respecting municipal organization of certain territories](municipal-territory-special/README.md)
+- [Act to promote the regrouping of municipalities](municipal-regrouping/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -198,7 +202,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Officers Dismissal Act | 13 | 0 | 13 |
 | Municipal Franchises Act | 5 | 1 | 3 |
 | Act respecting municipal bribery and corruption | 30 | 0 | 29 |
-| **Total** | **31,549** | **4,510** | **24,113** |
+| Act respecting municipal debts and loans | 68 | 0 | 0 |
+| Act respecting municipal regulation of public buildings | 8 | 0 | 0 |
+| Act respecting municipal organization of certain territories | 22 | 0 | 0 |
+| Act to promote the regrouping of municipalities | 29 | 0 | 0 |
+| **Total** | **31,676** | **4,510** | **24,113** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

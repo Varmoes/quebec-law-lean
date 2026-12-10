@@ -808,3 +808,33 @@ The [F-6 bilingual index](2026-12-08/f-6-articles.csv) records 30 numbered entri
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-6 --chapter-only > /tmp/f-6-articles.csv
 cmp /tmp/f-6-articles.csv inventory/2026-12-08/f-6-articles.csv
 ```
+
+## Municipal loans, buildings, organization and regrouping
+
+The [D-7 bilingual index](2026-12-08/d-7-articles.csv) records 68 numbered entries. The [chapter wiki](../coverage/municipal-debts/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-7 --chapter-only > /tmp/d-7-articles.csv
+cmp /tmp/d-7-articles.csv inventory/2026-12-08/d-7-articles.csv
+```
+
+The [R-18 bilingual index](2026-12-08/r-18-articles.csv) records 8 numbered entries. The [chapter wiki](../coverage/municipal-public-buildings/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-18 --chapter-only > /tmp/r-18-articles.csv
+cmp /tmp/r-18-articles.csv inventory/2026-12-08/r-18-articles.csv
+```
+
+The [O-8 bilingual index](2026-12-08/o-8-articles.csv) records 22 numbered entries. The [chapter wiki](../coverage/municipal-territory-special/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument O-8 --chapter-only > /tmp/o-8-articles.csv
+cmp /tmp/o-8-articles.csv inventory/2026-12-08/o-8-articles.csv
+```
+
+The [R-19 bilingual index](2026-12-08/r-19-articles.csv) records 29 numbered entries. The [chapter wiki](../coverage/municipal-regrouping/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-19 --chapter-only > /tmp/r-19-articles.csv
+cmp /tmp/r-19-articles.csv inventory/2026-12-08/r-19-articles.csv
+```
