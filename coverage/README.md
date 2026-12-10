@@ -58,6 +58,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Cooperatives Act](cooperatives/README.md)
 - [Act respecting the distribution of financial products and services](financial-distribution/README.md)
 - [Act respecting the conservation and development of wildlife](wildlife-conservation/README.md)
+- [Environment Quality Act](environment-quality/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -114,7 +115,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Cooperatives Act | 557 | 71 | 442 |
 | Act respecting the distribution of financial products and services | 689 | 333 | 314 |
 | Act respecting the conservation and development of wildlife | 340 | 34 | 289 |
-| **Total** | **19,943** | **1,959** | **16,170** |
+| Environment Quality Act | 781 | 0 | 0 |
+| **Total** | **20,724** | **1,959** | **16,170** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

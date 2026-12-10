@@ -458,3 +458,14 @@ cmp /tmp/c-61.1-articles.csv inventory/2026-12-08/c-61.1-articles.csv
 ```
 
 The [wildlife conservation coverage wiki](../coverage/wildlife-conservation/README.md) records modeled scope and related instruments.
+
+## Environment Quality Act section inventory
+
+The [bilingual section index](2026-12-08/q-2-articles.csv) lists all 781 numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument Q-2 > /tmp/q-2-articles.csv
+cmp /tmp/q-2-articles.csv inventory/2026-12-08/q-2-articles.csv
+```
+
+See the [environment quality coverage wiki](../coverage/environment-quality/README.md) for models, dispositions and related instruments.
