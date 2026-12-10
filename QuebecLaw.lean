@@ -1008,3 +1008,5 @@ import QuebecLaw.FinancialSector.TribunalAdministrationAndFund
 import QuebecLaw.FinancialSector.TribunalSafeguardsAndAppeals
 import QuebecLaw.FinancialSector.AuthoritySuccessionAndEmployment
 import QuebecLaw.FinancialSector.FinalTransitions
+import QuebecLaw.FinancialSector.TribunalMemberEthics
+import QuebecLaw.FinancialSector.OriginalTribunalTariff
