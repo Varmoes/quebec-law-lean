@@ -379,11 +379,12 @@ def humanResourcesResponseDuty (law : Applicability)
     : Prop :=
   law.verifiedArchivedApplicability ∧ (ministerRequested ∧ coveredHumanResourcesInformation)
 
-/-- G-1.021, s. 62. Models the ordinary trigger for the defence duty. -/
-def personnelDefenceBaseline (law : Applicability)
-    (personnelMember thirdPartyProceeding actInExerciseOfFunctions : Prop)
-    : Prop :=
-  law.verifiedArchivedApplicability ∧ (personnelMember ∧ thirdPartyProceeding ∧ actInExerciseOfFunctions)
+/-- G-1.021, s. 62. Models the defence duty outside penal or criminal proceedings. -/
+def personnelDefenceDuty (law : Applicability)
+    (personnelMember thirdPartyProceeding actInExerciseOfFunctions penalOrCriminalProceeding
+      grossFault separablePersonalFault : Prop) : Prop :=
+  law.verifiedArchivedApplicability ∧ personnelMember ∧ thirdPartyProceeding ∧
+    actInExerciseOfFunctions ∧ ¬ penalOrCriminalProceeding ∧ ¬ grossFault ∧ ¬ separablePersonalFault
 
 /-- G-1.021, s. 63. Models when the incorporated protections extend to a provisional administrator. -/
 def provisionalAdministratorProtection (law : Applicability)
@@ -465,60 +466,60 @@ def practiceStandardsRegulationGate (law : Applicability)
 
 /-- G-1.021, s. 76. Models one required capability of the national filing system. -/
 def filingSystemPublicUserRecords (law : Applicability)
-    (systemEnablesKeepingPublicInstitutionUserRecordsBySanteQuebec : Prop)
+    (commencementVerified systemEnablesKeepingPublicInstitutionUserRecordsBySanteQuebec : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (systemEnablesKeepingPublicInstitutionUserRecordsBySanteQuebec)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (systemEnablesKeepingPublicInstitutionUserRecordsBySanteQuebec)
 
 /-- G-1.021, s. 77. Models mandatory regulatory subject matter. -/
 def filingSystemRegulation (law : Applicability)
-    (regulationDeterminesTermsAndConditionsOfUse : Prop)
+    (commencementVerified regulationDeterminesTermsAndConditionsOfUse : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (regulationDeterminesTermsAndConditionsOfUse)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (regulationDeterminesTermsAndConditionsOfUse)
 
 /-- G-1.021, s. 78. Models the required function of the national user register. -/
 def uniqueUserIdentification (law : Applicability)
-    (userRegisterEnablesUniqueIdentification : Prop)
+    (commencementVerified userRegisterEnablesUniqueIdentification : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (userRegisterEnablesUniqueIdentification)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (userRegisterEnablesUniqueIdentification)
 
 /-- G-1.021, s. 79. Models notices to Commission and Minister for incidents risking serious injury. -/
 def confidentialityIncidentNotice (law : Applicability)
-    (seriousInjuryRisk notifiedCommission notifiedMinister : Prop)
+    (commencementVerified seriousInjuryRisk notifiedCommission notifiedMinister : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (seriousInjuryRisk → notifiedCommission ∧ notifiedMinister)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (seriousInjuryRisk → notifiedCommission ∧ notifiedMinister)
 
 /-- G-1.021, s. 80. Models three required considerations in assessing injury risk. -/
 def confidentialityRiskFactors (law : Applicability)
-    (consideredSensitivity consideredAnticipatedConsequences consideredLikelihoodOfInjuriousUse : Prop)
+    (commencementVerified consideredSensitivity consideredAnticipatedConsequences consideredLikelihoodOfInjuriousUse : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (consideredSensitivity ∧ consideredAnticipatedConsequences ∧ consideredLikelihoodOfInjuriousUse)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (consideredSensitivity ∧ consideredAnticipatedConsequences ∧ consideredLikelihoodOfInjuriousUse)
 
 /-- G-1.021, s. 81. Models transmission of a register copy at Commission request. -/
 def incidentRegisterDisclosure (law : Applicability)
-    (commissionRequested copySentToCommission : Prop)
+    (commencementVerified commissionRequested copySentToCommission : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (commissionRequested → copySentToCommission)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (commissionRequested → copySentToCommission)
 
 /-- G-1.021, s. 82. Models direct or delegated operations management. -/
 def filingOperationsAssignment (law : Applicability)
-    (managedBySanteQuebec entrustedToManager : Prop)
+    (commencementVerified managedBySanteQuebec entrustedToManager : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (managedBySanteQuebec ∨ entrustedToManager)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (managedBySanteQuebec ∨ entrustedToManager)
 
 /-- G-1.021, s. 83. Models predicates for a compliance verification demand. -/
 def operationsManagerDemandGate (law : Applicability)
-    (issuedBySanteQuebecOrDesignee formalDemandNotified reasonableTime specifiedComplianceEvidence : Prop)
+    (commencementVerified issuedBySanteQuebecOrDesignee formalDemandNotified reasonableTime specifiedComplianceEvidence : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (issuedBySanteQuebecOrDesignee ∧ formalDemandNotified ∧ reasonableTime ∧ specifiedComplianceEvidence)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (issuedBySanteQuebecOrDesignee ∧ formalDemandNotified ∧ reasonableTime ∧ specifiedComplianceEvidence)
 
 /-- G-1.021, s. 84. Models eligible requester and necessity of register information. -/
 def registerInformationDemandGate (law : Applicability)
-    (requestBySanteQuebecOrEntrustedRegisterManager necessaryForRegisterOrIdentification : Prop)
+    (commencementVerified requestBySanteQuebecOrEntrustedRegisterManager necessaryForRegisterOrIdentification : Prop)
     : Prop :=
-  law.verifiedArchivedApplicability ∧ (requestBySanteQuebecOrEntrustedRegisterManager ∧ necessaryForRegisterOrIdentification)
+  law.verifiedArchivedApplicability ∧ commencementVerified ∧ (requestBySanteQuebecOrEntrustedRegisterManager ∧ necessaryForRegisterOrIdentification)
 
-/-- G-1.021, s. 85. Models two beneficiary categories of the maintenance duty. -/
-def sharedNetworkCoveredInstitutions (law : Applicability)
+/-- G-1.021, s. 85. Models two beneficiary categories for the strategic reserve. -/
+def strategicReserveCoveredInstitutions (law : Applicability)
     (publicInstitution privateInstitutionUnderAgreement : Prop)
     : Prop :=
   law.verifiedArchivedApplicability ∧ (publicInstitution ∨ privateInstitutionUnderAgreement)
