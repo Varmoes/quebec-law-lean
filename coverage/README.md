@@ -86,6 +86,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Municipal Aid Prohibition Act](municipal-aid-prohibition/README.md)
 - [Municipal Works Act](municipal-works/README.md)
 - [Act respecting monetary administrative penalties in municipal matters](municipal-administrative-penalties/README.md)
+- [Municipal Officers Dismissal Act](municipal-officer-dismissal/README.md)
+- [Municipal Franchises Act](municipal-franchises/README.md)
+- [Act respecting municipal bribery and corruption](municipal-bribery/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -192,7 +195,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Aid Prohibition Act | 3 | 0 | 0 |
 | Municipal Works Act | 8 | 0 | 0 |
 | Act respecting monetary administrative penalties in municipal matters | 11 | 0 | 0 |
-| **Total** | **31,501** | **4,509** | **24,048** |
+| Municipal Officers Dismissal Act | 13 | 0 | 0 |
+| Municipal Franchises Act | 5 | 0 | 0 |
+| Act respecting municipal bribery and corruption | 30 | 0 | 0 |
+| **Total** | **31,549** | **4,509** | **24,048** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

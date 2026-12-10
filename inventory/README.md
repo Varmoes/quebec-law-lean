@@ -785,3 +785,26 @@ The [S-2.01 bilingual index](2026-12-08/s-2.01-articles.csv) records 11 numbered
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-2.01 --chapter-only > /tmp/s-2.01-articles.csv
 cmp /tmp/s-2.01-articles.csv inventory/2026-12-08/s-2.01-articles.csv
 ```
+
+## Municipal dismissals, franchises and corruption
+
+The [D-6 bilingual index](2026-12-08/d-6-articles.csv) records 13 numbered entries. The [chapter wiki](../coverage/municipal-officer-dismissal/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-6 --chapter-only > /tmp/d-6-articles.csv
+cmp /tmp/d-6-articles.csv inventory/2026-12-08/d-6-articles.csv
+```
+
+The [C-49 bilingual index](2026-12-08/c-49-articles.csv) records 5 numbered entries. The [chapter wiki](../coverage/municipal-franchises/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-49 --chapter-only > /tmp/c-49-articles.csv
+cmp /tmp/c-49-articles.csv inventory/2026-12-08/c-49-articles.csv
+```
+
+The [F-6 bilingual index](2026-12-08/f-6-articles.csv) records 30 numbered entries. The [chapter wiki](../coverage/municipal-bribery/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-6 --chapter-only > /tmp/f-6-articles.csv
+cmp /tmp/f-6-articles.csv inventory/2026-12-08/f-6-articles.csv
+```
