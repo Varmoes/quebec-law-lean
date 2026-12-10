@@ -1720,4 +1720,7 @@ roots = [
   "QuebecLaw.EnvironmentalEnforcement.Provisions001To049Examples",
   "QuebecLaw.EnvironmentalEnforcement.Provisions050To098Examples",
   "QuebecLaw.BuildingsEnvironmentalPerformance.Provisions001To032Examples",
+  "QuebecLaw.WaterGovernance.SchedulesExamples",
+  "QuebecLaw.DamSafety.SchedulesExamples",
+  "QuebecLaw.Watercourses.SchedulesExamples",
 ]

@@ -626,6 +626,6 @@ The [Act respecting certain measures enabling the enforcement of environmental a
 
 The [Act respecting the environmental performance of buildings register](buildings-environmental-performance/README.md) accounts for all 32 numbered sections.
 
-The project has **33,673** partial models in total.
+The project has **33,677** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
