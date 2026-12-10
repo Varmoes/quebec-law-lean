@@ -850,4 +850,6 @@ roots = [
   "QuebecLaw.HighwaySafety.WeighScaleApprovalsExamples",
   "QuebecLaw.HighwaySafety.HistoricalMobilityAidPilotExamples",
   "QuebecLaw.HighwaySafety.HistoricalBicycleRacksAndPhotoRadarExamples",
+  "QuebecLaw.HighwaySafety.HistoricalLowSpeedAccessExamples",
+  "QuebecLaw.HighwaySafety.LaterLowSpeedAccessExamples",
 ]

@@ -865,3 +865,5 @@ import QuebecLaw.HighwaySafety.ReservedLaneStopping
 import QuebecLaw.HighwaySafety.WeighScaleApprovals
 import QuebecLaw.HighwaySafety.HistoricalMobilityAidPilot
 import QuebecLaw.HighwaySafety.HistoricalBicycleRacksAndPhotoRadar
+import QuebecLaw.HighwaySafety.HistoricalLowSpeedAccess
+import QuebecLaw.HighwaySafety.LaterLowSpeedAccess

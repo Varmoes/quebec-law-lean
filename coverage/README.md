@@ -129,8 +129,8 @@ The former notarial regulation adds one checked numbered partial model and 46 ch
 
 The Highway Safety Code register accounts for all 1,251 numbered entries and has one checked partial repeal schedule model. The numbered entries include six replacements, eight provisions marked not in force, nine integrated amendments and four omissions.
 
-Eleven archived Highway Safety Code regulations add 98 checked numbered partial models and six checked partial schedule models. [Regulation inventory](highway-safety/regulations.md)
+Thirteen archived Highway Safety Code regulations add 138 checked numbered partial models and 12 checked partial schedule models. [Regulation inventory](highway-safety/regulations.md)
 
-The project has **13,366** partial models in total.
+The project has **13,412** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

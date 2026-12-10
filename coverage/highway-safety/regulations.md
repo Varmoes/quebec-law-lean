@@ -7,8 +7,8 @@ The December 8, 2026 export contains 21 regulation chapters filed under C-24.2, 
 | Instrument | Scope | Numbered entries FR / EN | Schedules FR / EN | Archive chapter status |
 |---|---|---|---|---|
 | C-24.2, r. 0.1.2 | [Former order on motorcycle or moped lookalikes](equipment-orders.md) | 4 / 4 | 0 / 0 | Revoked in chapter notice |
-| C-24.2, r. 0.2 | Former order on low-speed vehicles | 21 / 21 | 3 / 3 | Revoked in chapter notice |
-| C-24.2, r. 0.2.1 | Later former order on low-speed vehicles | 20 / 20 | 3 / 3 | Revoked in chapter notice |
+| C-24.2, r. 0.2 | [Former order on low-speed vehicles](historical-low-speed-access.md) | 21 / 21 | 3 / 3 | Revoked in chapter notice |
+| C-24.2, r. 0.2.1 | [Later former order on low-speed vehicles](later-low-speed-access.md) | 20 / 20 | 3 / 3 | Revoked in chapter notice |
 | C-24.2, r. 1.001 | [Detection systems](detection-system-administration.md) | 6 / 6 | 0 / 0 | In force flag in archive |
 | C-24.2, r. 3.01 | [Breath screening devices](equipment-orders.md) | 3 / 3 | 0 / 0 | No chapter status marker |
 | C-24.2, r. 4 | [Weigh scales](weigh-scale-approvals.md) | 20 / 20 | 6 / 6 | Title lists say revoked. XML has no chapter revocation marker. |
@@ -28,4 +28,4 @@ The December 8, 2026 export contains 21 regulation chapters filed under C-24.2, 
 | C-24.2, r. 39.1.1 | [Former motorized mobility aid pilot](historical-mobility-aid-pilot.md) | 33 / 33 | 0 / 0 | Revoked in chapter notice |
 | C-24.2, r. 39.2 | Former low-speed vehicle pilot | 32 / 32 | 2 / 2 | Revoked in chapter notice |
 
-Eleven chapters have provision-level coverage. They account for 107 numbered entries and seven schedules across the bilingual archive. Of these, 98 numbered entries and six schedules have checked partial models.
+Thirteen chapters have provision-level coverage. They account for 148 numbered entries and 13 schedules across the bilingual archive. Of these, 138 numbered entries and 12 schedules have checked partial models.
