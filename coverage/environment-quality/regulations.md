@@ -18,3 +18,5 @@ The bilingual export contains 12 instruments classified under Q-2. The table rec
 | Q-2, r. 35.3.1 | Regulation respecting afforestation and reforestation projects eligible for the issuance of offset credits on privately-owned land | 20250501 | 121 | 8 |  | — |
 | Q-2, r. 35.5 | Regulation respecting landfill methane reclamation and destruction projects eligible for the issuance of offset credits | 20220512 | 64 | 4 |  | — |
 | Q-2, r. 47.01 | Regulation respecting the traceability of excavated contaminated soils | 20230706 | 37 | 0 |  | — |
+
+The [James Bay procedure and collection transition topic](james-bay-procedure-and-collection-transitions.md) covers every numbered entry in rr. 25 and 32.1.1, with 14 checked partial models and one omission.

@@ -1219,4 +1219,9 @@ roots = [
   "QuebecLaw.EnvironmentQuality.Provisions451To495Examples",
   "QuebecLaw.EnvironmentQuality.Provisions496To540Examples",
   "QuebecLaw.EnvironmentQuality.Provisions541To585Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions586To630Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions631To675Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions676To720Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions721To781Examples",
+  "QuebecLaw.EnvironmentQuality.JamesBayProcedureAndCollectionTransitionsExamples",
 ]

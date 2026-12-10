@@ -19,6 +19,10 @@ The paired chapter XML entries dated June 11, 2026 contain four schedules, with 
 | [Waste and environmental management](positions-451-495.md), positions 451–495 | 45 | 21 | 18 | 6 |
 | [Administrative review and orders](positions-496-540.md), positions 496–540 | 45 | 10 | 26 | 9 |
 | [Environmental orders and penalties](positions-541-585.md), positions 541–585 | 45 | 23 | 22 | 0 |
-| **Total** | **585 / 781** | **392** | **159** | **34** |
+| [Penal enforcement, municipal powers and disclosure](positions-586-630.md), positions 586–630 | 45 | 11 | 5 | 29 |
+| [Regulatory powers and notices](positions-631-675.md), positions 631–675 | 45 | 21 | 8 | 16 |
+| [General provisions and northern assessment](positions-676-720.md), positions 676–720 | 45 | 37 | 7 | 1 |
+| [Northern assessment, review and transition](positions-721-781.md), positions 721–781 | 61 | 60 | 0 | 1 |
+| **Total** | **781 / 781** | **521** | **179** | **81** |
 
 The [statute schedules](statute-schedules.md) include three checked partial models and one indexed map.

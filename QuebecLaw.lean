@@ -1234,3 +1234,8 @@ import QuebecLaw.EnvironmentQuality.Provisions406To450
 import QuebecLaw.EnvironmentQuality.Provisions451To495
 import QuebecLaw.EnvironmentQuality.Provisions496To540
 import QuebecLaw.EnvironmentQuality.Provisions541To585
+import QuebecLaw.EnvironmentQuality.Provisions586To630
+import QuebecLaw.EnvironmentQuality.Provisions631To675
+import QuebecLaw.EnvironmentQuality.Provisions676To720
+import QuebecLaw.EnvironmentQuality.Provisions721To781
+import QuebecLaw.EnvironmentQuality.JamesBayProcedureAndCollectionTransitions
