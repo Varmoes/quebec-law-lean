@@ -1049,6 +1049,8 @@ The [Act respecting the Ministère des Relations internationales (former chapter
 
 The [Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State register](quebec-rights-and-prerogatives/README.md) accounts for all 15 numbered sections.
 
-The project has **39,967** partial models in total.
+The [former international relations schedules](historical-international-relations/schedules.md), [current international relations schedules](international-relations/schedules.md) and [Québec prerogatives schedule](quebec-rights-and-prerogatives/schedules.md) contain three checked partial repeal models and five integrated amendment schedules.
+
+The project has **39,970** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
