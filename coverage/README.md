@@ -360,7 +360,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 4 |
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 6 | 37 |
 | Mining Act (M-13.1) | 520 | 197 | 294 |
-| Mining Act (M-13) | 356 | 0 | 0 |
+| Mining Act (M-13) | 356 | 17 | 332 |
 | Mining Tax Act | 269 | 115 | 153 |
 | Act respecting the Institut national des mines | 37 | 0 | 32 |
 | Act respecting transparency measures in the mining, oil and gas industries | 55 | 0 | 49 |
@@ -374,7 +374,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | 78 | 0 | 0 |
 | Petroleum Products Act | 118 | 0 | 0 |
 | Petroleum Products Trade Act | 45 | 0 | 0 |
-| **Total** | **41,406** | **5,554** | **30,101** |
+| **Total** | **41,406** | **5,571** | **30,433** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -784,6 +784,8 @@ The [historical Mining Act schedule register](historical-mining-act/schedules.md
 
 The [petroleum trade and products schedule register](petroleum-archive/schedules.md) records two checked partial models.
 
-The project has **36,108** partial models in total.
+The [Mining Act (M-13) register](historical-mining-act/README.md) accounts for all 356 numbered sections.
+
+The project has **36,440** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

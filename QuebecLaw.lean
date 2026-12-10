@@ -1834,3 +1834,9 @@ import QuebecLaw.HistoricalMineralExplorationPartnerships.Provisions001To026
 import QuebecLaw.HistoricalMineralExplorationPartnerships.Schedules
 import QuebecLaw.HistoricalMiningAct.Schedules
 import QuebecLaw.PetroleumArchive.Schedules
+import QuebecLaw.HistoricalMiningAct.Provisions001To060
+import QuebecLaw.HistoricalMiningAct.Provisions061To120
+import QuebecLaw.HistoricalMiningAct.Provisions121To180
+import QuebecLaw.HistoricalMiningAct.Provisions181To240
+import QuebecLaw.HistoricalMiningAct.Provisions241To300
+import QuebecLaw.HistoricalMiningAct.Provisions301To356
