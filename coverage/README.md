@@ -197,8 +197,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting monetary administrative penalties in municipal matters | 11 | 0 | 11 |
 | Municipal Officers Dismissal Act | 13 | 0 | 13 |
 | Municipal Franchises Act | 5 | 1 | 3 |
-| Act respecting municipal bribery and corruption | 30 | 0 | 0 |
-| **Total** | **31,549** | **4,510** | **24,084** |
+| Act respecting municipal bribery and corruption | 30 | 0 | 29 |
+| **Total** | **31,549** | **4,510** | **24,113** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -430,6 +430,8 @@ The [Municipal Franchises Act register](municipal-franchises/README.md) accounts
 
 The [Municipal Officers Dismissal Act register](municipal-officer-dismissal/README.md) accounts for all 13 numbered sections.
 
-The project has **29,286** partial models in total.
+The [Act respecting municipal bribery and corruption register](municipal-bribery/README.md) accounts for all 30 numbered sections.
+
+The project has **29,316** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
