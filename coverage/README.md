@@ -57,6 +57,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Real Estate Brokerage Act](real-estate-brokerage/README.md)
 - [Cooperatives Act](cooperatives/README.md)
 - [Act respecting the distribution of financial products and services](financial-distribution/README.md)
+- [Act respecting the conservation and development of wildlife](wildlife-conservation/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -112,7 +113,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Real Estate Brokerage Act | 207 | 8 | 190 |
 | Cooperatives Act | 557 | 71 | 442 |
 | Act respecting the distribution of financial products and services | 689 | 333 | 314 |
-| **Total** | **19,603** | **1,925** | **15,881** |
+| Act respecting the conservation and development of wildlife | 340 | 0 | 0 |
+| **Total** | **19,943** | **1,925** | **15,881** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -220,6 +222,8 @@ The [financial distribution regulation inventory](financial-distribution/regulat
 
 The representatives’ certificates register also includes ten historical transition models and eight partial models of the September 2026 amendment clauses. [Regulation coverage](financial-distribution/regulations.md)
 
-The project has **20,003** partial models in total.
+The [wildlife conservation register](wildlife-conservation/README.md) links the bilingual statute inventory and includes a checked partial repeal schedule model.
+
+The project has **20,004** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1184,4 +1184,5 @@ roots = [
   "QuebecLaw.FinancialDistribution.OriginalAlternativeDistributionFormsExamples",
   "QuebecLaw.FinancialDistribution.HistoricalRepresentativeCertificateTransitionsExamples",
   "QuebecLaw.FinancialDistribution.RepresentativeCertificateAmendments2026Examples",
+  "QuebecLaw.WildlifeConservation.RepealSchedulesExamples",
 ]

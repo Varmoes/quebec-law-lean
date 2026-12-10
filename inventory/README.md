@@ -447,3 +447,14 @@ cmp /tmp/d-9.2-articles.csv inventory/2026-12-08/d-9.2-articles.csv
 
 See the [financial distribution coverage wiki](../coverage/financial-distribution/README.md)
 for modeled scope and the regulation inventory.
+
+## Wildlife conservation section inventory
+
+The [bilingual section index](2026-12-08/c-61.1-articles.csv) records all 340 numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-61.1 > /tmp/c-61.1-articles.csv
+cmp /tmp/c-61.1-articles.csv inventory/2026-12-08/c-61.1-articles.csv
+```
+
+The [wildlife conservation coverage wiki](../coverage/wildlife-conservation/README.md) records modeled scope and related instruments.
