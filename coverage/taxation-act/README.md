@@ -48,4 +48,5 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [5581–5790](positions-5581-5790.md) | 210 | 111 | 99 | 0 |
 | [5791–5840](positions-5791-5840.md) | 50 | 8 | 42 | 0 |
 | [5841–6040](positions-5841-6040.md) | 200 | 93 | 107 | 0 |
-| **Reviewed total** | **6040 / 8,778** | **4339** | **1694** | **7** |
+| [6041–6240](positions-6041-6240.md) | 200 | 95 | 105 | 0 |
+| **Reviewed total** | **6240 / 8,778** | **4434** | **1799** | **7** |
