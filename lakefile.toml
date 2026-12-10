@@ -777,4 +777,10 @@ roots = [
   "QuebecLaw.PenalProcedure.ImplementationAndTransitionExamples",
   "QuebecLaw.PublicProsecutions.SchedulesExamples",
   "QuebecLaw.LegalAid.RepealScheduleExamples",
+  "QuebecLaw.PublicProsecutions.AppointmentAndMandateExamples",
+  "QuebecLaw.PublicProsecutions.ProsecutorsAndAccountabilityExamples",
+  "QuebecLaw.PublicProsecutions.ImplementationExamples",
+  "QuebecLaw.LegalAid.EligibilityServicesAndCostsExamples",
+  "QuebecLaw.LegalAid.GovernanceAndRegionalCentresExamples",
+  "QuebecLaw.LegalAid.RepresentationAndReviewExamples",
 ]

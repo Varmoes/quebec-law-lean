@@ -792,3 +792,9 @@ import QuebecLaw.PenalProcedure.EnforcementAndSpecialRecovery
 import QuebecLaw.PenalProcedure.ImplementationAndTransition
 import QuebecLaw.PublicProsecutions.Schedules
 import QuebecLaw.LegalAid.RepealSchedule
+import QuebecLaw.PublicProsecutions.AppointmentAndMandate
+import QuebecLaw.PublicProsecutions.ProsecutorsAndAccountability
+import QuebecLaw.PublicProsecutions.Implementation
+import QuebecLaw.LegalAid.EligibilityServicesAndCosts
+import QuebecLaw.LegalAid.GovernanceAndRegionalCentres
+import QuebecLaw.LegalAid.RepresentationAndReview
