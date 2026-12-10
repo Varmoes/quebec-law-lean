@@ -1,6 +1,6 @@
 # Student financial assistance allowable expenses and allocations
 
-[Chapter coverage](README.md) · [Lean models](../../QuebecLaw/StudentFinancialAssistance/Regulation026To050.lean) · [Checked examples](../../QuebecLaw/StudentFinancialAssistance/Regulation026To050Examples.lean)
+[Chapter coverage](README.md) · [Commencement and Gazette sources](regulation-status.md) · [Lean models](../../QuebecLaw/StudentFinancialAssistance/Regulation026To050.lean) · [Checked examples](../../QuebecLaw/StudentFinancialAssistance/Regulation026To050Examples.lean)
 
 Both June 25, 2026 XML editions match archive positions 26–50. The predicates take independently verified applicability as an input. Fixed amounts use the archived June 25, 2026 wording and require verifying the applicable allocation year before use. No deferred commencement markers were found. Independent legal review remains open.
 
