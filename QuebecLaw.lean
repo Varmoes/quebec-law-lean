@@ -800,3 +800,7 @@ import QuebecLaw.LegalAid.GovernanceAndRegionalCentres
 import QuebecLaw.LegalAid.RepresentationAndReview
 import QuebecLaw.LegalAid.RefusalReviewAndSpecialServices
 import QuebecLaw.LegalAid.SpecialServicesAndImplementation
+import QuebecLaw.LegalAid.HistoricalAdvocateTariffBasics
+import QuebecLaw.LegalAid.HistoricalAdvocateTrialTariff
+import QuebecLaw.LegalAid.HistoricalAdvocateAppealTariff
+import QuebecLaw.LegalAid.HistoricalAdvocateExpensesAndDisputes

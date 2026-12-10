@@ -14,3 +14,7 @@ The June 3, 2026 bilingual XML snapshot contains 166 numbered entries and one re
 The topic pages account for all 166 numbered entries, with 153 checked partial models, 12 repeals and one article that ceased to have effect. Independent legal review, live-source reconciliation and the related regulations remain open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-14) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-14)
+
+## Archived regulations
+
+The [historical advocate tariff index](historical-advocate-tariff.md) accounts for all 78 numbered entries of A-14, r. 9. The archived regulation identifies A-14, r. 5.2 as its replacement effective March 27, 2013.
