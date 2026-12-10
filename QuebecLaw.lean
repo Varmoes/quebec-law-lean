@@ -1930,3 +1930,4 @@ import QuebecLaw.MasterPipeMechanics.Provisions036To069
 import QuebecLaw.HistoricalPipingInstallations.Provisions001To034
 import QuebecLaw.LandSurveyors.Provisions001To069
 import QuebecLaw.Engineers.Provisions001To038
+import QuebecLaw.LandSurvey.Provisions001To022

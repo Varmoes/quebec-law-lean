@@ -1915,4 +1915,5 @@ roots = [
   "QuebecLaw.HistoricalPipingInstallations.Provisions001To034Examples",
   "QuebecLaw.LandSurveyors.Provisions001To069Examples",
   "QuebecLaw.Engineers.Provisions001To038Examples",
+  "QuebecLaw.LandSurvey.Provisions001To022Examples",
 ]

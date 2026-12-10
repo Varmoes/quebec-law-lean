@@ -223,7 +223,7 @@
 | Act respecting emergency communication centres | Partial Lean models | The [coverage wiki](emergency-communication-centres/README.md) accounts for all 219 numbered sections. Applicable versions remain open. |
 | Act respecting piping installations | Partial Lean models | The [coverage wiki](historical-piping-installations/README.md) accounts for all 34 numbered sections. Applicable versions remain open. |
 | Engineers Act | Partial Lean models | The [coverage wiki](engineers/README.md) accounts for all 38 numbered sections. Applicable versions remain open. |
-| Act respecting land survey | Indexed | The [coverage wiki](land-survey/README.md) links the bilingual inventory of 22 numbered entries. Modeling and applicability remain open. |
+| Act respecting land survey | Partial Lean models | The [coverage wiki](land-survey/README.md) accounts for all 22 numbered sections. Applicable versions remain open. |
 | Land Surveyors Act | Partial Lean models | The [coverage wiki](land-surveyors/README.md) accounts for all 69 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
