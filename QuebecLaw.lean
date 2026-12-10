@@ -2416,3 +2416,4 @@ import QuebecLaw.HealthInsurance.HearingAidTariffSchedule
 import QuebecLaw.PrescriptionDrugInsurance.RepealSchedule
 import QuebecLaw.MedicalAct.RepealSchedule
 import QuebecLaw.PharmacyAct.RepealSchedule
+import QuebecLaw.PrescriptionDrugInsurance.GenericProcurement

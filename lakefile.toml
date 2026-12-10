@@ -2401,4 +2401,5 @@ roots = [
   "QuebecLaw.PrescriptionDrugInsurance.RepealScheduleExamples",
   "QuebecLaw.MedicalAct.RepealScheduleExamples",
   "QuebecLaw.PharmacyAct.RepealScheduleExamples",
+  "QuebecLaw.PrescriptionDrugInsurance.GenericProcurementExamples",
 ]

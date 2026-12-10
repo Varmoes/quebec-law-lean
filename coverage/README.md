@@ -1361,6 +1361,8 @@ The [Medical Act repeal schedule](medical-act/repeal-schedule.md) records one ch
 
 The [Pharmacy Act repeal schedule](pharmacy-act/repeal-schedule.md) records one checked partial model.
 
-The project has **61,714** partial models in total.
+The [generic medication procurement regulation](prescription-drug-insurance/generic-procurement.md) records one checked partial model.
+
+The project has **61,715** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

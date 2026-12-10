@@ -1,0 +1,14 @@
+# P-10 regulation inventory
+
+[Chapter coverage](README.md) · [Provincial inventory](../../inventory/README.md)
+
+The December 8, 2026 export contains French and English XML members for each regulation below. The table reports archive dates and counts separately because the available text differs between editions. Provision-level review and applicable versions remain open.
+
+| Instrument | Catalogue title and annotation | FR XML date | EN XML date | Numbered entries FR / EN | Schedules FR / EN |
+| --- | --- | --- | --- | ---: | ---: |
+| P-10, r. 5 | Règlement sur les autorisations légales d’exercer la profession de pharmacien hors du Québec qui donnent ouverture au permis de l’Ordre des pharmaciens du Québec | 2026-07-23 | 2012-09-01 | 3 / 3 | 0 / 0 |
+| P-10, r. 7 | Code of ethics of pharmacists | 2012-09-01 | 2012-09-01 | 109 / 109 | 0 / 0 |
+| P-10, r. 10 | Regulation respecting the conditions for the sale of medications in an institution | 2016-01-01 | 2016-01-01 | 6 / 6 | 0 / 0 |
+| P-10, r. 18.3 | Regulation respecting the prescription and interpretation of laboratory  analyses by a pharmacist replaced | 2021-01-25 | 2021-01-25 | 6 / 6 | 0 / 0 |
+| P-10, r. 21 | Règlement sur la souscription obligatoire au Fonds d’assurance de la responsabilité professionnelle de l’Ordre des pharmaciens du Québec replaced | 2020-04-01 | 2020-04-01 | 3 / 3 | 0 / 0 |
+| P-10, r. 23 | Regulation respecting the keeping of records, books and registers by a pharmacist in the practice of his profession | 2024-12-01 | 2024-12-01 | 8 / 8 | 0 / 0 |
