@@ -2084,3 +2084,5 @@ import QuebecLaw.CreeInuitNaskapiEducation.Provisions101To150
 import QuebecLaw.CreeInuitNaskapiEducation.Provisions201To250
 import QuebecLaw.CreeInuitNaskapiEducation.Provisions251To300
 import QuebecLaw.CreeInuitNaskapiEducation.Schedules
+import QuebecLaw.CreeInuitNaskapiEducation.Provisions301To350
+import QuebecLaw.CreeInuitNaskapiEducation.Provisions351To400

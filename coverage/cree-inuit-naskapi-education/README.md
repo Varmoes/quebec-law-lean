@@ -18,6 +18,8 @@ Section 722 of I-13.3 uses I-14 as it read on June 8, 1978 for the Cree and Kati
 | [Cree, Inuit and Naskapi education archive positions 151–200](positions-151-200.md) | 151–200 | 50 | 0 | 50 | 0 |
 | [Commissioner meetings and education employment](positions-201-250.md) | 201–250 | 50 | 48 | 2 | 0 |
 | [Cree, Inuit and Naskapi education archive positions 251–300](positions-251-300.md) | 251–300 | 50 | 40 | 10 | 0 |
-| **Reviewed total** | **1–300** | **300 / 835** | **194** | **106** | **0** |
+| [Cree, Inuit and Naskapi education attendance, notices and school board officers](positions-301-350.md) | 301–350 | 50 | 40 | 10 | 0 |
+| [School board financial custody, audits and budgets](positions-351-400.md) | 351–400 | 50 | 48 | 2 | 0 |
+| **Reviewed total** | **1–400** | **400 / 835** | **282** | **118** | **0** |
 
-Positions 301–835 are indexed and await provision review.
+Positions 401–835 are indexed and await provision review.
