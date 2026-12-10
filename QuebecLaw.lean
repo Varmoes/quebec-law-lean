@@ -2009,3 +2009,5 @@ import QuebecLaw.HigherEducationMinistry.Provisions075To111
 import QuebecLaw.HigherEducationMinistry.Provisions112To148
 import QuebecLaw.HigherEducationMinistry.Provisions149To185
 import QuebecLaw.HigherEducationMinistry.Provisions186To221
+import QuebecLaw.EducationMinistry.Provisions001To027
+import QuebecLaw.EducationMinistry.Provisions028To055

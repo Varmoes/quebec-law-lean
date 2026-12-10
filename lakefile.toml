@@ -1994,4 +1994,6 @@ roots = [
   "QuebecLaw.HigherEducationMinistry.Provisions112To148Examples",
   "QuebecLaw.HigherEducationMinistry.Provisions149To185Examples",
   "QuebecLaw.HigherEducationMinistry.Provisions186To221Examples",
+  "QuebecLaw.EducationMinistry.Provisions001To027Examples",
+  "QuebecLaw.EducationMinistry.Provisions028To055Examples",
 ]

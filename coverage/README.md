@@ -497,9 +497,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère du Développement économique, de l’Innovation et de l’Exportation | 200 | 51 | 19 |
 | Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie | 221 | 44 | 52 |
 | Act respecting educational institutions at the university level | 18 | 0 | 0 |
-| Act respecting the Ministère de l’Éducation, du Loisir et du Sport | 55 | 0 | 0 |
+| Act respecting the Ministère de l’Éducation, du Loisir et du Sport | 55 | 11 | 40 |
 | Act respecting the Université du Québec | 76 | 0 | 0 |
-| **Total** | **45,648** | **6,413** | **33,444** |
+| **Total** | **45,648** | **6,424** | **33,484** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1087,6 +1087,8 @@ The [Act respecting the Ministère du Développement économique, de l’Innovat
 
 The [Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie register](higher-education-ministry/README.md) accounts for all 221 numbered sections.
 
-The project has **40,227** partial models in total.
+The [Act respecting the Ministère de l’Éducation, du Loisir et du Sport register](education-ministry/README.md) accounts for all 55 numbered sections.
+
+The project has **40,267** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
