@@ -1574,3 +1574,7 @@ import QuebecLaw.MunicipalTerritorySpecial.Provisions001To022
 import QuebecLaw.MunicipalTerritorySpecial.Schedules
 import QuebecLaw.MunicipalRegrouping.Provisions001To029
 import QuebecLaw.MunicipalRegrouping.Schedules
+import QuebecLaw.MunicipalDebts.Provisions001To034
+import QuebecLaw.MunicipalDebts.Provisions035To068
+import QuebecLaw.MunicipalDebts.Schedules
+import QuebecLaw.MunicipalDebts.Regulations

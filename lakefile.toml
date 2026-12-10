@@ -1559,4 +1559,8 @@ roots = [
   "QuebecLaw.MunicipalTerritorySpecial.SchedulesExamples",
   "QuebecLaw.MunicipalRegrouping.Provisions001To029Examples",
   "QuebecLaw.MunicipalRegrouping.SchedulesExamples",
+  "QuebecLaw.MunicipalDebts.Provisions001To034Examples",
+  "QuebecLaw.MunicipalDebts.Provisions035To068Examples",
+  "QuebecLaw.MunicipalDebts.SchedulesExamples",
+  "QuebecLaw.MunicipalDebts.RegulationsExamples",
 ]

@@ -106,7 +106,7 @@
 | Municipal Officers Dismissal Act | Partial Lean models | The [coverage wiki](municipal-officer-dismissal/README.md) accounts for all 13 numbered sections. Applicable versions remain open. |
 | Municipal Franchises Act | Partial Lean models | The [coverage wiki](municipal-franchises/README.md) accounts for all 5 numbered sections. Applicable versions remain open. |
 | Act respecting municipal bribery and corruption | Partial Lean models | The [coverage wiki](municipal-bribery/README.md) accounts for all 30 numbered sections. Applicable versions remain open. |
-| Act respecting municipal debts and loans | Indexed | The [coverage wiki](municipal-debts/README.md) links the bilingual inventory of 68 numbered entries. Modeling and applicability remain open. |
+| Act respecting municipal debts and loans | Partial Lean models | The [coverage wiki](municipal-debts/README.md) accounts for all 68 numbered sections. Applicable versions remain open. |
 | Act respecting municipal regulation of public buildings | Partial Lean models | The [coverage wiki](municipal-public-buildings/README.md) accounts for all 8 numbered sections. Applicable versions remain open. |
 | Act respecting municipal organization of certain territories | Partial Lean models | The [coverage wiki](municipal-territory-special/README.md) accounts for all 22 numbered sections. Applicable versions remain open. |
 | Act to promote the regrouping of municipalities | Partial Lean models | The [coverage wiki](municipal-regrouping/README.md) accounts for all 29 numbered sections. Applicable versions remain open. |
