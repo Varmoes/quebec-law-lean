@@ -793,4 +793,9 @@ roots = [
   "QuebecLaw.LegalAid.HistoricalNotarialTariffExamples",
   "QuebecLaw.LegalAid.HistoricalNotarialFeeScheduleExamples",
   "QuebecLaw.HighwaySafety.RepealSchedulesExamples",
+  "QuebecLaw.HighwaySafety.ScopeAndRegistrationExamples",
+  "QuebecLaw.HighwaySafety.RegistrationCertificatesExamples",
+  "QuebecLaw.HighwaySafety.RoadUseAndRegistrationExamples",
+  "QuebecLaw.HighwaySafety.RegistrationComplianceExamples",
+  "QuebecLaw.HighwaySafety.LicensingExamples",
 ]

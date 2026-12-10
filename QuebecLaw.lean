@@ -808,3 +808,8 @@ import QuebecLaw.LegalAid.HistoricalNotarialAgreement
 import QuebecLaw.LegalAid.HistoricalNotarialTariff
 import QuebecLaw.LegalAid.HistoricalNotarialFeeSchedule
 import QuebecLaw.HighwaySafety.RepealSchedules
+import QuebecLaw.HighwaySafety.ScopeAndRegistration
+import QuebecLaw.HighwaySafety.RegistrationCertificates
+import QuebecLaw.HighwaySafety.RoadUseAndRegistration
+import QuebecLaw.HighwaySafety.RegistrationCompliance
+import QuebecLaw.HighwaySafety.Licensing
