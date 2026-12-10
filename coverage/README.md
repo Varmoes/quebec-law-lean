@@ -276,6 +276,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Executive Power Act (E-18)](executive-power/README.md)
 - [Historical Legislature Act (L-1)](historical-legislature/README.md)
 - [Act respecting public inquiry commissions (C-37)](public-inquiry/README.md)
+- [Equal access to employment in public bodies (A-2.01)](equal-access-public-employment/README.md)
+- [Public workforce management (G-1.011)](public-workforce-management/README.md)
+- [Historical public accountability (I-4.1)](historical-public-accountability/README.md)
+- [Public administration digital transformation (T-11.003)](public-digital-transformation/README.md)
+- [Historical Civil Service Act (F-3)](historical-civil-service/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -547,7 +552,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Executive Power Act (E-18) | 37 | 4 | 30 |
 | Historical Legislature Act (L-1) | 153 | 13 | 45 |
 | Act respecting public inquiry commissions (C-37) | 20 | 1 | 18 |
-| **Total** | **52,833** | **7,118** | **38,995** |
+| Equal access to employment in public bodies (A-2.01) | 36 | 0 | 0 |
+| Public workforce management (G-1.011) | 40 | 0 | 0 |
+| Historical public accountability (I-4.1) | 10 | 0 | 0 |
+| Public administration digital transformation (T-11.003) | 13 | 0 | 0 |
+| Historical Civil Service Act (F-3) | 79 | 0 | 0 |
+| **Total** | **53,011** | **7,118** | **38,995** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1219,6 +1229,8 @@ The [public inquiry repeal schedule](public-inquiry/schedules.md) has one checke
 
 The [Ethics Commissioner’s contracts regulation](assembly-ethics/commissioner-contracts.md) records 32 checked partial models.
 
-The project has **46,315** partial models in total.
+The [equal access repeal schedule](equal-access-public-employment/schedules.md) and the [historical accountability repeal schedule](historical-public-accountability/schedules.md) each have one checked partial model.
+
+The project has **46,317** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

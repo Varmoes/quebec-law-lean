@@ -295,6 +295,11 @@
 | Executive Power Act (E-18) | Partial Lean models | The [coverage wiki](executive-power/README.md) accounts for all 37 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical Legislature Act (L-1) | Partial Lean models | The [coverage wiki](historical-legislature/README.md) accounts for all 153 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Act respecting public inquiry commissions (C-37) | Partial Lean models | The [coverage wiki](public-inquiry/README.md) accounts for all 20 numbered entries and links the archived schedules. Applicable historical versions remain open. |
+| Equal access to employment in public bodies (A-2.01) | Numbered entries indexed | The [coverage wiki](equal-access-public-employment/README.md) indexes 36 numbered entries. |
+| Public workforce management (G-1.011) | Numbered entries indexed | The [coverage wiki](public-workforce-management/README.md) indexes 40 numbered entries. |
+| Historical public accountability (I-4.1) | Numbered entries indexed | The [coverage wiki](historical-public-accountability/README.md) indexes 10 numbered entries. |
+| Public administration digital transformation (T-11.003) | Numbered entries indexed | The [coverage wiki](public-digital-transformation/README.md) indexes 13 numbered entries. |
+| Historical Civil Service Act (F-3) | Numbered entries indexed | The [coverage wiki](historical-civil-service/README.md) indexes 79 numbered entries. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

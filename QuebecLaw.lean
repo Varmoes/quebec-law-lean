@@ -2183,3 +2183,5 @@ import QuebecLaw.PublicInquiryCommissions.Provisions001To020
 import QuebecLaw.HistoricalLegislature.Provisions052To102
 import QuebecLaw.HistoricalLegislature.Provisions103To153
 import QuebecLaw.AssemblyEthics.CommissionerContracts
+import QuebecLaw.EqualAccessPublicEmployment.Schedules
+import QuebecLaw.HistoricalPublicAccountability.Schedules
