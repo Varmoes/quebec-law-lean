@@ -7,3 +7,10 @@ Both April 1, 2026 XML editions of E-2.2 contain 1,093 numbered entries and thre
 The [municipal territorial organization schedule register](../municipal-territory/schedules.md) tracks the specific adaptations of this Act for the election of a warden. The section inventory here follows the E-2.2 base chapter.
 
 The [schedule register](schedules.md) records three checked partial models. Its municipal repeal table model covers three of 147 entries.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Municipal elections and electoral district formation](positions-001-040.md), positions 1–40 | 40 | 38 | 2 | 0 |
+| [Electoral districts, council composition and voter qualifications](positions-041-080.md), positions 41–80 | 40 | 40 | 0 | 0 |
+| [Candidate eligibility and election officers](positions-081-120.md), positions 81–120 | 40 | 40 | 0 | 0 |
+| **Total** | **120 / 1093** | **118** | **2** | **0** |

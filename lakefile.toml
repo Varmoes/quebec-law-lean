@@ -1438,4 +1438,7 @@ roots = [
   "QuebecLaw.MunicipalCode.Provisions1486To1530Examples",
   "QuebecLaw.MunicipalCode.Provisions1531To1575Examples",
   "QuebecLaw.MunicipalElections.SchedulesExamples",
+  "QuebecLaw.MunicipalElections.Provisions001To040Examples",
+  "QuebecLaw.MunicipalElections.Provisions041To080Examples",
+  "QuebecLaw.MunicipalElections.Provisions081To120Examples",
 ]
