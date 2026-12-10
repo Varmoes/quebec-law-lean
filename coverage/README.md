@@ -568,8 +568,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical public-sector bargaining (R-8.2) | 102 | 24 | 62 |
 | Civil Service Superannuation Plan (R-12) | 274 | 53 | 199 |
 | Teachers Pension Plan (R-11) | 199 | 24 | 162 |
-| Government and Public Employees Retirement Plan (R-10) | 627 | 15 | 164 |
-| **Total** | **54,516** | **7,243** | **39,823** |
+| Government and Public Employees Retirement Plan (R-10) | 627 | 115 | 463 |
+| **Total** | **54,516** | **7,343** | **40,122** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1249,6 +1249,6 @@ The [civil service pension schedules](civil-service-superannuation/schedules.md)
 
 The [R-10 schedules](government-employees-retirement/schedules.md) and [related regulation](government-employees-retirement/regulations.md) record eleven checked partial models.
 
-The project has **47,173** partial models in total.
+The project has **47,472** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

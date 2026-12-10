@@ -10,3 +10,5 @@ Both archives contain four numbered entries and no schedules. The French documen
 | 1.1 | 153150 / 153145 | 20220608 / 20160101 | Partial. Transfer principal fractions and equal funding shares. Verify transfer classes, fund routing, actuarial bases and interest under Schedule VI. |
 | 1.2 | 153151 / 153146 | 20160101 / 20160101 | Partial. Annual valuation of benefits and financing by designated actuaries. |
 | 2 | 153152 / 153147 | 20120901 / 20120901 | Omitted in both editions. |
+
+Section 1.1 refers to service transferred from the [Teachers Pension Plan](../teachers-pension/README.md) or the [Civil Service Superannuation Plan](../civil-service-superannuation/README.md). The applicable Schedule VI rate is recorded in the [R-10 schedule register](schedules.md).

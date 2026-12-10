@@ -2195,4 +2195,8 @@ roots = [
   "QuebecLaw.GovernmentEmployeesRetirement.UnionizableEmployeeRegulationExamples",
   "QuebecLaw.GovernmentEmployeesRetirement.Provisions001To105Examples",
   "QuebecLaw.GovernmentEmployeesRetirement.Provisions106To210Examples",
+  "QuebecLaw.GovernmentEmployeesRetirement.Provisions211To315Examples",
+  "QuebecLaw.GovernmentEmployeesRetirement.Provisions316To420Examples",
+  "QuebecLaw.GovernmentEmployeesRetirement.Provisions421To525Examples",
+  "QuebecLaw.GovernmentEmployeesRetirement.Provisions526To627Examples",
 ]
