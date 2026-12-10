@@ -6,7 +6,7 @@ Positions 181–225 of the tracked inventory correspond to sections 46.0.1–66 
 
 | Provision | Status and modeled scope | Publisher date FR / EN | XML ID FR / EN | Remaining work |
 | --- | --- | --- | --- | --- |
-| I-0.4, s. 46.0.1 | Partial. 365-day proportional scaling of prior duties and transitional rate dates. | `20151021` / `20151021` | `202815` / `202560` | Denominator year interpretation, recalculated duties and payment rounding. |
+| I-0.4, s. 46.0.1 | Partial. Prior duties scaled by 365 divided by the preceding fiscal year’s day count. Transitional rate dates are included. | `20151021` / `20151021` | `202815` / `202560` | Recalculated duties, fiscal-year day count and payment rounding. |
 | I-0.4, s. 46.0.2 | Partial. Use of prior first provisional account and transitional rate dates. | `20151021` / `20151021` | `202816` / `202561` | Apply the proper replacement rate to prior account calculations. |
 | I-0.4, s. 46.0.3 | Partial. Use the higher account when preceding fiscal year has fewer than 183 days. | `19990401` / `19990401` | `202817` / `202562` | Identify the last year comprising more than 182 days. |
 | I-0.4, s. 46.0.4 | Partial. Separate sums of predecessor accounts in the first amalgamated fiscal year. | `20110606` / `20110606` | `202818` / `202563` | Verify all qualifying predecessors, periods and interaction with s. 46.0.6. |

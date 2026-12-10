@@ -13,11 +13,11 @@ private def maxAmount (first second : Rat) : Rat :=
 private def minAmount (first second : Rat) : Rat :=
   if first ≤ second then first else second
 
-/-- Section 46.0.1. Verify the relevant fiscal year supplying the denominator.
+/-- Section 46.0.1. Use preceding fiscal-year duties and the day count from that same year.
     Prior duties are already adjusted for the transitional rate if required. -/
-def firstProvisionalAccount (c : Context) (priorDuties : Rat) (fiscalDays : Nat)
+def firstProvisionalAccount (c : Context) (priorDuties : Rat) (priorFiscalDays : Nat)
     (result : Rat) : Prop :=
-  c.sectionApplies "46.0.1" ∧ 0 < fiscalDays ∧ result * mkRat fiscalDays 1 = priorDuties * 365
+  c.sectionApplies "46.0.1" ∧ 0 < priorFiscalDays ∧ result * mkRat priorFiscalDays 1 = priorDuties * 365
 
 /-- Section 46.0.2. The previous first account may need transitional rate recomputation. -/
 def secondProvisionalAccount (c : Context) (adjustedPriorFirst result : Rat) : Prop :=

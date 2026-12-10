@@ -6,7 +6,7 @@ Numbered archive positions 91–135 in the October 28, 2025 French and English e
 
 | Provision | Status | XML dates FR / EN | XML IDs FR / EN | Modeled scope and remaining work |
 | --- | --- | --- | --- | --- |
-| I-0.4, s. 16.13.6 | Partially modeled | 2021-12-10 / 2021-12-10 | 244341 / 244343 | Signed A minus B arithmetic. Qualification, expense window and timing of assistance and prior deduction are supplied facts. |
+| I-0.4, s. 16.13.6 | Partially modeled | 2021-12-10 / 2021-12-10 | 244341 / 244343 | Section 4.3 floors the final A minus B amount at zero. Qualification, expense window and timing of assistance and prior deduction are supplied facts. |
 | I-0.4, s. 16.14 | Partially modeled | 2021-12-10 / 2021-12-10 | 202925 / 202670 | Next-year return deadline for reporting listed expense classes. Return-deadline computation and expense classification remain external. |
 | I-0.4, s. 16.15 | Partially modeled | 2021-12-10 / 2021-12-10 | 202926 / 202671 | Three classes of excluded amount. Component classification and right references remain external. |
 | I-0.4, s. 16.16 | Partially modeled | 2021-12-10 / 2021-12-10 | 202927 / 202672 | Deeming rule from incurrence and corporate undertaking exception. Share and renunciation facts remain external. |
@@ -18,7 +18,7 @@ Numbered archive positions 91–135 in the October 28, 2025 French and English e
 | I-0.4, s. 18.1 | Repealed | 2011-06-06 / 2011-06-06 | 202751 / 202496 | Both editions record repeal. English source history: 1985, c. 39, s. 3 1989, c. 43, s. 1 1996, c. 4, s. 11 2011, c. 6, s. 44. |
 | I-0.4, s. 19 | Repealed | 2011-06-06 / 2011-06-06 | 202752 / 202497 | Both editions record repeal. English source history: 1975, c. 30, s. 19 1994, c. 47, s. 18 1996, c. 4, s. 5 1997, c. 85, s. 22 2011, c. 6, s. 44. |
 | I-0.4, s. 19.1 | Partially modeled | 2011-06-06 / 2011-06-06 | 202753 / 202498 | Allowance limited to half the lesser balance, using exact cross multiplication. Eligible expense classification remains external. |
-| I-0.4, s. 19.2 | Partially modeled | 2011-06-06 / 2011-06-06 | 202754 / 202499 | Signed balance, including doubled prior deductions. Expense dates, Québec work and state ownership, mining title and history of extraction remain external. |
+| I-0.4, s. 19.2 | Partially modeled | 2011-06-06 / 2011-06-06 | 202754 / 202499 | A minus B with doubled prior deductions and the section 4.3 zero floor. Expense dates, Québec work and state ownership, mining title and history of extraction remain external. |
 | I-0.4, s. 19.3 | Partially modeled | 2011-06-06 / 2011-06-06 | 202755 / 202500 | Selects applicable annual profit basis by YYYYMMDD fiscal start. Section 8 recomputation remains external. |
 | I-0.4, s. 19.4 | Partially modeled | 2015-10-21 / 2015-10-21 | 202756 / 202501 | Three statutory exclusions. Charge and accounting classification remain external. |
 | I-0.4, s. 19.5 | Partially modeled | 2011-06-06 / 2011-06-06 | 202757 / 202502 | Deeming and legal-person undertaking exception. Taxation Act conditions remain external. |
@@ -38,7 +38,7 @@ Numbered archive positions 91–135 in the October 28, 2025 French and English e
 | I-0.4, s. 26.0.2 | Partially modeled | 1999-04-01 / 1999-04-01 | 202769 / 202514 | Prorates exactly components 1–3 of section 26.0.1, with denominator 365. Values and qualifying days remain external. |
 | I-0.4, s. 26.0.3 | Partially modeled | 2011-06-06 / 2011-06-06 | 202770 / 202515 | Group aggregates for allocation under an agreement with timely filing. Without agreement or unreasonable proposals, Minister's standalone allocation remains external. |
 | I-0.4, s. 26.1 | Partially modeled | 2011-06-06 / 2011-06-06 | 202771 / 202516 | Lesser-of cap, pre-2010 processing gate and ninth following fiscal year limit. Mine and expense attribution stay external. |
-| I-0.4, s. 26.2 | Partially modeled | 2011-06-06 / 2011-06-06 | 202772 / 202517 | Exact five-thirds capital-cost factor with deduction offset. Asset eligibility and fiscal timing remain external. |
+| I-0.4, s. 26.2 | Partially modeled | 2011-06-06 / 2011-06-06 | 202772 / 202517 | Exact five-thirds capital-cost factor with a nonnegative excess over prior deductions. Asset eligibility and fiscal timing remain external. |
 | I-0.4, s. 26.3 | Partially modeled | 2011-06-06 / 2011-06-06 | 202773 / 202518 | Capital cost carryover. Deemed years, processing commencement and deducted amounts remain open. |
 | I-0.4, s. 26.4 | Partially modeled | 2011-06-06 / 2011-06-06 | 202930 / 202675 | Near/Far North caps and eligibility. Exact 36-month eligibility earnings are determined separately. |
 | I-0.4, s. 26.5 | Partially modeled | 2011-06-06 / 2011-06-06 | 202931 / 202676 | Eligible earnings numerator over fiscal days. Day counts and 36-month calendar period remain external. |

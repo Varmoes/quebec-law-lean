@@ -110,9 +110,9 @@ def legacyExplorationAllowanceCeiling
     (verifiedEditionApplicability : Prop) (qualifiedPre2010Expenses : Prop) (cumulative requested : Rat) : Prop :=
   verifiedEditionApplicability ∧ (qualifiedPre2010Expenses ∧ 0 ≤ requested ∧ requested ≤ cumulative)
 
-/-- I-0.4, s. 16.1. -/
+/-- I-0.4, s. 16.1. Apply the section 4.3 floor to the final A − B result. -/
 def legacyExpensePool (verifiedEditionApplicability : Prop) (additions deductions pool : Rat) : Prop :=
-  verifiedEditionApplicability ∧ (pool = additions - deductions)
+  verifiedEditionApplicability ∧ (pool = positiveExcess additions deductions)
 
 /-- I-0.4, s. 16.2. -/
 def legacyExpenseDeclarationTimely (verifiedEditionApplicability : Prop) (declaredDeductible beforeApplicableReturnDeadline : Prop) : Prop :=
@@ -149,19 +149,19 @@ def nonEligibleOperatorOrdinaryExplorationCeiling
   verifiedEditionApplicability ∧ (nonEligible ∧
     laterFiscalYear ∧ 0 ≤ allowance ∧ allowance ≤ lesser cumulative (adjustedProfit * 10 / 100))
 
-/-- I-0.4, s. 16.9. -/
+/-- I-0.4, s. 16.9. Apply the section 4.3 floor to the final A − B result. -/
 def postCutoffExplorationPool (verifiedEditionApplicability : Prop) (additions deductions pool : Rat) : Prop :=
-  verifiedEditionApplicability ∧ (pool = additions - deductions)
+  verifiedEditionApplicability ∧ (pool = positiveExcess additions deductions)
 
 /-- I-0.4, s. 16.10. -/
 def preProductionAllowanceCeiling
     (verifiedEditionApplicability : Prop) (eligibleExpensesAndFiscalYear : Prop) (cumulative allowance : Rat) : Prop :=
   verifiedEditionApplicability ∧ (eligibleExpensesAndFiscalYear ∧ 0 ≤ allowance ∧ allowance ≤ cumulative)
 
-/-- I-0.4, s. 16.11. -/
+/-- I-0.4, s. 16.11. Apply the section 4.3 floor to the final A − B result. -/
 def preProductionDevelopmentPool
     (verifiedEditionApplicability : Prop) (qualifiedExpenses assistanceRepaid deductions assistanceReceivedOrDue pool : Rat) : Prop :=
-  verifiedEditionApplicability ∧ (pool = qualifiedExpenses + assistanceRepaid - (deductions + assistanceReceivedOrDue))
+  verifiedEditionApplicability ∧ (pool = positiveExcess (qualifiedExpenses + assistanceRepaid) (deductions + assistanceReceivedOrDue))
 
 /-- I-0.4, s. 16.12. -/
 def postProductionAllowableAmount
@@ -169,21 +169,21 @@ def postProductionAllowableAmount
   verifiedEditionApplicability ∧ (0 < daysInFiscalYear ∧
     deduction = lesser (cumulative * 30 / 100 * mkRat (Int.ofNat (min daysInFiscalYear 365)) 365) adjustedResult)
 
-/-- I-0.4, s. 16.13. -/
+/-- I-0.4, s. 16.13. Apply the section 4.3 floor to the final A − B result. -/
 def postProductionDevelopmentPool
     (verifiedEditionApplicability : Prop) (qualifiedExpenses assistanceRepaid deductions assistanceReceivedOrDue pool : Rat) : Prop :=
-  verifiedEditionApplicability ∧ (pool = qualifiedExpenses + assistanceRepaid - (deductions + assistanceReceivedOrDue))
+  verifiedEditionApplicability ∧ (pool = positiveExcess (qualifiedExpenses + assistanceRepaid) (deductions + assistanceReceivedOrDue))
 
 /-- I-0.4, s. 16.13.0.1. -/
 def criticalMineralAllowanceCeiling
     (verifiedEditionApplicability : Prop) (eligibleOperator coveredFiscalYear : Prop) (cumulative remainingLimit requested : Rat) : Prop :=
   verifiedEditionApplicability ∧ (eligibleOperator ∧ coveredFiscalYear ∧ 0 ≤ requested ∧ requested ≤ lesser cumulative remainingLimit)
 
-/-- I-0.4, s. 16.13.0.2. -/
+/-- I-0.4, s. 16.13.0.2. Apply the section 4.3 floor to the final A − B result. -/
 def criticalMineralDevelopmentPool
     (verifiedEditionApplicability : Prop) (eligibleOperator : Prop) (qualifiedExpenses assistanceRepaid deductions assistanceReceivedOrDue pool : Rat) : Prop :=
   verifiedEditionApplicability ∧ (eligibleOperator ∧
-    pool = qualifiedExpenses + assistanceRepaid - (deductions + assistanceReceivedOrDue))
+    pool = positiveExcess (qualifiedExpenses + assistanceRepaid) (deductions + assistanceReceivedOrDue))
 
 /-- I-0.4, s. 16.13.0.3. -/
 def criticalMineralDevelopmentExpenseQualifies
@@ -200,20 +200,22 @@ def communityConsultationAllowanceCeiling
     (verifiedEditionApplicability : Prop) (fiscalYearEndsAfterCutoff : Prop) (cumulative requested : Rat) : Prop :=
   verifiedEditionApplicability ∧ (fiscalYearEndsAfterCutoff ∧ 0 ≤ requested ∧ requested ≤ cumulative)
 
-/-- I-0.4, s. 16.13.2. -/
+/-- I-0.4, s. 16.13.2. Apply the section 4.3 floor to the final A − B result. -/
 def communityConsultationExpensePool
     (verifiedEditionApplicability : Prop) (qualifiedExpenses assistanceRepaid priorAllowances assistanceReceivedOrDue pool : Rat) : Prop :=
-  verifiedEditionApplicability ∧ (pool = (qualifiedExpenses + assistanceRepaid) / 2 - (priorAllowances + assistanceReceivedOrDue / 2))
+  verifiedEditionApplicability ∧ (pool = positiveExcess ((qualifiedExpenses + assistanceRepaid) / 2)
+      (priorAllowances + assistanceReceivedOrDue / 2))
 
 /-- I-0.4, s. 16.13.3. -/
 def environmentalStudiesAllowanceCeiling
     (verifiedEditionApplicability : Prop) (fiscalYearEndsAfterCutoff : Prop) (cumulative requested : Rat) : Prop :=
   verifiedEditionApplicability ∧ (fiscalYearEndsAfterCutoff ∧ 0 ≤ requested ∧ requested ≤ cumulative)
 
-/-- I-0.4, s. 16.13.4. -/
+/-- I-0.4, s. 16.13.4. Apply the section 4.3 floor to the final A − B result. -/
 def environmentalStudiesExpensePool
     (verifiedEditionApplicability : Prop) (qualifiedExpenses assistanceRepaid priorAllowances assistanceReceivedOrDue pool : Rat) : Prop :=
-  verifiedEditionApplicability ∧ (pool = (qualifiedExpenses + assistanceRepaid) / 2 - (priorAllowances + assistanceReceivedOrDue / 2))
+  verifiedEditionApplicability ∧ (pool = positiveExcess ((qualifiedExpenses + assistanceRepaid) / 2)
+      (priorAllowances + assistanceReceivedOrDue / 2))
 
 /-- I-0.4, s. 16.13.5. -/
 def sustainableCertificationAllowanceCeiling

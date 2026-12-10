@@ -9,6 +9,11 @@ example : firstProvisionalAccount verified 366 366 365 := by
   unfold firstProvisionalAccount verified
   decide
 
+-- A 180-day current year does not change the denominator from the preceding 366-day year.
+example : ¬ firstProvisionalAccount verified 366 366 (Std.Internal.mkRat (366 * 365) 180) := by
+  unfold firstProvisionalAccount verified
+  decide
+
 example : ¬ firstProvisionalAccount verified 0 0 0 := by
   simp [firstProvisionalAccount]
 

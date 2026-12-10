@@ -1,10 +1,10 @@
 namespace QuebecLaw.MiningTax.Provisions091To135
 
-/-- I-0.4 s. 16.13.6. Signed A minus B arithmetic. -/
+/-- I-0.4 s. 16.13.6. Section 4.3 floors the final A − B amount at zero. -/
 def sustainableCertificationExpenseBalance (qualifiedExpenses assistanceRepaid priorDeductions
     assistanceReceivedOrReceivable balance : Int) (verifiedArchivedVersionApplies : Prop) : Prop :=
-  verifiedArchivedVersionApplies ∧ (balance = qualifiedExpenses + assistanceRepaid - priorDeductions -
-    assistanceReceivedOrReceivable)
+  verifiedArchivedVersionApplies ∧ (balance = max 0 (qualifiedExpenses + assistanceRepaid -
+    (priorDeductions + assistanceReceivedOrReceivable)))
 
 /-- I-0.4 s. 16.14. Next-year return deadline for reporting listed expense classes. -/
 def miningExpenseReportingPreconditionMet (reportedToMinister noLaterThanFollowingYearReturnDeadline :
@@ -46,11 +46,11 @@ def legacyExplorationAllowanceWithinCap (cumulativeExplorationExpenses annualCei
   verifiedArchivedVersionApplies ∧ (expensesInCurtailedHistoricalWindow ∧ 0 ≤ claim ∧ 2 * claim ≤ min
     cumulativeExplorationExpenses annualCeiling)
 
-/-- I-0.4 s. 19.2. Signed balance, including doubled prior deductions. -/
+/-- I-0.4 s. 19.2. A − B balance with doubled prior deductions and the section 4.3 floor. -/
 def legacyExplorationExpenseBalance (qualifyingExpenses assistanceRepaid priorDeductions
     assistanceReceivedOrReceivable balance : Int) (verifiedArchivedVersionApplies : Prop) : Prop :=
-  verifiedArchivedVersionApplies ∧ (balance = qualifyingExpenses + assistanceRepaid - (2 *
-    priorDeductions + assistanceReceivedOrReceivable))
+  verifiedArchivedVersionApplies ∧ (balance = max 0 (qualifyingExpenses + assistanceRepaid - (2 *
+    priorDeductions + assistanceReceivedOrReceivable)))
 
 /-- I-0.4 s. 19.3. Selects applicable annual profit basis by YYYYMMDD fiscal start. -/
 def legacyExplorationCeiling (fiscalStart : Nat) (profitUnderEarlierDefinition
@@ -145,10 +145,10 @@ def legacyNorthernMineAllowanceWithinCap (processingStart fiscalYearsFollowingPr
   verifiedArchivedVersionApplies ∧ (processingStart ≤ 20100330 ∧ fiscalYearsFollowingProcessingStart ≤ 9
     ∧ 0 ≤ claim ∧ claim ≤ min earningsBeforeAllowance attributableExpensePool)
 
-/-- I-0.4 s. 26.2. Exact five-thirds capital-cost factor with deduction offset. -/
+/-- I-0.4 s. 26.2. Exact five-thirds capital-cost factor with a nonnegative excess over prior deductions. -/
 def legacyNorthernMineCumulativeExpenseBalance (eligibleCapitalCosts priorDeductions balanceTimesThree :
     Int) (verifiedArchivedVersionApplies : Prop) : Prop :=
-  verifiedArchivedVersionApplies ∧ (balanceTimesThree = 5 * eligibleCapitalCosts - 3 * priorDeductions)
+  verifiedArchivedVersionApplies ∧ (balanceTimesThree = max 0 (5 * eligibleCapitalCosts - 3 * priorDeductions))
 
 /-- I-0.4 s. 26.3. Capital cost carryover. -/
 def legacyNorthernMineAcquiredAssetCapitalCostDeemed (oldCapitalCost deemedNewCapitalCost : Int)

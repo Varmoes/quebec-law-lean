@@ -33,4 +33,21 @@ example : communityConsultationExpensePool True 100 20 10 30 35 := by
   unfold communityConsultationExpensePool
   native_decide
 
+example : legacyExpensePool True 10 15 0 := by
+  unfold legacyExpensePool
+  native_decide
+
+example : ¬ legacyExpensePool True 10 15 (-5) := by
+  unfold legacyExpensePool
+  native_decide
+
+-- Compute signed aggregates before applying the floor to the final difference.
+example : preProductionDevelopmentPool True 5 0 (-3) 1 7 := by
+  unfold preProductionDevelopmentPool
+  native_decide
+
+example : communityConsultationExpensePool True 100 20 50 30 0 := by
+  unfold communityConsultationExpensePool
+  native_decide
+
 end QuebecLaw.MiningTax.Provisions046To090

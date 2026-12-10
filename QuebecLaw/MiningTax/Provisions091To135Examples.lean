@@ -2,7 +2,10 @@ import QuebecLaw.MiningTax.Provisions091To135
 
 namespace QuebecLaw.MiningTax.Provisions091To135
 
-example : sustainableCertificationExpenseBalance 100 5 70 50 (-15) True :=
+example : sustainableCertificationExpenseBalance 100 5 70 50 0 True :=
+  ⟨True.intro, by decide⟩
+
+example : legacyExplorationExpenseBalance 10 3 7 2 0 True :=
   ⟨True.intro, by decide⟩
 
 example : legacyExplorationAllowanceWithinCap 800 500 250 True True :=
@@ -12,6 +15,9 @@ example : ¬ legacyExplorationAllowanceWithinCap 800 500 251 True True :=
   fun facts => (by decide : ¬ ((2 : Int) * 251 ≤ min 800 500)) facts.2.2.2
 
 example : legacyNorthernMineCumulativeExpenseBalance 7 2 29 True :=
+  ⟨True.intro, by decide⟩
+
+example : legacyNorthernMineCumulativeExpenseBalance 3 6 0 True :=
   ⟨True.intro, by decide⟩
 
 example : northernQuebecEligibleEarningsProportion 90 365 1000 90000 True :=
