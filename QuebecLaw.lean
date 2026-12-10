@@ -855,3 +855,5 @@ import QuebecLaw.HighwaySafety.ProceedingsAndProof
 import QuebecLaw.HighwaySafety.ReciprocityAndAdministrativePowers
 import QuebecLaw.HighwaySafety.RegulationAndDelegation
 import QuebecLaw.HighwaySafety.FinalProvisions
+import QuebecLaw.HighwaySafety.RegulatoryPenaltiesAndTransition
+import QuebecLaw.HighwaySafety.TransitionalProvisions

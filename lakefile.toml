@@ -840,4 +840,6 @@ roots = [
   "QuebecLaw.HighwaySafety.ReciprocityAndAdministrativePowersExamples",
   "QuebecLaw.HighwaySafety.RegulationAndDelegationExamples",
   "QuebecLaw.HighwaySafety.FinalProvisionsExamples",
+  "QuebecLaw.HighwaySafety.RegulatoryPenaltiesAndTransitionExamples",
+  "QuebecLaw.HighwaySafety.TransitionalProvisionsExamples",
 ]

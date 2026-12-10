@@ -50,6 +50,8 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Proceedings and proof](proceedings-and-proof.md), positions 1075–1104. 13 checked partial models and 17 repeals.
 - [Prosecution authority and photographic evidence](reciprocity-and-administrative-powers.md), positions 1105–1134. 22 checked partial models and eight repeals.
 - [Evidence, information sharing and regulation-making](regulation-and-delegation.md), positions 1135–1164. 23 checked partial models and seven repeals.
+- [Regulatory powers, penalties and enforcement](regulatory-penalties-and-transition.md), positions 1165–1194. 24 checked partial models and six repeals.
+- [Enforcement responsibilities and revenue](transitional-provisions.md), positions 1195–1224. 23 checked partial models, six repeals and one provision marked not in force.
 - [Final provisions and predecessor transition](final-provisions.md), positions 1225–1251. 13 checked partial models, one repeal, nine integrated amendments and four omissions.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
