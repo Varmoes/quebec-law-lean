@@ -214,8 +214,8 @@ The [Regulation under the Cooperatives Act register](cooperatives/regulations.md
 
 The [financial distribution register](financial-distribution/README.md) accounts for all 689 numbered entries and records the repeal schedule. Two additional checked partial models cover the [claims adjustment experience regulation](financial-distribution/claims-adjustment-experience.md).
 
-The [alternative distribution regulation](financial-distribution/regulations.md) has 22 checked partial models for numbered provisions and three for notice schedules.
+The [alternative distribution regulation](financial-distribution/regulations.md) accounts for all 40 numbered entries with 39 checked partial models and one recorded omission. Three additional checked partial models cover notice schedules.
 
-The project has **19,838** partial models in total.
+The project has **19,855** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

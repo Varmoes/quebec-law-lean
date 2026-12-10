@@ -17,4 +17,4 @@ The December 8, 2026 bilingual archive contains the six records below. The dates
 
 The [claims adjustment experience regulation](claims-adjustment-experience.md) has two checked partial models and one recorded omission.
 
-The r. 16.1 register has checked partial models for the [first 22 numbered entries](alternative-distribution-channels.md) and the [notices in Schedules 1, 4 and 5](alternative-distribution-notices.md). Schedules 2 and 3 reference separate fact sheet and consent PDFs. The export stores the references, with the corresponding PDF files absent.
+The r. 16.1 register accounts for all 40 numbered entries. It has 39 checked partial models across [alternative distribution channels](alternative-distribution-channels.md) and [distributor insurance offers and supervision](distributor-insurance-offers-and-supervision.md), with §38 recorded as omitted. The [notices in Schedules 1, 4 and 5](alternative-distribution-notices.md) also have checked partial models. Schedules 2 and 3 reference separate fact sheet and consent PDFs. The export stores the references, with the corresponding PDF files absent.
