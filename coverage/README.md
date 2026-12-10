@@ -145,8 +145,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the James Bay Native Development Corporation | 25 | 0 | 23 |
 | Act respecting the lands in the domain of the State | 129 | 7 | 98 |
 | Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 17 | 84 |
-| Municipal Powers Act | 314 | 0 | 0 |
-| **Total** | **23,795** | **2,399** | **19,010** |
+| Municipal Powers Act | 314 | 8 | 179 |
+| **Total** | **23,795** | **2,407** | **19,189** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -312,6 +312,8 @@ The [municipal affairs ministry register](municipal-affairs-ministry/README.md) 
 
 The [municipal affairs signing regulation](municipal-affairs-ministry/signing-regulation.md) accounts for 33 numbered entries, including 29 checked historical partial models.
 
-The project has **24,039** partial models in total.
+The [Municipal Powers Act register](municipal-powers/README.md) accounts for 210 of 314 numbered sections and includes a checked partial repeal schedule model.
+
+The project has **24,219** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

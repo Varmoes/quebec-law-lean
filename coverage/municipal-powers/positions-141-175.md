@@ -1,0 +1,43 @@
+# Regional municipal powers, watercourses, energy and parks
+
+This topic covers 35 partial models for C-47.1 archive positions 141–175 (§§95.2–120, including inserts). Both XML editions are dated April 1, 2026. Legal review remains pending.
+
+[Lean models](../../QuebecLaw/MunicipalPowers/Provisions141To175.lean) · [Checked examples](../../QuebecLaw/MunicipalPowers/Provisions141To175Examples.lean) · [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-47.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-47.1)
+
+| Provision | Status | Scope and remaining work | XML code | French ID / date | English ID / date |
+| --- | --- | --- | --- | --- | --- |
+| C-47.1, s. 95.2 | Partial | `revenueSharingRequiredContents`. Required contents for local revenue-sharing agreements; eligible taxes, reporting and optional implementation clauses remain open. | `se:95_2` | `262625` / `20231208` | `262632` / `20231208` |
+| C-47.1, s. 96 | Partial | `interventionDebtIsPropertyTax`. Property-tax classification branch; other covered claims are non-property taxes. | `se:96` | `63233` / `20060101` | `62930` / `20060101` |
+| C-47.1, s. 97 | Partial | `publicUtilityAlienationApprovalRequired`. Triggers voter and government approval subject to the specified public-acquirer exception. | `se:97` | `63234` / `20060101` | `62931` / `20060101` |
+| C-47.1, s. 98 | Partial | `localMunicipalityTreatedAsRCM`. Treatment as an RCM for this Title, with necessary modifications; territorial classification remains external. | `se:98` | `63235` / `20060101` | `62932` / `20060101` |
+| C-47.1, s. 99 | Partial | `regionalBylawPower`. Bylaw authority for otherwise unregulated regional citizen matters; jurisdictional classification remains external. | `se:99` | `63236` / `20060101` | `62933` / `20060101` |
+| C-47.1, s. 100 | Partial | `municipalAidProhibitionExcluded`. Exclusion for listed aid; classification under those provisions remains external. | `se:100` | `63237` / `20060101` | `62934` / `20060101` |
+| C-47.1, s. 101 | Partial | `regionalNonregulatoryMeasure`. Non-regulatory matter categories; exact borrowing of local powers and limits on delegation remain open. | `se:101` | `63238` / `20231208` | `62935` / `20231208` |
+| C-47.1, s. 102 | Partial | `culturalRecreationalCommunityAssistance`. Paragraph 1 assistance in or outside territory; paragraph 2 eligible partnerships and legal persons remain open. | `se:102` | `63239` / `20060101` | `62936` / `20060101` |
+| C-47.1, s. 103 | Partial | `drainageDitchException`. Drainage-ditch exception to watercourse jurisdiction; whole-hectare inputs, other exceptions and watercourse segment override remain open. | `se:103` | `63240` / `20060615` | `62937` / `20060615` |
+| C-47.1, s. 104 | Partial | `watercourseBylawProsecutionTimely`. Knowledge-based limitation and absolute two-year limit; dates and other bylaw powers remain open. | `se:104` | `63241` / `20210325` | `62938` / `20210325` |
+| C-47.1, s. 105 | Partial | `watercourseRestorationRequired`. Duty to restore normal flow after notice of a threatening obstacle; immediate removal and cost recovery remain open. | `se:105` | `63242` / `20060101` | `62939` / `20060101` |
+| C-47.1, s. 106 | Partial | `watercourseWorksAuthority`. Legal works authority and permitted locations; other applicable conditions remain external. | `se:106` | `63243` / `20060101` | `62940` / `20060101` |
+| C-47.1, s. 107 | Partial | `watercourseWorkNoticeCompliant`. Prior notice and urgent exception; access, site restoration and indemnity remain open. | `se:107` | `63244` / `20231229` | `62941` / `20231229` |
+| C-47.1, s. 108 | Partial | `assignWatercourseFunctions`. Assignment gate for enforcement, claims or work management; adapted §107 obligations remain open. | `se:108` | `63245` / `20060101` | `62942` / `20060101` |
+| C-47.1, s. 109 | Partial | `watercourseDelegateBoardDefault`. Mandatory default board after notice and absent agreement within 60 days; voluntary arrangement and powers remain open. | `se:109` | `63246` / `20060101` | `62943` / `20060101` |
+| C-47.1, s. 110 | Partial | `lakeWorksAuthority`. Legal authority for two categories of lake work; adaptations of §§107–109 remain external. | `se:110` | `63247` / `20080612` | `62944` / `20080612` |
+| C-47.1, s. 110.1 | Partial | `regionalRoadFundExclusiveCollector`. RCM exclusively collects duties under §78.2 after fund establishment; legacy local balances and other powers remain open. | `se:110_1` | `63420` / `20090617` | `63117` / `20090617` |
+| C-47.1, s. 110.2 | Partial | `regionalRoadFundBylawNotice`. Regional fund creation and notification gate; allocation and delegation terms remain open. | `se:110_2` | `63421` / `20090617` | `63118` / `20090617` |
+| C-47.1, s. 110.3 | Partial | `mayRequestRoadFundAllocationReview`. Application to Commission municipale du Québec; finality and review merits remain open. | `se:110_3` | `63422` / `20080612` | `63119` / `20080612` |
+| C-47.1, s. 111 | Partial | `regionalHydroVotingMinimum`. At least 50% of participation votes for hydroelectric projects; aggregation of qualifying operators, incidental storage, other renewable projects and procedural terms remain open. | `se:111` | `63248` / `20250325` | `62945` / `20250325` |
+| C-47.1, s. 111.0.1 | Partial | `regionalPowerEnterpriseTenderRequired`. Call-for-tenders trigger; publication and qualifications remain open. | `se:111_0_1` | `63399` / `20100611` | `63096` / `20100611` |
+| C-47.1, s. 111.0.2 | Partial | `municipalContractingActAppliesToPowerOperator`. Adapted C-65.01 application in both archive editions dated April 1, 2026; scope of adaptations remains open. | `se:111_0_2` | `63400` / `20260401` | `63097` / `20260401` |
+| C-47.1, s. 111.1 | Partial | `mayBeginRegionalPowerOperation`. Resolution, notification and 45-day minimum; calendar computation remains external. | `se:111_1` | `63249` / `20160101` | `62946` / `20160101` |
+| C-47.1, s. 111.2 | Partial | `mayGuaranteeRegionalPowerOperator`. Suretyship authorization and adapted procedural gate; proof and quantitative cap remain separate. | `se:111_2` | `63250` / `20251112` | `62947` / `20251112` |
+| C-47.1, s. 111.3 | Partial | `powerParticipationAndSuretyWithinCap`. Combined limit based on cost of 100 MW generation equipment and incidental storage; benchmark verification and accounting remain open. | `se:111_3` | `63251` / `20250607` | `62948` / `20250607` |
+| C-47.1, s. 111.4 | Partial | `centralMunicipalityExercisesPower`. Central municipality exercises enumerated power as agglomeration power; cross-reference classifications remain external. | `se:111_4` | `63252` / `20060101` | `62949` / `20060101` |
+| C-47.1, s. 112 | Partial | `parkLocationBylawNoticeGate`. Location bylaw authority and prior notice regardless of ownership; withdrawal provisions and procedural details remain open. | `se:112` | `63253` / `20180419` | `62950` / `20180419` |
+| C-47.1, s. 113 | Partial | `regionalParkImmovableAgreementAllowed`. Agreement gate after commencement of park bylaw; property right and terms remain external. | `se:113` | `63254` / `20060101` | `62951` / `20060101` |
+| C-47.1, s. 114 | Partial | `regionalParkAssignmentGate`. Assignment limited to §§116–117; non-regulatory measures remain open. | `se:114` | `63255` / `20060101` | `62952` / `20060101` |
+| C-47.1, s. 115 | Partial | `regionalParkRoadBylawAllowed`. Residual park-road head of bylaw authority in paragraph 9; paragraphs 1–8 remain open. | `se:115` | `63256` / `20060101` | `62953` / `20060101` |
+| C-47.1, s. 116 | Partial | `municipalWorksActExcludedForParkEstablishment`. T-14 exclusion for financed contracted works; operation and procurement details remain external. | `se:116` | `63257` / `20060101` | `62954` / `20060101` |
+| C-47.1, s. 117 | Partial | `municipalWorksActExcludedForParkOperation`. T-14 exclusion for financed works under park-operation contract; §113 delegation and related terms remain open. | `se:117` | `63258` / `20060101` | `62955` / `20060101` |
+| C-47.1, s. 118 | Partial | `maySubsidizeOrGuaranteeParkOperator`. Subsidy or suretyship authority for non-profit park operator; agreement and conditions remain open. | `se:118` | `63259` / `20251112` | `62956` / `20251112` |
+| C-47.1, s. 119 | Partial | `municipalContractingActAppliesToParkOperator`. Adapted C-65.01 application in both archive editions dated April 1, 2026; scope of adaptations remains open. | `se:119` | `63260` / `20260401` | `62957` / `20260401` |
+| C-47.1, s. 120 | Partial | `intermunicipalParkAgreementAllowed`. Park agreement authorization for specified entities under C-27.1; actual agreement and procedure remain external. | `se:120` | `63261` / `20060101` | `62958` / `20060101` |
