@@ -1815,3 +1815,4 @@ import QuebecLaw.MiningAct.Provisions262To348
 import QuebecLaw.MiningAct.Provisions349To435
 import QuebecLaw.MiningAct.Provisions436To520
 import QuebecLaw.MiningArchive.Schedules
+import QuebecLaw.Geologists.Provisions001To025
