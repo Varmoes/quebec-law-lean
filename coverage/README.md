@@ -356,7 +356,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the governance of the health and social services system (G-1.021) | 1,666 | 9 | 988 |
 | Act respecting health services and social services for the Inuit and Naskapi (S-4.2) | 1,278 | 185 | 1026 |
 | Act respecting health services and social services for Cree Native persons (S-5) | 302 | 60 | 241 |
-| Health Insurance Act (A-29) | 234 | 0 | 0 |
+| Health Insurance Act (A-29) | 234 | 21 | 93 |
 | Public Health Act (S-2.2) | 189 | 17 | 146 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
@@ -613,7 +613,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **72,687** | **10,772** | **53,294** |
+| **Total** | **72,687** | **10,793** | **53,387** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1349,6 +1349,6 @@ The [Health Insurance Act repeal schedules](health-insurance/repeal-schedules.md
 
 The [insured hearing-aid tariff register](health-insurance/hearing-aid-tariff.md) records one checked partial model and indexes one external schedule.
 
-The project has **61,527** partial models in total.
+The project has **61,620** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
