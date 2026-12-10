@@ -502,6 +502,6 @@ The [Act respecting Mobilité Infra Québec register](mobilite-infra-quebec/READ
 
 The [Act to modify mainly the organization and governance of shared transportation in the Montréal metropolitan area register](montreal-transport-reorganization/README.md) accounts for all 142 numbered sections.
 
-The project has **30,307** partial models in total.
+The project has **30,309** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
