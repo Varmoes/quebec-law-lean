@@ -389,7 +389,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Petroleum Products Act | 118 | 76 | 42 |
 | Petroleum Products Trade Act | 45 | 2 | 42 |
 | Act respecting the Régie de l’énergie | 275 | 29 | 209 |
-| Hydro-Québec Act | 174 | 0 | 0 |
+| Hydro-Québec Act | 174 | 30 | 137 |
 | Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec | 6 | 0 | 0 |
 | Act respecting the exportation of electric power | 12 | 0 | 0 |
 | Act respecting municipal electric power systems | 23 | 7 | 15 |
@@ -402,7 +402,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the conservation of energy in buildings | 28 | 0 | 0 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 0 |
 | Master Electricians Act | 70 | 0 | 0 |
-| **Total** | **42,390** | **5,737** | **31,007** |
+| **Total** | **42,390** | **5,767** | **31,144** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -834,6 +834,8 @@ The [electric power schedule register](electric-power-archive/schedules.md) reco
 
 The [Act respecting municipal electric power systems register](municipal-electric-power/README.md) accounts for all 23 numbered sections.
 
-The project has **37,373** partial models in total.
+The [Hydro-Québec Act register](hydro-quebec/README.md) accounts for all 174 numbered sections.
+
+The project has **37,510** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

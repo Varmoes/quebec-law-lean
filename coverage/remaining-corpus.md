@@ -196,7 +196,7 @@
 | Petroleum Products Act | Partial Lean models | The [coverage wiki](petroleum-products/README.md) accounts for all 118 numbered sections. Applicable versions remain open. |
 | Petroleum Products Trade Act | Partial Lean models | The [coverage wiki](historical-petroleum-products-trade/README.md) accounts for all 45 numbered sections. Applicable versions remain open. |
 | Act respecting the Régie de l’énergie | Partial Lean models | The [coverage wiki](energy-board/README.md) accounts for all 275 numbered sections. Applicable versions remain open. |
-| Hydro-Québec Act | Indexed | The [coverage wiki](hydro-quebec/README.md) links the bilingual inventory of 174 numbered entries. Modeling and applicability remain open. |
+| Hydro-Québec Act | Partial Lean models | The [coverage wiki](hydro-quebec/README.md) accounts for all 174 numbered sections. Applicable versions remain open. |
 | Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec | Indexed | The [coverage wiki](hydro-domestic-assistance/README.md) links the bilingual inventory of 6 numbered entries. Modeling and applicability remain open. |
 | Act respecting the exportation of electric power | Indexed | The [coverage wiki](electric-power-export/README.md) links the bilingual inventory of 12 numbered entries. Modeling and applicability remain open. |
 | Act respecting municipal electric power systems | Partial Lean models | The [coverage wiki](municipal-electric-power/README.md) accounts for all 23 numbered sections. Applicable versions remain open. |

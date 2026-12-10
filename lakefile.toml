@@ -1854,4 +1854,8 @@ roots = [
   "QuebecLaw.ElectricPowerArchive.SchedulesExamples",
   "QuebecLaw.MunicipalElectricPower.Provisions001To023Examples",
   "QuebecLaw.MunicipalElectricPower.SchedulesExamples",
+  "QuebecLaw.HydroQuebec.Provisions001To044Examples",
+  "QuebecLaw.HydroQuebec.Provisions045To088Examples",
+  "QuebecLaw.HydroQuebec.Provisions089To132Examples",
+  "QuebecLaw.HydroQuebec.Provisions133To174Examples",
 ]

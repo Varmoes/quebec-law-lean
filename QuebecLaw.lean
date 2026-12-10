@@ -1869,3 +1869,7 @@ import QuebecLaw.EnergyBoard.Schedules
 import QuebecLaw.ElectricPowerArchive.Schedules
 import QuebecLaw.MunicipalElectricPower.Provisions001To023
 import QuebecLaw.MunicipalElectricPower.Schedules
+import QuebecLaw.HydroQuebec.Provisions001To044
+import QuebecLaw.HydroQuebec.Provisions045To088
+import QuebecLaw.HydroQuebec.Provisions089To132
+import QuebecLaw.HydroQuebec.Provisions133To174
