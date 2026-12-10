@@ -10,8 +10,8 @@ This topic covers G-1.04 archive positions 79–102 in the French and English XM
 | G-1.04, s. 80 | Integrated | Archive destination c. R-9.3, s. 63.0.11. | `se:80` | `137179` / `20140101` | `137076` / `20140101` |
 | G-1.04, s. 81 | Integrated | Archive destination c. R-9.3, s. 63.0.12. | `se:81` | `137180` / `20140101` | `137077` / `20140101` |
 | G-1.04, s. 82 | Integrated | Archive destination c. R-9.3, s. 63.0.13. | `se:82` | `137181` / `20140101` | `137078` / `20140101` |
-| G-1.04, s. 83 | Integrated | Archive destination c. T-8.1, s. 24. | `se:83` | `137182` / `20140101` | `137079` / `20140101` |
-| G-1.04, s. 84 | Integrated | Archive destination c. T-8.1, s. 25. | `se:84` | `137183` / `20140101` | `137080` / `20140101` |
+| G-1.04, s. 83 | Integrated | Archive destination c. T-8.1, s. 24. [Destination coverage](../state-domain-lands/positions-027-052.md) | `se:83` | `137182` / `20140101` | `137079` / `20140101` |
+| G-1.04, s. 84 | Integrated | Archive destination c. T-8.1, s. 25. [Destination coverage](../state-domain-lands/positions-027-052.md) | `se:84` | `137183` / `20140101` | `137080` / `20140101` |
 | G-1.04, s. 85 | Integrated | Archive destination c. V-5.1, s. 1. | `se:85` | `137184` / `20140101` | `137081` / `20140101` |
 | G-1.04, s. 86 | Integrated | Archive destination c. V-5.1, s. 11. | `se:86` | `137185` / `20140101` | `137082` / `20140101` |
 | G-1.04, s. 87 | Integrated | Archive destination c. V-5.1, s. 18. | `se:87` | `137186` / `20140101` | `137083` / `20140101` |
