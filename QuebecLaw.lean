@@ -1445,3 +1445,10 @@ import QuebecLaw.MunicipalCode.Provisions856To900
 import QuebecLaw.MunicipalCode.Provisions901To945
 import QuebecLaw.MunicipalCode.Provisions946To990
 import QuebecLaw.MunicipalCode.Provisions1216To1260
+import QuebecLaw.MunicipalCode.Provisions1261To1305
+import QuebecLaw.MunicipalCode.Provisions1306To1350
+import QuebecLaw.MunicipalCode.Provisions1351To1395
+import QuebecLaw.MunicipalCode.Provisions1396To1440
+import QuebecLaw.MunicipalCode.Provisions1441To1485
+import QuebecLaw.MunicipalCode.Provisions1486To1530
+import QuebecLaw.MunicipalCode.Provisions1531To1575

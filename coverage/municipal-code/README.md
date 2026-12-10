@@ -1,6 +1,6 @@
 # Municipal Code of Québec
 
-[Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-27.1-articles.csv) · [Cities and Towns Act](../cities-and-towns/README.md) · [Municipal territorial organization](../municipal-territory/README.md) · [Municipal Powers Act](../municipal-powers/README.md)
+[Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-27.1-articles.csv) · [Cities and Towns Act](../cities-and-towns/README.md) · [Municipal territorial organization](../municipal-territory/README.md) · [Municipal Powers Act](../municipal-powers/README.md) · [Municipal elections and referendums](../municipal-elections/README.md)
 
 Both June 12, 2026 XML editions of C-27.1 contain 1,575 numbered entries and 26 schedule records. The October 15, 2026 status lists give code J, while the December 2026 catalogs append a repeal label. Applicable versions and the publisher metadata discrepancy require independent verification. The December 2026 regulation archive contains no members under this chapter code. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-27.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-27.1)
 
@@ -38,4 +38,11 @@ Article 178.1 has a commencement-guarded partial model. Its row retains the defe
 | [Archived dispositions, positions 1126–1170](positions-1126-1170.md), positions 1126–1170 | 45 | 0 | 45 | 0 |
 | [Archived dispositions, positions 1171–1215](positions-1171-1215.md), positions 1171–1215 | 45 | 0 | 45 | 0 |
 | [Municipal contracting liability and archived dispositions](positions-1216-1260.md), positions 1216–1260 | 45 | 1 | 44 | 0 |
-| **Total** | **1260 / 1575** | **425** | **820** | **15** |
+| [Municipal contracts, budgets, spending and audit](positions-1261-1305.md), positions 1261–1305 | 45 | 37 | 8 | 0 |
+| [Municipal audits, budgeting and taxation](positions-1306-1350.md), positions 1306–1350 | 45 | 36 | 9 | 0 |
+| [Municipal taxation, collection rolls and recovery](positions-1351-1395.md), positions 1351–1395 | 45 | 36 | 8 | 1 |
+| [Tax sale, redemption and opening municipal loan rules](positions-1396-1440.md), positions 1396–1440 | 45 | 42 | 3 | 0 |
+| [Municipal borrowing, bond formalities and loan approval](positions-1441-1485.md), positions 1441–1485 | 45 | 32 | 13 | 0 |
+| [Working funds, reserves and acquisition of municipal immovables](positions-1486-1530.md), positions 1486–1530 | 45 | 37 | 5 | 3 |
+| [Ombudsman, judgment enforcement and municipal liability](positions-1531-1575.md), positions 1531–1575 | 45 | 34 | 9 | 2 |
+| **Total** | **1575 / 1575** | **679** | **875** | **21** |
