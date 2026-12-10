@@ -1912,3 +1912,4 @@ import QuebecLaw.CivilProtection.Provisions001To049
 import QuebecLaw.CivilProtection.Provisions050To098
 import QuebecLaw.HistoricalPublicBuildingSafety.Provisions001To050
 import QuebecLaw.HistoricalPublicBuildingSafety.Schedules
+import QuebecLaw.PublicSafetyArchive.Schedules

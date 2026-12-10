@@ -1897,4 +1897,5 @@ roots = [
   "QuebecLaw.CivilProtection.Provisions050To098Examples",
   "QuebecLaw.HistoricalPublicBuildingSafety.Provisions001To050Examples",
   "QuebecLaw.HistoricalPublicBuildingSafety.SchedulesExamples",
+  "QuebecLaw.PublicSafetyArchive.SchedulesExamples",
 ]

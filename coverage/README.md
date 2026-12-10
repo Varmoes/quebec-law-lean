@@ -904,6 +904,8 @@ The [Act respecting civil protection to promote disaster resilience register](ci
 
 The [Public Buildings Safety Act register](historical-public-building-safety/README.md) accounts for all 50 numbered sections.
 
-The project has **38,641** partial models in total.
+The [fire safety and emergency communications repeal schedules](public-safety-archive/schedules.md) have two checked partial models.
+
+The project has **38,643** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

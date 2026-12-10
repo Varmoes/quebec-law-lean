@@ -1698,3 +1698,31 @@ The [C-8.2.1 bilingual index](2026-12-08/c-8.2.1-articles.csv) records 219 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-8.2.1 --chapter-only > /tmp/c-8.2.1-articles.csv
 cmp /tmp/c-8.2.1-articles.csv inventory/2026-12-08/c-8.2.1-articles.csv
 ```
+
+The [S-3.4, r. 1 paired index](2026-12-08/s-3.4-r.1-articles.csv) records 16 numbered entries. The [fire safety regulation register](../coverage/fire-safety/regulations.md) tracks sources and modeling.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument S-3.4,R.1 --chapter-only > /tmp/s-3.4-r.1-articles.csv
+cmp /tmp/s-3.4-r.1-articles.csv inventory/2026-12-08/s-3.4-r.1-articles.csv
+```
+
+The [S-3.4, r. 1.1 paired index](2026-12-08/s-3.4-r.1.1-articles.csv) records 2 numbered entries. The [fire safety regulation register](../coverage/fire-safety/regulations.md) tracks sources and modeling.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument S-3.4,R.1.1 --chapter-only > /tmp/s-3.4-r.1.1-articles.csv
+cmp /tmp/s-3.4-r.1.1-articles.csv inventory/2026-12-08/s-3.4-r.1.1-articles.csv
+```
+
+The [S-3.4, r. 2 paired index](2026-12-08/s-3.4-r.2-articles.csv) records 3 numbered entries. The [fire safety regulation register](../coverage/fire-safety/regulations.md) tracks sources and modeling.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument S-3.4,R.2 --chapter-only > /tmp/s-3.4-r.2-articles.csv
+cmp /tmp/s-3.4-r.2-articles.csv inventory/2026-12-08/s-3.4-r.2-articles.csv
+```
+
+The [S-3.4, r. 3 paired index](2026-12-08/s-3.4-r.3-articles.csv) records 55 numbered entries. The [fire safety regulation register](../coverage/fire-safety/regulations.md) tracks sources and modeling.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument S-3.4,R.3 --chapter-only > /tmp/s-3.4-r.3-articles.csv
+cmp /tmp/s-3.4-r.3-articles.csv inventory/2026-12-08/s-3.4-r.3-articles.csv
+```
