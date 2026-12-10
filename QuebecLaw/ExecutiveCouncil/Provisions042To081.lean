@@ -140,9 +140,11 @@ def departmentAnnualActivitiesReportTabling (verifiedApplicableVersion : Prop)
     (assemblyInSession tabledWithinSixMonthsOfYearEnd tabledWithinThirtyDaysOfNextOpeningOrResumption : Prop) : Prop :=
   verifiedApplicableVersion ∧ ((assemblyInSession → tabledWithinSixMonthsOfYearEnd) ∧ (¬ assemblyInSession → tabledWithinThirtyDaysOfNextOpeningOrResumption))
 
-/-- M-30, s. 4.1. -/
+/-- M-30, s. 4.1. If the Assembly is not sitting, the deadline runs from resumption. -/
 def intergovernmentalAndIndigenousReportsTabling (verifiedApplicableVersion : Prop)
-    (assemblyInSession tabledWithinSixMonthsOfYearEnd tabledWithinThirtyDaysOfNextOpeningOrResumption : Prop) : Prop :=
-  verifiedApplicableVersion ∧ ((assemblyInSession → tabledWithinSixMonthsOfYearEnd) ∧ (¬ assemblyInSession → tabledWithinThirtyDaysOfNextOpeningOrResumption))
+    (assemblyInSession tabledWithinSixMonthsOfYearEnd tabledWithinThirtyDaysOfResumption : Prop) : Prop :=
+  verifiedApplicableVersion ∧
+    ((assemblyInSession → tabledWithinSixMonthsOfYearEnd) ∧
+      (¬ assemblyInSession → tabledWithinThirtyDaysOfResumption))
 
 end QuebecLaw.ExecutiveCouncil.Provisions042To081

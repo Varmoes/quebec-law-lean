@@ -2179,3 +2179,4 @@ import QuebecLaw.AssemblyEthics.Provisions067To133
 import QuebecLaw.ExecutivePower.Provisions001To037
 import QuebecLaw.AssemblyEmployment.Provisions001To092
 import QuebecLaw.PublicInquiryCommissions.Schedules
+import QuebecLaw.PublicInquiryCommissions.Provisions001To020

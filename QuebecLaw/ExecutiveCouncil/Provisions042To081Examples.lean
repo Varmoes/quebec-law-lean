@@ -22,4 +22,10 @@ example : ¬ indigenousAgreementApprovalAndSignature True True True True False T
 example : departmentAnnualActivitiesReportTabling True False False True :=
   ⟨True.intro, (fun sitting => sitting), fun _ => True.intro⟩
 
+example : intergovernmentalAndIndigenousReportsTabling True False False True := by
+  simp [intergovernmentalAndIndigenousReportsTabling]
+
+example : ¬ intergovernmentalAndIndigenousReportsTabling True False True False := by
+  simp [intergovernmentalAndIndigenousReportsTabling]
+
 end QuebecLaw.ExecutiveCouncil.Provisions042To081Examples
