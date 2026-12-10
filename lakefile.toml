@@ -1000,4 +1000,5 @@ roots = [
   "QuebecLaw.FinancialSector.TribunalRulesFilingAndIncidentsExamples",
   "QuebecLaw.FinancialSector.TribunalHearingAndEvidenceExamples",
   "QuebecLaw.FinancialSector.FundEligibilityAmendmentExamples",
+  "QuebecLaw.FinancialSector.FundEligibilityHistoricalExamples",
 ]

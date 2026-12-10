@@ -1015,3 +1015,4 @@ import QuebecLaw.FinancialSector.TribunalRecruitmentAndRenewalProcedure
 import QuebecLaw.FinancialSector.TribunalRulesFilingAndIncidents
 import QuebecLaw.FinancialSector.TribunalHearingAndEvidence
 import QuebecLaw.FinancialSector.FundEligibilityAmendment
+import QuebecLaw.FinancialSector.FundEligibilityHistorical
