@@ -2276,4 +2276,6 @@ roots = [
   "QuebecLaw.QuebecSalesTax.BeerContainerIdentificationExamples",
   "QuebecLaw.TaxAdministration.InternationalExemptionsExamples",
   "QuebecLaw.TaxAdministration.InternationalExemptionSchedulesExamples",
+  "QuebecLaw.TaxationApplication.Provisions001To067Examples",
+  "QuebecLaw.TaxationApplication.Provisions068To134Examples",
 ]

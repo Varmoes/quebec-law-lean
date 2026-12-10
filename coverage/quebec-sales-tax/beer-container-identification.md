@@ -23,3 +23,10 @@ The archived regulation (T-0.1, r. 1) carries a July 1, 2018 publisher date in b
 | T-0.1, r. 1, s. 15 | Revoked | `20120901` / `20120901` | `169126` / `169108` | Both editions mark this section revoked. |
 | T-0.1, r. 1, s. 16 | Partial | `20120901` / `20120901` | `169127` / `169109` | Models the visibility rule and beer-can exception. Verify the normal-use position. |
 | T-0.1, r. 1, s. 17 | Omitted | `20120901` / `20120901` | `169128` / `169110` | Both editions mark this section omitted. Consult the original order if the text is material. |
+
+## Embedded source references
+
+| Section | French XML attachment and digest | English XML attachment and digest |
+| --- | --- | --- |
+| 8 | `T-0.1R1_FR_001_001.pdf`, `5D517CE71A21B16074126C04CF5FA7CE` | `T-0.1R1_EN_001_001.pdf`, `5E00E31F7412AAB8BEF03872BB283D5A` |
+| 11 | `T-0.1R1_FR_002_001.pdf`, `2FF1344D9E69329AB2292FE3086342CF` | `T-0.1R1_EN_002_001.pdf`, `C6AA92A32FBABDA41BCC01C5D10A54D4` |
