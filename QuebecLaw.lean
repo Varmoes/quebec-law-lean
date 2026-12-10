@@ -1478,3 +1478,9 @@ import QuebecLaw.MunicipalElections.Provisions841To880
 import QuebecLaw.MunicipalElections.Provisions1041To1080
 import QuebecLaw.MunicipalElections.Provisions1081To1093
 import QuebecLaw.MunicipalTaxation.TariffingAndSingleUse
+import QuebecLaw.MunicipalTaxation.Schedules
+import QuebecLaw.MunicipalTaxation.Provisions001To040
+import QuebecLaw.MunicipalTaxation.Provisions041To080
+import QuebecLaw.MunicipalTaxation.Provisions081To120
+import QuebecLaw.MunicipalTaxation.Provisions121To160
+import QuebecLaw.MunicipalTaxation.Provisions161To200

@@ -157,8 +157,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal territorial organization | 484 | 48 | 378 |
 | Municipal Code of Québec | 1,575 | 875 | 679 |
 | Act respecting elections and referendums in municipalities | 1,093 | 32 | 855 |
-| Act respecting municipal taxation | 1,007 | 0 | 0 |
-| **Total** | **29,511** | **4,035** | **21,842** |
+| Act respecting municipal taxation | 1,007 | 69 | 120 |
+| **Total** | **29,511** | **4,104** | **21,962** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -348,6 +348,8 @@ The [Act respecting elections and referendums in municipalities register](munici
 
 The [municipal tariffing and single-use assessment regulations](municipal-taxation/tariffing-and-single-use-regulations.md) add seven partial models.
 
-The project has **26,954** partial models in total.
+The [Act respecting municipal taxation register](municipal-taxation/README.md) accounts for 200 of 1,007 numbered sections and includes two checked partial schedule models.
+
+The project has **27,076** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
