@@ -2417,4 +2417,5 @@ roots = [
   "QuebecLaw.PharmacyAct.ExternalAuthorizationsExamples",
   "QuebecLaw.PharmacyAct.LaboratoryAuthorizationExamples",
   "QuebecLaw.MedicalAct.PrescriptionStandardsExamples",
+  "QuebecLaw.MedicalAct.BoardOrganizationExamples",
 ]
