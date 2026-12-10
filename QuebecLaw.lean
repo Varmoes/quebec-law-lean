@@ -1742,3 +1742,5 @@ import QuebecLaw.DamSafety.Provisions001To036
 import QuebecLaw.DamSafety.Provisions037To072
 import QuebecLaw.WaterGovernance.Provisions001To032
 import QuebecLaw.WaterGovernance.Provisions033To064
+import QuebecLaw.Watercourses.Provisions001To064
+import QuebecLaw.Watercourses.Provisions065To128

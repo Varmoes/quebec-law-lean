@@ -155,7 +155,7 @@
 | Act respecting the environmental performance of buildings | Partial Lean models | The [coverage wiki](buildings-environmental-performance/README.md) accounts for all 32 numbered sections. Applicable versions remain open. |
 | Act to affirm the collective nature of water resources and to promote better governance of water and associated environments | Partial Lean models | The [coverage wiki](water-governance/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
 | Dam Safety Act | Partial Lean models | The [coverage wiki](dam-safety/README.md) accounts for all 72 numbered sections. Applicable versions remain open. |
-| Watercourses Act | Indexed | The [coverage wiki](watercourses/README.md) links the bilingual inventory of 128 numbered entries. Modeling and applicability remain open. |
+| Watercourses Act | Partial Lean models | The [coverage wiki](watercourses/README.md) accounts for all 128 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
 | James Bay Region Development Act | Partial Lean models | The [regional development wiki](james-bay-development/README.md) accounts for 83 numbered sections and two schedules. Historical applicability remains open. |
