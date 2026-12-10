@@ -13,5 +13,5 @@ The December 8, 2026 export contains French and English XML members for each reg
 | M-9, r. 24.1 | Règlement sur les modalités de contrôle des personnes effectuant un stage de formation professionnelle en médecine | 2016-01-01 | 2016-01-01 | 11 / 11 | 0 / 0 |
 | M-9, r. 25.1 | Règlement sur les normes relatives aux ordonnances faites par un médecin | 2024-12-01 | 2015-10-22 | 27 / 27 | 0 / 0 |
 | M-9, r. 25.2 | Règlement sur l’organisation du Collège des médecins du Québec et les élections à son Conseil d’administration replaced | 2026-11-02 | 2026-11-02 | 74 / 0 | 0 / 0 |
-| M-9, r. 27.1 | Règlement sur les stages et les cours de perfectionnement pouvant être imposés aux médecins replaced | 2026-11-02 | 2026-11-02 | 4 / 4 | 0 / 0 |
-| M-9, r. 29 | Règlement divisant le territoire du Québec en régions aux fins des élections au Conseil d’administration du Collège des médecins du Québec replaced | 2017-09-14 | 2017-09-14 | 6 / 6 | 0 / 0 |
+| [M-9, r. 27.1](training-orders.md) | Règlement sur les stages et les cours de perfectionnement pouvant être imposés aux médecins replaced | 2026-11-02 | 2026-11-02 | 4 / 4 | 0 / 0 |
+| [M-9, r. 29](election-regions.md) | Règlement divisant le territoire du Québec en régions aux fins des élections au Conseil d’administration du Collège des médecins du Québec replaced | 2017-09-14 | 2017-09-14 | 6 / 6 | 0 / 0 |

@@ -1365,6 +1365,12 @@ The [generic medication procurement regulation](prescription-drug-insurance/gene
 
 The [P-10, r. 10 coverage register](pharmacy-act/institution-medication-sales.md) records 5 checked partial models.
 
-The project has **61,933** partial models in total.
+The [M-9, r. 29 coverage register](medical-act/election-regions.md) records 4 checked partial models.
+
+The [M-9, r. 27.1 coverage register](medical-act/training-orders.md) records 3 checked partial models.
+
+The [P-10, r. 23 coverage register](pharmacy-act/records-regulation.md) records 8 checked partial models.
+
+The project has **61,948** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
