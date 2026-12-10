@@ -2,7 +2,7 @@
 
 [Chapter coverage](README.md) · [Coverage home](../README.md)
 
-The December 8, 2026 publisher regulation archive contains two bilingual instruments filed under A-18.1. The archive records both as replaced. This register covers 34 indexed historical sections and two schedules, including six checked partial models. The replacement instruments need separate source verification.
+The December 8, 2026 publisher regulation archive contains two bilingual instruments filed under A-18.1. The archive records both as replaced. This register covers 34 indexed historical sections and two schedules, including 28 checked partial section models and two partial schedule models. The original replacement orders are verified in both Gazette editions. Later consolidations require separate verification.
 
 ## A-18.1, r. 10 · Forest Protection Regulation
 
@@ -24,39 +24,12 @@ Each modeled rule requires verified historical applicability. [Lean model](../..
 
 The paired XML editions are dated August 16, 2018, the replacement date cited in M.O. 2018-006, 2018 G.O. 2, 3599 (English) and 5493 (French). The archive identifies chapter A-18.1, r. 8.1 as the successor. [Section inventory](../../inventory/2026-12-08/a-18.1-r.11-articles.csv) · [French successor](https://www.legisquebec.gouv.qc.ca/fr/document/rc/A-18.1,%20r.%208.1) · [English successor](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%208.1)
 
-| Section | French XML ID | English XML ID | XML version dates (FR / EN) | Coverage |
-| --- | --- | --- | --- | --- |
-| [1](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:1) | 32835 | 32805 | 20130101 / 20130101 | Indexed for historical modeling |
-| [2](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:2) | 32836 | 32806 | 20120901 / 20120901 | Indexed for historical modeling |
-| [3](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:3) | 32837 | 32807 | 20120901 / 20120901 | Indexed for historical modeling |
-| [3.1](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:3_1) | 32838 | 32808 | 20120901 / 20120901 | Indexed for historical modeling |
-| [3.2](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:3_2) | 32839 | 32809 | 20120901 / 20120901 | Indexed for historical modeling |
-| [3.3](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:3_3) | 32840 | 32810 | 20120901 / 20120901 | Indexed for historical modeling |
-| [4](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:4) | 32841 | 32811 | 20180101 / 20180101 | Indexed for historical modeling |
-| [5](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:5) | 32842 | 32812 | 20120901 / 20120901 | Indexed for historical modeling |
-| [6](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:6) | 32843 | 32813 | 20120901 / 20120901 | Indexed for historical modeling |
-| [6.1](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:6_1) | 32844 | 32814 | 20120901 / 20120901 | Indexed for historical modeling |
-| [7](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:7) | 32845 | 32815 | 20120901 / 20120901 | Indexed for historical modeling |
-| [8](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:8) | 32846 | 32816 | 20120901 / 20120901 | Indexed for historical modeling |
-| [9](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:9) | 32847 | 32817 | 20120901 / 20120901 | Indexed for historical modeling |
-| [10](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:10) | 32848 | 32818 | 20120901 / 20120901 | Indexed for historical modeling |
-| [10.1](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:10_1) | 32849 | 32819 | 20120901 / 20120901 | Indexed for historical modeling |
-| [10.2](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:10_2) | 32850 | 32820 | 20120901 / 20120901 | Indexed for historical modeling |
-| [10.3](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:10_3) | 32851 | 32821 | 20120901 / 20120901 | Indexed for historical modeling |
-| [11](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:11) | 32852 | 32822 | 20120901 / 20120901 | Indexed for historical modeling |
-| [11.1](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:11_1) | 32853 | 32823 | 20120901 / 20120901 | Indexed for historical modeling |
-| [11.2](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:11_2) | 32854 | 32824 | 20120901 / 20120901 | Indexed for historical modeling |
-| [11.3](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:11_3) | 32855 | 32825 | 20120901 / 20120901 | Indexed for historical modeling |
-| [11.4](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:11_4) | 32856 | 32826 | 20120901 / 20120901 | Indexed for historical modeling |
-| [12](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:12) | 32857 | 32827 | 20120901 / 20120901 | Indexed for historical modeling |
-| [13](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:13) | 32858 | 32828 | 20120901 / 20120901 | Indexed for historical modeling |
-| [14](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:14) | 32859 | 32829 | 20120901 / 20120901 | Indexed for historical modeling |
-| [15](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:15) | 32860 | 32830 | 20120901 / 20120901 | Indexed for historical modeling |
-| [16](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2011#se:16) | 32861 | 32831 | 20120901 / 20120901 | Indexed for historical modeling |
+| Topic | Indexed entries | Checked partial models | Other dispositions |
+| --- | ---: | ---: | --- |
+| [Royalties and permit dues](historical-royalties-early.md) | 14 | 10 | Four replacements |
+| [Royalty credits and reporting](historical-royalties-late.md) | 13 | 12 | One revocation |
+| [Tariffing maps and eligibility matrix](historical-royalties-schedules.md) | 2 schedules | 2 | |
 
-| Schedule XML code | French XML ID | English XML ID | XML version dates (FR / EN) | Coverage |
-| --- | --- | --- | --- | --- |
-| `sc-nb:1` | 32833 | 32803 | 20120901 / 20120901 | Indexed for historical modeling |
-| `sc-nb:2` | 32834 | 32804 | 20120901 / 20120901 | Indexed for historical modeling |
+The original Regulation respecting forestry permits, M.O. 2018-006, §59 expressly replaces both r. 2 and r. 11. Section 60 makes August 16, 2018 the general commencement date and ties three specified provisions to the coming into force of H-4.2 s. 211. [French Gazette, p. 5493](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-F.pdf) · [English Gazette, p. 3599](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-A.pdf)
 
-Applicability to historical facts, historical indexing notices, dates and the successor rule sets remain open for legal review.
+Applicability to historical facts, historical rates and indexing notices, tariffing maps, and independent legal review remain open.
