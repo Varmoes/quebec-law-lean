@@ -2220,4 +2220,6 @@ roots = [
   "QuebecLaw.ElectedMunicipalPension.Provisions083To164Examples",
   "QuebecLaw.MunicipalPensionSustainability.Provisions001To037Examples",
   "QuebecLaw.MunicipalPensionSustainability.Provisions038To074Examples",
+  "QuebecLaw.UniversityPensionRestructuring.Provisions001To050Examples",
+  "QuebecLaw.UniversityPensionRestructuring.Provisions051To100Examples",
 ]

@@ -580,8 +580,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 13 | 286 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
-| University pension restructuring (R-26.2.1) | 100 | 0 | 0 |
-| **Total** | **56,009** | **7,380** | **41,091** |
+| University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
+| **Total** | **56,009** | **7,380** | **41,180** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1267,6 +1267,6 @@ The [certain teachers pension schedules](certain-teachers-pension/schedules.md) 
 
 The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for seven checked partial models.
 
-The project has **48,470** partial models in total.
+The project has **48,559** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

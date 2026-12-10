@@ -311,7 +311,7 @@
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | Partial Lean models | The [coverage wiki](correctional-peace-officers-pension/README.md) accounts for 438 of 438 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Pension Plan of Elected Municipal Officers (R-9.3) | Partial Lean models | The [coverage wiki](elected-municipal-pension/README.md) accounts for 164 of 164 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Municipal defined benefit pension sustainability (S-2.1.1) | Partial Lean models | The [coverage wiki](municipal-pension-sustainability/README.md) accounts for 74 of 74 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| University pension restructuring (R-26.2.1) | Numbered entries indexed | The [coverage wiki](university-pension-restructuring/README.md) indexes 100 numbered entries. |
+| University pension restructuring (R-26.2.1) | Partial Lean models | The [coverage wiki](university-pension-restructuring/README.md) accounts for 100 of 100 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
