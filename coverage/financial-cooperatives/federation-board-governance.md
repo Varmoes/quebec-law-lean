@@ -1,0 +1,40 @@
+# Federation board governance
+
+[Financial cooperatives](README.md) · [Coverage home](../README.md)
+
+The archived French and English editions of the [Act respecting financial services cooperatives](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-67.3) contain 28 partially modeled sections at positions 391–420, from sections 308 through 336, including section 324.1. The editions carry publisher date 2026-04-02. Both editions mark sections 331 and 332 repealed. See the [disposition register](dispositions-361-540.md) for their records. Neither edition identifies deferred commencement in the remaining provisions.
+
+[Lean models](../../QuebecLaw/FinancialCooperatives/FederationBoardGovernance.lean) · [Checked examples](../../QuebecLaw/FinancialCooperatives/FederationBoardGovernanceExamples.lean)
+
+Institution classifications, legal process and factual findings are inputs. Bilingual source comparison was performed. Independent legal review remains pending.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| C-67.3, s. 308 | Partially modeled | `federationHasSeparateBoardOrgan`. Two federation organs apart from the general meeting. | `20051206` / `20051206` | `71147` / `70377` | Link board composition and governance duties. |
+| C-67.3, s. 309 | Partially modeled | `directorSelectionWithinSection309`. General meeting pool, by-law election route and president exception. | `20180713` / `20180713` | `71148` / `70378` | Identify officer and selection procedure. |
+| C-67.3, s. 310 | Partially modeled | `federationBoardMemberHoldsOver`. Continuation in office after a term expires. | `20180713` / `20180713` | `71149` / `70379` | Model ordinary three-year term, president exception and rotation. Verify French within-one-unit wording against English nearest-integer wording. |
+| C-67.3, s. 311 | Partially modeled | `federationBoardSizeReductionPreservesTerm`. Continuing term after a reduction in board size. | `20010701` / `20010701` | `71150` / `70380` | Identify directors remaining after a size change. |
+| C-67.3, s. 312 | Partially modeled | `federationVacancySpecialMeetingRequestAvailable`. Special meeting request where vacancies prevent quorum. | `20180713` / `20180713` | `71151` / `70381` | Model default appointment routing, ten-day limit, substitute notice and reimbursement. |
+| C-67.3, s. 313 | Partially modeled | `federationResignationNoticeComplies`. Notice of resignation and reasons. | `20180713` / `20180713` | `71152` / `70382` | Link recipient and immunity requirements. |
+| C-67.3, s. 314 | Partially modeled | `federationResignationRecipientsComply`. Resignation notice sent to both recipients. | `20180713` / `20180713` | `71153` / `70383` | Model immunity for good-faith notice and receipt. |
+| C-67.3, s. 315 | Partially modeled | `federationDismissalNoticeComplies`. Reasons and details in written notice before general meeting dismissal. | `20010701` / `20010701` | `71154` / `70384` | Model written opposition read by chair and right to address the meeting. |
+| C-67.3, s. 316 | Partially modeled | `federationDismissalRecordComplies`. Minutes, proof of receipt and fifteen-day notice and copy duties. | `20180713` / `20180713` | `71155` / `70385` | Model civil immunity and compute calendar days. |
+| C-67.3, s. 317 | Partially modeled | `federationDismissalVacancyMayBeFilled`. Same-meeting replacement after notice of a possible election or designation. | `20010701` / `20010701` | `71156` / `70386` | Verify the choice and meeting procedure. |
+| C-67.3, s. 318 | Partially modeled | `federationRemoteBoardAttendanceDeemed`. Deemed attendance by simultaneous communication with unanimous consent. | `20051206` / `20051206` | `71157` / `70387` | Verify equipment and actual participation. |
+| C-67.3, s. 319 | Partially modeled | `federationResolutionHasMeetingForce`. Unanimous eligible signatures give meeting-equivalent force. | `20010701` / `20010701` | `71158` / `70388` | Model retention of a copy with the minutes. |
+| C-67.3, s. 320 | Partially modeled | `federationBoardNoticeWaived`. Written or attendance-based waiver with an objection exception. | `20010701` / `20010701` | `71159` / `70389` | Verify express purpose of attendance. |
+| C-67.3, s. 321 | Partially modeled | `federationBoardDecisionCarried`. Majority or favourable casting vote on tie. | `20010701` / `20010701` | `71160` / `70390` | Model abstentions, board quorum and the chair's status. |
+| C-67.3, s. 322 | Partially modeled | `federationBoardApprovalDeemed`. Deemed approval absent timely request to enter dissent. | `20010701` / `20010701` | `71161` / `70391` | Verify closure or adjournment time. |
+| C-67.3, s. 323 | Partially modeled | `attendanceAllowanceWithinMaximum`. Precondition and aggregate cap for attendance allowances. | `20180713` / `20180713` | `71162` / `70392` | Model expenses, setting the maximum by general meeting and separate director remuneration and employment deeming. |
+| C-67.3, s. 324 | Partially modeled | `federationManagementDelegationAvailable`. Delegation to an officer, manager or committee. | `20180713` / `20180713` | `71163` / `70393` | Model protected powers and conditions for general meeting authorization. |
+| C-67.3, s. 324.1 | Partially modeled | `federationBoardPolicyComplies`. Implementation and three stated policy objectives. | `20180713` / `20180713` | `235994` / `236380` | Model coverage of board and committee members. |
+| C-67.3, s. 325 | Partially modeled | `federationBoardSelectedDutiesMet`. Selected board duties for policy, personnel, records and access. | `20180713` / `20180713` | `71164` / `70394` | Model remaining duties including rates, investment, insurance and signing authority. |
+| C-67.3, s. 326 | Partially modeled | `federationBoardCompositionComplies`. Director minimum and majority excluding chief managers and by-law disqualifications for the majority count. | `20180713` / `20180713` | `71165` / `70395` | Link prescribed size and per-person status checks. |
+| C-67.3, s. 327 | Partially modeled | `federationByLawSubjectAllowed`. By-laws may establish selection process and board formation. | `20180713` / `20180713` | `71166` / `70396` | Link by-law adoption, scope and actual selection. |
+| C-67.3, s. 328 | Partially modeled | `federationDirectorDisqualified`. Civil Code, offence and five further grounds. | `20180713` / `20180713` | `71167` / `70397` | Verify pardon, employment, five-year period and by-law criteria. |
+| C-67.3, s. 329 | Partially modeled | `officerElectionComplies`. Election from the board in relation to organization and annual meetings. | `20180713` / `20010701` | `71168` / `70398` | Verify each of the three offices and identify covered meetings. |
+| C-67.3, s. 330 | Partially modeled | `renewalLimitByLawComplies`. By-law sets numbers of renewals across both patterns. | `20180713` / `20180713` | `71169` / `70399` | Count prior terms and model permitted renewal. |
+| C-67.3, s. 333 | Partially modeled | `directorChangeNoticeComplies`. Notice and director names and addresses within thirty days. | `20110214` / `20110214` | `71172` / `70402` | Model Authority transmission and register deposit. Resolve the English second sentence's reference to officers against the French text. |
+| C-67.3, s. 334 | Partially modeled | `defaultFederationQuorumMet`. Default majority quorum under section 334. | `20180713` / `20010701` | `71173` / `70403` | Check by-laws for a different quorum and establish valid membership. |
+| C-67.3, s. 335 | Partially modeled | `federationUnionPersonnelActionGrounds`. Procedure under section 265 and requested or own-initiative personnel action. | `20180713` / `20180713` | `71174` / `70404` | Model scope of eligible roles, precise procedural steps and interim replacement. |
+| C-67.3, s. 336 | Partially modeled | `federationEthicsInterventionGrounds`. Requested intervention for conflict resolution or applying ethics or conduct rules. | `20051206` / `20051206` | `71175` / `70405` | Link actual intervention standards and remit. |

@@ -18,14 +18,21 @@ The April 2, 2026 French and English XML archives of C-67.3 each contain 955 num
 | [Meetings and board tenure](meetings-and-board-tenure.md), positions 271–300 | 30 | 30 | 0 | 0 |
 | [Credit union boards and committees](credit-union-boards-and-committees.md), positions 301–330 | 29 | 29 | 0 | 0 |
 | [Amalgamation and inbound continuance](amalgamation-and-inbound-continuance.md), positions 331–360 | 29 | 29 | 0 | 0 |
+| [Federation membership and meetings](federation-membership-and-meetings.md), positions 361–390 | 30 | 30 | 0 | 0 |
+| [Federation board governance](federation-board-governance.md), positions 391–420 | 28 | 28 | 0 | 0 |
+| [Federation ethics and committees](federation-ethics-and-committees.md), positions 421–450 | 27 | 27 | 0 | 0 |
+| [Federation standards and complaint review](federation-standards-and-complaint-review.md), positions 451–480 | 19 | 19 | 0 | 0 |
+| [Federation inspection and intervention](federation-inspection-and-intervention.md), positions 481–510 | 29 | 29 | 0 | 0 |
+| [Federation funds and amalgamation](federation-funds-and-amalgamation.md), positions 511–540 | 27 | 27 | 0 | 0 |
+| [Desjardins transition and final provisions](desjardins-transition-and-final-provisions.md), positions 926–955 | 27 | 27 | 0 | 0 |
 | [Dispositions, positions 181–360](dispositions-181-360.md) | 4 | 0 | 4 | 0 |
 | [Dispositions, positions 361–540](dispositions-361-540.md) | 20 | 0 | 20 | 0 |
 | [Dispositions, positions 541–720](dispositions-541-720.md) | 23 | 0 | 22 | 1 |
 | [Dispositions, positions 721–840](dispositions-721-840.md) | 19 | 0 | 15 | 4 |
 | [Dispositions, positions 841–925](dispositions-841-925.md) | 66 | 0 | 0 | 66 |
 | [Dispositions, positions 926–955](dispositions-926-955.md) | 3 | 0 | 1 | 2 |
-| **Total** | **491 / 955** | **335** | **83** | **73** |
+| **Total** | **678 / 955** | **522** | **83** | **73** |
 
 Other dispositions include 67 integrated amendments, three inoperative provisions, two omissions and one conflicting bilingual notice. Section 472 is labelled repealed in French and replaced in English. The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model.
 
-The remaining 464 numbered entries, related instruments, applicability by date and independent legal review remain open. The local regulation archive contains no instrument filed under C-67.3.
+The remaining 277 numbered entries, applicability by date and independent legal review remain open. The [regulation inventory](regulations.md) tracks the four instruments listed by the AMF.
