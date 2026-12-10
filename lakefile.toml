@@ -1036,4 +1036,11 @@ roots = [
   "QuebecLaw.Derivatives.CustomerCollateralReportingAmendmentExamples",
   "QuebecLaw.Derivatives.CustomerClearing2023AmendmentExamples",
   "QuebecLaw.Derivatives.CustomerCollateralIntermediariesExamples",
+  "QuebecLaw.DepositProtection.DepositScopeAndControlExamples",
+  "QuebecLaw.DepositProtection.DepositAuthorizationApplicationsExamples",
+  "QuebecLaw.DepositProtection.AuthorizationAndPrudentialDutiesExamples",
+  "QuebecLaw.DepositProtection.InvestmentAndGovernanceExamples",
+  "QuebecLaw.DepositProtection.AuditsAndAuthorizationReviewExamples",
+  "QuebecLaw.DepositProtection.AuthorizationReviewAndRevocationExamples",
+  "QuebecLaw.DepositProtection.PenalAndFundAdministrationExamples",
 ]

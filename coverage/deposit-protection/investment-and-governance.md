@@ -1,0 +1,42 @@
+# Investment and governance
+
+[Deposit protection](README.md) · [Coverage home](../README.md)
+
+The archived French and English editions of the [Deposit Institutions and Deposit Protection Act](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-13.2.2) contain 30 partially modeled sections at positions 91–120, from sections 28.29 through 28.58. The editions carry publisher date 2025-06-04. Neither edition marks a section or nested provision in this range as deferred or repealed.
+
+[Lean models](../../QuebecLaw/DepositProtection/InvestmentAndGovernance.lean) · [Checked examples](../../QuebecLaw/DepositProtection/InvestmentAndGovernanceExamples.lean)
+
+Institution, actor and transaction classifications are supplied as facts. Each predicate applies within the scope stated in its section, including the distinction between authorized deposit institutions generally and authorized Québec deposit institutions. Bilingual source comparison was performed. Independent legal review remains pending.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| I-13.2.2, s. 28.29 | Partially modeled | `investmentPolicyComplies`. Board approval, maturity matching, diversification and description of transactions and limits. | `20190613` / `20190613` | `241524` / `241726` | Model transmission on an Authority request. |
+| I-13.2.2, s. 28.30 | Partially modeled | `investmentPolicyDutyMet`. Duty to follow the approved policy. | `20190613` / `20190613` | `241525` / `241727` | Link policy adoption and approval evidence. |
+| I-13.2.2, s. 28.31 | Partially modeled | `investmentExceedsLimits`. Thirty-percent securities and voting caps and the co-ownership interval, including the upper endpoint. | `20190613` / `20190613` | `241526` / `241728` | Use exact fractional percentages and measure affiliated interests jointly. |
+| I-13.2.2, s. 28.32 | Partially modeled | `acquisitionExceptionAvailable`. Post-acquisition control and prescribed-case routes to the exception. | `20190613` / `20190613` | `241527` / `241729` | Identify government regulations and verify the legal meaning of control. |
+| I-13.2.2, s. 28.33 | Partially modeled | `accessoryGuaranteeExceptionAvailable`. Accessory-guarantee purpose for otherwise prohibited holdings. | `20190613` / `20190613` | `241528` / `241730` | Determine accessory character and map financial transactions. |
+| I-13.2.2, s. 28.34 | Partially modeled | `disposalDue`. Duty to dispose when market conditions allow. | `20190613` / `20190613` | `241529` / `241731` | Model the earliest date on which disposal is possible. |
+| I-13.2.2, s. 28.35 | Partially modeled | `directorSolidaryLiabilityGrounds`. Resulting loss, assent, and the prudence and diligence defence. | `20190613` / `20190613` | `241530` / `241732` | Model judicial relief, terms and partial discharge. |
+| I-13.2.2, s. 28.36 | Partially modeled | `boardMeetsMinimum`. Seven-member board minimum. | `20190613` / `20190613` | `241543` / `241733` | Resolve valid membership as of the relevant date. |
+| I-13.2.2, s. 28.37 | Partially modeled | `resignationDisclosureComplies`. Written resignation reasons sent to both recipients. | `20190613` / `20190613` | `241544` / `241734` | Verify the content and evidence of transmission. |
+| I-13.2.2, s. 28.38 | Partially modeled | `boardOversightComplies`. Practice oversight, designation and three-month reporting window. | `20190613` / `20190613` | `241545` / `241735` | Model report contents and fiscal-year date computation. |
+| I-13.2.2, s. 28.39 | Partially modeled | `practiceNoticeRequired`. Awareness of any one of three notice grounds. | `20190613` / `20190613` | `241546` / `241736` | Specify written form and the board's prompt correction duty. |
+| I-13.2.2, s. 28.40 | Partially modeled | `escalationRequired`. Escalation after an uncorrected board notice. | `20190613` / `20190613` | `241547` / `241737` | Model notice copy and supporting event and information requirements. |
+| I-13.2.2, s. 28.41 | Partially modeled | `protectedDisclosure`. Civil-liability protection for designated disclosures and resignation declarations. | `20190613` / `20190613` | `241548` / `241738` | Verify actors, course of conduct and limits of immunity. |
+| I-13.2.2, s. 28.42 | Partially modeled | `boardHasNonEmployeeMajority`. Strict majority excluding employees of the institution and controlled groups. | `20190613` / `20190613` | `241549` / `241739` | Link employment and control facts to membership counts. |
+| I-13.2.2, s. 28.43 | Partially modeled | `boardPolicyComplies`. Implementation and three statutory aims of board and committee policy. | `20190613` / `20190613` | `241550` / `241740` | Model the persons and committee categories covered. |
+| I-13.2.2, s. 28.44 | Partially modeled | `requiredCommitteesEstablished`. Audit and ethics committees established from board members. | `20190613` / `20190613` | `241551` / `241741` | Verify board resolution and actual membership. |
+| I-13.2.2, s. 28.45 | Partially modeled | `committeeCompositionComplies`. Committee minimum of three directors and eligible majority. | `20190613` / `20190613` | `241552` / `241742` | Expand all four ineligible classes and per-member counting. |
+| I-13.2.2, s. 28.46 | Partially modeled | `committeeAuthorizationGrounds`. Authority's two discretionary authorization routes. | `20190613` / `20190613` | `241553` / `241743` | Model undertakings and continued exercise of own functions. |
+| I-13.2.2, s. 28.47 | Partially modeled | `statementsReviewedInTime`. Audit examination before the statements are submitted. | `20190613` / `20190613` | `241554` / `241744` | Model convening, auditor participation, corrections and notice to members. |
+| I-13.2.2, s. 28.48 | Partially modeled | `ethicsRulesInPlace`. Committee adoption and transmission of rules. | `20190613` / `20190613` | `241555` / `241745` | Enumerate minimum subject matter and formalities. |
+| I-13.2.2, s. 28.49 | Partially modeled | `ethicsRulesFollowed`. Institutional compliance and binding effect on the board. | `20190613` / `20190613` | `241556` / `241746` | Link specific rules and conduct. |
+| I-13.2.2, s. 28.50 | Partially modeled | `ethicsViolationNoticeComplies`. Written and prompt ethics violation notice to the board. | `20190613` / `20190613` | `241557` / `241747` | Model continuing oversight and the trigger for detecting a violation. |
+| I-13.2.2, s. 28.51 | Partially modeled | `ethicsReportComplies`. Annual reporting recipient, two-month deadline and content prerequisite. | `20190613` / `20190613` | `241558` / `241748` | Enumerate five content items and compute fiscal-year dates. |
+| I-13.2.2, s. 28.52 | Partially modeled | `restrictedDealingComplies`. Arm's-length treatment and no less advantageous contract benchmark. | `20190613` / `20190613` | `241559` / `241749` | Model comparator pricing and integrate the employment exception. |
+| I-13.2.2, s. 28.53 | Partially modeled | `restrictedDealingException`. Director remuneration and matters connected to a contract of employment. | `20190613` / `20190613` | `241560` / `241750` | Verify relationship to the employment contract and integrate with section 28.52. |
+| I-13.2.2, s. 28.54 | Partially modeled | `restrictedParty`. Six covered groups and the authorized-financial-institution exception. | `20190613` / `20190613` | `241561` / `241751` | Resolve the savings-company condition, controlled-group exclusion and exclusive-control chains. |
+| I-13.2.2, s. 28.55 | Partially modeled | `exclusiveBusinessCorporationControl`. Exclusive control criteria where held by the controlling party alone. | `20190613` / `20190613` | `241562` / `241752` | Link convertibility, rights and applicable facts. |
+| I-13.2.2, s. 28.56 | Partially modeled | `designationGrounds`. Authority's designation threshold. | `20190613` / `20190613` | `241563` / `241753` | Model two review applicants, opportunity to submit observations, and decision notice. |
+| I-13.2.2, s. 28.57 | Partially modeled | `restrictedContractNeedsBoardApproval`. Nonminimal obligations and two covered contract types. | `20190613` / `20190613` | `241564` / `241754` | Model ethics committee opinion before approval and thresholds for minimal obligations. |
+| I-13.2.2, s. 28.58 | Partially modeled | `restrictedCreditProhibited`. Prohibition subject to the ethics-rules exception. | `20190613` / `20190613` | `241565` / `241755` | Enumerate recipients and resolve affiliation and economic ties. |
