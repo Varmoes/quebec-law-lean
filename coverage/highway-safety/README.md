@@ -46,8 +46,13 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Impoundment and compliance](impoundment-and-compliance.md), positions 979–1005. 26 checked partial models and one provision marked not in force.
 - [Preventive maintenance and vehicle appraisal](proceedings-and-responsibilities.md), positions 1006–1032. 25 checked partial models, one repeal and one provision marked not in force.
 - [Rebuilt vehicle compliance and evidence](rebuilt-vehicle-compliance.md), positions 1033–1044. 11 checked partial models and one repeal.
+- [Enforcement procedure](enforcement-procedure.md), positions 1045–1074. 17 checked partial models and 13 repeals.
+- [Proceedings and proof](proceedings-and-proof.md), positions 1075–1104. 13 checked partial models and 17 repeals.
+- [Prosecution authority and photographic evidence](reciprocity-and-administrative-powers.md), positions 1105–1134. 22 checked partial models and eight repeals.
+- [Evidence, information sharing and regulation-making](regulation-and-delegation.md), positions 1135–1164. 23 checked partial models and seven repeals.
+- [Final provisions and predecessor transition](final-provisions.md), positions 1225–1251. 13 checked partial models, one repeal, nine integrated amendments and four omissions.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for the first 1,044 numbered entries, including 923 checked partial models, 108 repeals, six replacements and seven provisions marked not in force. Any prospective models require verified commencement and are outside the tally. Independent legal review remains open.
+The topic pages account for 1,191 numbered entries, including 1,011 checked partial models, 154 repeals, six replacements, seven provisions marked not in force, nine integrated amendments and four omissions. Any prospective models require verified commencement and are outside the tally. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)

@@ -850,3 +850,8 @@ import QuebecLaw.HighwaySafety.ImpoundmentAndCompliance
 import QuebecLaw.HighwaySafety.RebuiltVehicleCompliance
 import QuebecLaw.HighwaySafety.HeavyVehicleOperations
 import QuebecLaw.HighwaySafety.ProceedingsAndResponsibilities
+import QuebecLaw.HighwaySafety.EnforcementProcedure
+import QuebecLaw.HighwaySafety.ProceedingsAndProof
+import QuebecLaw.HighwaySafety.ReciprocityAndAdministrativePowers
+import QuebecLaw.HighwaySafety.RegulationAndDelegation
+import QuebecLaw.HighwaySafety.FinalProvisions
