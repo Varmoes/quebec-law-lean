@@ -2034,4 +2034,5 @@ roots = [
   "QuebecLaw.PublicEducation.Provisions151To200Examples",
   "QuebecLaw.PublicEducation.Provisions201To250Examples",
   "QuebecLaw.PublicEducation.Provisions251To300Examples",
+  "QuebecLaw.PublicEducation.ImmovableDisposalRegulationExamples",
 ]

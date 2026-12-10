@@ -2,7 +2,7 @@
 
 [Chapter coverage](README.md)
 
-These five regulation codes have paired XML entries in the December archive. The inventory records publisher metadata; current or historical applicability, referenced annual orders, and substantive Lean coverage require separate verification.
+These five regulation codes have paired XML entries in the December archive. The inventory records publisher metadata; current or historical applicability and referenced annual orders require separate verification. The [immovable disposal register](immovable-disposal-regulation.md) covers I-13.3, r. 7. Provision-level modeling for the other four regulations remains open.
 
 | Regulation | Paired XML edition | Numbered entries | Schedules |
 | --- | --- | ---: | ---: |

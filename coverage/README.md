@@ -1127,6 +1127,8 @@ The [Education Act consolidation repeal schedule](public-education/schedules.md)
 
 The [Education Act register](public-education/README.md) reviews positions 1–300 of 1,126 and links the bilingual index of the full chapter.
 
-The project has **41,237** partial models in total.
+The [school service centre immovable disposal regulation](public-education/immovable-disposal-regulation.md) has nine checked partial models and one omission.
+
+The project has **41,246** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
