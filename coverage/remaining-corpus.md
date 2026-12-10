@@ -263,6 +263,7 @@
 | Act respecting financial assistance for education expenses | Partial Lean models | The [coverage wiki](student-financial-assistance/README.md) accounts for all 77 numbered sections. Applicable versions remain open. |
 | Act respecting private education (former chapter E-9) | Partial Lean models | The [coverage wiki](historical-private-education/README.md) accounts for all 89 numbered sections. Applicable versions remain open. |
 | Act respecting private education | Partial Lean models | The [coverage wiki](private-education/README.md) accounts for all 243 numbered sections. Applicable versions remain open. |
+| Education Act | Indexed | The [coverage wiki](public-education/README.md) links the bilingual inventory of 1126 numbered entries. Modeling and applicability remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |

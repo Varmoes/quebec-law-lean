@@ -244,6 +244,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting financial assistance for education expenses](student-financial-assistance/README.md)
 - [Act respecting private education (former chapter E-9)](historical-private-education/README.md)
 - [Act respecting private education](private-education/README.md)
+- [Education Act](public-education/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -507,7 +508,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting financial assistance for education expenses | 77 | 7 | 65 |
 | Act respecting private education (former chapter E-9) | 89 | 1 | 87 |
 | Act respecting private education | 243 | 5 | 216 |
-| **Total** | **46,181** | **6,442** | **34,059** |
+| Education Act | 1126 | 0 | 0 |
+| **Total** | **47,307** | **6,442** | **34,059** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

@@ -2138,3 +2138,12 @@ The [E-9.1, r. 3 bilingual index](2026-12-08/e-9.1-r.3-articles.csv) records 17 
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument E-9.1,R.3 --regulation --chapter-only > /tmp/e-9.1-r.3-articles.csv
 cmp /tmp/e-9.1-r.3-articles.csv inventory/2026-12-08/e-9.1-r.3-articles.csv
 ```
+
+## Public Education Act
+
+The [I-13.3 bilingual index](2026-12-08/i-13.3-articles.csv) records 1126 numbered entries. The [chapter wiki](../coverage/public-education/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-13.3 --chapter-only > /tmp/i-13.3-articles.csv
+cmp /tmp/i-13.3-articles.csv inventory/2026-12-08/i-13.3-articles.csv
+```
