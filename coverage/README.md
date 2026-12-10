@@ -660,6 +660,8 @@ The [Natural Heritage Conservation Act register](natural-heritage/README.md) acc
 
 The [Sustainable Forest Development Act register](sustainable-forest-development/README.md) accounts for all 411 numbered sections.
 
-The project has **34,356** partial models in total.
+The [historical forestry regulation register](sustainable-forest-development/regulations.md) records six partial section models.
+
+The project has **34,362** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
