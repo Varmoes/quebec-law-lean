@@ -1548,3 +1548,5 @@ import QuebecLaw.MunicipalCommission.Schedules
 import QuebecLaw.MunicipalCommission.Provisions001To050
 import QuebecLaw.MunicipalCommission.Provisions051To100
 import QuebecLaw.MunicipalCommission.Provisions101To147
+import QuebecLaw.MunicipalEthics.Provisions001To036
+import QuebecLaw.MunicipalEthics.Provisions037To071

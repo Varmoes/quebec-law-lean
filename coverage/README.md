@@ -179,8 +179,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Charter of Ville de Gatineau | 177 | 25 | 152 |
 | Charter of Ville de Lévis | 178 | 16 | 162 |
 | Act respecting the Commission municipale | 147 | 18 | 128 |
-| Municipal Ethics and Good Conduct Act | 71 | 0 | 0 |
-| **Total** | **31,330** | **4,475** | **23,899** |
+| Municipal Ethics and Good Conduct Act | 71 | 1 | 61 |
+| **Total** | **31,330** | **4,476** | **23,960** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -396,6 +396,8 @@ The [Charter of Ville de Lévis register](levis-charter/README.md) accounts for 
 
 The [Act respecting the Commission municipale register](municipal-commission/README.md) accounts for all 147 numbered sections.
 
-The project has **29,095** partial models in total.
+The [Municipal Ethics and Good Conduct Act register](municipal-ethics/README.md) accounts for all 71 numbered sections.
+
+The project has **29,156** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
