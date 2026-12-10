@@ -1968,4 +1968,6 @@ roots = [
   "QuebecLaw.InformationResourcesGovernance.Provisions001To034Examples",
   "QuebecLaw.InformationResourcesGovernance.Provisions035To067Examples",
   "QuebecLaw.InformationResourcesGovernance.Provisions068To100Examples",
+  "QuebecLaw.HistoricalInternationalRelations.Provisions001To038Examples",
+  "QuebecLaw.QuebecRightsAndPrerogatives.Provisions001To015Examples",
 ]

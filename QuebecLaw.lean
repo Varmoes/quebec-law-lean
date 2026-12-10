@@ -1983,3 +1983,5 @@ import QuebecLaw.ExecutiveCouncil.Schedules
 import QuebecLaw.InformationResourcesGovernance.Provisions001To034
 import QuebecLaw.InformationResourcesGovernance.Provisions035To067
 import QuebecLaw.InformationResourcesGovernance.Provisions068To100
+import QuebecLaw.HistoricalInternationalRelations.Provisions001To038
+import QuebecLaw.QuebecRightsAndPrerogatives.Provisions001To015
