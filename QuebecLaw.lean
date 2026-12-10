@@ -2267,3 +2267,7 @@ import QuebecLaw.QuebecPensionPlan.ContributionTables2009
 import QuebecLaw.PensionStatutes.Schedules
 import QuebecLaw.ChildcarePensions.Provisions001To010
 import QuebecLaw.TeacherPensionCoverage.Provisions001To036
+import QuebecLaw.HistoricalMunicipalRetirement.Provisions001To065
+import QuebecLaw.HistoricalSupplementalPensions.Provisions001To097
+import QuebecLaw.VoluntaryRetirementSavings.Provisions001To088
+import QuebecLaw.VoluntaryRetirementSavings.Provisions089To176

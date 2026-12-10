@@ -587,15 +587,15 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 13 | 286 |
 | Childcare pensions (E-12.011) | 10 | 0 | 9 |
 | Pension coverage for certain teachers (P-32.1) | 36 | 3 | 30 |
-| Historical municipal retirement plans (R-16) | 65 | 0 | 0 |
-| Historical supplemental pension plans (R-17) | 97 | 0 | 0 |
-| Voluntary retirement savings plans (R-17.0.1) | 176 | 0 | 0 |
+| Historical municipal retirement plans (R-16) | 65 | 38 | 26 |
+| Historical supplemental pension plans (R-17) | 97 | 5 | 91 |
+| Voluntary retirement savings plans (R-17.0.1) | 176 | 2 | 163 |
 | Supplemental Pension Plans Act (R-15.1) | 687 | 0 | 0 |
 | Québec Pension Plan (R-9) | 427 | 88 | 320 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **57,507** | **7,471** | **41,539** |
+| **Total** | **57,507** | **7,516** | **41,819** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1291,6 +1291,6 @@ The [2009 Gazette deduction tables](quebec-pension-plan/contribution-tables-2009
 
 The [pension statute schedule register](pension-statutory-schedules.md) records seven checked partial models.
 
-The project has **49,381** partial models in total.
+The project has **49,661** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
