@@ -1155,4 +1155,7 @@ roots = [
   "QuebecLaw.Cooperatives.DocumentCorrectionsAndTransitionsExamples",
   "QuebecLaw.Cooperatives.RegulationNamesAndStatementsExamples",
   "QuebecLaw.Cooperatives.MemberBusinessAndRegulatoryFeesExamples",
+  "QuebecLaw.FinancialDistribution.RepresentativesAndClientDutiesExamples",
+  "QuebecLaw.FinancialDistribution.InsuranceDisclosureAndBrokerDutiesExamples",
+  "QuebecLaw.FinancialDistribution.RepealSchedulesExamples",
 ]
