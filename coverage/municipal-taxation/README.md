@@ -20,4 +20,9 @@ The [schedule register](schedules.md) records two checked partial schedule model
 | [Assessment agreements, exemptions and residential grants](positions-281-320.md), positions 281–320 | 40 | 35 | 5 | 0 |
 | [Grants, forest refunds and legacy property taxation](positions-321-360.md), positions 321–360 | 40 | 21 | 18 | 1 |
 | [Municipal tax exemptions and Commission recognition](positions-361-400.md), positions 361–400 | 40 | 21 | 16 | 3 |
-| **Total** | **400 / 1007** | **242** | **142** | **16** |
+| [Recognition proceedings and municipal tariffs](positions-401-440.md), positions 401–440 | 40 | 26 | 14 | 0 |
+| [Property categories and category-specific rates](positions-441-480.md), positions 441–480 | 40 | 20 | 20 | 0 |
+| [Municipal property tax rates, abatements and sectors](positions-481-520.md), positions 481–520 | 40 | 40 | 0 | 0 |
+| [Sectoral rates, special taxes and assessment adjustments](positions-521-560.md), positions 521–560 | 40 | 39 | 0 | 1 |
+| [Tax credits, assessment averaging and abatements](positions-561-600.md), positions 561–600 | 40 | 18 | 22 | 0 |
+| **Total** | **600 / 1007** | **385** | **198** | **17** |

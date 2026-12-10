@@ -1475,4 +1475,9 @@ roots = [
   "QuebecLaw.MunicipalTaxation.Provisions281To320Examples",
   "QuebecLaw.MunicipalTaxation.Provisions321To360Examples",
   "QuebecLaw.MunicipalTaxation.Provisions361To400Examples",
+  "QuebecLaw.MunicipalTaxation.Provisions401To440Examples",
+  "QuebecLaw.MunicipalTaxation.Provisions441To480Examples",
+  "QuebecLaw.MunicipalTaxation.Provisions481To520Examples",
+  "QuebecLaw.MunicipalTaxation.Provisions521To560Examples",
+  "QuebecLaw.MunicipalTaxation.Provisions561To600Examples",
 ]
