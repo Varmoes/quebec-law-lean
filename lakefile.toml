@@ -1113,4 +1113,5 @@ roots = [
   "QuebecLaw.FinancialCooperatives.OriginalSecurityFundInvestmentsExamples",
   "QuebecLaw.FinancialCooperatives.PredecessorTariffAmendment2000Examples",
   "QuebecLaw.FinancialCooperatives.HistoricalTariffIndexing2002Examples",
+  "QuebecLaw.FinancialCooperatives.HistoricalSavingsAndCreditUnionsTariffExamples",
 ]

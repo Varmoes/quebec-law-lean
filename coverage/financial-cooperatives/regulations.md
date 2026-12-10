@@ -13,6 +13,6 @@ The Autorité des marchés financiers lists four regulations under C-67.3 in bot
 
 For r. 1, r. 2 and r. 3, the direct consolidation requests returned HTTP 502. The [2001 commencement order](2001-commencement-order.md) records the start of the enabling Act provisions for the original regulations r. 1 and r. 2. Applicable consolidations and later versions remain to be verified.
 
-The predecessor tariff was made by O.C. 1703-91, published December 24, 1991 (French p. 7088, English p. 4978). [French BAnQ issue](https://numerique.banq.qc.ca/patrimoine/details/52327/2362708) · [English BAnQ issue](https://numerique.banq.qc.ca/patrimoine/details/52327/2362761)
+The [original predecessor tariff](historical-savings-and-credit-unions-tariff.md) was made by O.C. 1703-91 and has three checked partial models. It was published December 24, 1991 (French pp. 7088–7089, English pp. 4978–4979). [French BAnQ issue](https://numerique.banq.qc.ca/patrimoine/details/52327/2362708) · [English BAnQ issue](https://numerique.banq.qc.ca/patrimoine/details/52327/2362761)
 
 The verified predecessor amendments include the [2000 fee and indexation amendment](2000-predecessor-tariff-amendment.md) and the [2002 indexation revocation](2002-tariff-indexing.md), with two checked partial models each. The April 2002 changes to the predecessor tariff support further source research on r. 3. Its authoritative text and applicable versions remain open.
