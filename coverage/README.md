@@ -169,8 +169,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Tax Exemption Act | 6 | 0 | 6 |
 | Act respecting the exercise of certain municipal powers in certain urban agglomerations | 314 | 9 | 289 |
 | Charter of Ville de Longueuil | 205 | 26 | 179 |
-| Charter of Ville de Montréal, metropolis of Québec | 349 | 0 | 0 |
-| **Total** | **30,505** | **4,291** | **22,981** |
+| Charter of Ville de Montréal, metropolis of Québec | 349 | 79 | 270 |
+| **Total** | **30,505** | **4,370** | **23,251** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -374,6 +374,8 @@ The [Charter of Ville de Longueuil register](longueuil-charter/README.md) accoun
 
 The [Longueuil Charter schedule register](longueuil-charter/schedules.md) adds four checked partial schedule models.
 
-The project has **28,159** partial models in total.
+The [Charter of Ville de Montréal, metropolis of Québec register](montreal-charter/README.md) accounts for 349 of 349 numbered sections.
+
+The project has **28,429** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

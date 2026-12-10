@@ -1507,4 +1507,11 @@ roots = [
   "QuebecLaw.LongueuilCharter.Provisions124To164Examples",
   "QuebecLaw.LongueuilCharter.Provisions165To205Examples",
   "QuebecLaw.LongueuilCharter.SchedulesExamples",
+  "QuebecLaw.MontrealCharter.Provisions001To050Examples",
+  "QuebecLaw.MontrealCharter.Provisions051To100Examples",
+  "QuebecLaw.MontrealCharter.Provisions101To150Examples",
+  "QuebecLaw.MontrealCharter.Provisions151To200Examples",
+  "QuebecLaw.MontrealCharter.Provisions201To250Examples",
+  "QuebecLaw.MontrealCharter.Provisions251To300Examples",
+  "QuebecLaw.MontrealCharter.Provisions301To349Examples",
 ]
