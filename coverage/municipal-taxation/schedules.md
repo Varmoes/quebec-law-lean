@@ -1,5 +1,7 @@
 # Municipal legislative repeals and predecessor repeal
 
+[Schedule A municipality index](schedule-a-municipal-index.md)
+
 The January 1, 2026 French and English F-2.1 editions contain two paired schedule records. Both have partial models. The official status files list F-2.1 as updated October 15, 2026, while the inventory titles carry a repeal label. The repeal schedules identify provisions of the predecessor annual Act. Legal review remains pending.
 
 [Lean models](../../QuebecLaw/MunicipalTaxation/Schedules.lean) · [Checked examples](../../QuebecLaw/MunicipalTaxation/SchedulesExamples.lean) · [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/F-2.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/F-2.1)

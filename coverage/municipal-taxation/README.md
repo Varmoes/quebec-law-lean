@@ -15,4 +15,9 @@ The [schedule register](schedules.md) records two checked partial schedule model
 | [Assessment roll content, exclusions and deposit](positions-081-120.md), positions 81–120 | 40 | 25 | 15 | 0 |
 | [Assessment rolls, access and notices](positions-121-160.md), positions 121–160 | 40 | 13 | 27 | 0 |
 | [Administrative review of the assessment roll](positions-161-200.md), positions 161–200 | 40 | 24 | 16 | 0 |
-| **Total** | **200 / 1007** | **120** | **69** | **11** |
+| [Tribunal proceedings and assessor-initiated corrections](positions-201-240.md), positions 201–240 | 40 | 25 | 14 | 1 |
+| [Assessment roll disputes, alterations and delegation](positions-241-280.md), positions 241–280 | 40 | 20 | 20 | 0 |
+| [Assessment agreements, exemptions and residential grants](positions-281-320.md), positions 281–320 | 40 | 35 | 5 | 0 |
+| [Grants, forest refunds and legacy property taxation](positions-321-360.md), positions 321–360 | 40 | 21 | 18 | 1 |
+| [Municipal tax exemptions and Commission recognition](positions-361-400.md), positions 361–400 | 40 | 21 | 16 | 3 |
+| **Total** | **400 / 1007** | **242** | **142** | **16** |

@@ -1484,3 +1484,9 @@ import QuebecLaw.MunicipalTaxation.Provisions041To080
 import QuebecLaw.MunicipalTaxation.Provisions081To120
 import QuebecLaw.MunicipalTaxation.Provisions121To160
 import QuebecLaw.MunicipalTaxation.Provisions161To200
+import QuebecLaw.MunicipalTaxation.CompensationsRegulation
+import QuebecLaw.MunicipalTaxation.Provisions201To240
+import QuebecLaw.MunicipalTaxation.Provisions241To280
+import QuebecLaw.MunicipalTaxation.Provisions281To320
+import QuebecLaw.MunicipalTaxation.Provisions321To360
+import QuebecLaw.MunicipalTaxation.Provisions361To400
