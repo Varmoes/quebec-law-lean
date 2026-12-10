@@ -217,6 +217,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the flag and emblems of Québec](quebec-flag-and-emblems/README.md)
 - [Regulations Act](regulations-act/README.md)
 - [Act respecting the Compilation of Québec Laws and Regulations](quebec-laws-compilation/README.md)
+- [Act respecting the official flag](historical-quebec-flag/README.md)
+- [Act respecting the consolidation of the statutes and regulations](historical-statutes-consolidation/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -454,7 +456,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the flag and emblems of Québec | 16 | 0 | 13 |
 | Regulations Act | 33 | 0 | 29 |
 | Act respecting the Compilation of Québec Laws and Regulations | 18 | 1 | 14 |
-| **Total** | **44,177** | **6,259** | **32,727** |
+| Act respecting the official flag | 3 | 0 | 0 |
+| Act respecting the consolidation of the statutes and regulations | 37 | 0 | 0 |
+| **Total** | **44,217** | **6,259** | **32,727** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

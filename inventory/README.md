@@ -1906,3 +1906,19 @@ The [R-2.2.0.0.2 bilingual index](2026-12-08/r-2.2.0.0.2-articles.csv) records 1
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-2.2.0.0.2 --chapter-only > /tmp/r-2.2.0.0.2-articles.csv
 cmp /tmp/r-2.2.0.0.2-articles.csv inventory/2026-12-08/r-2.2.0.0.2-articles.csv
 ```
+
+## Historical official flag and statutory consolidation
+
+The [D-13 bilingual index](2026-12-08/d-13-articles.csv) records 3 numbered entries. The [chapter wiki](../coverage/historical-quebec-flag/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-13 --chapter-only > /tmp/d-13-articles.csv
+cmp /tmp/d-13-articles.csv inventory/2026-12-08/d-13-articles.csv
+```
+
+The [R-3 bilingual index](2026-12-08/r-3-articles.csv) records 37 numbered entries. The [chapter wiki](../coverage/historical-statutes-consolidation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-3 --chapter-only > /tmp/r-3-articles.csv
+cmp /tmp/r-3-articles.csv inventory/2026-12-08/r-3-articles.csv
+```
