@@ -18,4 +18,6 @@ The paired January 1, 2026 chapter XML editions contain 502 numbered sections an
 | [Regional executive committee, officers and remuneration](positions-325-360.md), positions 325–360 | 36 | 36 | 0 | 0 |
 | [Regional officers, finances, notices and ordinances](positions-361-396.md), positions 361–396 | 36 | 33 | 3 | 0 |
 | [Regional ordinances, powers and procurement](positions-397-432.md), positions 397–432 | 36 | 36 | 0 | 0 |
-| **Total** | **432 / 502** | **418** | **12** | **2** |
+| [Regional procurement, police and budgeting](positions-433-468.md), positions 433–468 | 36 | 35 | 1 | 0 |
+| [Regional finance, proceedings and final provisions](positions-469-502.md), positions 469–502 | 34 | 32 | 0 | 2 |
+| **Total** | **502 / 502** | **485** | **13** | **4** |

@@ -1,0 +1,42 @@
+# Regional finance, proceedings and final provisions
+
+This topic covers 32 partial models and two disposition records for V-6.1 archive positions 469–502 (§§385–416, including inserts), in both XML editions dated January 1, 2026. Legal review remains pending.
+
+[Lean models](../../QuebecLaw/NorthernVillages/Provisions469To502.lean) · [Checked examples](../../QuebecLaw/NorthernVillages/Provisions469To502Examples.lean) · [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/V-6.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/V-6.1)
+
+| Provision | Status | Scope and remaining work | XML code | French ID / date | English ID / date |
+| --- | --- | --- | --- | --- | --- |
+| V-6.1, s. 385 | Partial | `regionalCostShareBasisAllowed`. Enumerated allocation bases and combinations within those bases; allocation weights and computation remain outside scope. | `se:385` | `178306` / `19990401` | `177818` / `19990401` |
+| V-6.1, s. 386 | Partial | `mayRequireMunicipalShare`. Ordinance after budget adoption and allocation under §385; payment and municipal review periods remain open. | `se:386` | `178307` / `19990401` | `177819` / `19991022` |
+| V-6.1, s. 387 | Partial | `departmentBudgetManagedUnderSupervision`. Department head responsibility under executive supervision; detailed duties remain external. | `se:387` | `178308` / `20021219` | `177820` / `19990401` |
+| V-6.1, s. 388 | Partial | `appropriationTransferAllowed`. Interdepartmental transfer with recommendations and approval; budget source remains classified. | `se:388` | `178309` / `20021219` | `177821` / `19990401` |
+| V-6.1, s. 389 | Partial | `expenditureInstrumentHasRequiredCertificate`. Effectiveness prerequisite for authorizing or recommending expenditure; the substantive validity of an instrument remains independent. | `se:389` | `178310` / `19990401` | `177822` / `19990401` |
+| V-6.1, s. 390 | Partial | `appropriationAvailableNextYear`. Carryover of appropriations for the same specified works whether commenced or not. | `se:390` | `178311` / `19990401` | `177823` / `19990401` |
+| V-6.1, s. 391 | Partial | `nonSpeciallyAppropriatedMoneyInGeneralFund`. General-fund treatment of unassigned sums; grants, excess collections and discretionary uses remain open. | `se:391` | `178312` / `19990401` | `177824` / `19990401` |
+| V-6.1, s. 392 | Partial | `generalFundGuaranteesExpense`. General fund guarantee includes interest and loan amortization; accounting and enforcement remain external. | `se:392` | `178313` / `19990401` | `177825` / `19990401` |
+| V-6.1, s. 393 | Partial | `mayReceiveRegionalRevenue`. Authorized recipients of regional revenues; evidence of designation or authorization remains external. | `se:393` | `178314` / `19990401` | `177826` / `19990401` |
+| V-6.1, s. 394 | Partial | `mayRegulateFinancialAdministration`. Financial ordinance subject matter; terms and validity remain open. | `se:394` | `178315` / `19990401` | `177827` / `19990401` |
+| V-6.1, s. 395 | Partial | `permittedDirectInvestmentClass`. Direct investment classes; municipal mutual funds and additional ministerial regulations remain open. | `se:395` | `178316` / `20061214` | `177828` / `20061214` |
+| V-6.1, s. 396 | Partial | `treasurerPersonallyResponsible`. Personal responsibility for knowingly paying above appropriation; proof and remedy remain open. | `se:396` | `178317` / `19990401` | `177829` / `19990401` |
+| V-6.1, s. 397 | Partial | `commissionSetsCompensation`. Municipal compensation determination on disagreement; separate municipal tax immunity and valuations remain open. | `se:397` | `178318` / `19990401` | `177830` / `19990401` |
+| V-6.1, s. 398 | Partial | `ministerMayAuthorizeLoan`. Ministerial authorization route; term, finance conditions and temporary loan alternatives remain open. | `se:398` | `178319` / `20060615` | `177831` / `20060615` |
+| V-6.1, s. 398.1 | Partial | `mayBorrowOnVillageBehalf`. Representative borrowing authority with authorization; third-party deeming and reimbursement terms remain open. | `se:398_1` | `178320` / `19991022` | `177832` / `19991022` |
+| V-6.1, s. 399 | Partial | `annualAuditorReportTimely`. Audit report to council within 120 days after fiscal year; appointment and onward transmission remain open. | `se:399` | `178321` / `19991111` | `177833` / `19991111` |
+| V-6.1, s. 400 | Partial | `mustCarryResultToNextBudget`. Surplus as revenue or deficit as expenditure in ensuing budget; amount calculation remains external. | `se:400` | `178322` / `19990401` | `177834` / `19990401` |
+| V-6.1, s. 401 | Partial | `specialAuditRequestThreshold`. Five-elector threshold, written application, five-year lookback, no duplicate and deposit gate; audit cost shifting and recovery remain open. | `se:401` | `178323` / `20160101` | `177835` / `20160101` |
+| V-6.1, s. 402 | Partial | `treasurerClaimPrescriptionYears`. Five-year period from auditor reporting shortage to council; calculation, interruptions and qualifying claims remain external. | `se:402` | `178324` / `19990401` | `177836` / `19990401` |
+| V-6.1, s. 403 | Partial | `treasurerSecurityRecoursePreserved`. Preserves Regional Government recourse under security; the security and enforcement remain external. | `se:403` | `178325` / `19990401` | `177837` / `19990401` |
+| V-6.1, s. 404 | Partial | `serviceOnRegionalGovernmentCompliant`. Authorized recipient and place for legal service; method and proof remain open. | `se:404` | `178326` / `19990401` | `177838` / `19990401` |
+| V-6.1, s. 405 | Partial | `civilPecuniaryJudgmentExecutionBar`. Thirty-day bar for civil money-only judgments; legal computation of expiry and §407 relief remain open. | `se:405` | `178327` / `19990401` | `177839` / `19990401` |
+| V-6.1, s. 406 | Partial | `treasurerMustPayJudgment`. Prompt payment from funds at treasurer disposal on authorization after notification; amount and payment evidence remain open. | `se:406` | `178328` / `20160101` | `177840` / `20160101` |
+| V-6.1, s. 407 | Partial | `renderingCourtMayAllowTime`. Discretion to allow time to raise necessary money; period and adjudication remain external. | `se:407` | `178329` / `20160101` | `177841` / `20160101` |
+| V-6.1, s. 408 | Partial | `treatedAsMunicipalityUnderListedAct`. Application as a municipality under seven listed laws; statute selection and necessary adaptations remain external. | `se:408` | `178330` / `20190101` | `177842` / `20190101` |
+| V-6.1, s. 408.1 | Partial | `nunavikPartnershipPaymentExempt`. Payments under April 9, 2002 partnership agreement §2.5.1 exempt from taxation, fee and levy; qualification remains external. | `se:408_1` | `178353` / `20051216` | `177865` / `20051216` |
+| V-6.1, s. 409 | Partial | `otherMunicipalConstitutionPermitted`. Preserves other municipal formation authority; validity under other legislation remains external. | `se:409` | `178331` / `19990401` | `177843` / `19990401` |
+| V-6.1, s. 410 | Partial | `ordinaryOrderEffectiveDate`. Ordinary Gazette commencement or stated future date; exception, listed ministerial orders and future date verification remain external. | `se:410` | `178332` / `20061214` | `177844` / `20061214` |
+| V-6.1, s. 411 | Partial | `borrowedSumGrantProtectedFromSeizure`. Repayment-grant and interest immunity unless qualifying final judgment; historical funding and proportional allocation remain open. | `se:411` | `178333` / `19990401` | `177845` / `19990401` |
+| V-6.1, s. 412 | Partial | `ministerialInterimOfficerAppointment`. Interim appointments until Regional officers take oath; first meeting and assistants remain open. | `se:412` | `178334` / `19990401` | `177846` / `19990401` |
+| V-6.1, s. 413 | Partial | `quebecLawAppliesToRegionalGovernment`. Applicable Québec law applies subject to preservation of V-6.1; conflict classification remains external. | `se:413` | `178335` / `19990401` | `177847` / `19990401` |
+| V-6.1, s. 414 | Partial | `generalMinisterialResponsibility`. Minister responsible subject to express §§369–379 exception, applied to verified section numbers. | `se:414` | `178336` / `19990401` | `177848` / `19990401` |
+| V-6.1, s. 415 | Omitted | Both archive editions mark this provision omitted. | `se:415` | `178337` / `19990401` | `177849` / `19990401` |
+| V-6.1, s. 416 | Ceased | Both archive editions record that this provision ceased to have effect April 17, 1987. Historical text remains open. | `se:416` | `178338` / `19990401` | `177850` / `19990401` |

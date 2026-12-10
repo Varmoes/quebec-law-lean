@@ -1337,3 +1337,5 @@ import QuebecLaw.NorthernVillages.Provisions289To324
 import QuebecLaw.NorthernVillages.Provisions325To360
 import QuebecLaw.NorthernVillages.Provisions361To396
 import QuebecLaw.NorthernVillages.Provisions397To432
+import QuebecLaw.NorthernVillages.Provisions433To468
+import QuebecLaw.NorthernVillages.Provisions469To502

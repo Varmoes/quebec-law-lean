@@ -135,8 +135,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act establishing the Eeyou Istchee James Bay Regional Government | 102 | 0 | 55 |
 | Act respecting hunting and fishing rights in the James Bay and New Québec territories | 157 | 1 | 154 |
 | The Cree Villages and the Naskapi Village Act | 71 | 2 | 67 |
-| Act respecting Northern villages and the Kativik Regional Government | 502 | 12 | 418 |
-| **Total** | **23,131** | **2,341** | **18,689** |
+| Act respecting Northern villages and the Kativik Regional Government | 502 | 13 | 485 |
+| **Total** | **23,131** | **2,342** | **18,756** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -284,8 +284,8 @@ The [James Bay and New Québec hunting and fishing rights register](james-bay-ha
 
 The [Cree and Naskapi village governance register](cree-naskapi-villages/README.md) accounts for 71 chapter sections, 58 separately modeled adaptations, and one repeal schedule.
 
-The [Northern villages and Kativik Regional Government register](northern-villages/README.md) accounts for 432 of 502 numbered sections and includes a checked partial repeal schedule model.
+The [Northern villages and Kativik Regional Government register](northern-villages/README.md) accounts for 502 of 502 numbered sections and includes a checked partial repeal schedule model.
 
-The project has **23,658** partial models in total.
+The project has **23,725** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
