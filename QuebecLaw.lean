@@ -1977,3 +1977,6 @@ import QuebecLaw.CybersecurityAndDigitalMinistry.Provisions001To019
 import QuebecLaw.CybersecurityAndDigitalMinistry.Provisions020To038
 import QuebecLaw.GovernmentDepartments.Provisions001To002
 import QuebecLaw.GovernmentDepartments.Schedules
+import QuebecLaw.ExecutiveCouncil.Provisions001To041
+import QuebecLaw.ExecutiveCouncil.Provisions042To081
+import QuebecLaw.ExecutiveCouncil.Schedules

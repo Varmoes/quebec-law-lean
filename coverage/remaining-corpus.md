@@ -246,7 +246,7 @@
 | Act respecting Infrastructures technologiques Québec | Partial Lean models | The [coverage wiki](historical-technology-infrastructure/README.md) accounts for all 42 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère de la Cybersécurité et du Numérique | Partial Lean models | The [coverage wiki](cybersecurity-and-digital-ministry/README.md) accounts for all 38 numbered sections. Applicable versions remain open. |
 | Act respecting the governance and management of the information resources of public bodies and government enterprises | Indexed | The [coverage wiki](information-resources-governance/README.md) links the bilingual inventory of 100 numbered entries. Modeling and applicability remain open. |
-| Act respecting the Ministère du Conseil exécutif | Indexed | The [coverage wiki](executive-council/README.md) links the bilingual inventory of 81 numbered entries. Modeling and applicability remain open. |
+| Act respecting the Ministère du Conseil exécutif | Partial Lean models | The [coverage wiki](executive-council/README.md) accounts for all 81 numbered sections. Applicable versions remain open. |
 | Government Departments Act | Partial Lean models | The [coverage wiki](government-departments/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |

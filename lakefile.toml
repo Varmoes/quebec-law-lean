@@ -1962,4 +1962,7 @@ roots = [
   "QuebecLaw.CybersecurityAndDigitalMinistry.Provisions020To038Examples",
   "QuebecLaw.GovernmentDepartments.Provisions001To002Examples",
   "QuebecLaw.GovernmentDepartments.SchedulesExamples",
+  "QuebecLaw.ExecutiveCouncil.Provisions001To041Examples",
+  "QuebecLaw.ExecutiveCouncil.Provisions042To081Examples",
+  "QuebecLaw.ExecutiveCouncil.SchedulesExamples",
 ]
