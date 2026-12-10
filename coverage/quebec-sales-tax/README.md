@@ -18,5 +18,6 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [931–960](positions-931-960.md) | 30 | 30 | 0 | 0 |
 | [961–1080](positions-961-1080.md) | 120 | 87 | 33 | 0 |
 | [1081–1220](positions-1081-1220.md) | 140 | 96 | 44 | 0 |
+| [1221–1360](positions-1221-1360.md) | 140 | 124 | 16 | 0 |
 | [1501–1520](positions-1501-1520.md) | 20 | 19 | 1 | 0 |
-| **Reviewed total** | **1240 / 2,080** | **1039** | **201** | **0** |
+| **Reviewed total** | **1380 / 2,080** | **1163** | **217** | **0** |

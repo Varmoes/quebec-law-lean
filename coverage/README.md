@@ -596,14 +596,14 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Voluntary retirement savings plans (R-17.0.1) | 176 | 2 | 163 |
 | Supplemental Pension Plans Act (R-15.1) | 687 | 82 | 566 |
 | Tax Administration Act (A-6.002) | 519 | 70 | 448 |
-| Taxation Act (I-3) | 8,778 | 232 | 998 |
+| Taxation Act (I-3) | 8,778 | 289 | 1221 |
 | Act respecting the application of the Taxation Act (I-4) | 134 | 4 | 129 |
-| Act respecting the Québec sales tax (T-0.1) | 2,080 | 201 | 1039 |
+| Act respecting the Québec sales tax (T-0.1) | 2,080 | 217 | 1163 |
 | Québec Pension Plan (R-9) | 427 | 88 | 320 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **69,018** | **8,105** | **44,999** |
+| **Total** | **69,018** | **8,178** | **45,346** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1307,6 +1307,6 @@ The [beer container identification register](quebec-sales-tax/beer-container-ide
 
 The [international tax exemption regulation](tax-administration/international-exemptions.md) and its [schedules](tax-administration/international-exemption-schedules.md) record 37 checked partial models.
 
-The project has **53,022** partial models in total.
+The project has **53,369** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
