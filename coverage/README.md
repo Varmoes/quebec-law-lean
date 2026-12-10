@@ -948,6 +948,8 @@ The [Act respecting land survey register](land-survey/README.md) accounts for al
 
 The [engineering regulation register](engineers/regulations.md) and [land surveyor regulation register](land-surveyors/regulations.md) record 90 checked partial section models and one partial schedule model.
 
-The project has **39,314** partial models in total.
+The [workforce and construction schedule register](workforce-archive/schedules.md) records five checked partial models.
+
+The project has **39,319** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
