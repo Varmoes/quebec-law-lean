@@ -912,3 +912,19 @@ The [R-25.01 bilingual index](2026-12-08/r-25.01-articles.csv) records 107 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-25.01 --chapter-only > /tmp/r-25.01-articles.csv
 cmp /tmp/r-25.01-articles.csv inventory/2026-12-08/r-25.01-articles.csv
 ```
+
+## Mobilité Infra Québec and Montréal shared transportation reorganization
+
+The [M-36.1 bilingual index](2026-12-08/m-36.1-articles.csv) records 104 numbered entries. The [chapter wiki](../coverage/mobilite-infra-quebec/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-36.1 --chapter-only > /tmp/m-36.1-articles.csv
+cmp /tmp/m-36.1-articles.csv inventory/2026-12-08/m-36.1-articles.csv
+```
+
+The [O-7.3 bilingual index](2026-12-08/o-7.3-articles.csv) records 142 numbered entries. The [chapter wiki](../coverage/montreal-transport-reorganization/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument O-7.3 --chapter-only > /tmp/o-7.3-articles.csv
+cmp /tmp/o-7.3-articles.csv inventory/2026-12-08/o-7.3-articles.csv
+```
