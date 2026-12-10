@@ -1429,3 +1429,7 @@ import QuebecLaw.MunicipalCode.Provisions046To090
 import QuebecLaw.MunicipalCode.Provisions091To135
 import QuebecLaw.MunicipalCode.Provisions136To180
 import QuebecLaw.MunicipalCode.Provisions181To225
+import QuebecLaw.MunicipalCode.Provisions226To270
+import QuebecLaw.MunicipalCode.Provisions271To315
+import QuebecLaw.MunicipalCode.Provisions316To360
+import QuebecLaw.MunicipalCode.Provisions451To495

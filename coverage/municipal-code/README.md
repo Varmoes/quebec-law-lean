@@ -6,6 +6,8 @@ Both June 12, 2026 XML editions of C-27.1 contain 1,575 numbered entries and 26 
 
 The [schedule register](schedules.md) records 24 repealed forms, one heading without substantive text, and a checked partial model of the repeal schedule.
 
+Article 178.1 has a commencement-guarded partial model. Its row retains the deferred disposition recorded by both archive editions.
+
 | Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [Scope, municipal property and delegated powers](positions-001-045.md), positions 1–45 | 45 | 25 | 18 | 2 |
@@ -13,4 +15,10 @@ The [schedule register](schedules.md) records 24 repealed forms, one heading wit
 | [Municipal council powers and procedure](positions-091-135.md), positions 91–135 | 45 | 9 | 35 | 1 |
 | [Municipal filing, executive committees and delegates](positions-136-180.md), positions 136–180 | 45 | 18 | 27 | 0 |
 | [Delegate boards, meetings and municipal officers](positions-181-225.md), positions 181–225 | 45 | 40 | 5 | 0 |
-| **Total** | **225 / 1575** | **116** | **106** | **3** |
+| [Municipal officers, financial reporting and records](positions-226-270.md), positions 226–270 | 45 | 25 | 19 | 1 |
+| [Municipal administration and clerk-treasurer duties](positions-271-315.md), positions 271–315 | 45 | 12 | 33 | 0 |
+| [Municipal employment, Tribunal recourse and contract disqualification](positions-316-360.md), positions 316–360 | 45 | 8 | 37 | 0 |
+| [Repealed provisions, archive positions 361–405](positions-361-405.md), positions 361–405 | 45 | 0 | 45 | 0 |
+| [Repealed provisions, archive positions 406–450](positions-406-450.md), positions 406–450 | 45 | 0 | 45 | 0 |
+| [Appointments and municipal notices](positions-451-495.md), positions 451–495 | 45 | 4 | 38 | 3 |
+| **Total** | **495 / 1575** | **165** | **323** | **7** |

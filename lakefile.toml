@@ -1414,4 +1414,8 @@ roots = [
   "QuebecLaw.MunicipalCode.Provisions091To135Examples",
   "QuebecLaw.MunicipalCode.Provisions136To180Examples",
   "QuebecLaw.MunicipalCode.Provisions181To225Examples",
+  "QuebecLaw.MunicipalCode.Provisions226To270Examples",
+  "QuebecLaw.MunicipalCode.Provisions271To315Examples",
+  "QuebecLaw.MunicipalCode.Provisions316To360Examples",
+  "QuebecLaw.MunicipalCode.Provisions451To495Examples",
 ]
