@@ -189,7 +189,7 @@
 | Mining Villages Act | Partial Lean models | The [coverage wiki](historical-mining-villages/README.md) accounts for all 11 numbered sections. Applicable versions remain open. |
 | Mining Towns Act | Partial Lean models | The [coverage wiki](historical-mining-towns/README.md) accounts for all 16 numbered sections. Applicable versions remain open. |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | Partial Lean models | The [coverage wiki](historical-mine-disease-indemnities/README.md) accounts for all 16 numbered sections. Applicable versions remain open. |
-| Act respecting mineral exploration partnerships | Indexed | The [coverage wiki](historical-mineral-exploration-partnerships/README.md) links the bilingual inventory of 26 numbered entries. Modeling and applicability remain open. |
+| Act respecting mineral exploration partnerships | Partial Lean models | The [coverage wiki](historical-mineral-exploration-partnerships/README.md) accounts for all 26 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
