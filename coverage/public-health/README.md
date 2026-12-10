@@ -8,4 +8,5 @@ The paired chapter XML editions carry the publisher date December 1, 2024. Both 
 | --- | ---: | ---: | ---: | ---: |
 | [1–48](positions-001-048.md) | 48 | 33 | 15 | 0 |
 | [97–144](positions-097-144.md) | 48 | 48 | 0 | 0 |
-| **Reviewed total** | **96 / 189** | **81** | **15** | **0** |
+| [145–189](positions-145-189.md) | 45 | 21 | 0 | 24 |
+| **Reviewed total** | **141 / 189** | **102** | **15** | **24** |
