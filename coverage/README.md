@@ -488,6 +488,6 @@ The [Act respecting municipal and intermunicipal transit authorities register](m
 
 The [Act respecting public transit authorities register](public-transit-authorities/README.md) accounts for all 344 numbered sections.
 
-The project has **29,892** partial models in total.
+The project has **29,915** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

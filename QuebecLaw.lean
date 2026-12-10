@@ -1602,3 +1602,4 @@ import QuebecLaw.PublicTransitAuthorities.Provisions172To228
 import QuebecLaw.PublicTransitAuthorities.Provisions229To285
 import QuebecLaw.PublicTransitAuthorities.Provisions286To344
 import QuebecLaw.MetropolitanTransportAuthority.RemDuesSchedules
+import QuebecLaw.MetropolitanTransportAuthority.RemDues
