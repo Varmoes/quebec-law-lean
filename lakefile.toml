@@ -1664,4 +1664,8 @@ roots = [
   "QuebecLaw.HistoricalRoads.Provisions081To119Examples",
   "QuebecLaw.HistoricalRoads.SchedulesExamples",
   "QuebecLaw.HistoricalExpropriation.SchedulesExamples",
+  "QuebecLaw.Expropriation.Provisions001To063Examples",
+  "QuebecLaw.Expropriation.Provisions064To126Examples",
+  "QuebecLaw.Expropriation.Provisions127To188Examples",
+  "QuebecLaw.Expropriation.Provisions189To249Examples",
 ]
