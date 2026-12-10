@@ -11,6 +11,7 @@ The paired May 28, 2025 chapter XML entries contain 340 numbered entries and one
 | [Outfitting and controlled zones](outfitting-and-controlled-zones.md), positions 111–165 | 55 | 45 | 3 | 7 |
 | [Zone and sanctuary administration](zone-and-sanctuary-administration.md), positions 166–220 | 55 | 44 | 11 | 0 |
 | [Preserves, habitats and the Foundation](preserves-habitats-and-foundation.md), positions 221–275 | 55 | 48 | 7 | 0 |
-| **Total** | **275 / 340** | **239** | **26** | **10** |
+| [Foundation oversight and enforcement](foundation-oversight-and-enforcement.md), positions 276–340 | 65 | 50 | 8 | 7 |
+| **Total** | **340 / 340** | **289** | **34** | **17** |
 
-Section 46 carries a deferred commencement marker in both editions. Its guarded model is recorded separately from the partial coverage count.
+Sections 46 and 162.1 carry deferred commencement markers in both editions. Their guarded models are recorded separately from the partial coverage count.

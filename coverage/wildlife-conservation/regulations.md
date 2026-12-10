@@ -26,3 +26,8 @@ The bilingual export contains 18 instruments under C-61.1. This table counts ret
 | C-61.1, r. 130 | Order in Council respecting the Rivière-Saint-Jean-du-Saguenay Controlled Zone | 20140226 | 2 | 1 | Replaced | replaced |
 
 The [historical Papineau-Labelle order](historical-papineau-labelle-sanctuary.md) has two checked partial models based on the French archive body. Both language editions record its replacement on March 17, 2021. The register records the French omission and the annex plan reference.
+
+- The [Mauricie Reserve regulation](mauricie-reserve.md) has 14 numbered partial models and two partial schedule models. The Schedule A map files are absent from the XML export.
+- The [wildlife preserves topic](preserve-access-and-designation.md) accounts for 11 numbered entries across rr. 42, 47 and 49, with eight partial models, three omissions and two partial plan-identity models.
+- The [historical controlled zone topic](historical-controlled-zone-designations.md) accounts for 14 numbered entries across rr. 80, 82, 87, 94, 104 and 130. It has nine numbered partial models, five omissions, two partial schedule models and four indexed schedules with outstanding map retrieval.
+- The [fishing licences regulation](fishing-licences.md) accounts for 11 numbered entries, with nine partial models and two revocations. The whole-instrument status remains open.

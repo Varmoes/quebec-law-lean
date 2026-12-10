@@ -113,8 +113,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Real Estate Brokerage Act | 207 | 8 | 190 |
 | Cooperatives Act | 557 | 71 | 442 |
 | Act respecting the distribution of financial products and services | 689 | 333 | 314 |
-| Act respecting the conservation and development of wildlife | 340 | 26 | 239 |
-| **Total** | **19,943** | **1,951** | **16,120** |
+| Act respecting the conservation and development of wildlife | 340 | 34 | 289 |
+| **Total** | **19,943** | **1,959** | **16,170** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -222,8 +222,10 @@ The [financial distribution regulation inventory](financial-distribution/regulat
 
 The representatives’ certificates register also includes ten historical transition models and eight partial models of the September 2026 amendment clauses. [Regulation coverage](financial-distribution/regulations.md)
 
-The [wildlife conservation register](wildlife-conservation/README.md) accounts for 275 of 340 numbered entries and includes a checked partial repeal schedule model. The [historical Papineau-Labelle order](wildlife-conservation/historical-papineau-labelle-sanctuary.md) has two additional checked partial models.
+The [wildlife conservation register](wildlife-conservation/README.md) accounts for all 340 numbered entries and includes a checked partial repeal schedule model. The [historical Papineau-Labelle order](wildlife-conservation/historical-papineau-labelle-sanctuary.md) has two additional checked partial models.
 
-The project has **20,245** partial models in total.
+The [wildlife regulation register](wildlife-conservation/regulations.md) has 40 further partial models for numbered provisions and six for schedules across the fishing licence, Mauricie Reserve, wildlife preserve and historical controlled zone instruments.
+
+The project has **20,341** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

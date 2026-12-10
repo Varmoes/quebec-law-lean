@@ -1191,4 +1191,9 @@ roots = [
   "QuebecLaw.WildlifeConservation.ZoneAndSanctuaryAdministrationExamples",
   "QuebecLaw.WildlifeConservation.PreservesHabitatsAndFoundationExamples",
   "QuebecLaw.WildlifeConservation.HistoricalPapineauLabelleSanctuaryExamples",
+  "QuebecLaw.WildlifeConservation.FoundationOversightAndEnforcementExamples",
+  "QuebecLaw.WildlifeConservation.MauricieReserveExamples",
+  "QuebecLaw.WildlifeConservation.PreserveAccessAndDesignationExamples",
+  "QuebecLaw.WildlifeConservation.HistoricalControlledZoneDesignationsExamples",
+  "QuebecLaw.WildlifeConservation.FishingLicencesExamples",
 ]
