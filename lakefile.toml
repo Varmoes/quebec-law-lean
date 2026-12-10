@@ -1838,4 +1838,10 @@ roots = [
   "QuebecLaw.PetroleumProducts.Provisions001To059Examples",
   "QuebecLaw.PetroleumProducts.Provisions060To118Examples",
   "QuebecLaw.PetroleumProducts.LowCarbonRegulationExamples",
+  "QuebecLaw.PetroleumLandRegulation.Provisions001To056Examples",
+  "QuebecLaw.PetroleumLandRegulation.Provisions057To112Examples",
+  "QuebecLaw.PetroleumLandRegulation.Provisions113To168Examples",
+  "QuebecLaw.PetroleumLandRegulation.Provisions169To224Examples",
+  "QuebecLaw.PetroleumLandRegulation.Provisions225To280Examples",
+  "QuebecLaw.PetroleumLandRegulation.Provisions281To336Examples",
 ]
