@@ -114,6 +114,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting owners, operators and drivers of heavy vehicles](heavy-vehicles/README.md)
 - [Act respecting remunerated passenger transportation by automobile](remunerated-passenger-transport/README.md)
 - [Act respecting truck transportation](historical-truck-transport/README.md)
+- [Act respecting transportation services by taxi](historical-taxi-services/README.md)
+- [Act respecting transportation by taxi](historical-taxi-transport/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -248,7 +250,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting owners, operators and drivers of heavy vehicles | 198 | 0 | 0 |
 | Act respecting remunerated passenger transportation by automobile | 323 | 0 | 0 |
 | Act respecting truck transportation | 131 | 8 | 95 |
-| **Total** | **34,266** | **4,763** | **25,707** |
+| Act respecting transportation services by taxi | 188 | 0 | 0 |
+| Act respecting transportation by taxi | 197 | 0 | 0 |
+| **Total** | **34,651** | **4,763** | **25,707** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

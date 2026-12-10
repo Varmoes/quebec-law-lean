@@ -997,3 +997,19 @@ The [C-5.1 bilingual index](2026-12-08/c-5.1-articles.csv) records 131 numbered 
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-5.1 --chapter-only > /tmp/c-5.1-articles.csv
 cmp /tmp/c-5.1-articles.csv inventory/2026-12-08/c-5.1-articles.csv
 ```
+
+## Historical taxi statutes
+
+The [S-6.01 bilingual index](2026-12-08/s-6.01-articles.csv) records 188 numbered entries. The [chapter wiki](../coverage/historical-taxi-services/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-6.01 --chapter-only > /tmp/s-6.01-articles.csv
+cmp /tmp/s-6.01-articles.csv inventory/2026-12-08/s-6.01-articles.csv
+```
+
+The [T-11.1 bilingual index](2026-12-08/t-11.1-articles.csv) records 197 numbered entries. The [chapter wiki](../coverage/historical-taxi-transport/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-11.1 --chapter-only > /tmp/t-11.1-articles.csv
+cmp /tmp/t-11.1-articles.csv inventory/2026-12-08/t-11.1-articles.csv
+```
