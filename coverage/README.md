@@ -1391,6 +1391,8 @@ The [M-9, r. 10 coverage register](medical-act/technologist-authorization.md) re
 
 The [M-9, r. 5 coverage register](medical-act/forces-assistant-authorization.md) records 6 checked partial models.
 
-The project has **62,193** partial models in total.
+The [M-9, r. 12.001 coverage register](medical-act/nurse-authorization.md) records 12 checked partial models.
+
+The project has **62,205** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

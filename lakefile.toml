@@ -2421,4 +2421,5 @@ roots = [
   "QuebecLaw.PharmacyAct.CodeOfEthicsExamples",
   "QuebecLaw.MedicalAct.TechnologistAuthorizationExamples",
   "QuebecLaw.MedicalAct.ForcesAssistantAuthorizationExamples",
+  "QuebecLaw.MedicalAct.NurseAuthorizationExamples",
 ]

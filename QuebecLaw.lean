@@ -2436,3 +2436,4 @@ import QuebecLaw.MedicalAct.BoardOrganization
 import QuebecLaw.PharmacyAct.CodeOfEthics
 import QuebecLaw.MedicalAct.TechnologistAuthorization
 import QuebecLaw.MedicalAct.ForcesAssistantAuthorization
+import QuebecLaw.MedicalAct.NurseAuthorization
