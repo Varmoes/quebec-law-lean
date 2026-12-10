@@ -882,4 +882,7 @@ roots = [
   "QuebecLaw.AutomobileInsurance.HistoricalContributionScopeExamples",
   "QuebecLaw.AutomobileInsurance.HistoricalContributionPaymentsExamples",
   "QuebecLaw.AutomobileInsurance.HistoricalContributionSchedulesExamples",
+  "QuebecLaw.AutomobileInsurance.LaterContributionScopeExamples",
+  "QuebecLaw.AutomobileInsurance.LaterContributionPaymentsExamples",
+  "QuebecLaw.AutomobileInsurance.LaterContributionSchedulesExamples",
 ]
