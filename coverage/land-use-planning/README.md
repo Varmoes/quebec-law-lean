@@ -18,4 +18,7 @@ The paired XML chapter entries dated June 12, 2026 contain 765 numbered sections
 | [Planning by-laws, conformity and minor exemptions](positions-406-450.md), positions 406–450 | 45 | 30 | 6 | 9 |
 | [Development approvals, zoning and building maintenance](positions-451-495.md), positions 451–495 | 45 | 44 | 1 | 0 |
 | [Building maintenance, planning committees and demolition](positions-496-540.md), positions 496–540 | 45 | 43 | 2 | 0 |
-| **Total** | **540 / 765** | **437** | **72** | **31** |
+| [Demolition, agricultural committees and State interventions](positions-541-585.md), positions 541–585 | 45 | 42 | 2 | 1 |
+| [Municipal permit consultations and regional council participation](positions-586-630.md), positions 586–630 | 45 | 21 | 23 | 1 |
+| [Municipal withdrawal and regional county governance](positions-631-675.md), positions 631–675 | 45 | 14 | 31 | 0 |
+| **Total** | **675 / 765** | **514** | **128** | **33** |

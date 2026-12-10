@@ -117,8 +117,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the distribution of financial products and services | 689 | 333 | 314 |
 | Act respecting the conservation and development of wildlife | 340 | 34 | 289 |
 | Environment Quality Act | 781 | 179 | 521 |
-| Act respecting land use planning and development | 765 | 72 | 437 |
-| **Total** | **21,489** | **2,210** | **17,128** |
+| Act respecting land use planning and development | 765 | 128 | 514 |
+| **Total** | **21,489** | **2,266** | **17,205** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -242,8 +242,8 @@ The [environment quality regulation register](environment-quality/regulations.md
 
 The [environment quality regulation register](environment-quality/regulations.md) accounts for all 650 numbered entries and 35 schedules across the 12 archived instruments. It includes 563 checked partial models for numbered provisions and 21 for schedules.
 
-The [land use planning register](land-use-planning/README.md) accounts for 540 of 765 numbered entries and includes a checked partial repeal schedule model.
+The [land use planning register](land-use-planning/README.md) accounts for 675 of 765 numbered entries and includes a checked partial repeal schedule model.
 
-The project has **22,003** partial models in total.
+The project has **22,080** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

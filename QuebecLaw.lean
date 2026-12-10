@@ -1275,3 +1275,6 @@ import QuebecLaw.LandUsePlanning.Provisions361To405
 import QuebecLaw.LandUsePlanning.Provisions406To450
 import QuebecLaw.LandUsePlanning.Provisions451To495
 import QuebecLaw.LandUsePlanning.Provisions496To540
+import QuebecLaw.LandUsePlanning.Provisions541To585
+import QuebecLaw.LandUsePlanning.Provisions586To630
+import QuebecLaw.LandUsePlanning.Provisions631To675
