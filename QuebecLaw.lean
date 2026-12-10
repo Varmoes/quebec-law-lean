@@ -1579,3 +1579,4 @@ import QuebecLaw.MunicipalDebts.Provisions035To068
 import QuebecLaw.MunicipalDebts.Schedules
 import QuebecLaw.MunicipalDebts.Regulations
 import QuebecLaw.MunicipalSchoolTaxPayment.Provisions001To002
+import QuebecLaw.MunicipalEducationTaxes.Provisions001To007
