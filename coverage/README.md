@@ -1187,6 +1187,8 @@ The [referendum Appendix 2 register](referendum/appendix-2.md) indexes 265 adapt
 
 The [historical provincial elections register](historical-provincial-elections/README.md) indexes 338 numbered entries. The [successor E-3.2 inventory](election-act-1984/README.md) and [electoral lists inventory](electoral-lists/README.md) index another 1,031.
 
-The project has **44,789** partial models in total.
+The [historical E-3.1 schedule and replacement notes](historical-provincial-elections/schedules.md) have two checked partial models.
+
+The project has **44,791** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
