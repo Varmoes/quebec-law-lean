@@ -359,14 +359,14 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Mining Act (M-13) | 356 | 0 | 0 |
 | Mining Tax Act | 269 | 0 | 0 |
 | Act respecting the Institut national des mines | 37 | 0 | 32 |
-| Act respecting transparency measures in the mining, oil and gas industries | 55 | 0 | 0 |
+| Act respecting transparency measures in the mining, oil and gas industries | 55 | 0 | 49 |
 | Mining Companies Act | 25 | 11 | 13 |
 | Geologists Act | 25 | 0 | 18 |
 | Mining Villages Act | 11 | 0 | 0 |
 | Mining Towns Act | 16 | 0 | 0 |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 0 |
 | Act respecting mineral exploration partnerships | 26 | 0 | 0 |
-| **Total** | **40,864** | **5,437** | **29,835** |
+| **Total** | **40,864** | **5,437** | **29,884** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -758,6 +758,8 @@ The [Mining Companies Act register](mining-companies/README.md) accounts for all
 
 The [Act respecting the Institut national des mines register](mining-institute/README.md) accounts for all 37 numbered sections.
 
-The project has **35,823** partial models in total.
+The [Act respecting transparency measures in the mining, oil and gas industries register](extractive-transparency/README.md) accounts for all 55 numbered sections.
+
+The project has **35,872** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
