@@ -218,6 +218,8 @@ The [alternative distribution regulation](financial-distribution/regulations.md)
 
 The [financial distribution regulation inventory](financial-distribution/regulations.md) also records 80 checked partial models for certificate rules, 19 for historical securities ethics, 16 for historical damage insurance training and 13 for books and records.
 
-The project has **19,985** partial models in total.
+The representatives’ certificates register also includes ten historical transition models and eight partial models of the September 2026 amendment clauses. [Regulation coverage](financial-distribution/regulations.md)
+
+The project has **20,003** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

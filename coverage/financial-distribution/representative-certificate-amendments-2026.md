@@ -1,0 +1,20 @@
+# September 2026 amendments to representative certificates
+
+[Distribution regulations](regulations.md) · [Earlier training and certification text](representative-training-and-certification.md) · [Earlier examination and probation text](representative-examinations-and-probation.md)
+
+Ministerial Order D-9.2-2026-22 dated September 1, 2026 approved the attached regulation, published in Part 2 of the Gazette officielle du Québec, volume 158, issue 37, on September 16, 2026. Section 8 made the regulation effective that day. The regulation amended D-9.2, r. 7. Its eight Gazette clauses are tracked separately from the June 4, 2026 LégisQuébec XML consolidation. [French Gazette, pp. 5638–5639](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2637-F.pdf) · [English Gazette, pp. 3266–3267](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2637-A.pdf)
+
+[Lean model](../../QuebecLaw/FinancialDistribution/RepresentativeCertificateAmendments2026.lean) · [Checked examples](../../QuebecLaw/FinancialDistribution/RepresentativeCertificateAmendments2026Examples.lean)
+
+| Gazette clause | Status | Gazette pages FR / EN | D-9.2, r. 7 destination and remaining work |
+| --- | --- | --- | --- |
+| D-9.2-2026-22, s. 1 | Partially modeled | 5638 / 3266 | Section 13(6) requires valid work authorization within the existing condition. The underlying application and permit rules remain external. |
+| D-9.2-2026-22, s. 2 | Partially modeled | 5638–5639 / 3266–3267 | Section 16 removes the website phrase from items 1 and 4 and adds a common online information and examination-application documentation rule. Item 5 adds an attestation route for damage insurance or claims adjustment in French and damage insurance or mortgage brokerage in English. The model keeps both published versions and leaves legal reconciliation and the existing qualification routes open. |
+| D-9.2-2026-22, s. 3 | Partially modeled | 5639 / 3267 | Section 29, first paragraph, subparagraph 3 requires validity under the existing work authorization provision. The rest of the probation rules remain external. |
+| D-9.2-2026-22, s. 4 | Partially modeled | 5639 / 3267 | Replaces section 53 and adds sections 53.1 and 53.2. Models Canadian certificate recognition, proof of exams passed outside Québec, the unsupervised authorized-insurer route with 24 qualifying months in the previous 36, and the three-year deadline for learning/exams and application plus successful probation after surrender or nonrenewal. French cites the labour-mobility regulation’s first paragraph, section 2, subparagraph 11, and English cites the first paragraph of section 2 without the subparagraph. Both editions retain a literal compilation-reference placeholder. Integration of C-30.1, equivalency criteria and adjudication of deadlines remain open. |
+| D-9.2-2026-22, s. 5 | Partially modeled | 5639 / 3267 | Section 55.0.1 changes the document language to concern honesty or probity. The consolidated document requirement and its remaining conditions are external. |
+| D-9.2-2026-22, s. 6 | Partially modeled | 5639 / 3267 | Section 57 refers to rules of operation. French inserts the reference after the Authority alternative and English replaces “the bylaws” with “the rules of operation”. The amended alternatives are modeled in isolation and the full provision remains external. |
+| D-9.2-2026-22, s. 7 | Partially modeled | 5639 / 3267 | Section 65 adds the regulation respecting claim eligibility and contributions for the Fonds d’indemnisation des services financiers. Both editions print a literal compilation-reference placeholder. The model preserves the extension as an abstract cross-reference without resolving the citation or modeling the fund rules. |
+| D-9.2-2026-22, s. 8 | Partially modeled | 5639 / 3267 | Encodes September 16, 2026 commencement. Governing version at the relevant date and any subsequent amendments require independent verification. |
+
+Independent legal review remains open.
