@@ -526,6 +526,6 @@ The [Act respecting the Ministère des Transports register](transport-ministry/R
 
 The [Act to ensure safety in guided land transport register](guided-land-transport-safety/README.md) accounts for all 91 numbered sections.
 
-The project has **30,874** partial models in total.
+The project has **30,884** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -13,3 +13,5 @@ The [repeal schedule](schedules.md) has a checked partial historical model.
 | [Construction approvals, crossing duties and operations](positions-001-046.md), positions 1–46 | 46 | 45 | 1 | 0 |
 | [Guided land transport safety rules, oversight and offences](positions-047-091.md), positions 47–91 | 45 | 41 | 2 | 2 |
 | **Total** | **91 / 91** | **86** | **3** | **2** |
+
+The [rail safety regulation wiki](rail-safety-regulation.md) records all 111 numbered entries and six schedules of S-3.3, r. 2, with ten checked partial historical models. The replacement instrument and date remain open.

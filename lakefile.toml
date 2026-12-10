@@ -1620,4 +1620,5 @@ roots = [
   "QuebecLaw.TransportMinistry.Provisions051To099Examples",
   "QuebecLaw.GuidedLandTransportSafety.Provisions001To046Examples",
   "QuebecLaw.GuidedLandTransportSafety.Provisions047To091Examples",
+  "QuebecLaw.GuidedLandTransportSafety.RailSafetyRegulationExamples",
 ]
