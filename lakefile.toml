@@ -1495,4 +1495,10 @@ roots = [
   "QuebecLaw.HistoricalLandTransfer.RepealScheduleExamples",
   "QuebecLaw.MunicipalTaxExemptions.Provisions001To006Examples",
   "QuebecLaw.MunicipalAgglomerations.RepealScheduleExamples",
+  "QuebecLaw.MunicipalAgglomerations.Provisions001To055Examples",
+  "QuebecLaw.MunicipalAgglomerations.Provisions056To110Examples",
+  "QuebecLaw.MunicipalAgglomerations.Provisions111To165Examples",
+  "QuebecLaw.MunicipalAgglomerations.Provisions166To220Examples",
+  "QuebecLaw.MunicipalAgglomerations.Provisions221To275Examples",
+  "QuebecLaw.MunicipalAgglomerations.Provisions276To330Examples",
 ]

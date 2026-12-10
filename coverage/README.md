@@ -165,8 +165,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting duties on transfers of immovables | 61 | 5 | 55 |
 | Land Transfer Duties Act | 59 | 1 | 57 |
 | Municipal Tax Exemption Act | 6 | 0 | 6 |
-| Act respecting the exercise of certain municipal powers in certain urban agglomerations | 314 | 0 | 0 |
-| **Total** | **29,951** | **4,256** | **22,513** |
+| Act respecting the exercise of certain municipal powers in certain urban agglomerations | 314 | 9 | 289 |
+| **Total** | **29,951** | **4,265** | **22,802** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -364,8 +364,8 @@ The [March 2026 municipal assessment amendments](municipal-taxation/assessment-a
 
 The transfer and exemption registers account for 126 numbered entries and two repeal schedules across [D-15.1](immovable-transfer-duties/README.md), [D-17](historical-land-transfer/README.md), and [E-20](municipal-tax-exemptions/README.md).
 
-The [urban agglomerations register](municipal-agglomerations/README.md) indexes 314 numbered sections and includes one checked partial repeal schedule model.
+The [urban agglomerations register](municipal-agglomerations/README.md) accounts for 314 of 314 numbered sections and 16 of 16 embedded amendments, and includes a checked partial repeal schedule model.
 
-The project has **27,673** partial models in total.
+The project has **27,976** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
