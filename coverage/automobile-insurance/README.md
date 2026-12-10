@@ -22,4 +22,6 @@ The April 2, 2026 French and English XML snapshots of chapter A-25 each contain 
 
 The topic pages account for all 348 numbered entries, including 278 checked partial models, 55 repeals, 13 replacements, one provision marked not in force and one provision that ceased to have effect. The prospective model of section 93 requires verified commencement and is outside the tally. Historical applicability, date-specific indexation and independent legal review remain open.
 
+[Archived regulations](regulations.md) tracks all three regulation chapters separately.
+
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-25) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-25)

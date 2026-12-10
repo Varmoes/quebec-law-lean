@@ -878,4 +878,5 @@ roots = [
   "QuebecLaw.AutomobileInsurance.AdministrationAndRegulationExamples",
   "QuebecLaw.AutomobileInsurance.FinalProvisionsExamples",
   "QuebecLaw.AutomobileInsurance.RegulationAndTransitionExamples",
+  "QuebecLaw.AutomobileInsurance.LifetimeIncomeReplacementExamples",
 ]

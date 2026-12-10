@@ -135,6 +135,8 @@ All 21 archived Highway Safety Code regulations are accounted for, with 286 chec
 
 The Automobile Insurance Act register accounts for all 348 numbered entries and all four schedules. It records two checked partial schedule models and two repealed schedules.
 
-The project has **13,851** partial models in total.
+The archived automobile insurance regulations add three checked numbered partial models. [Regulation inventory](automobile-insurance/regulations.md)
+
+The project has **13,854** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
