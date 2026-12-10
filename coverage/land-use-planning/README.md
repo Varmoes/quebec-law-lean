@@ -12,4 +12,7 @@ The paired XML chapter entries dated June 12, 2026 contain 765 numbered sections
 | [Revised plans, metropolitan review and concordance](positions-136-180.md), positions 136–180 | 45 | 40 | 5 | 0 |
 | [Interim control, national planning and joint commissions](positions-181-225.md), positions 181–225 | 45 | 40 | 3 | 2 |
 | [Regional standards and bylaw review](positions-226-270.md), positions 226–270 | 45 | 38 | 3 | 4 |
-| **Total** | **270 / 765** | **219** | **42** | **9** |
+| [Municipal participation and planning programs](positions-271-315.md), positions 271–315 | 45 | 29 | 10 | 6 |
+| [Municipal planning programs and interim control](positions-316-360.md), positions 316–360 | 45 | 39 | 6 | 0 |
+| [Park contributions, permits and referendum procedure](positions-361-405.md), positions 361–405 | 45 | 33 | 5 | 7 |
+| **Total** | **405 / 765** | **320** | **63** | **22** |
