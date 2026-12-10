@@ -10,3 +10,5 @@ The [repeal schedule](schedules.md) has a checked partial historical model.
 | --- | ---: | ---: | ---: | ---: |
 | [Municipal electricity systems](positions-001-023.md), positions 1–23 | 23 | 15 | 7 | 1 |
 | **Total** | **23 / 23** | **15** | **7** | **1** |
+
+The [predecessor register](../electric-power-archive/predecessor-records.md) records the publisher’s title-change notice and redirect.

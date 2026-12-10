@@ -8,3 +8,5 @@ The paired March 27, 2024 XML editions of N-1.01 contain 73 numbered entries and
 | --- | ---: | ---: | ---: | ---: |
 | [Energy efficiency product standards and enforcement](positions-001-073.md), positions 1–73 | 73 | 21 | 36 | 16 |
 | **Total** | **73 / 73** | **21** | **36** | **16** |
+
+The [predecessor register](../electric-power-archive/predecessor-records.md) records the publisher’s title-change notice and redirect.
