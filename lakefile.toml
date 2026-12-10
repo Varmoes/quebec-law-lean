@@ -1986,4 +1986,7 @@ roots = [
   "QuebecLaw.HistoricalGreaterMontrealMinistry.PreambleExamples",
   "QuebecLaw.TerritorialVitality.PreambleExamples",
   "QuebecLaw.HistoricalEconomicDevelopmentMinistry.ResearchFundSignatureExamples",
+  "QuebecLaw.HistoricalEconomicDevelopmentMinistry.Provisions001To050Examples",
+  "QuebecLaw.HistoricalEconomicDevelopmentMinistry.Provisions151To200Examples",
+  "QuebecLaw.HistoricalEconomicDevelopmentMinistry.SchedulesExamples",
 ]
