@@ -30,4 +30,12 @@ Article 178.1 has a commencement-guarded partial model. Its row retains the defe
 | [Management board finance, agreements and municipal twinning](positions-766-810.md), positions 766–810 | 45 | 28 | 17 | 0 |
 | [Commercial district associations and financing](positions-811-855.md), positions 811–855 | 45 | 43 | 1 | 1 |
 | [Regional county jurisdiction and municipal financing](positions-856-900.md), positions 856–900 | 45 | 20 | 25 | 0 |
-| **Total** | **900 / 1575** | **372** | **520** | **8** |
+| [Annulment, constituted rents and municipal benefits and insurance](positions-901-945.md), positions 901–945 | 45 | 38 | 7 | 0 |
+| [Municipal insurance and legal protection](positions-946-990.md), positions 946–990 | 45 | 14 | 31 | 0 |
+| [Archived dispositions, positions 991–1035](positions-991-1035.md), positions 991–1035 | 45 | 0 | 38 | 7 |
+| [Archived dispositions, positions 1036–1080](positions-1036-1080.md), positions 1036–1080 | 45 | 0 | 45 | 0 |
+| [Archived dispositions, positions 1081–1125](positions-1081-1125.md), positions 1081–1125 | 45 | 0 | 45 | 0 |
+| [Archived dispositions, positions 1126–1170](positions-1126-1170.md), positions 1126–1170 | 45 | 0 | 45 | 0 |
+| [Archived dispositions, positions 1171–1215](positions-1171-1215.md), positions 1171–1215 | 45 | 0 | 45 | 0 |
+| [Municipal contracting liability and archived dispositions](positions-1216-1260.md), positions 1216–1260 | 45 | 1 | 44 | 0 |
+| **Total** | **1260 / 1575** | **425** | **820** | **15** |
