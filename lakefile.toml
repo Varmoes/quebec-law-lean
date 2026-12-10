@@ -904,4 +904,7 @@ roots = [
   "QuebecLaw.ConsumerProtection.AdvertisingAndProhibitedPracticesExamples",
   "QuebecLaw.ConsumerProtection.OversightAndPermitsExamples",
   "QuebecLaw.ConsumerProtection.RemediesAndAdministrativePenaltiesExamples",
+  "QuebecLaw.ConsumerProtection.SpecializedContractsExamples",
+  "QuebecLaw.ConsumerProtection.RepresentationsAndSalesPracticesExamples",
+  "QuebecLaw.ConsumerProtection.EnforcementAndRemediesExamples",
 ]

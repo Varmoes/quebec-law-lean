@@ -1,0 +1,35 @@
+# Representations and sales practices
+
+[Recovery register](../recovery.md)
+
+This page covers numbered archive positions 404–430, from sections 228.1 to 237 including all inserts. All 27 entries have partial Lean models in `QuebecLaw.ConsumerProtection.RepresentationsAndSalesPractices`, with checked examples. Both archived editions are dated October 5, 2026. Sections 228.2 and 228.3 carry publisher dates of October 5, 2026 and the 2026 ticket resale amendments carry dates of September 12, 2026. The models assume applicability of the archived version. The XML contains no separate deferred or nested repeal flags here. Differing French and English publisher dates are retained.
+
+| Provision | Status and scope | Publisher dates FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| P-40.1, s. 228.1 | Partial Lean model. Deemed omission from noncompliant additional warranty disclosures. | `20100630` / `20100630` | `179551` / `179038` (`se:228_1`) | Verify prescribed form and warranty scope. |
+| P-40.1, s. 228.2 | Partial Lean model. Deemed omission from missing prior oral disclosure of a specified warranty. | `20261005` / `20261005` | `260704` / `260727` (`se:228_2`) | Resolve cross-referenced warranties and prescribed form. |
+| P-40.1, s. 228.3 | Partial Lean model. Written notice and ten-day or extended one-year resolution, effective on sending, with insurer exclusion. | `20261005` / `20261005` | `260705` / `260728` (`se:228_3`) | Model proposal disclosure, refund timing and amount, exact calendar deadlines and each qualifying omission separately. |
+| P-40.1, s. 229 | Partial Lean model. False representations about a consumer business opportunity in contract solicitation or formation. | `19991022` / `19990401` | `179336` / `178823` (`se:229`) | Assess falsity and actor status. |
+| P-40.1, s. 229.1 | Partial Lean model. Timeshare investment representation and supporting document exception. | `20181001` / `20181001` | `235775` / `235795` (`se:229_1`) | Assess what a document substantively proves. |
+| P-40.1, s. 229.2 | Partial Lean model. Merchant promotion of timeshare rights and business identification. | `20181001` / `20181001` | `235776` / `235796` (`se:229_2`) | Verify direct and indirect promotional context. |
+| P-40.1, s. 230 | Partial Lean model. Charges for unordered supply, pretextual solicitation and compulsory end-of-trial opt-out notice. | `20100630` / `20100630` | `179337` / `178824` (`se:230`) | Resolve actor status and classification of each practice. |
+| P-40.1, s. 230.1 | Partial Lean model. Credit broker payment prohibition and professional-order exclusion. | `20241107` / `20241107` | `235710` / `235728` (`se:230_1`) | Determine whether the payer, services and intermediary meet statutory facts. |
+| P-40.1, s. 230.2 | Partial Lean model. Surety payment prohibition for access to a consumer credit contract. | `20241107` / `20241107` | `270990` / `270995` (`se:230_2`) | Verify surety role and purpose of payment. |
+| P-40.1, s. 231 | Partial Lean model. Limited-stock disclosure and the two statutory defences. | `19991022` / `19990401` | `179338` / `178825` (`se:231`) | Assess actual public demand, court findings and comparable goods. |
+| P-40.1, s. 231.1 | Partial Lean model. Inaccurate advertising depiction where price or retail value is disclosed. | `20180801` / `20180801` | `235711` / `235729` (`se:231_1`) | Assess what constitutes faithful depiction. |
+| P-40.1, s. 232 | Partial Lean model. Greater prominence given to a premium than the advertised offer. | `19991022` / `19991022` | `179339` / `178826` (`se:232`) | Implement statutory premium definition and evaluative prominence. |
+| P-40.1, s. 232.1 | Partial Lean model. Premium incentive to enter into a debt settlement services contract. | `20190201` / `20190201` | `238471` / `238491` (`se:232_1`) | Resolve contract classification and premium definition. |
+| P-40.1, s. 233 | Partial Lean model. Contest or drawing offer with undisclosed terms. | `19991022` / `19990401` | `179340` / `178827` (`se:233`) | Classify prizes and evaluate completeness and clarity. |
+| P-40.1, s. 234 | Partial Lean model. Refusal or termination tied to merchant rebates for cash or payment instruments. | `20190801` / `20190801` | `179341` / `178828` (`se:234`) | Determine instrument classification and causal grounds. |
+| P-40.1, s. 235 | Partial Lean model. Consumer benefit conditional on same-nature third-party contract. | `19990401` / `19990401` | `179342` / `178829` (`se:235`) | Verify indirect arrangements and the nature of each contract. |
+| P-40.1, s. 236 | Partial Lean model. Enumerated referral sale forms and linkage to section 235. | `19990401` / `19990401` | `179343` / `178830` (`se:236`) | Classify similar modes of sale. |
+| P-40.1, s. 236.0.1 | Partial Lean model. Prominent on-access disclosures on dedicated and mixed resale platforms. | `20260912` / `20260912` | `274816` / `274826` (`se:236_0_1`) | Resolve applicable regulation, platform classification and clarity. |
+| P-40.1, s. 236.1 | Partial Lean model. Prior express resale information and conditions for above-authorized-price resale. | `20260912` / `20260912` | `179552` / `179039` (`se:236_1`) | Verify notices, consent, maximum and agreement terms. |
+| P-40.1, s. 236.2 | Partial Lean model. Legal classification of prohibited software sales or use and related ticket resale or facilitation. | `20180606` / `20180606` | `235407` / `235415` (`se:236_2`) | Determine legal classifications from evidence. |
+| P-40.1, s. 236.2.1 | Partial Lean model. Producer notice to the authorized vendor and any contracted reseller. | `20260912` / `20260912` | `274817` / `274827` (`se:236_2_1`) | Evaluate timeliness and identity of recipients. |
+| P-40.1, s. 236.2.2 | Partial Lean model. Seller or reseller notice to consumer on event changes. | `20260912` / `20260912` | `274818` / `274828` (`se:236_2_2`) | Evaluate timeliness and notification facts. |
+| P-40.1, s. 236.3 | Partial Lean model. Prior notice of ticket refunds in each listed case. | `20180606` / `20180606` | `235408` / `235416` (`se:236_3`) | Model refund performance and mismatch assessment. |
+| P-40.1, s. 236.4 | Partial Lean model. Possession or control of ticket before resale. | `20180606` / `20180606` | `235409` / `235417` (`se:236_4`) | Establish possession or control on the facts. |
+| P-40.1, s. 236.5 | Partial Lean model. Prior intelligible price breakdown, issuance value and all fee types. | `20260912` / `20260912` | `274819` / `274829` (`se:236_5`) | Resolve further prescribed requirements and verify itemization. |
+| P-40.1, s. 236.6 | Partial Lean model. Deemed platform participation for the specified provisions and third-party possession or control check. | `20260912` / `20260912` | `274820` / `274830` (`se:236_6`) | Resolve actor role and extent of the necessary verification. |
+| P-40.1, s. 237 | Partial Lean model. Prohibited alteration and unchanged reading for repairs and replacements. | `19990401` / `19990401` | `179344` / `178831` (`se:237`) | Verify automobile and odometer scope, readings and causation. |
