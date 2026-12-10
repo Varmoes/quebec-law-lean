@@ -1337,4 +1337,5 @@ roots = [
   "QuebecLaw.StateDomainLands.Provisions079To104Examples",
   "QuebecLaw.StateDomainLands.Provisions105To129Examples",
   "QuebecLaw.StateDomainLands.SchedulesExamples",
+  "QuebecLaw.StateDomainLands.RegistryFeeRepeal2026Examples",
 ]

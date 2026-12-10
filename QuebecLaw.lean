@@ -1352,3 +1352,4 @@ import QuebecLaw.StateDomainLands.Provisions053To078
 import QuebecLaw.StateDomainLands.Provisions079To104
 import QuebecLaw.StateDomainLands.Provisions105To129
 import QuebecLaw.StateDomainLands.Schedules
+import QuebecLaw.StateDomainLands.RegistryFeeRepeal2026

@@ -298,6 +298,8 @@ The [James Bay Region Development register](james-bay-development/README.md) acc
 
 The [State domain lands register](state-domain-lands/README.md) accounts for 129 numbered sections, including a separate §74 historical model, and three schedules. Its regulation register links independently verified Gazette sources.
 
-The project has **23,903** partial models in total.
+The [2026 State land registry fees repeal](state-domain-lands/registry-fee-repeal-2026.md) adds two checked clause models.
+
+The project has **23,905** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
