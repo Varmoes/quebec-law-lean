@@ -5,3 +5,13 @@
 The paired April 1, 2026 XML editions of I-14 contain 835 numbered entries and 26 schedules. Both October status lists report an update to October 15, 2026. The historical general provisions and the provisions specific to Cree, Inuit and Naskapi education require separate applicability checks. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-14) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-14)
 
 The December title catalogs append a repeal label. Neither paired chapter XML contains a chapter-wide repeal notice. The [Education Act register](../public-education/positions-1101-1126.md) tracks I-13.3 ss. 722–723 and the rules specific to the Cree School Board, Kativik School Board and Naskapi Education Committee. Check those rules, the applicable part of I-14 and the relevant agreement before applying a modeled provision.
+
+| Topic | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Cree, Inuit and Naskapi education administration and school municipalities](positions-001-050.md) | 1–50 | 50 | 49 | 1 | 0 |
+| [School municipality transitions and committee rules](positions-051-100.md) | 51–100 | 50 | 48 | 2 | 0 |
+| [Dissentient school boards and commissioner governance](positions-101-150.md) | 101–150 | 50 | 9 | 41 | 0 |
+| [Cree, Inuit and Naskapi education archive positions 151–200](positions-151-200.md) | 151–200 | 50 | 0 | 50 | 0 |
+| **Reviewed total** | **1–200** | **200 / 835** | **106** | **94** | **0** |
+
+Positions 201–835 are indexed and await provision review.
