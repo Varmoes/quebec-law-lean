@@ -4,6 +4,8 @@
 
 The December 8, 2026 publisher regulation archive contains two bilingual instruments filed under A-18.1. The archive records both as replaced. This register covers 34 indexed historical sections and two schedules, including 28 checked partial section models and two partial schedule models. The original replacement orders are verified in both Gazette editions. Later consolidations require separate verification.
 
+The [original 2017 forestry standards register](../forest-standards-2017/README.md) tracks the separate replacement of r. 7 under Order in Council 473-2017.
+
 ## A-18.1, r. 10 · Forest Protection Regulation
 
 The paired XML editions are dated July 18, 2013, the replacement date cited in O.C. 725-2013, 2013 G.O. 2, 1863 (English) and 2813 (French). The archive identifies chapter A-18.1, r. 10.1 as the successor. [Section inventory](../../inventory/2026-12-08/a-18.1-r.10-articles.csv) · [French successor](https://www.legisquebec.gouv.qc.ca/fr/document/rc/A-18.1,%20r.%2010.1) · [English successor](https://www.legisquebec.gouv.qc.ca/en/document/cr/A-18.1,%20r.%2010.1)

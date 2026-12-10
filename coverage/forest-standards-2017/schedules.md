@@ -1,0 +1,21 @@
+# Original 2017 forestry standards schedules
+
+[Regulation coverage](README.md)
+
+Page numbers refer to the printed bilingual Gazette editions of Order in Council 473-2017. Some schedules include maps, diagrams or technical tables that require visual verification. [French Gazette](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1721-F.pdf) · [English Gazette](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1721-A.pdf)
+
+| Schedule | Subject | English start page | French start page | Coverage and remaining work |
+| --- | --- | ---: | ---: | --- |
+| 1 | Vegetation areas and bioclimatic domains | 1232 | 1840 | Indexed. Map geometry and boundaries remain open. |
+| 2 | Commercial species | 1233 | 1841 | Indexed. Species classifications remain open. |
+| 3 | Ecological subregions and ecological types | 1234 | 1842 | Indexed. Table and applicable stand classification remain open. |
+| 4 | Characteristics of road classes | 1235 | 1843 | Indexed. Road classification and technical table remain open. |
+| 5 | Work periods between banks | 1236 | 1844 | Indexed. Calendar windows, regions and fish habitat findings remain open. |
+| 6 | Peak flow for drainage basins up to 60 km² | 1238 | 1845 | Indexed. Method, inputs and supporting figures remain open. |
+| 7 | Peak flow for drainage basins over 60 km² | 1249 | 1856 | Indexed. Method and inputs remain open. |
+| 8 | Round conduit diameters | 1250 | 1857 | Indexed. Table and input classifications remain open. |
+| 9 | Round-conduit culverts where fish passage must be ensured | 1251 | 1858 | Indexed. Conditions and tables remain open. |
+| 10 | Alternative culverts with outlets | 1252 | 1859 | Indexed. Conditions and technical specifications remain open. |
+| 11 | Wooden culvert work | 1254 | 1861 | Indexed. Tables and technical specifications remain open. |
+| 12 | Bridge work | 1256 | 1863 | Indexed. External standards and technical specifications remain open. |
+| 13 | Rejected wood | 1260 | 1866 | Indexed. Rejection criteria remain open. |
