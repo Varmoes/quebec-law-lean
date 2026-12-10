@@ -552,12 +552,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Executive Power Act (E-18) | 37 | 4 | 30 |
 | Historical Legislature Act (L-1) | 153 | 13 | 45 |
 | Act respecting public inquiry commissions (C-37) | 20 | 1 | 18 |
-| Equal access to employment in public bodies (A-2.01) | 36 | 0 | 0 |
-| Public workforce management (G-1.011) | 40 | 0 | 0 |
-| Historical public accountability (I-4.1) | 10 | 0 | 0 |
-| Public administration digital transformation (T-11.003) | 13 | 0 | 0 |
+| Equal access to employment in public bodies (A-2.01) | 36 | 1 | 29 |
+| Public workforce management (G-1.011) | 40 | 0 | 31 |
+| Historical public accountability (I-4.1) | 10 | 7 | 2 |
+| Public administration digital transformation (T-11.003) | 13 | 0 | 12 |
 | Historical Civil Service Act (F-3) | 79 | 0 | 0 |
-| **Total** | **53,011** | **7,118** | **38,995** |
+| **Total** | **53,011** | **7,126** | **39,069** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1231,6 +1231,6 @@ The [Ethics Commissioner’s contracts regulation](assembly-ethics/commissioner-
 
 The [equal access repeal schedule](equal-access-public-employment/schedules.md) and the [historical accountability repeal schedule](historical-public-accountability/schedules.md) each have one checked partial model.
 
-The project has **46,317** partial models in total.
+The project has **46,391** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
