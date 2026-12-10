@@ -997,4 +997,7 @@ roots = [
   "QuebecLaw.FinancialSector.OriginalTribunalTariffExamples",
   "QuebecLaw.FinancialSector.TribunalMemberRecruitmentExamples",
   "QuebecLaw.FinancialSector.TribunalRecruitmentAndRenewalProcedureExamples",
+  "QuebecLaw.FinancialSector.TribunalRulesFilingAndIncidentsExamples",
+  "QuebecLaw.FinancialSector.TribunalHearingAndEvidenceExamples",
+  "QuebecLaw.FinancialSector.FundEligibilityAmendmentExamples",
 ]
