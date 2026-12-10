@@ -1,0 +1,89 @@
+# Historical electoral-list dispositions
+
+[Electoral lists coverage](README.md)
+
+Chapter positions 309–385 correspond to sections 304–380 in both April 1, 1999 XML editions. The archive marks 75 replaced and two repealed. Both editions retain amendment histories for these entries. Historical legal application requires the prior operative text, the applicable date, and any replacement, commencement or savings provisions. Independent legal review remains pending.
+
+The chapter-level notice identifies E-3.2 as the later replacement under 1984, c. 51, s. 519 and lists March 13, 1985 in the identification metadata accompanying that history. The section-level dispositions below cite distinct earlier events. Section 380’s replacement marker cites 1977, c. 11, s. 129 at the end of its history, while the other replacement rows in this range cite 1979, c. 56, s. 256. Sections 376 and 377 cite 1979, c. 71, s. 163 for repeal. Six rows contain different French and English amendment-history citations, recorded in both readings.
+
+| Provision | Status | Publisher date FR / EN | XML ID FR / EN | Archived lineage and remaining work |
+| --- | --- | --- | --- | --- |
+| L-4.1, s. 304 | Replaced | `19990401` / `19990401` | `144756` / `144293` | R.S.Q. 1964, c. 7, s. 296 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 305 | Replaced | `19990401` / `19990401` | `144757` / `144294` | R.S.Q. 1964, c. 7, s. 297 · 1975, c. 8, s. 53 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 306 | Replaced | `19990401` / `19990401` | `144758` / `144295` | R.S.Q. 1964, c. 7, s. 298 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 307 | Replaced | `19990401` / `19990401` | `144759` / `144296` | R.S.Q. 1964, c. 7, s. 299 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 308 | Replaced | `19990401` / `19990401` | `144760` / `144297` | R.S.Q. 1964, c. 7, s. 300 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 309 | Replaced | `19990401` / `19990401` | `144761` / `144298` | R.S.Q. 1964, c. 7, s. 301 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 310 | Replaced | `19990401` / `19990401` | `144762` / `144299` | FR cites R.S.Q. 1964, c. 7, s. 302 · 1975, c. 8, s. 65 · 1979, c. 56, s. 256. EN cites R.S.Q. 1964, c. 7, s. 302 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 311 | Replaced | `19990401` / `19990401` | `144763` / `144300` | R.S.Q. 1964, c. 7, s. 303 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 312 | Replaced | `19990401` / `19990401` | `144764` / `144301` | R.S.Q. 1964, c. 7, s. 304 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 313 | Replaced | `19990401` / `19990401` | `144765` / `144302` | R.S.Q. 1964, c. 7, s. 305 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 314 | Replaced | `19990401` / `19990401` | `144766` / `144303` | R.S.Q. 1964, c. 7, s. 306 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 315 | Replaced | `19990401` / `19990401` | `144767` / `144304` | R.S.Q. 1964, c. 7, s. 307 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 316 | Replaced | `19990401` / `19990401` | `144768` / `144305` | R.S.Q. 1964, c. 7, s. 308 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 317 | Replaced | `19990401` / `19990401` | `144769` / `144306` | R.S.Q. 1964, c. 7, s. 309 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 318 | Replaced | `19990401` / `19990401` | `144770` / `144307` | R.S.Q. 1964, c. 7, s. 310 · 1965 (1st sess.), c. 17, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 319 | Replaced | `19990401` / `19990401` | `144771` / `144308` | FR cites R.S.Q. 1964, c. 7, s. 311 · 1975, c. 8, s. 55 · 1979, c. 56, s. 256. EN cites R.S.Q. 1964, c. 7, s. 311 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 320 | Replaced | `19990401` / `19990401` | `144772` / `144309` | R.S.Q. 1964, c. 7, s. 312 · 1965 (1st sess.), c. 17, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 321 | Replaced | `19990401` / `19990401` | `144773` / `144310` | R.S.Q. 1964, c. 7, s. 313 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 322 | Replaced | `19990401` / `19990401` | `144774` / `144311` | R.S.Q. 1964, c. 7, s. 314 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 323 | Replaced | `19990401` / `19990401` | `144775` / `144312` | R.S.Q. 1964, c. 7, s. 315 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 324 | Replaced | `19990401` / `19990401` | `144776` / `144313` | R.S.Q. 1964, c. 7, s. 316 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 325 | Replaced | `19990401` / `19990401` | `144777` / `144314` | R.S.Q. 1964, c. 7, s. 317 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 326 | Replaced | `19990401` / `19990401` | `144778` / `144315` | R.S.Q. 1964, c. 7, s. 318 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 327 | Replaced | `19990401` / `19990401` | `144779` / `144316` | R.S.Q. 1964, c. 7, s. 319 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 328 | Replaced | `19990401` / `19990401` | `144780` / `144317` | R.S.Q. 1964, c. 7, s. 320 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 329 | Replaced | `19990401` / `19990401` | `144781` / `144318` | R.S.Q. 1964, c. 7, s. 321 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 330 | Replaced | `19990401` / `19990401` | `144782` / `144319` | R.S.Q. 1964, c. 7, s. 322 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 331 | Replaced | `19990401` / `19990401` | `144783` / `144320` | R.S.Q. 1964, c. 7, s. 323 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 332 | Replaced | `19990401` / `19990401` | `144784` / `144321` | R.S.Q. 1964, c. 7, s. 324 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 333 | Replaced | `19990401` / `19990401` | `144785` / `144322` | R.S.Q. 1964, c. 7, s. 325 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 334 | Replaced | `19990401` / `19990401` | `144786` / `144323` | R.S.Q. 1964, c. 7, s. 326 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 335 | Replaced | `19990401` / `19990401` | `144787` / `144324` | R.S.Q. 1964, c. 7, s. 327 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 336 | Replaced | `19990401` / `19990401` | `144788` / `144325` | R.S.Q. 1964, c. 7, s. 328 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 337 | Replaced | `19990401` / `19990401` | `144789` / `144326` | R.S.Q. 1964, c. 7, s. 329 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 338 | Replaced | `19990401` / `19990401` | `144790` / `144327` | R.S.Q. 1964, c. 7, s. 330 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 339 | Replaced | `19990401` / `19990401` | `144791` / `144328` | R.S.Q. 1964, c. 7, s. 331 · 1974, c. 11, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 340 | Replaced | `19990401` / `19990401` | `144792` / `144329` | R.S.Q. 1964, c. 7, s. 332 · 1974, c. 11, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 341 | Replaced | `19990401` / `19990401` | `144793` / `144330` | R.S.Q. 1964, c. 7, s. 333 · 1974, c. 11, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 342 | Replaced | `19990401` / `19990401` | `144794` / `144331` | R.S.Q. 1964, c. 7, s. 334 · 1974, c. 11, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 343 | Replaced | `19990401` / `19990401` | `144795` / `144332` | R.S.Q. 1964, c. 7, s. 335 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 344 | Replaced | `19990401` / `19990401` | `144796` / `144333` | R.S.Q. 1964, c. 7, s. 336 · 1974, c. 11, s. 2 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 345 | Replaced | `19990401` / `19990401` | `144797` / `144334` | R.S.Q. 1964, c. 7, s. 337 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 346 | Replaced | `19990401` / `19990401` | `144798` / `144335` | FR cites R.S.Q. 1964, c. 7, s. 338 · 1975, c. 8, s. 56 · 1979, c. 56, s. 256. EN cites R.S.Q. 1964, c. 7, s. 338 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 347 | Replaced | `19990401` / `19990401` | `144799` / `144336` | R.S.Q. 1964, c. 7, s. 339 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 348 | Replaced | `19990401` / `19990401` | `144800` / `144337` | R.S.Q. 1964, c. 7, s. 340 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 349 | Replaced | `19990401` / `19990401` | `144801` / `144338` | R.S.Q. 1964, c. 7, s. 341 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 350 | Replaced | `19990401` / `19990401` | `144802` / `144339` | R.S.Q. 1964, c. 7, s. 342 · 1975, c. 83, s. 84 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 351 | Replaced | `19990401` / `19990401` | `144803` / `144340` | R.S.Q. 1964, c. 7, s. 343 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 352 | Replaced | `19990401` / `19990401` | `144804` / `144341` | R.S.Q. 1964, c. 7, s. 344 · 1965 (1st sess.), c. 17, s. 2 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 353 | Replaced | `19990401` / `19990401` | `144805` / `144342` | R.S.Q. 1964, c. 7, s. 345 · 1968, c. 9, s. 90 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 354 | Replaced | `19990401` / `19990401` | `144806` / `144343` | FR cites R.S.Q. 1964, c. 7, s. 346 · 1968, c. 9, s. 90 · 1968, c. 23, s. 8 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. EN cites R.S.Q. 1964, c. 7, s. 346 · 1968, c. 9, s. 90 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 355 | Replaced | `19990401` / `19990401` | `144807` / `144344` | FR cites R.S.Q. 1964, c. 7, s. 347 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. EN cites R.S.Q. 1964, c. 7, s. 347 · 1968, c. 9, s. 90 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 356 | Replaced | `19990401` / `19990401` | `144808` / `144345` | R.S.Q. 1964, c. 7, s. 348 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 357 | Replaced | `19990401` / `19990401` | `144809` / `144346` | R.S.Q. 1964, c. 7, s. 349 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 358 | Replaced | `19990401` / `19990401` | `144810` / `144347` | R.S.Q. 1964, c. 7, s. 350 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 359 | Replaced | `19990401` / `19990401` | `144811` / `144348` | R.S.Q. 1964, c. 7, s. 351 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 360 | Replaced | `19990401` / `19990401` | `144812` / `144349` | R.S.Q. 1964, c. 7, s. 352 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 361 | Replaced | `19990401` / `19990401` | `144813` / `144350` | R.S.Q. 1964, c. 7, s. 353 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 362 | Replaced | `19990401` / `19990401` | `144814` / `144351` | R.S.Q. 1964, c. 7, s. 354 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 363 | Replaced | `19990401` / `19990401` | `144815` / `144352` | R.S.Q. 1964, c. 7, s. 355 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 364 | Replaced | `19990401` / `19990401` | `144816` / `144353` | R.S.Q. 1964, c. 7, s. 356 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 365 | Replaced | `19990401` / `19990401` | `144817` / `144354` | R.S.Q. 1964, c. 7, s. 357 · 1965 (1st sess.), c. 17, s. 2 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 366 | Replaced | `19990401` / `19990401` | `144818` / `144355` | R.S.Q. 1964, c. 7, s. 358 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 367 | Replaced | `19990401` / `19990401` | `144819` / `144356` | R.S.Q. 1964, c. 7, s. 359 · 1975, c. 9, s. 29 · 1977, c. 11, s. 132 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 368 | Replaced | `19990401` / `19990401` | `144820` / `144357` | R.S.Q. 1964, c. 7, s. 360 · 1975, c. 9, s. 30 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 369 | Replaced | `19990401` / `19990401` | `144821` / `144358` | R.S.Q. 1964, c. 7, s. 361 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 370 | Replaced | `19990401` / `19990401` | `144822` / `144359` | R.S.Q. 1964, c. 7, s. 362 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 371 | Replaced | `19990401` / `19990401` | `144823` / `144360` | R.S.Q. 1964, c. 7, s. 363 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 372 | Replaced | `19990401` / `19990401` | `144824` / `144361` | R.S.Q. 1964, c. 7, s. 364 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 373 | Replaced | `19990401` / `19990401` | `144825` / `144362` | R.S.Q. 1964, c. 7, s. 365 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 374 | Replaced | `19990401` / `19990401` | `144826` / `144363` | R.S.Q. 1964, c. 7, s. 366 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 375 | Replaced | `19990401` / `19990401` | `144827` / `144364` | R.S.Q. 1964, c. 7, s. 367 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 376 | Repealed | `19990401` / `19990401` | `144828` / `144365` | R.S.Q. 1964, c. 7, s. 368 · 1974, c. 14, s. 81 · 1979, c. 71, s. 163. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 377 | Repealed | `19990401` / `19990401` | `144829` / `144366` | R.S.Q. 1964, c. 7, s. 369 · 1979, c. 71, s. 163. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 378 | Replaced | `19990401` / `19990401` | `144830` / `144367` | R.S.Q. 1964, c. 7, s. 370 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 379 | Replaced | `19990401` / `19990401` | `144831` / `144368` | R.S.Q. 1964, c. 7, s. 371 · 1979, c. 56, s. 256. Verify contemporaneous operative text and applicability if needed. |
+| L-4.1, s. 380 | Replaced | `19990401` / `19990401` | `144832` / `144369` | FR cites R.S.Q. 1964, c. 7, s. 372 · 1965 (1st sess.), c. 12, s. 34 · 1966, c. 5, s. 7 · 1966-67, c. 85, s. 2 · 1975, c. 9, s. 31 · 1977, c. 11, s. 132 · 1977, c. 11, s. 129. EN cites R.S.Q. 1964, c. 7, s. 372 · 1965 (1st sess.), c. 12, s. 34 · 1966, c. 5, s. 7 · 1975, c. 9, s. 31 · 1977, c. 11, s. 132 · 1977, c. 11, s. 129. Verify contemporaneous operative text and applicability if needed. |
+
+[Official French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/L-4.1) · [Official English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/L-4.1)

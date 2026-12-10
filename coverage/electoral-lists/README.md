@@ -9,6 +9,11 @@ The paired L-4.1 files identify April 1, 1999 as their document date and contain
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–77](positions-001-077.md) | 77 | 29 | 0 | 48 |
-| **Reviewed total** | **77 / 461** | **29** | **0** | **48** |
+| [78–154](positions-078-154.md) | 77 | 62 | 4 | 11 |
+| [155–231](positions-155-231.md) | 77 | 0 | 0 | 77 |
+| [232–308](positions-232-308.md) | 77 | 0 | 0 | 77 |
+| [309–385](positions-309-385.md) | 77 | 0 | 2 | 75 |
+| [386–461](positions-386-461.md) | 76 | 5 | 0 | 71 |
+| **Reviewed total** | **461 / 461** | **96** | **6** | **359** |
 
-Applicable versions and legal review remain open. 384 numbered entries await review.
+Applicable versions and legal review remain open.
