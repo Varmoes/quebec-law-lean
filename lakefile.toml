@@ -1682,4 +1682,8 @@ roots = [
   "QuebecLaw.PublicInfrastructure.Provisions121To179Examples",
   "QuebecLaw.PublicAdministration.SchedulesExamples",
   "QuebecLaw.PublicAdministration.SigningRegulationExamples",
+  "QuebecLaw.PublicAdministration.Provisions001To046Examples",
+  "QuebecLaw.PublicAdministration.Provisions047To092Examples",
+  "QuebecLaw.PublicAdministration.Provisions093To138Examples",
+  "QuebecLaw.PublicAdministration.Provisions231To274Examples",
 ]

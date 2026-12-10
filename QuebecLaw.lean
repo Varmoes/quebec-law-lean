@@ -1697,3 +1697,7 @@ import QuebecLaw.PublicInfrastructure.Provisions061To120
 import QuebecLaw.PublicInfrastructure.Provisions121To179
 import QuebecLaw.PublicAdministration.Schedules
 import QuebecLaw.PublicAdministration.SigningRegulation
+import QuebecLaw.PublicAdministration.Provisions001To046
+import QuebecLaw.PublicAdministration.Provisions047To092
+import QuebecLaw.PublicAdministration.Provisions093To138
+import QuebecLaw.PublicAdministration.Provisions231To274
