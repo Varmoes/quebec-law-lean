@@ -30,11 +30,11 @@ def supplementarySubsidyTimely (applies : Prop) (applicableAdjustment paidToEach
 def recountApplicationReceivable (applies : Prop) (nationalCommitteeChair filedAtConseil allegationsCouldChangeTotalResult : Prop) (daysAfterPolling : Nat) : Prop :=
   applies ∧ (nationalCommitteeChair ∧ filedAtConseil ∧ allegationsCouldChangeTotalResult ∧ daysAfterPolling ≤ 15)
 
-/-- Section 42. Exclusive contest, chair standing, 15-day deadline and total-result threshold. -/
+/-- Section 42. A new referendum after invalidation requires a fresh writ. -/
 def referendumContestReceivable (applies : Prop) (nationalCommitteeChair filedAtConseil allegationsCouldChangeTotalResult : Prop) (daysAfterPolling : Nat) : Prop :=
   applies ∧ (nationalCommitteeChair ∧ filedAtConseil ∧ allegationsCouldChangeTotalResult ∧ daysAfterPolling ≤ 15)
 
-/-- Section 42. Exclusive contest, chair standing, 15-day deadline and total-result threshold. -/
+/-- Section 42. A new referendum after invalidation requires a fresh writ. -/
 def newReferendumAfterInvalidityAllowed (applies : Prop) (referendumDeclaredInvalid lawfulNewWritIssued : Prop) : Prop :=
   applies ∧ (referendumDeclaredInvalid ∧ lawfulNewWritIssued)
 
@@ -46,9 +46,24 @@ def analogousElectionPowerAvailable (applies : Prop) (chiefOrPersonnelInAuthoriz
 def adaptedElectionActProvisionApplies (applies : Prop) (listedInAppendix2 inForceAtRelevantTime displacedByReferendumAct : Prop) : Prop :=
   applies ∧ (listedInAppendix2 ∧ inForceAtRelevantTime ∧ ¬ displacedByReferendumAct)
 
+/-- Section 44, second paragraph. Regulations and the applicable class of
+    instruments under the Election Act follow with necessary referendum adaptations.
+    Verify the instrument category against the applicable paired text. -/
+def electionActInstrumentApplies
+    (applies regulationUnderElectionAct qualifyingDecreeOrWrit necessaryAdaptationsMade : Prop) :
+    Prop :=
+  applies ∧ (regulationUnderElectionAct ∨ qualifyingDecreeOrWrit) ∧ necessaryAdaptationsMade
+
 /-- Section 45. Printing both adapted Act and regulation versions. -/
 def specialVersionPrintRequirementsMet (applies : Prop) (printedElectionActWithAppendix2ScopeAndAmendments printedAdaptedSections549And550Regulations : Prop) : Prop :=
   applies ∧ (printedElectionActWithAppendix2ScopeAndAmendments ∧ printedAdaptedSections549And550Regulations)
+
+/-- Section 45. The chief electoral officer may edit titles and subtitles when
+    preparing the special version of the Election Act. -/
+def specialVersionTitleChangeAuthorized
+    (applies chiefElectoralOfficer preparingSpecialVersion changesTitleOrSubtitle : Prop) :
+    Prop :=
+  applies ∧ chiefElectoralOfficer ∧ preparingSpecialVersion ∧ changesTitleOrSubtitle
 
 /-- Section 47. Required concordance in adapted version. -/
 def specialVersionConcordanceDuty (applies : Prop) (necessaryForReferendumActImplementation inSection45Version : Prop) : Prop :=

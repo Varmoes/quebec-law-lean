@@ -25,4 +25,13 @@ example : ¬ newReferendumAfterInvalidityAllowed True True False :=
 example : ¬ adaptedElectionActProvisionApplies True True True True :=
   fun h => h.2.2.2 trivial
 
+example : electionActInstrumentApplies True True False True :=
+  ⟨trivial, Or.inl trivial, trivial⟩
+
+example : ¬ electionActInstrumentApplies True False True False :=
+  fun h => h.2.2
+
+example : specialVersionTitleChangeAuthorized True True True True :=
+  ⟨trivial, trivial, trivial, trivial⟩
+
 end QuebecLaw.Referendum.Provisions028To054
