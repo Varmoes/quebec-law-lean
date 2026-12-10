@@ -542,3 +542,12 @@ tracks the schedules and the A-6.1 predecessor notice.
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument G-1.031 > /tmp/g-1.031-articles.csv
 cmp /tmp/g-1.031-articles.csv inventory/2026-12-08/g-1.031-articles.csv
 ```
+
+## Eeyou Istchee James Bay Regional Government section inventory
+
+The [bilingual section index](2026-12-08/g-1.04-articles.csv) lists all 102 numbered entries in XML order with publisher IDs, dates and links. See the [coverage wiki](../coverage/eeyou-istchee-james-bay/README.md) for models and dispositions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument G-1.04 > /tmp/g-1.04-articles.csv
+cmp /tmp/g-1.04-articles.csv inventory/2026-12-08/g-1.04-articles.csv
+```
