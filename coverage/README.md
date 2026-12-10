@@ -336,7 +336,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to promote forest credit by private institutions | 73 | 0 | 0 |
 | Forestry Credit Act | 64 | 0 | 0 |
 | Lands and Forests Act | 169 | 0 | 0 |
-| Forest Engineers Act | 15 | 0 | 0 |
+| Forest Engineers Act | 15 | 4 | 10 |
 | Forestry Merit Act (M-11) | 8 | 0 | 0 |
 | Forestry Merit Act (M-11.1) | 14 | 0 | 0 |
 | Forestry Schools and Research Act | 6 | 0 | 0 |
@@ -344,7 +344,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 0 | 0 |
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 0 |
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 0 | 0 |
-| **Total** | **39,508** | **5,207** | **29,163** |
+| **Total** | **39,508** | **5,211** | **29,173** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -698,6 +698,8 @@ The [original 2017 forestry standards](forest-standards-2017/README.md) have 167
 
 The [original 2018 forestry permits regulation](forestry-permits-2018/README.md) has 60 checked partial section models and 2 checked partial schedule models.
 
-The project has **35,133** partial models in total.
+The [Forest Engineers Act register](forest-engineers/README.md) accounts for all 15 numbered sections.
+
+The project has **35,143** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
