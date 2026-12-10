@@ -1828,3 +1828,5 @@ import QuebecLaw.MiningTax.Provisions181To225
 import QuebecLaw.MiningTax.Provisions226To269
 import QuebecLaw.HistoricalMiningVillages.Provisions001To011
 import QuebecLaw.HistoricalMiningTowns.Provisions001To016
+import QuebecLaw.HistoricalMineDiseaseIndemnities.Provisions001To016
+import QuebecLaw.HistoricalMineDiseaseIndemnities.Schedules

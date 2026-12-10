@@ -364,9 +364,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Geologists Act | 25 | 0 | 18 |
 | Mining Villages Act | 11 | 0 | 10 |
 | Mining Towns Act | 16 | 2 | 13 |
-| Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 0 |
+| Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 16 |
 | Act respecting mineral exploration partnerships | 26 | 0 | 0 |
-| **Total** | **40,864** | **5,554** | **30,060** |
+| **Total** | **40,864** | **5,554** | **30,076** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -768,6 +768,8 @@ The [Mining Villages Act register](historical-mining-villages/README.md) account
 
 The [Mining Towns Act register](historical-mining-towns/README.md) accounts for all 16 numbered sections.
 
-The project has **36,056** partial models in total.
+The [Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries register](historical-mine-disease-indemnities/README.md) accounts for all 16 numbered sections.
+
+The project has **36,073** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
