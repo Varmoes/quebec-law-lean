@@ -15,17 +15,17 @@ def contractInEffect (historical registeredBeforeOrOnEvent expiryDateNotYetReach
 
 /-- Section 102.2. Covered management contract cannot be transferred. -/
 def transferProhibited (historical transferOfCoveredContract : Prop) : Prop :=
-  historical ∧ (transferOfCoveredContract)
+  historical ∧ transferOfCoveredContract
 
 /-- Section 102.3. Annual entitlement subject to obligations, yields, objectives, and approval. -/
-def annualPermitEntitlement (historical contractCoversArea obligationsPerformed yieldsAndObjectivesAttained annualPlanApproved
-    : Prop) : Prop :=
+def annualPermitEntitlement (historical contractCoversArea obligationsPerformed
+    yieldsAndObjectivesAttained annualPlanApproved : Prop) : Prop :=
   historical ∧ (contractCoversArea ∧ obligationsPerformed ∧ yieldsAndObjectivesAttained ∧
     annualPlanApproved)
 
 /-- Section 103. Annual plan and prescriptions approval and support conditions. -/
-def annualPlanComplies (historical preparedByHolder ministerApproved engineerApproved prescriptionsEngineerApproved
-    qualifyingSupport : Prop) : Prop :=
+def annualPlanComplies (historical preparedByHolder ministerApproved engineerApproved
+    prescriptionsEngineerApproved qualifyingSupport : Prop) : Prop :=
   historical ∧ (preparedByHolder ∧ ministerApproved ∧ engineerApproved ∧
     prescriptionsEngineerApproved ∧ qualifyingSupport)
 
@@ -54,8 +54,8 @@ def timberPermitWithinScope (historical coveredArea coveredPeriod volumesWithinA
   historical ∧ (coveredArea ∧ coveredPeriod ∧ volumesWithinAuthorizedLimits ∧ reductionsObserved)
 
 /-- Section 104.3.1. Carryover gate and reduction exclusions. -/
-def carryoverAvailable (historical unharvestedAuthorizedVolume laterYearBeforeGeneralPlanEnds ministerAuthorized
-    section96_1ReductionInLaterYear volumeLostToReduction : Prop) : Prop :=
+def carryoverAvailable (historical unharvestedAuthorizedVolume laterYearBeforeGeneralPlanEnds
+    ministerAuthorized section96_1ReductionInLaterYear volumeLostToReduction : Prop) : Prop :=
   historical ∧ (unharvestedAuthorizedVolume ∧ laterYearBeforeGeneralPlanEnds ∧ ministerAuthorized ∧
     ¬ section96_1ReductionInLaterYear ∧ ¬ volumeLostToReduction)
 
@@ -70,8 +70,8 @@ def fundContributionBasisComplies (historical usesRegulatoryRatePerCubicMetre
   historical ∧ (usesRegulatoryRatePerCubicMetre ∧ usesAuthorizedPermitVolume)
 
 /-- Section 104.6. Renewal grounds and conditions. -/
-def renewalAvailable (historical ministerConsidersExpedientForEconomicDevelopment statutoryObligationsPerformed
-    conditionsMet : Prop) : Prop :=
+def renewalAvailable (historical ministerConsidersExpedientForEconomicDevelopment
+    statutoryObligationsPerformed conditionsMet : Prop) : Prop :=
   historical ∧ (ministerConsidersExpedientForEconomicDevelopment ∧ statutoryObligationsPerformed ∧
     conditionsMet)
 
@@ -86,9 +86,9 @@ def managementContractDisputeReferable (historical severalContractors disputeCon
   historical ∧ (severalContractors ∧ disputeConcernsListedTerms ∧ interestedContractorApplies)
 
 /-- Section 107. Experimental forest purpose and 500-hectare maximum. -/
-def experimentalForestEstablishmentAvailable (historical promotesForestryProgress
-    areaWithin500Hectares : Prop) : Prop :=
-  historical ∧ (promotesForestryProgress ∧ areaWithin500Hectares)
+def experimentalForestEstablishmentAvailable (historical promotesForestryProgress : Prop)
+    (areaHectares : Nat) : Prop :=
+  historical ∧ promotesForestryProgress ∧ areaHectares ≤ 500
 
 /-- Section 108. Purpose and conditional ministerial authorization. -/
 def experimentalForestActivitiesAuthorized (historical relatedToResearchOrExperimentation
@@ -97,7 +97,7 @@ def experimentalForestActivitiesAuthorized (historical relatedToResearchOrExperi
 
 /-- Section 109. Consent step for experimental forest in management unit. -/
 def experimentalForestConsentRequired (historical forestAreaInManagementUnit : Prop) : Prop :=
-  historical ∧ (forestAreaInManagementUnit)
+  historical ∧ forestAreaInManagementUnit
 
 /-- Section 112. Public reserve and teaching/research purposes. -/
 def researchForestEstablishmentAvailable (historical publicForestReserve
@@ -110,15 +110,15 @@ def researchForestManagementMandatePossible (historical nonprofit devotedToTeach
   historical ∧ (nonprofit ∧ devotedToTeachingOrResearch ∧ ministerConditionsMet)
 
 /-- Section 114. Research forest activities and qualifying contract-based departures. -/
-def researchForestActivityComplies (historical educationAndResearchPurpose contractConditionsMet departuresAuthorizedIfApplicable :
-    Prop) : Prop :=
+def researchForestActivityComplies (historical educationAndResearchPurpose contractConditionsMet
+    departuresAuthorizedIfApplicable : Prop) : Prop :=
   historical ∧ (educationAndResearchPurpose ∧ contractConditionsMet ∧
     departuresAuthorizedIfApplicable)
 
 /-- Section 115. Approval of timber destination for qualifying harvest. -/
 def ministerialTimberDestinationApprovalRequired (historical harvestUsableByProcessingPlant : Prop)
     : Prop :=
-  historical ∧ (harvestUsableByProcessingPlant)
+  historical ∧ harvestUsableByProcessingPlant
 
 /-- Section 116. Government-approved public-reserve station. -/
 def forestStationEstablishmentAvailable (historical governmentAuthorized publicForestReserve
@@ -127,11 +127,11 @@ def forestStationEstablishmentAvailable (historical governmentAuthorized publicF
 
 /-- Section 117. Compatibility with station mission. -/
 def stationActivitiesComply (historical compatibleWithStationMission : Prop) : Prop :=
-  historical ∧ (compatibleWithStationMission)
+  historical ∧ compatibleWithStationMission
 
 /-- Section 117.0.1. Mandate, advance plan submission, and equivalent standards. -/
-def stationMandataryActivityComplies (historical legalPerson mandateAuthorized planSubmittedBeforeWork
-    complianceWithPermitHolderStandards : Prop) : Prop :=
+def stationMandataryActivityComplies (historical legalPerson mandateAuthorized
+    planSubmittedBeforeWork complianceWithPermitHolderStandards : Prop) : Prop :=
   historical ∧ (legalPerson ∧ mandateAuthorized ∧ planSubmittedBeforeWork ∧
     complianceWithPermitHolderStandards)
 
@@ -148,7 +148,7 @@ def societeMayAcceptForestMandate (historical societe ministerEntrustedMandateUn
 /-- Section 117.0.4. Cross-referenced rules for mandate or authorization. -/
 def researchMandateSpecialRulesApply (historical
     experimentalTeachingOrResearchMandateOrAuthorization : Prop) : Prop :=
-  historical ∧ (experimentalTeachingOrResearchMandateOrAuthorization)
+  historical ∧ experimentalTeachingOrResearchMandateOrAuthorization
 
 /-- Section 117.1. Title scope for private and qualifying Indigenous lands. -/
 def privateForestryTitleApplies (historical privateForest
@@ -161,14 +161,15 @@ def privateForestryAssistanceAvailable (historical coveredProgramPurpose ministe
   historical ∧ (coveredProgramPurpose ∧ ministerConditionsMet)
 
 /-- Section 118.1. Forfeiture and return with discretionary exception. -/
-def mustReturnAssistance (historical withoutEntitlement breachesConditions usedForOtherPurpose ministerDecidesOtherwise :
-    Prop) : Prop :=
+def mustReturnAssistance (historical withoutEntitlement breachesConditions usedForOtherPurpose
+    ministerDecidesOtherwise : Prop) : Prop :=
   historical ∧ ((withoutEntitlement ∨ breachesConditions ∨ usedForOtherPurpose) ∧ ¬
     ministerDecidesOtherwise)
 
 /-- Section 120. Ownership, assessment, area, plan and registration tests. -/
-def producerCertificationEligible (historical qualifyingAssessmentParcels owned forestAreaAtLeastFourHectares
-    engineerCertifiedCompliantPlan registeredAndUpdated : Prop) : Prop :=
+def producerCertificationEligible (historical qualifyingAssessmentParcels owned
+    forestAreaAtLeastFourHectares engineerCertifiedCompliantPlan registeredAndUpdated : Prop) : Prop
+    :=
   historical ∧ (qualifyingAssessmentParcels ∧ owned ∧ forestAreaAtLeastFourHectares ∧
     engineerCertifiedCompliantPlan ∧ registeredAndUpdated)
 
@@ -179,8 +180,8 @@ def taxReimbursementRoute (historical certifiedProducer registeredForestAreaOfQu
     alreadyReimbursedForArea)
 
 /-- Section 123. Application, prescribed report and expense floor. -/
-def taxReimbursementApplicationQualifies (historical section120Satisfied appliedUnderSection220_3 holdsRequiredEngineerReport
-    eligibleExpensesAtLeastReimbursableTax : Prop) : Prop :=
+def taxReimbursementApplicationQualifies (historical section120Satisfied appliedUnderSection220_3
+    holdsRequiredEngineerReport eligibleExpensesAtLeastReimbursableTax : Prop) : Prop :=
   historical ∧ (section120Satisfied ∧ appliedUnderSection220_3 ∧ holdsRequiredEngineerReport ∧
     eligibleExpensesAtLeastReimbursableTax)
 
@@ -190,14 +191,14 @@ def producerOrganizationCertifiable (historical composedOfForestProducers
   historical ∧ (composedOfForestProducers ∧ providesDevelopmentServicesOrDefendsInterests)
 
 /-- Section 124.2. Association application and initiative rules. -/
-def agencyAssociationApplicationAvailable (historical oneOrMoreMunicipalities certifiedOrganizations plantPermitHolders
-    regionalCountyInitiativeWhereRequired : Prop) : Prop :=
+def agencyAssociationApplicationAvailable (historical oneOrMoreMunicipalities certifiedOrganizations
+    plantPermitHolders regionalCountyInitiativeWhereRequired : Prop) : Prop :=
   historical ∧ (oneOrMoreMunicipalities ∧ certifiedOrganizations ∧ plantPermitHolders ∧
     regionalCountyInitiativeWhereRequired)
 
 /-- Section 124.3. Six required application components. -/
-def agencyApplicationComplete (historical nameAndTerritory membersAndCapacity firstBoardRepresentatives chair internalBylaws :
-    Prop) : Prop :=
+def agencyApplicationComplete (historical nameAndTerritory membersAndCapacity
+    firstBoardRepresentatives chair internalBylaws : Prop) : Prop :=
   historical ∧ (nameAndTerritory ∧ membersAndCapacity ∧ firstBoardRepresentatives ∧ chair ∧
     internalBylaws)
 
@@ -232,8 +233,8 @@ def agencyBoardComplies (historical memberCategoryRepresentatives ministerAppoin
   historical ∧ (memberCategoryRepresentatives ∧ ministerAppointees ∧ fourGroupsHaveEqualVotes)
 
 /-- Section 124.10. Six categories of required bylaws. -/
-def agencyBylawContentsComply (historical representation boardComposition ethicsAndEnforcement insurance
-    decisionAndConflictProcess permitsQualifiedMembers : Prop) : Prop :=
+def agencyBylawContentsComply (historical representation boardComposition ethicsAndEnforcement
+    insurance decisionAndConflictProcess permitsQualifiedMembers : Prop) : Prop :=
   historical ∧ (representation ∧ boardComposition ∧ ethicsAndEnforcement ∧ insurance ∧
     decisionAndConflictProcess ∧ permitsQualifiedMembers)
 
@@ -243,8 +244,9 @@ def mandatoryAgencyBylawAmendment (historical ministerRequires forEthicsStandard
   historical ∧ (ministerRequires ∧ (forEthicsStandardization ∨ quorumNoLongerFacilitatesMeetings))
 
 /-- Section 124.11. Annual general meeting and required actions. -/
-def annualAgencyMeetingComplies (historical calledAtLeastOnceYearly reportAdopted priorStatementsApproved directorsElectedIfNeeded
-    currentAuditorAppointed agendaExamined : Prop) : Prop :=
+def annualAgencyMeetingComplies (historical calledAtLeastOnceYearly reportAdopted
+    priorStatementsApproved directorsElectedIfNeeded currentAuditorAppointed agendaExamined : Prop)
+    : Prop :=
   historical ∧ (calledAtLeastOnceYearly ∧ reportAdopted ∧ priorStatementsApproved ∧
     directorsElectedIfNeeded ∧ currentAuditorAppointed ∧ agendaExamined)
 
@@ -274,21 +276,21 @@ def oldAgencyPlanContinues (historical territoryCoveredByFormerPlan amendedOrRep
   historical ∧ (territoryCoveredByFormerPlan ∧ ¬ amendedOrReplacedBySuccessor)
 
 /-- Section 124.17. Planning, support and coordinated action. -/
-def agencyDevelopmentObjectives (historical protectionAndDevelopmentPlanning financialAndTechnicalSupport concertedActionEncouraged
-    : Prop) : Prop :=
+def agencyDevelopmentObjectives (historical protectionAndDevelopmentPlanning
+    financialAndTechnicalSupport concertedActionEncouraged : Prop) : Prop :=
   historical ∧ (protectionAndDevelopmentPlanning ∧ financialAndTechnicalSupport ∧
     concertedActionEncouraged)
 
 /-- Section 124.18. Survey, methods, approval, five-year program and indicators. -/
-def agencyProtectionPlanComplies (historical surveyObjectivesAndRecommendedMethods engineerApprovedRelevantPart fiveYearProgram
-    indicators : Prop) : Prop :=
+def agencyProtectionPlanComplies (historical surveyObjectivesAndRecommendedMethods
+    engineerApprovedRelevantPart fiveYearProgram indicators : Prop) : Prop :=
   historical ∧ (surveyObjectivesAndRecommendedMethods ∧ engineerApprovedRelevantPart ∧
     fiveYearProgram ∧ indicators)
 
 /-- Section 124.19. Send plan to each covered regional county municipality. -/
 def agencyPlanMustBeSent (historical regionalCountyMunicipalityTerritoryComprisedInAgency : Prop) :
     Prop :=
-  historical ∧ (regionalCountyMunicipalityTerritoryComprisedInAgency)
+  historical ∧ regionalCountyMunicipalityTerritoryComprisedInAgency
 
 /-- Section 124.20. Deemed consistency after favourable opinion or silence at 90 days. -/
 def planDeemedConsistent (historical favourableOpinionIssuedUnderStatutoryRoute
@@ -296,14 +298,14 @@ def planDeemedConsistent (historical favourableOpinionIssuedUnderStatutoryRoute
   historical ∧ (favourableOpinionIssuedUnderStatutoryRoute ∨ noOpinionSentWithin90Days)
 
 /-- Section 124.21. Reasons and 90-day correction of inconsistent plan. -/
-def agencyPlanCorrectionComplies (historical adverseOpinionReceived reasonsIncluded amendedWithin90DaysOfReceipt achievesConsistency
-    : Prop) : Prop :=
+def agencyPlanCorrectionComplies (historical adverseOpinionReceived reasonsIncluded
+    amendedWithin90DaysOfReceipt achievesConsistency : Prop) : Prop :=
   historical ∧ (adverseOpinionReceived ∧ reasonsIncluded ∧ amendedWithin90DaysOfReceipt ∧
     achievesConsistency)
 
 /-- Section 124.21.1. Revision duty on Minister’s request. -/
 def ministerialPlanRevisionRequired (historical ministerRequestsRevision : Prop) : Prop :=
-  historical ∧ (ministerRequestsRevision)
+  historical ∧ ministerRequestsRevision
 
 /-- Section 124.22. Revision within 90 days after applicable initial or revised plan takes effect. -/
 def agencyRevisionOnOriginalOrRevisedPlanComplies (historical applicableMunicipalPlanInForce
@@ -311,13 +313,13 @@ def agencyRevisionOnOriginalOrRevisedPlanComplies (historical applicableMunicipa
   historical ∧ (applicableMunicipalPlanInForce ∧ revisedWithin90Days ∧ achievesConsistency)
 
 /-- Section 124.23. Consistency amendment within 90 days of municipal request. -/
-def agencyAmendmentOnMunicipalRequestComplies (historical applicableMunicipalPlanAmendment municipalityRequested amendedWithin90DaysOfReceipt
-    achievesConsistency : Prop) : Prop :=
+def agencyAmendmentOnMunicipalRequestComplies (historical applicableMunicipalPlanAmendment
+    municipalityRequested amendedWithin90DaysOfReceipt achievesConsistency : Prop) : Prop :=
   historical ∧ (applicableMunicipalPlanAmendment ∧ municipalityRequested ∧
     amendedWithin90DaysOfReceipt ∧ achievesConsistency)
 
 /-- Section 124.24. Allowable-cut method required for qualifying single block. -/
-def allowableCutMethodRequired (historical singleBlock atLeast800Hectares : Prop) : Prop :=
-  historical ∧ (singleBlock ∧ atLeast800Hectares)
+def allowableCutMethodRequired (historical singleBlock : Prop) (areaHectares : Nat) : Prop :=
+  historical ∧ singleBlock ∧ 800 ≤ areaHectares
 
 end QuebecLaw.HistoricalForestAct.Provisions281To350
