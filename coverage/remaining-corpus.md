@@ -102,7 +102,7 @@
 | Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions | Partial Lean models | The [coverage wiki](municipal-officer-protection/README.md) accounts for all nine numbered sections. Applicability and legal review remain open. |
 | Municipal Aid Prohibition Act | Partial Lean models | The [coverage wiki](municipal-aid-prohibition/README.md) accounts for all 3 numbered sections. Applicable versions remain open. |
 | Municipal Works Act | Indexed | The [coverage wiki](municipal-works/README.md) links the bilingual inventory of 8 numbered entries. Modeling and applicability remain open. |
-| Act respecting monetary administrative penalties in municipal matters | Indexed | The [coverage wiki](municipal-administrative-penalties/README.md) links the bilingual inventory of 11 numbered entries. Modeling and applicability remain open. |
+| Act respecting monetary administrative penalties in municipal matters | Partial Lean models | The [coverage wiki](municipal-administrative-penalties/README.md) accounts for all 11 numbered sections. Applicable versions remain open. |
 | Municipal Officers Dismissal Act | Indexed | The [coverage wiki](municipal-officer-dismissal/README.md) links the bilingual inventory of 13 numbered entries. Modeling and applicability remain open. |
 | Municipal Franchises Act | Indexed | The [coverage wiki](municipal-franchises/README.md) links the bilingual inventory of 5 numbered entries. Modeling and applicability remain open. |
 | Act respecting municipal bribery and corruption | Indexed | The [coverage wiki](municipal-bribery/README.md) links the bilingual inventory of 30 numbered entries. Modeling and applicability remain open. |
