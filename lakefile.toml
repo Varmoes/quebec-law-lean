@@ -1934,4 +1934,6 @@ roots = [
   "QuebecLaw.PerinatalBereavement.AwarenessDayExamples",
   "QuebecLaw.HistoricalFloralEmblem.Provisions001To002Examples",
   "QuebecLaw.HistoricalFloralEmblem.SchedulesExamples",
+  "QuebecLaw.QuebecFlagAndEmblems.SchedulesExamples",
+  "QuebecLaw.RegulationsAct.SchedulesExamples",
 ]

@@ -10,3 +10,5 @@ The [repeal schedule](schedules.md) has a checked partial historical model.
 | --- | ---: | ---: | ---: | ---: |
 | [Historical Floral Emblem Act numbered provisions](positions-001-002.md), positions 1–2 | 2 | 1 | 0 | 1 |
 | **Total** | **2 / 2** | **1** | **0** | **1** |
+
+See the [successor Act's coverage](../quebec-flag-and-emblems/README.md) for the designation of the blue flag iris under chapter D-12.1.

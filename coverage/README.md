@@ -980,6 +980,8 @@ The [Act to proclaim Québec Perinatal Bereavement Awareness Day register](perin
 
 The [Act respecting the floral emblem register](floral-emblem/README.md) accounts for all 2 numbered sections.
 
-The project has **39,420** partial models in total.
+The [Québec flag and emblems repeal schedule](quebec-flag-and-emblems/schedules.md) and [Regulations Act repeal schedule](regulations-act/schedules.md) each have a checked partial model.
+
+The project has **39,422** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

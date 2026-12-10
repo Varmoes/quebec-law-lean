@@ -1949,3 +1949,5 @@ import QuebecLaw.NelsonMandelaDay.Provisions001To002
 import QuebecLaw.PerinatalBereavement.AwarenessDay
 import QuebecLaw.HistoricalFloralEmblem.Provisions001To002
 import QuebecLaw.HistoricalFloralEmblem.Schedules
+import QuebecLaw.QuebecFlagAndEmblems.Schedules
+import QuebecLaw.RegulationsAct.Schedules
