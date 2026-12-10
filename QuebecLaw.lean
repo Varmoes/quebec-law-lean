@@ -1585,3 +1585,7 @@ import QuebecLaw.MunicipalRoadContributions.Provisions001To003
 import QuebecLaw.MunicipalRoadContributions.Schedules
 import QuebecLaw.MunicipalRailwayCrossings.Provisions001To003
 import QuebecLaw.MunicipalRailwayCrossings.Schedules
+import QuebecLaw.MunicipalMontrealTransit.Provisions001To046
+import QuebecLaw.MunicipalMontrealTransit.Provisions047To092
+import QuebecLaw.MunicipalMontrealTransit.Provisions093To137
+import QuebecLaw.MunicipalMontrealTransit.Schedules

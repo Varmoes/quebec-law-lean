@@ -1,0 +1,54 @@
+# Former Montréal-area board transport services and amendments
+
+This topic records 46 archive entries at positions 47–92 in the paired June 1, 2017 XML editions. Chapter C-60.1 was repealed on June 1, 2017. The 23 partial models require independently verified historical applicability before repeal. Twenty-one integrated amendments and two omissions are recorded from the bilingual notices. Legal review remains pending.
+
+[Lean model](../../QuebecLaw/MunicipalMontrealTransit/Provisions047To092.lean) · [Checked examples](../../QuebecLaw/MunicipalMontrealTransit/Provisions047To092Examples.lean)
+
+| Provision | Status | Scope or bilingual archive notice | French ID / date | English ID / date | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| C-60.1, s. 26 | Partial historical | Models the continuous contract requirement. | `67208` / `19990401` | `67068` / `19990401` | Agreement duration and evidence remain open. |
+| C-60.1, s. 27 | Partial historical | Models the two extra approvals for external links. | `67209` / `20080612` | `67069` / `20080612` | Contract and Transport Act classification remain open. |
+| C-60.1, s. 27.1 | Partial historical | Models deficit allocation to the requesting municipality. | `67210` / `19990401` | `67070` / `19990401` | Resolution, operator requirements and service coverage remain open. |
+| C-60.1, s. 27.2 | Partial historical | Models the mandatory contribution agreement for joint requests. | `67211` / `19990401` | `67071` / `19990401` | Cost allocations and agreement form remain open. |
+| C-60.1, s. 27.3 | Partial historical | Models fallback after refusal. | `67212` / `20080612` | `67072` / `20080612` | Contract formalities remain open. |
+| C-60.1, s. 27.4 | Partial historical | Models the special-event contract gate. | `67213` / `20080612` | `67073` / `20080612` | Time limits and competition remain classified. |
+| C-60.1, s. 28 | Partial historical | Models the two document classes requiring transmission. | `67214` / `20080612` | `67074` / `20080612` | Commission receipt and distinct s. 86 instruments remain open. |
+| C-60.1, s. 29 | Partial historical | Models the January–March 1984 permit window. | `67215` / `19990401` | `67075` / `19990401` | Application to outside links remains open. |
+| C-60.1, s. 30 | Partial historical | Models the April–December 1984 service window and municipality qualifications. | `67216` / `19990401` | `67076` / `19990401` | Permit issuance and service compliance remain open. |
+| C-60.1, s. 31 | Partial historical | Models the cessation trigger on notice. | `67217` / `19990401` | `67077` / `19990401` | Revocation and compensation denial remain open. |
+| C-60.1, s. 32 | Partial historical | Models date-specific qualification for conversion. | `67218` / `19990401` | `67078` / `19990401` | Eligibility evidence and issuance remain open. |
+| C-60.1, s. 33 | Partial historical | Models ordinary permit service eligibility from 1985. | `67219` / `19990401` | `67079` / `19990401` | Special permit priority and procedure remain open. |
+| C-60.1, s. 33.1 | Partial historical | Models the jurisdictional exclusion. | `67220` / `19991022` | `67080` / `19990401` | Carrier and contract classification remain open. |
+| C-60.1, s. 33.2 | Partial historical | Models the 60-day silence rule for requests within scope. | `67221` / `19991022` | `67081` / `19991022` | Express approval, service exceptions and calendar computation remain open. |
+| C-60.1, s. 33.3 | Partial historical | Models board authorization of personnel from the classified eligible groups. | `67303` / `20150612` | `67163` / `20150612` | Employment and particular inspector scopes remain open. |
+| C-60.1, s. 33.4 | Partial historical | Models authority to require production. | `67304` / `20150612` | `67164` / `20150612` | Inspection procedure remains open. |
+| C-60.1, s. 33.5 | Partial historical | Models duty to show the certificate on request. | `67305` / `20150612` | `67165` / `20150612` | Form and request proof remain open. |
+| C-60.1, s. 33.6 | Partial historical | Models the unanimous party approval gate. | `67306` / `20150612` | `67166` / `20150612` | Fines, publication and by-law requirements remain open. |
+| C-60.1, s. 33.7 | Partial historical | Models extraterritorial by-law application to covered carrier vehicles. | `67307` / `20150612` | `67167` / `20150612` | Inspector jurisdiction and applicable facts remain open. |
+| C-60.1, s. 33.8 | Partial historical | Models the inclusive fine range. | `67308` / `20150612` | `67168` / `20150612` | Offence elements and proof remain open. |
+| C-60.1, s. 33.9 | Partial historical | Models prosecutorial authority for covered offences. | `67309` / `20150612` | `67169` / `20150612` | Procedural requirements remain open. |
+| C-60.1, s. 33.10 | Partial historical | Models the special venue rule outside the board territory. | `67310` / `20150612` | `67170` / `20150612` | Ordinary venue and proof remain open. |
+| C-60.1, s. 33.11 | Partial historical | Models fine attribution. | `67311` / `20150612` | `67171` / `20150612` | Court costs and statutory exceptions remain open. |
+| C-60.1, s. 34 | Integrated | FR (Modification intégrée au c. C-27.1, aa. 525-539). EN (Amendment integrated into c. C-27.1, aa. 525-539). | `67222` / `19990401` | `67082` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 35 | Integrated | FR (Modification intégrée au c. C-19, aa. 467-467.14). EN (Amendment integrated into c. C-19, ss. 467-467.14). | `67223` / `19990401` | `67083` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 36 | Integrated | FR (Modification intégrée au c. C-37.1, a. 171). EN (Amendment integrated into c. C-37.1, s. 171). | `67224` / `19990401` | `67084` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 37 | Integrated | FR (Modification intégrée au c. C-37.1, aa. 172.1-172.2). EN (Amendment integrated into c. C-37.1, ss. 172.1-172.2). | `67225` / `19990401` | `67085` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 38 | Integrated | FR (Modification intégrée au c. C-37.1, a. 182). EN (Amendment integrated into c. C-37.1, s. 182). | `67226` / `19990401` | `67086` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 39 | Integrated | FR (Modification intégrée au c. C-37.1, a. 196). EN (Amendment integrated into c. C-37.1, s. 196). | `67227` / `19990401` | `67087` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 40 | Integrated | FR (Modification intégrée au c. C-37.1, a. 196.1). EN (Amendment integrated into c. C-37.1, s. 196.1). | `67228` / `19990401` | `67088` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 41 | Integrated | FR (Modification intégrée au c. C-37.2, a. 236). EN (Amendment integrated into c. C-37.2, s. 236). | `67229` / `19990401` | `67089` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 42 | Integrated | FR (Modification intégrée au c. C-37.2, a. 253). EN (Amendment integrated into c. C-37.2, s. 253). | `67230` / `19990401` | `67090` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 43 | Integrated | FR (Modification intégrée au c. C-37.2, aa. 256-257). EN (Amendment integrated into c. C-37.2, ss. 256-257). | `67231` / `19990401` | `67091` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 44 | Integrated | FR (Modification intégrée au c. C-37.2, a. 258). EN (Amendment integrated into c. C-37.2, s. 258). | `67232` / `19990401` | `67092` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 45 | Integrated | FR (Modification intégrée au c. C-37.2, a. 265). EN (Amendment integrated into c. C-37.2, s. 265). | `67233` / `19990401` | `67093` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 46 | Integrated | FR (Modification intégrée au c. C-37.2, a. 266). EN (Amendment integrated into c. C-37.2, s. 266). | `67234` / `19990401` | `67094` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 47 | Integrated | FR (Modification intégrée au c. C-37.2, a. 267). EN (Amendment integrated into c. C-37.2, s. 267). | `67235` / `19990401` | `67095` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 48 | Omitted | FR (Omis). EN (Omitted). | `67236` / `19990401` | `67096` / `19990401` | Historical text remains open. |
+| C-60.1, s. 49 | Integrated | FR (Modification intégrée au c. C-37.2, a. 289). EN (Amendment integrated into c. C-37.2, s. 289). | `67237` / `19990401` | `67097` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 50 | Integrated | FR (Modification intégrée au c. C-37.2, a. 289.1). EN (Amendment integrated into c. C-37.2, s. 289.1). | `67238` / `19990401` | `67098` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 51 | Omitted | FR (Omis). EN (Omitted). | `67239` / `19990401` | `67099` / `19990401` | Historical text remains open. |
+| C-60.1, s. 52 | Integrated | FR (Modification intégrée au c. C-37.3, aa. 169-170). EN (Amendment integrated into c. C-37.3, ss. 169-170). | `67240` / `19990401` | `67100` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 53 | Integrated | FR (Modification intégrée au c. C-37.3, a. 188). EN (Amendment integrated into c. C-37.3, s. 188). | `67241` / `19990401` | `67101` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 54 | Integrated | FR (Modification intégrée au c. C-37.3, aa. 189.1-189.2). EN (Amendment integrated into c. C-37.3, ss. 189.1-189.2). | `67242` / `19990401` | `67102` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 55 | Integrated | FR (Modification intégrée au c. C-37.3, a. 190). EN (Amendment integrated into c. C-37.3, s. 190). | `67243` / `19990401` | `67103` / `19990401` | Substantive effect and applicable version are tracked against the destination. |
+| C-60.1, s. 56 | Integrated | FR (Modification intégrée au c. C-37.3, a. 199). EN (Amendment integrated into c. C-37.3, s. 199). | `67244` / `19990401` | `67104` / `19990401` | Substantive effect and applicable version are tracked against the destination. |

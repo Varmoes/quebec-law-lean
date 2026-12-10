@@ -1570,4 +1570,8 @@ roots = [
   "QuebecLaw.MunicipalRoadContributions.SchedulesExamples",
   "QuebecLaw.MunicipalRailwayCrossings.Provisions001To003Examples",
   "QuebecLaw.MunicipalRailwayCrossings.SchedulesExamples",
+  "QuebecLaw.MunicipalMontrealTransit.Provisions001To046Examples",
+  "QuebecLaw.MunicipalMontrealTransit.Provisions047To092Examples",
+  "QuebecLaw.MunicipalMontrealTransit.Provisions093To137Examples",
+  "QuebecLaw.MunicipalMontrealTransit.SchedulesExamples",
 ]
