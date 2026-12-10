@@ -1526,4 +1526,7 @@ roots = [
   "QuebecLaw.GatineauCharter.Provisions001To060Examples",
   "QuebecLaw.GatineauCharter.Provisions061To120Examples",
   "QuebecLaw.GatineauCharter.Provisions121To177Examples",
+  "QuebecLaw.LevisCharter.Provisions001To060Examples",
+  "QuebecLaw.LevisCharter.Provisions061To120Examples",
+  "QuebecLaw.LevisCharter.Provisions121To178Examples",
 ]

@@ -1541,3 +1541,6 @@ import QuebecLaw.LevisCharter.Schedules
 import QuebecLaw.GatineauCharter.Provisions001To060
 import QuebecLaw.GatineauCharter.Provisions061To120
 import QuebecLaw.GatineauCharter.Provisions121To177
+import QuebecLaw.LevisCharter.Provisions001To060
+import QuebecLaw.LevisCharter.Provisions061To120
+import QuebecLaw.LevisCharter.Provisions121To178

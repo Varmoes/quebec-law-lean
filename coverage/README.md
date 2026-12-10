@@ -175,8 +175,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Charter of Ville de Montréal, metropolis of Québec | 349 | 79 | 270 |
 | Charter of Ville de Québec, national capital of Québec | 252 | 46 | 206 |
 | Charter of Ville de Gatineau | 177 | 25 | 152 |
-| Charter of Ville de Lévis | 178 | 0 | 0 |
-| **Total** | **31,112** | **4,441** | **23,609** |
+| Charter of Ville de Lévis | 178 | 16 | 162 |
+| **Total** | **31,112** | **4,457** | **23,771** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -388,6 +388,8 @@ The [Charter of Ville de Québec, national capital of Québec register](quebec-c
 
 The [Charter of Ville de Gatineau register](gatineau-charter/README.md) accounts for all 177 numbered sections and records partial historical models for the schedules.
 
-The project has **28,804** partial models in total.
+The [Charter of Ville de Lévis register](levis-charter/README.md) accounts for all 178 numbered sections and records partial historical models for the schedules.
+
+The project has **28,966** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
