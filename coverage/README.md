@@ -1265,8 +1265,8 @@ The [management personnel pension schedules](management-personnel-pension/schedu
 
 The [certain teachers pension schedules](certain-teachers-pension/schedules.md) and [correctional peace officer pension schedules](correctional-peace-officers-pension/schedules.md) account for seven checked partial models.
 
-The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for seven checked partial models.
+The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for 25 checked partial models.
 
-The project has **48,559** partial models in total.
+The project has **48,577** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
