@@ -281,6 +281,7 @@
 | Act respecting the land regime in the James Bay and New Québec territories | Partial Lean models | The [land regime wiki](james-bay-land-regime/README.md) accounts for all 279 numbered entries and links the checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting school elections | Partial Lean models | The [coverage wiki](school-elections/README.md) accounts for 525 of 525 numbered E-2.3 entries and records all four schedules. Reconciliation with the later publisher metadata and independent legal review remain open. |
 | Act respecting elections in certain municipalities | Partial Lean models | The [coverage wiki](historical-municipal-elections/README.md) accounts for 191 of 191 numbered E-2.1 entries. Historical applicability and independent legal review remain open. |
+| Québec Election Act | Numbered entries indexed | The [coverage wiki](provincial-elections/README.md) indexes all 939 numbered E-3.3 entries. Provision review and applicability remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

@@ -262,6 +262,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Cree Nation Government](cree-nation-government/README.md)
 - [Act respecting Cree, Inuit and Naskapi Native persons](james-bay-beneficiaries/README.md)
 - [Act respecting the land regime in the James Bay and New Québec territories](james-bay-land-regime/README.md)
+- [Québec Election Act](provincial-elections/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -519,7 +520,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting public elementary and secondary education | 661 | 3 | 607 |
 | Act respecting school elections | 525 | 27 | 441 |
 | Act respecting elections in certain municipalities | 191 | 7 | 181 |
-| **Total** | **49,622** | **6,942** | **36,686** |
+| Québec Election Act | 939 | 0 | 0 |
+| **Total** | **50,561** | **6,942** | **36,686** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1162,6 +1164,8 @@ The [school elections register](school-elections/README.md) accounts for 525 of 
 The [historical municipal elections register](historical-municipal-elections/README.md) accounts for 191 of 191 numbered entries.
 
 The [historical municipal elections schedules](historical-municipal-elections/schedules.md) have two checked partial models.
+
+The [provincial elections register](provincial-elections/README.md) indexes 939 numbered entries.
 
 The project has **43,746** partial models in total.
 

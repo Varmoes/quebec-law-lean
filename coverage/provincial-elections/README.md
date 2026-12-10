@@ -1,0 +1,9 @@
+# Québec Election Act
+
+[Coverage home](../README.md) · [Bilingual provision inventory](../../inventory/2026-12-08/e-3.3-articles.csv)
+
+The paired XML editions of E-3.3 identify September 12, 2026 as their document date and contain 939 indexed numbered entries and six schedules. The publisher status lists separately report an update to October 15, 2026, while both instrument catalogs append a repeal label. Applicable versions, amendments, commencement and the conflicting publisher metadata require independent verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-3.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-3.3)
+
+| Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| **Reviewed total** | **0 / 939** | **0** | **0** | **0** |
