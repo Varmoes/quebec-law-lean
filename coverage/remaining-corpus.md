@@ -122,7 +122,7 @@
 | Act respecting the Réseau de transport métropolitain | Partial Lean models | The [coverage wiki](metropolitan-transit-network/README.md) accounts for all 107 numbered sections. Applicable versions remain open. |
 | Act respecting Mobilité Infra Québec | Partial Lean models | The [coverage wiki](mobilite-infra-quebec/README.md) accounts for all 104 numbered sections. Applicable versions remain open. |
 | Act to modify mainly the organization and governance of shared transportation in the Montréal metropolitan area | Partial Lean models | The [coverage wiki](montreal-transport-reorganization/README.md) accounts for all 142 numbered sections. Applicable versions remain open. |
-| Act respecting the Réseau électrique métropolitain | Indexed | The [coverage wiki](rem-statute/README.md) links the bilingual inventory of 93 numbered entries. Modeling and applicability remain open. |
+| Act respecting the Réseau électrique métropolitain | Partial Lean models | The [coverage wiki](rem-statute/README.md) accounts for all 93 numbered sections. Applicable versions remain open. |
 | Act respecting the Réseau structurant de transport en commun de la Ville de Québec | Partial Lean models | The [coverage wiki](quebec-city-transit-network/README.md) accounts for all 31 numbered sections. Applicable versions remain open. |
 | Act respecting the Agence métropolitaine de transport | Indexed | The [coverage wiki](metropolitan-transport-agency/README.md) links the bilingual inventory of 185 numbered entries. Modeling and applicability remain open. |
 | Transport Act | Indexed | The [coverage wiki](transport-act/README.md) links the bilingual inventory of 279 numbered entries. Modeling and applicability remain open. |
