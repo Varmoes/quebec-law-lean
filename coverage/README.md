@@ -80,6 +80,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Cities and Towns Act](cities-and-towns/README.md)
 - [Act respecting the Commission municipale](municipal-commission/README.md)
 - [Municipal Ethics and Good Conduct Act](municipal-ethics/README.md)
+- [Act respecting the remuneration of elected municipal officers](municipal-remuneration/README.md)
+- [Act respecting municipal industrial immovables](municipal-industrial-immovables/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -180,7 +182,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Charter of Ville de Lévis | 178 | 16 | 162 |
 | Act respecting the Commission municipale | 147 | 18 | 128 |
 | Municipal Ethics and Good Conduct Act | 71 | 1 | 61 |
-| **Total** | **31,330** | **4,476** | **23,960** |
+| Act respecting the remuneration of elected municipal officers | 108 | 0 | 0 |
+| Act respecting municipal industrial immovables | 32 | 0 | 0 |
+| **Total** | **31,470** | **4,476** | **23,960** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
