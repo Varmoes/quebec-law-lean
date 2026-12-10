@@ -105,6 +105,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Réseau de transport métropolitain](metropolitan-transit-network/README.md)
 - [Act respecting Mobilité Infra Québec](mobilite-infra-quebec/README.md)
 - [Act to modify mainly the organization and governance of shared transportation in the Montréal metropolitan area](montreal-transport-reorganization/README.md)
+- [Act respecting the Réseau électrique métropolitain](rem-statute/README.md)
+- [Act respecting the Réseau structurant de transport en commun de la Ville de Québec](quebec-city-transit-network/README.md)
+- [Act respecting the Agence métropolitaine de transport](metropolitan-transport-agency/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -230,7 +233,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Réseau de transport métropolitain | 107 | 3 | 104 |
 | Act respecting Mobilité Infra Québec | 104 | 0 | 0 |
 | Act to modify mainly the organization and governance of shared transportation in the Montréal metropolitan area | 142 | 0 | 0 |
-| **Total** | **32,836** | **4,630** | **24,932** |
+| Act respecting the Réseau électrique métropolitain | 93 | 0 | 0 |
+| Act respecting the Réseau structurant de transport en commun de la Ville de Québec | 31 | 0 | 0 |
+| Act respecting the Agence métropolitaine de transport | 185 | 0 | 0 |
+| **Total** | **33,145** | **4,630** | **24,932** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

@@ -928,3 +928,26 @@ The [O-7.3 bilingual index](2026-12-08/o-7.3-articles.csv) records 142 numbered 
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument O-7.3 --chapter-only > /tmp/o-7.3-articles.csv
 cmp /tmp/o-7.3-articles.csv inventory/2026-12-08/o-7.3-articles.csv
 ```
+
+## REM, Québec City transit network and historical metropolitan agency
+
+The [R-25.02 bilingual index](2026-12-08/r-25.02-articles.csv) records 93 numbered entries. The [chapter wiki](../coverage/rem-statute/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-25.02 --chapter-only > /tmp/r-25.02-articles.csv
+cmp /tmp/r-25.02-articles.csv inventory/2026-12-08/r-25.02-articles.csv
+```
+
+The [R-25.03 bilingual index](2026-12-08/r-25.03-articles.csv) records 31 numbered entries. The [chapter wiki](../coverage/quebec-city-transit-network/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-25.03 --chapter-only > /tmp/r-25.03-articles.csv
+cmp /tmp/r-25.03-articles.csv inventory/2026-12-08/r-25.03-articles.csv
+```
+
+The [A-7.02 bilingual index](2026-12-08/a-7.02-articles.csv) records 185 numbered entries. The [chapter wiki](../coverage/metropolitan-transport-agency/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-7.02 --chapter-only > /tmp/a-7.02-articles.csv
+cmp /tmp/a-7.02-articles.csv inventory/2026-12-08/a-7.02-articles.csv
+```
