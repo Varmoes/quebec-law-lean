@@ -353,7 +353,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting health and social services information | 283 | 18 | 184 |
 | Act respecting the governance of the health and social services system (G-1.021) | 1,666 | 9 | 988 |
 | Act respecting health services and social services for the Inuit and Naskapi (S-4.2) | 1,278 | 185 | 1026 |
-| Act respecting health services and social services for Cree Native persons (S-5) | 302 | 58 | 143 |
+| Act respecting health services and social services for Cree Native persons (S-5) | 302 | 60 | 241 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
 | Securities Act | 645 | 172 | 369 |
@@ -609,7 +609,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **72,264** | **10,753** | **53,050** |
+| **Total** | **72,264** | **10,755** | **53,148** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1339,6 +1339,6 @@ The [S-4.2, r. 16.1 coverage register](inuit-naskapi-health-services/monitoring-
 
 The [S-4.2, r. 5.01 coverage register](inuit-naskapi-health-services/seniors-residence.md) records 92 checked partial models.
 
-The project has **61,280** partial models in total.
+The project has **61,378** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
