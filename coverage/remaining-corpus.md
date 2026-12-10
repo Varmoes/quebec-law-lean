@@ -149,7 +149,7 @@
 | Financial Administration Act (historical) | Archived dispositions and partial schedule model | The [coverage wiki](historical-financial-administration/README.md) accounts for all 160 numbered disposition notices. Modeling the underlying provisions requires earlier editions. |
 | Public Service Act | Partial Lean models | The [coverage wiki](public-service/README.md) accounts for all 205 numbered sections. Applicable versions remain open. |
 | Act respecting contracting by public bodies | Partial Lean models | The [coverage wiki](public-contracting/README.md) accounts for all 244 numbered sections. Applicable versions remain open. |
-| Sustainable Development Act | Indexed | The [coverage wiki](sustainable-development/README.md) links the bilingual inventory of 38 numbered entries. Modeling and applicability remain open. |
+| Sustainable Development Act | Partial Lean models | The [coverage wiki](sustainable-development/README.md) accounts for all 38 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs | Indexed | The [coverage wiki](environment-ministry/README.md) links the bilingual inventory of 171 numbered entries. Modeling and applicability remain open. |
 | Act respecting certain measures enabling the enforcement of environmental and dam safety legislation | Indexed | The [coverage wiki](environmental-enforcement/README.md) links the bilingual inventory of 98 numbered entries. Modeling and applicability remain open. |
 | Act respecting the environmental performance of buildings | Indexed | The [coverage wiki](buildings-environmental-performance/README.md) links the bilingual inventory of 32 numbered entries. Modeling and applicability remain open. |

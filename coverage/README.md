@@ -288,11 +288,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Financial Administration Act (historical) | 160 | 53 | 0 |
 | Public Service Act | 205 | 80 | 99 |
 | Act respecting contracting by public bodies | 244 | 18 | 190 |
-| Sustainable Development Act | 38 | 0 | 0 |
+| Sustainable Development Act | 38 | 0 | 19 |
 | Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs | 171 | 0 | 0 |
 | Act respecting certain measures enabling the enforcement of environmental and dam safety legislation | 98 | 0 | 0 |
 | Act respecting the environmental performance of buildings | 32 | 0 | 0 |
-| **Total** | **37,297** | **5,048** | **27,781** |
+| **Total** | **37,297** | **5,048** | **27,800** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -612,6 +612,8 @@ The [Public Service Act register](public-service/README.md) accounts for all 205
 
 The [Act respecting contracting by public bodies register](public-contracting/README.md) accounts for all 244 numbered sections.
 
-The project has **33,460** partial models in total.
+The [Sustainable Development Act register](sustainable-development/README.md) accounts for all 38 numbered sections.
+
+The project has **33,479** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
