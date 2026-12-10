@@ -147,7 +147,7 @@
 | Public Administration Act | Partial Lean models | The [coverage wiki](public-administration/README.md) accounts for all 274 numbered sections. Applicable versions remain open. |
 | Financial Administration Act | Partial Lean models | The [coverage wiki](financial-administration/README.md) accounts for all 206 numbered sections. Applicable versions remain open. |
 | Financial Administration Act (historical) | Archived dispositions and partial schedule model | The [coverage wiki](historical-financial-administration/README.md) accounts for all 160 numbered disposition notices. Modeling the underlying provisions requires earlier editions. |
-| Public Service Act | Indexed | The [coverage wiki](public-service/README.md) links the bilingual inventory of 205 numbered entries. Modeling and applicability remain open. |
+| Public Service Act | Partial Lean models | The [coverage wiki](public-service/README.md) accounts for all 205 numbered sections. Applicable versions remain open. |
 | Act respecting contracting by public bodies | Indexed | The [coverage wiki](public-contracting/README.md) links the bilingual inventory of 244 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |

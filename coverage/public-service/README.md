@@ -9,3 +9,10 @@ The regulation archive includes `F-3.1.1,R.3`.
 The [schedule wiki](schedules.md) records the checked models and remaining schedule work.
 
 The [ethics regulation wiki](ethics-regulation.md) records all 22 numbered entries and the schedule, with six partial models.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Ethics, remedies, hiring and classification](positions-001-069.md), positions 1–69 | 69 | 57 | 9 | 3 |
+| [Public service administrators, labour relations and oversight](positions-070-138.md), positions 70–138 | 69 | 35 | 34 | 0 |
+| [Public service inquiries, regulations, offences and dispositions](positions-139-205.md), positions 139–205 | 67 | 7 | 37 | 23 |
+| **Total** | **205 / 205** | **99** | **80** | **26** |
