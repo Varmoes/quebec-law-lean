@@ -514,6 +514,6 @@ The [Act respecting the Réseau électrique métropolitain register](rem-statute
 
 The [Act respecting the Agence métropolitaine de transport register](metropolitan-transport-agency/README.md) accounts for all 185 numbered sections.
 
-The project has **30,519** partial models in total.
+The project has **30,526** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
