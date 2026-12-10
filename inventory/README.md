@@ -1742,3 +1742,26 @@ The [M-4, r. 2 union index](2026-12-08/m-4-r.2-articles.csv) records 37 numbered
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument M-4,R.2 --chapter-only --include-unpaired > /tmp/m-4-r.2-articles.csv
 cmp /tmp/m-4-r.2-articles.csv inventory/2026-12-08/m-4-r.2-articles.csv
 ```
+
+## Engineering and land survey
+
+The [I-9 bilingual index](2026-12-08/i-9-articles.csv) records 38 numbered entries. The [chapter wiki](../coverage/engineers/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-9 --chapter-only > /tmp/i-9-articles.csv
+cmp /tmp/i-9-articles.csv inventory/2026-12-08/i-9-articles.csv
+```
+
+The [A-22 bilingual index](2026-12-08/a-22-articles.csv) records 22 numbered entries. The [chapter wiki](../coverage/land-survey/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-22 --chapter-only > /tmp/a-22-articles.csv
+cmp /tmp/a-22-articles.csv inventory/2026-12-08/a-22-articles.csv
+```
+
+The [A-23 bilingual index](2026-12-08/a-23-articles.csv) records 69 numbered entries. The [chapter wiki](../coverage/land-surveyors/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-23 --chapter-only > /tmp/a-23-articles.csv
+cmp /tmp/a-23-articles.csv inventory/2026-12-08/a-23-articles.csv
+```
