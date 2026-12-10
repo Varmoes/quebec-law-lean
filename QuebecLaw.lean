@@ -2121,3 +2121,5 @@ import QuebecLaw.HistoricalMunicipalElections.Provisions097To144
 import QuebecLaw.HistoricalMunicipalElections.Provisions145To191
 import QuebecLaw.ProvincialElections.ElectorListTransmissionFees
 import QuebecLaw.ProvincialElections.Schedules
+import QuebecLaw.ProvincialElections.Provisions001To080
+import QuebecLaw.ProvincialElections.Provisions081To160
