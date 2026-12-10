@@ -1782,3 +1782,4 @@ import QuebecLaw.ForestStandards2017.Provisions057To084
 import QuebecLaw.ForestStandards2017.Provisions085To112
 import QuebecLaw.ForestStandards2017.Provisions113To140
 import QuebecLaw.ForestStandards2017.Provisions141To167
+import QuebecLaw.ForestStandards2017.PeakFlowSchedules
