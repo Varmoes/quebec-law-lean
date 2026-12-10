@@ -2157,4 +2157,6 @@ roots = [
   "QuebecLaw.HistoricalElectoralDistricts.Provisions001To035Examples",
   "QuebecLaw.HistoricalElectoralDistricts.Provisions036To070Examples",
   "QuebecLaw.NationalAssembly.SchedulesExamples",
+  "QuebecLaw.NationalAssembly.Provisions001To093Examples",
+  "QuebecLaw.NationalAssembly.Provisions094To186Examples",
 ]

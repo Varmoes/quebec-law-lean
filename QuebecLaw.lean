@@ -2172,3 +2172,5 @@ import QuebecLaw.HistoricalPoliticalFinancing.Provisions099To146
 import QuebecLaw.HistoricalElectoralDistricts.Provisions001To035
 import QuebecLaw.HistoricalElectoralDistricts.Provisions036To070
 import QuebecLaw.NationalAssembly.Schedules
+import QuebecLaw.NationalAssembly.Provisions001To093
+import QuebecLaw.NationalAssembly.Provisions094To186

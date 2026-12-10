@@ -540,12 +540,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical Electoral Districts Commission (C-36) | 12 | 4 | 8 |
 | Historical Political Financing (F-2) | 146 | 37 | 107 |
 | Historical Electoral Representation (R-24.1) | 70 | 11 | 54 |
-| National Assembly Act (A-23.1) | 186 | 0 | 0 |
+| National Assembly Act (A-23.1) | 186 | 34 | 123 |
 | National Assembly ethics code (C-23.1) | 133 | 0 | 0 |
 | National Assembly employment and pension Act (C-52.1) | 92 | 0 | 0 |
 | Executive Power Act (E-18) | 37 | 0 | 0 |
 | Historical Legislature Act (L-1) | 153 | 0 | 0 |
-| **Total** | **52,813** | **7,061** | **38,587** |
+| **Total** | **52,813** | **7,095** | **38,710** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1213,6 +1213,6 @@ The [historical political financing schedule and note](historical-political-fina
 
 The [National Assembly and related schedules](national-assembly/schedules.md) have seven checked partial models.
 
-The project has **45,874** partial models in total.
+The project has **45,997** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
