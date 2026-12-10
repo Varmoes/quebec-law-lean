@@ -864,3 +864,4 @@ import QuebecLaw.HighwaySafety.MotorcycleSoundEmissions
 import QuebecLaw.HighwaySafety.ReservedLaneStopping
 import QuebecLaw.HighwaySafety.WeighScaleApprovals
 import QuebecLaw.HighwaySafety.HistoricalMobilityAidPilot
+import QuebecLaw.HighwaySafety.HistoricalBicycleRacksAndPhotoRadar
