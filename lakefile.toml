@@ -2086,4 +2086,6 @@ roots = [
   "QuebecLaw.HistoricalPublicElementarySecondaryEducation.Provisions151To200Examples",
   "QuebecLaw.HistoricalPublicElementarySecondaryEducation.Provisions201To250Examples",
   "QuebecLaw.HistoricalPublicElementarySecondaryEducation.Provisions251To300Examples",
+  "QuebecLaw.HistoricalPublicElementarySecondaryEducation.Provisions301To360Examples",
+  "QuebecLaw.HistoricalPublicElementarySecondaryEducation.Provisions361To420Examples",
 ]

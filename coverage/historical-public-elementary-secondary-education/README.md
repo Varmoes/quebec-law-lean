@@ -16,6 +16,8 @@ The [statutory part index](structure.md) maps the 661 numbered entries to their 
 | [Act respecting public elementary and secondary education archive positions 151–200](positions-151-200.md) | 151–200 | 50 | 50 | 0 | 0 |
 | [Historical school elections, board governance and committees](positions-201-250.md) | 201–250 | 50 | 50 | 0 | 0 |
 | [Historical school board directors, duties and services](positions-251-300.md) | 251–300 | 50 | 50 | 0 | 0 |
-| **Reviewed total** | **1–300** | **300 / 661** | **300** | **0** | **0** |
+| [Historical school board administration, transportation and school taxation](positions-301-360.md) | 301–360 | 60 | 60 | 0 | 0 |
+| [Historical school tax collection, referendums and Montréal Council](positions-361-420.md) | 361–420 | 60 | 60 | 0 | 0 |
+| **Reviewed total** | **1–420** | **420 / 661** | **420** | **0** | **0** |
 
-Positions 301–661 are indexed and await provision review.
+Positions 421–661 are indexed and await provision review.
