@@ -2052,4 +2052,6 @@ roots = [
   "QuebecLaw.PublicEducation.StudentTransportationRegulation021To039Examples",
   "QuebecLaw.PublicEducation.TransportAmendment2025Examples",
   "QuebecLaw.PublicEducation.SchoolComplaintRegulationExamples",
+  "QuebecLaw.PublicEducation.LocalNeedsFinancing2022Examples",
+  "QuebecLaw.PublicEducation.SchoolTaxYield2009Examples",
 ]

@@ -4,7 +4,7 @@
 
 The paired July 23, 2026 XML editions of I-13.3 contain 1,126 numbered entries and two schedules. Both October status lists report an update to October 15, 2026. Both December catalogs append a repeal label, while neither XML has a chapter-wide repeal notice. Applicable versions and the status discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-13.3)
 
-The [schedule register](schedules.md) records the repeal of Schedule I and a checked partial model of the four clauses in the consolidation repeal schedule. The [regulation inventory](regulations.md) links 74 numbered entries across five archived regulations.
+The [schedule register](schedules.md) records the repeal of Schedule I and a checked partial model of the four clauses in the consolidation repeal schedule. The [regulation register](regulations.md) accounts for 74 numbered entries across five archived regulations and links the 2025 transportation amendment.
 
 | Topic | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: | ---: |

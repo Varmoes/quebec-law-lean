@@ -1133,6 +1133,8 @@ The [school service centre immovable disposal regulation](public-education/immov
 
 The [student transportation regulation](public-education/student-transportation-001-020.md), [transportation amendment](public-education/transport-amendment-2025.md) and [historical school complaint regulation](public-education/school-complaint-regulation.md) have 49 checked partial models.
 
-The project has **41,709** partial models in total.
+The [2022–2023 local needs financing regulation](public-education/local-needs-financing-2022.md) and [historical 2009–2010 school tax yield regulation](public-education/school-tax-yield-2009.md) add 13 checked partial models, including the latter regulation’s schedule.
+
+The project has **41,722** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
