@@ -55,6 +55,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting financial services cooperatives](financial-cooperatives/README.md)
 - [Trust Companies and Savings Companies Act](trust-companies/README.md)
 - [Real Estate Brokerage Act](real-estate-brokerage/README.md)
+- [Cooperatives Act](cooperatives/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -108,7 +109,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting financial services cooperatives | 955 | 83 | 799 |
 | Trust Companies and Savings Companies Act | 329 | 3 | 326 |
 | Real Estate Brokerage Act | 207 | 8 | 190 |
-| **Total** | **18,357** | **1,521** | **15,125** |
+| Cooperatives Act | 557 | 71 | 158 |
+| **Total** | **18,914** | **1,592** | **15,283** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -202,8 +204,10 @@ The [financial services cooperatives regulation register](financial-cooperatives
 
 The trust companies register accounts for all 329 numbered entries. Three additional checked partial models cover the [original supervisory information regulation](trust-companies/original-supervisory-information.md).
 
-The [Real Estate Brokerage Act register](real-estate-brokerage/README.md) accounts for all 207 numbered entries.
+The [Real Estate Brokerage Act register](real-estate-brokerage/README.md) accounts for all 207 numbered entries. Four partial models cover the [original broker licence rules](real-estate-brokerage/original-broker-licence-rules.md).
 
-The project has **18,976** partial models in total.
+The [Cooperatives Act register](cooperatives/README.md) accounts for 273 of 557 numbered entries and includes a checked partial model for the repeal schedule.
+
+The project has **19,139** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

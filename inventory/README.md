@@ -421,3 +421,16 @@ cmp /tmp/c-73.2-articles.csv inventory/2026-12-08/c-73.2-articles.csv
 
 See the [real estate brokerage coverage wiki](../coverage/real-estate-brokerage/README.md)
 for modeled scope, archive dispositions and the regulation inventory.
+
+## Cooperatives Act section inventory
+
+The [bilingual section index](2026-12-08/c-67.2-articles.csv) records all 557
+numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-67.2 > /tmp/c-67.2-articles.csv
+cmp /tmp/c-67.2-articles.csv inventory/2026-12-08/c-67.2-articles.csv
+```
+
+See the [cooperatives coverage wiki](../coverage/cooperatives/README.md) for
+modeled scope, the repeal schedule and the regulation inventory.

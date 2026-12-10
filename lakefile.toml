@@ -1132,4 +1132,11 @@ roots = [
   "QuebecLaw.RealEstateBrokerage.DisciplineAndIndemnityExamples",
   "QuebecLaw.RealEstateBrokerage.MinisterialOrdersAndPenaltiesExamples",
   "QuebecLaw.RealEstateBrokerage.GeneralProvisionsAndBrokerageTransitionExamples",
+  "QuebecLaw.Cooperatives.FormationAndCapacityExamples",
+  "QuebecLaw.Cooperatives.CapitalSharesAndMembershipExamples",
+  "QuebecLaw.Cooperatives.MembershipAndGeneralMeetingsExamples",
+  "QuebecLaw.Cooperatives.BoardEligibilityAndDecisionsExamples",
+  "QuebecLaw.Cooperatives.ConflictsCommitteesAndCorporateRecordsExamples",
+  "QuebecLaw.Cooperatives.RepealSchedulesExamples",
+  "QuebecLaw.RealEstateBrokerage.OriginalBrokerLicenceRulesExamples",
 ]

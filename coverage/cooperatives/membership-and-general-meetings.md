@@ -1,0 +1,47 @@
+# Membership and general meetings
+
+[Cooperatives](README.md) · [Coverage home](../README.md)
+
+The archived French and English editions of the [Cooperatives Act](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-67.2) contain 34 partially modeled sections and one repeal marker at positions 71–105, from sections 53 through 78, including the inserted sections. The editions carry publisher date 2026-02-24. Both editions mark section 71 repealed. Neither edition marks an operative provision in the range as deferred.
+
+[Lean models](../../QuebecLaw/Cooperatives/MembershipAndGeneralMeetings.lean) · [Checked examples](../../QuebecLaw/Cooperatives/MembershipAndGeneralMeetingsExamples.lean)
+
+Institution classifications, legal process and factual findings are inputs. Bilingual source comparison was performed. Independent legal review remains pending.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| C-67.2, s. 53 | Partially modeled | `memberTransactionUndertakingRequired`. By-law mandate for members to undertake transactions through the cooperative. | `19990401` / `19990401` | `69630` / `69137` | Model transaction categories and any conditions. |
+| C-67.2, s. 54 | Partially modeled | `memberOperatingContributionAuthorized`. By-law power to require contributions for operating expenses. | `20260224` / `20260224` | `69631` / `69138` | Model member classes and default board amount-setting authority. |
+| C-67.2, s. 54.1 | Partially modeled | `mediationByLawDutyMet`. One-year deadline and mediation by-law contents. | `20260224` / `20260224` | `69977` / `69484` | Compute constitution date and model nature of mediation. |
+| C-67.2, s. 55 | Partially modeled | `resignationNoticeEffective`. Written notice and ordinary or expedited resignation timeline. | `19990401` / `19990401` | `69632` / `69139` | Link locked-in contract exception and actual date of receipt. |
+| C-67.2, s. 56 | Partially modeled | `contractMemberMayResign`. Board consent required for resignation during a qualifying contract. | `19990401` / `19990401` | `69633` / `69140` | Model equivalent notice of non-renewal and effect on expiry. |
+| C-67.2, s. 57 | Partially modeled | `membershipExpulsionGrounds`. Statutory grounds and limits on expelling a current director. | `20260224` / `20260224` | `69634` / `69141` | Enumerate grounds and model suspension distinct from expulsion. |
+| C-67.2, s. 57.1 | Partially modeled | `alternativePenaltyWithinScope`. By-law authority and the four eligible grounds for a substitute penalty. | `20260224` / `20260224` | `274094` / `274145` | Model permitted remedies and relationship to section 58. |
+| C-67.2, s. 58 | Partially modeled | `memberDisciplineVoteSufficient`. Two-thirds of votes cast by directors present. | `20260224` / `20260224` | `69635` / `69142` | Model advance notice, hearing, reasons and fifteen-day decision notification. |
+| C-67.2, s. 59 | Partially modeled | `memberSuspensionWithinMaximum`. Maximum duration of six months. | `19990401` / `19990401` | `69636` / `69143` | Compute commencement and expiration dates. |
+| C-67.2, s. 60 | Partially modeled | `memberRightsLost`. Permanent right loss on exit and temporary loss on suspension absent contrary decision. | `20260224` / `20260224` | `69637` / `69144` | Model director seating period and non-repayment of shares. |
+| C-67.2, s. 60.1 | Partially modeled | `meetingVoteSuspensionGrounds`. Three grounds under an authorized by-law. | `20051117` / `20051117` | `69638` / `69145` | Model two preceding fiscal years, covered cooperative classes, and thirty-day notice. |
+| C-67.2, s. 60.2 | Partially modeled | `votingSuspensionChallengeTimely`. Written contest within fifteen days of receipt. | `19990401` / `19990401` | `69639` / `69146` | Model board consideration and notification of cancellation before the meeting. |
+| C-67.2, s. 61 | Partially modeled | `directorlessYearAgreementComplies`. Fewer than 25 members, 90 percent approval and annual written agreement. | `20051117` / `20051117` | `69640` / `69147` | Confirm counting and effect for one year. |
+| C-67.2, s. 62 | Partially modeled | `directAdministrationOfficersDesignated`. Three required officers when members administer directly. | `19990401` / `19990401` | `69641` / `69148` | Model assumption of directors’ powers and obligations and manager exemption. |
+| C-67.2, s. 62.1 | Partially modeled | `adaptedBoardMeetingRulesApply`. Range of rules adapted for member administration meetings. | `20051117` / `19990401` | `69642` / `69149` | Model adaptations to each statutory requirement. The French edition carries a later publisher date and alone cites 2003, c. 18, s. 38. |
+| C-67.2, s. 62.2 | Partially modeled | `directorlessNoticeReliefApplies`. Limited annual meeting notice to a federation for a directorless cooperative. | `20051117` / `20051117` | `69978` / `69485` | Resolve general notice exceptions and nonmember cases. |
+| C-67.2, s. 63 | Partially modeled | `generalMeetingConstituted`. The members constitute the general meeting in either meeting class. | `19990401` / `19990401` | `69643` / `69150` | Define convening and participation. |
+| C-67.2, s. 64 | Partially modeled | `generalMeetingMayProceed`. Ordinary or reconvened meeting retaining original agenda. | `20051117` / `20051117` | `69644` / `69151` | Verify original quorum shortfall, second call and default attendees. |
+| C-67.2, s. 65 | Partially modeled | `ordinaryMeetingNoticeComplies`. Manner, timing and content for member and applicable federation notice. | `20051117` / `20051117` | `69645` / `69152` | Model default written five-day rule, by-law variations and federation participation. |
+| C-67.2, s. 66 | Partially modeled | `memberNoticeWaived`. Express waiver or attendance absent sole objection. | `19990401` / `19990401` | `69646` / `69153` | Verify waiver evidence and purpose of attendance. |
+| C-67.2, s. 67 | Partially modeled | `writtenResolutionValid`. Written unanimous resolution has general meeting validity. | `19990401` / `19990401` | `69647` / `69154` | Model storage with the minutes and member eligibility. |
+| C-67.2, s. 68 | Partially modeled | `memberWithinVoteLimit`. One vote at most whatever shareholdings. | `19990401` / `19990401` | `69648` / `69155` | Link representatives’ separate voting rules. |
+| C-67.2, s. 69 | Partially modeled | `individualProxyAllowed`. Absent individual member may authorize a nonmember adult subject to by-laws. | `20260224` / `20260224` | `69649` / `69156` | Verify capacity, authority and scope of deliberation and voting. |
+| C-67.2, s. 70 | Partially modeled | `entityProxyComplies`. Entity member representation and multiple-representation limit. | `19990401` / `19990401` | `69650` / `69157` | Verify appointment, status and representation count. |
+| C-67.2, s. 71 | Repealed | Repeal marker in both editions. | `19990401` / `19990401` | `69651` / `69158` | Verify former text and applicability if historical modeling is required. |
+| C-67.2, s. 72 | Partially modeled | `generalDecisionCarried`. Majority and casting vote. | `19990401` / `19990401` | `69652` / `69159` | Distinguish president’s casting vote and election officer role subject to by-law. |
+| C-67.2, s. 73 | Partially modeled | `groupRepresentationByLawGrounds`. Qualifying membership numbers or geography and prescribed by-law contents. | `19990401` / `19990401` | `69653` / `69160` | Model grouping, representative counts, appointment and substitutes. |
+| C-67.2, s. 74 | Partially modeled | `representativeVotingAllowance`. Default one vote or by-law count tied to represented members. | `19990401` / `19990401` | `69654` / `69161` | Model appointment and substitution. |
+| C-67.2, s. 75 | Partially modeled | `representedMemberMayAttend`. Represented members may attend unless by-law provides otherwise. | `19990401` / `19990401` | `69655` / `69162` | Verify by-law terms and distinguish voting rights. |
+| C-67.2, s. 76 | Partially modeled | `annualMeetingTimely`. Six-month limit on annual meetings. | `20260224` / `20260224` | `69656` / `69163` | Model agenda, authorized substitute callers and expenses. Paragraph 1.1 repealed in both editions. |
+| C-67.2, s. 76.1 | Partially modeled | `annualReportAvailabilityByLawComplies`. By-law may prescribe one of two annual-report access routes. | `20260224` / `20260224` | `69979` / `69486` | Verify applicable by-law and timely access to the report. |
+| C-67.2, s. 76.2 | Partially modeled | `remoteAnnualMeetingAllowed`. Remote annual meeting with direct communication, subject to by-laws. | `20211209` / `20211209` | `256205` / `256207` | Verify participation and technical accessibility. |
+| C-67.2, s. 76.3 | Partially modeled | `remoteVoteMethodComplies`. Verifiability and secrecy when requested for virtual votes. | `20211209` / `20211209` | `256206` / `256208` | Determine ballot request and procedural reliability. |
+| C-67.2, s. 77 | Partially modeled | `specialMeetingRequisitionThresholdMet`. Five hundred applicants for larger cooperatives or one-quarter for smaller ones. | `20051117` / `20051117` | `69657` / `69164` | Model matter particulars, valid members and separate voluntary calling power. |
+| C-67.2, s. 78 | Partially modeled | `requisitionersMayCallMeeting`. Substitute callers after twenty-one days without a meeting. | `20051117` / `20051117` | `69658` / `69165` | Compute deadline and model list access and reimbursement exception. |
