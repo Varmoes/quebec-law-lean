@@ -284,6 +284,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Civil Service Act (F-3.1)](civil-service-act-1978/README.md)
 - [National coordination of public-sector bargaining (N-0.1)](national-bargaining-coordination/README.md)
 - [Historical public-sector bargaining (R-8.2)](historical-public-bargaining/README.md)
+- [Civil Service Superannuation Plan (R-12)](civil-service-superannuation/README.md)
+- [Teachers Pension Plan (R-11)](teachers-pension/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -563,7 +565,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Civil Service Act (F-3.1) | 152 | 1 | 8 |
 | National coordination of public-sector bargaining (N-0.1) | 151 | 0 | 80 |
 | Historical public-sector bargaining (R-8.2) | 102 | 24 | 62 |
-| **Total** | **53,416** | **7,151** | **39,298** |
+| Civil Service Superannuation Plan (R-12) | 274 | 0 | 0 |
+| Teachers Pension Plan (R-11) | 199 | 0 | 0 |
+| **Total** | **53,889** | **7,151** | **39,298** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1239,6 +1243,8 @@ The [equal access repeal schedule](equal-access-public-employment/schedules.md) 
 
 The [Civil Service Act](civil-service-act-1978/schedules.md), [national bargaining coordination](national-bargaining-coordination/schedules.md) and [historical public bargaining](historical-public-bargaining/schedules.md) schedule registers record eight checked partial models and two replacement markers.
 
-The project has **46,628** partial models in total.
+The [civil service pension schedules](civil-service-superannuation/schedules.md) and [teachers pension schedules](teachers-pension/schedules.md) account for twelve records, including nine checked partial models.
+
+The project has **46,637** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

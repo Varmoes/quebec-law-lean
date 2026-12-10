@@ -2198,3 +2198,5 @@ import QuebecLaw.NationalBargainingCoordination.Provisions001To076
 import QuebecLaw.NationalBargainingCoordination.Provisions077To151
 import QuebecLaw.HistoricalPublicBargaining.Provisions001To051
 import QuebecLaw.HistoricalPublicBargaining.Provisions052To102
+import QuebecLaw.CivilServiceSuperannuation.Schedules
+import QuebecLaw.TeachersPension.Schedules
