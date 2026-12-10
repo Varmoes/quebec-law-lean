@@ -73,7 +73,7 @@
 | Trust Companies and Savings Companies Act | Partial Lean models | The [trust companies wiki](trust-companies/README.md) records all 329 numbered entries and links the [regulation inventory](trust-companies/regulations.md). The original supervisory information regulation has three partial models. Applicable versions remain open. |
 | Real Estate Brokerage Act | Partial Lean models | The [brokerage wiki](real-estate-brokerage/README.md) accounts for all 207 numbered entries and links the [regulation inventory](real-estate-brokerage/regulations.md). Applicable versions remain open. |
 | Cooperatives Act | Partial Lean models | The [cooperatives wiki](cooperatives/README.md) accounts for all 557 numbered entries and links the repeal schedule and regulation inventory. Applicable versions remain open. |
-| Act respecting the distribution of financial products and services | Partial Lean models | The [financial distribution wiki](financial-distribution/README.md) accounts for 590 of 689 numbered entries, the repeal schedule and six archived regulation records. |
+| Act respecting the distribution of financial products and services | Partial Lean models | The [financial distribution wiki](financial-distribution/README.md) accounts for 645 of 689 numbered entries, the repeal schedule and six archived regulation records. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

@@ -15,11 +15,14 @@ The French and English chapter XML entries dated July 1, 2026 each contain 689 n
 | [Authority mission and complaint intake](authority-mission-and-complaint-intake.md), positions 211–245 | 35 | 5 | 30 | 0 |
 | [Authority bulletins and rulemaking](authority-bulletins-and-rulemaking.md), positions 246–280 | 35 | 21 | 14 | 0 |
 | [Certificates and Authority registers](certificates-and-authority-registers.md), positions 281–315 | 19 | 19 | 0 | 0 |
+| [Insurance distribution access and disclosure](insurance-distribution-access-and-disclosure.md), positions 491–530 | 15 | 15 | 0 | 0 |
+| [Distributor protection and offences](distributor-protection-and-offences.md), positions 531–565 | 18 | 18 | 0 | 0 |
+| [Distribution offences and fines](distribution-offences-and-fines.md), positions 566–595 | 22 | 22 | 0 | 0 |
 | [Administration costs and limitation](administration-costs-and-limitation.md), §§249 and 494 | 2 | 2 | 0 | 0 |
 | [Archive dispositions, positions 281–385](dispositions-281-385.md) | 85 | 0 | 85 | 0 |
 | [Archive dispositions, positions 386–490](dispositions-386-490.md) | 105 | 0 | 105 | 0 |
 | [Archive dispositions, positions 491–595](dispositions-491-595.md) | 50 | 0 | 49 | 1 |
 | [Archive dispositions, positions 596–689](dispositions-596-689.md) | 49 | 0 | 8 | 41 |
-| **Total** | **590 / 689** | **215** | **333** | **42** |
+| **Total** | **645 / 689** | **270** | **333** | **42** |
 
 The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model.

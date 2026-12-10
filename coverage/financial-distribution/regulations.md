@@ -16,3 +16,5 @@ The December 8, 2026 bilingual archive contains the six records below. The dates
 [Archive and catalog sources](../../inventory/README.md#sources-and-remaining-inventory)
 
 The [claims adjustment experience regulation](claims-adjustment-experience.md) has two checked partial models and one recorded omission.
+
+The r. 16.1 XML editions contain notices in Schedules 1, 4 and 5. Schedules 2 and 3 reference separate fact sheet and consent PDFs. The export stores the references, with the corresponding PDF files absent.
