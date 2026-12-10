@@ -2037,3 +2037,7 @@ import QuebecLaw.HistoricalPrivateEducation.Schedules
 import QuebecLaw.PrivateEducation.Schedules
 import QuebecLaw.HistoricalPrivateEducation.Provisions001To045
 import QuebecLaw.HistoricalPrivateEducation.Provisions046To089
+import QuebecLaw.PrivateEducation.Provisions001To061
+import QuebecLaw.PrivateEducation.Provisions062To122
+import QuebecLaw.PrivateEducation.Provisions123To183
+import QuebecLaw.PrivateEducation.Provisions184To243

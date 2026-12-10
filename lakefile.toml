@@ -2022,4 +2022,8 @@ roots = [
   "QuebecLaw.PrivateEducation.SchedulesExamples",
   "QuebecLaw.HistoricalPrivateEducation.Provisions001To045Examples",
   "QuebecLaw.HistoricalPrivateEducation.Provisions046To089Examples",
+  "QuebecLaw.PrivateEducation.Provisions001To061Examples",
+  "QuebecLaw.PrivateEducation.Provisions062To122Examples",
+  "QuebecLaw.PrivateEducation.Provisions123To183Examples",
+  "QuebecLaw.PrivateEducation.Provisions184To243Examples",
 ]

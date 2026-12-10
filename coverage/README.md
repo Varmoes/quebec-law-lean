@@ -506,8 +506,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | General and Vocational Colleges Act | 124 | 4 | 120 |
 | Act respecting financial assistance for education expenses | 77 | 7 | 65 |
 | Act respecting private education (former chapter E-9) | 89 | 1 | 87 |
-| Act respecting private education | 243 | 0 | 0 |
-| **Total** | **46,181** | **6,437** | **33,843** |
+| Act respecting private education | 243 | 5 | 216 |
+| **Total** | **46,181** | **6,442** | **34,059** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1117,6 +1117,8 @@ The [former private education repeal schedule](historical-private-education/sche
 
 The [Act respecting private education (former chapter E-9) register](historical-private-education/README.md) accounts for all 89 numbered sections.
 
-The project has **40,761** partial models in total.
+The [Act respecting private education register](private-education/README.md) accounts for all 243 numbered sections.
+
+The project has **40,977** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

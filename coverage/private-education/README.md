@@ -7,3 +7,11 @@ The paired June 11, 2026 XML editions of E-9.1 contain 243 numbered entries and 
 This Act replaced [former chapter E-9](../historical-private-education/README.md) on July 1, 1993. The [schedule register](schedules.md) records two predecessor consolidation clauses. Both December title catalogs append a repeal label to E-9.1, while the October status lists report an update and neither chapter XML has a chapter-wide repeal notice. Date-specific applicability remains open.
 
 The [private schools regulation index](../../inventory/2026-12-08/e-9.1-r.3-articles.csv) records 17 numbered entries. The paired September 1, 2012 editions contain one schedule. The December catalogs label the regulation revoked, while neither paired XML has an instrument-wide revocation notice. The schedule, current status and regulation models remain open.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Private education services, permits and school rules](positions-001-061.md), positions 1–61 | 61 | 59 | 1 | 1 |
+| [Act respecting private education archive positions 062–122](positions-062-122.md), positions 62–122 | 61 | 57 | 4 | 0 |
+| [Private education accreditation, subsidies and oversight](positions-123-183.md), positions 123–183 | 61 | 61 | 0 | 0 |
+| [Private education enforcement and transition](positions-184-243.md), positions 184–243 | 60 | 39 | 0 | 21 |
+| **Total** | **243 / 243** | **216** | **5** | **22** |
