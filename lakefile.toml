@@ -1325,4 +1325,10 @@ roots = [
   "QuebecLaw.NorthernVillages.Provisions433To468Examples",
   "QuebecLaw.NorthernVillages.Provisions469To502Examples",
   "QuebecLaw.JamesBayNativeDevelopment.SchedulesExamples",
+  "QuebecLaw.JamesBayDevelopment.Provisions001To021Examples",
+  "QuebecLaw.JamesBayDevelopment.Provisions022To042Examples",
+  "QuebecLaw.JamesBayDevelopment.Provisions043To063Examples",
+  "QuebecLaw.JamesBayDevelopment.Provisions064To083Examples",
+  "QuebecLaw.JamesBayDevelopment.SchedulesExamples",
+  "QuebecLaw.JamesBayNativeDevelopment.Provisions001To025Examples",
 ]

@@ -1340,3 +1340,9 @@ import QuebecLaw.NorthernVillages.Provisions397To432
 import QuebecLaw.NorthernVillages.Provisions433To468
 import QuebecLaw.NorthernVillages.Provisions469To502
 import QuebecLaw.JamesBayNativeDevelopment.Schedules
+import QuebecLaw.JamesBayDevelopment.Provisions001To021
+import QuebecLaw.JamesBayDevelopment.Provisions022To042
+import QuebecLaw.JamesBayDevelopment.Provisions043To063
+import QuebecLaw.JamesBayDevelopment.Provisions064To083
+import QuebecLaw.JamesBayDevelopment.Schedules
+import QuebecLaw.JamesBayNativeDevelopment.Provisions001To025
