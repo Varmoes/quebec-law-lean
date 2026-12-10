@@ -13,4 +13,10 @@ The [schedule register](schedules.md) records three checked partial models. Its 
 | [Municipal elections and electoral district formation](positions-001-040.md), positions 1–40 | 40 | 38 | 2 | 0 |
 | [Electoral districts, council composition and voter qualifications](positions-041-080.md), positions 41–80 | 40 | 40 | 0 | 0 |
 | [Candidate eligibility and election officers](positions-081-120.md), positions 81–120 | 40 | 40 | 0 | 0 |
-| **Total** | **120 / 1093** | **118** | **2** | **0** |
+| [Polling representatives and revision of electoral lists](positions-121-160.md), positions 121–160 | 40 | 38 | 2 | 0 |
+| [Elector list revision and candidate nominations](positions-161-200.md), positions 161–200 | 40 | 36 | 1 | 3 |
+| [Nominations and polling arrangements](positions-201-240.md), positions 201–240 | 40 | 37 | 2 | 1 |
+| [Ballot preparation, polling and identity verification](positions-241-280.md), positions 241–280 | 40 | 40 | 0 | 0 |
+| [Ballot counting, election declarations and recounts](positions-281-320.md), positions 281–320 | 40 | 39 | 1 | 0 |
+| [Recounts, campaign conduct and election contests](positions-321-360.md), positions 321–360 | 40 | 40 | 0 | 0 |
+| **Total** | **360 / 1093** | **348** | **8** | **4** |

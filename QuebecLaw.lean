@@ -1456,3 +1456,9 @@ import QuebecLaw.MunicipalElections.Schedules
 import QuebecLaw.MunicipalElections.Provisions001To040
 import QuebecLaw.MunicipalElections.Provisions041To080
 import QuebecLaw.MunicipalElections.Provisions081To120
+import QuebecLaw.MunicipalElections.Provisions121To160
+import QuebecLaw.MunicipalElections.Provisions161To200
+import QuebecLaw.MunicipalElections.Provisions201To240
+import QuebecLaw.MunicipalElections.Provisions241To280
+import QuebecLaw.MunicipalElections.Provisions281To320
+import QuebecLaw.MunicipalElections.Provisions321To360
