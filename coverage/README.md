@@ -236,6 +236,8 @@ The [environmental regulation register](environment-quality/regulations.md) also
 
 The [environment quality regulation register](environment-quality/regulations.md) also includes 55 historical partial waterworks and sewer services models, 12 partial form models, and 21 partial industrial establishment provision and schedule models.
 
-The project has **21,175** partial models in total.
+The [environment quality regulation register](environment-quality/regulations.md) also includes 40 historical recycling-compensation models, eight original transition models, 64 biomedical-waste legal models, and 64 landfill-offset provision and schedule models.
+
+The project has **21,351** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

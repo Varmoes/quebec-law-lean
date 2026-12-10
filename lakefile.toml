@@ -1233,4 +1233,11 @@ roots = [
   "QuebecLaw.EnvironmentQuality.HistoricalWaterworksSchedulesExamples",
   "QuebecLaw.EnvironmentQuality.IndustrialEstablishmentComplianceExamples",
   "QuebecLaw.EnvironmentQuality.IndustrialDischargeFeeSchedulesExamples",
+  "QuebecLaw.EnvironmentQuality.HistoricalMunicipalRecyclingCompensationExamples",
+  "QuebecLaw.EnvironmentQuality.EnvironmentalRegulationTransitionsExamples",
+  "QuebecLaw.EnvironmentQuality.BiomedicalWasteAdministrationExamples",
+  "QuebecLaw.EnvironmentQuality.BiomedicalWasteRecordkeepingExamples",
+  "QuebecLaw.EnvironmentQuality.LandfillOffsetEligibilityExamples",
+  "QuebecLaw.EnvironmentQuality.LandfillOffsetReportingExamples",
+  "QuebecLaw.EnvironmentQuality.LandfillOffsetSchedulesExamples",
 ]
