@@ -1036,3 +1036,26 @@ The [V-9 bilingual index](2026-12-08/v-9-articles.csv) records 83 numbered entri
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-9 --chapter-only > /tmp/v-9-articles.csv
 cmp /tmp/v-9-articles.csv inventory/2026-12-08/v-9-articles.csv
 ```
+
+## Historical roads, colonization roads and roadside advertising
+
+The [V-8 bilingual index](2026-12-08/v-8-articles.csv) records 119 numbered entries. The [chapter wiki](../coverage/historical-roads/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-8 --chapter-only > /tmp/v-8-articles.csv
+cmp /tmp/v-8-articles.csv inventory/2026-12-08/v-8-articles.csv
+```
+
+The [C-13 bilingual index](2026-12-08/c-13-articles.csv) records 17 numbered entries. The [chapter wiki](../coverage/colonization-roads/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-13 --chapter-only > /tmp/c-13-articles.csv
+cmp /tmp/c-13-articles.csv inventory/2026-12-08/c-13-articles.csv
+```
+
+The [P-44 bilingual index](2026-12-08/p-44-articles.csv) records 39 numbered entries. The [chapter wiki](../coverage/roadside-advertising/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-44 --chapter-only > /tmp/p-44-articles.csv
+cmp /tmp/p-44-articles.csv inventory/2026-12-08/p-44-articles.csv
+```
