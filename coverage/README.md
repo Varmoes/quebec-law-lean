@@ -50,6 +50,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting health services and social services for the Inuit and Naskapi (S-4.2)](inuit-naskapi-health-services/README.md)
 - [Act respecting health services and social services for Cree Native persons (S-5)](cree-health-services/README.md)
 - [Health Insurance Act (A-29)](health-insurance/README.md)
+- [Act to modify the organization and governance of the health and social services network, in particular by abolishing the regional agencies (O-7.2)](historical-health-governance/README.md)
+- [Act respecting the Health and Social Services Ombudsman (P-31.1)](health-services-ombudsman/README.md)
+- [Act respecting the Institut national d’excellence en santé et en services sociaux (I-13.03)](health-excellence-institute/README.md)
+- [Act to provide for balanced budgets at Santé Québec and in public health and social services institutions (E-12.0001)](health-balanced-budgets/README.md)
+- [Act respecting the Health and Welfare Commissioner (C-32.1.1)](health-welfare-commissioner/README.md)
+- [Act to establish the cultural safety approach within the health and social services network (A-20.1.1)](cultural-safety/README.md)
 - [Act respecting the Régie de l’assurance maladie du Québec (R-5)](health-insurance-board/README.md)
 - [Act respecting the protection of persons whose mental state presents a danger to themselves or to others (P-38.001)](mental-state-protection/README.md)
 - [Act respecting the Ministère de la Santé et des Services sociaux (M-19.2)](health-ministry/README.md)
@@ -364,6 +370,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting health services and social services for the Inuit and Naskapi (S-4.2) | 1,278 | 185 | 1026 |
 | Act respecting health services and social services for Cree Native persons (S-5) | 302 | 60 | 241 |
 | Health Insurance Act (A-29) | 234 | 37 | 183 |
+| Act to modify the organization and governance of the health and social services network, in particular by abolishing the regional agencies (O-7.2) | 235 | 0 | 0 |
+| Act respecting the Health and Social Services Ombudsman (P-31.1) | 88 | 0 | 0 |
+| Act respecting the Institut national d’excellence en santé et en services sociaux (I-13.03) | 104 | 0 | 0 |
+| Act to provide for balanced budgets at Santé Québec and in public health and social services institutions (E-12.0001) | 18 | 0 | 0 |
+| Act respecting the Health and Welfare Commissioner (C-32.1.1) | 47 | 0 | 0 |
+| Act to establish the cultural safety approach within the health and social services network (A-20.1.1) | 8 | 0 | 0 |
 | Act respecting the Régie de l’assurance maladie du Québec (R-5) | 174 | 32 | 141 |
 | Act respecting the protection of persons whose mental state presents a danger to themselves or to others (P-38.001) | 61 | 0 | 27 |
 | Act respecting the Ministère de la Santé et des Services sociaux (M-19.2) | 42 | 18 | 23 |
@@ -627,7 +639,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **73,297** | **10,906** | **53,925** |
+| **Total** | **73,797** | **10,906** | **53,925** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
