@@ -346,6 +346,8 @@ The [municipal elections schedule register](municipal-elections/schedules.md) ha
 
 The [Act respecting elections and referendums in municipalities register](municipal-elections/README.md) accounts for 1093 of 1,093 numbered sections and includes three checked partial schedule models.
 
-The project has **26,947** partial models in total.
+The [municipal tariffing and single-use assessment regulations](municipal-taxation/tariffing-and-single-use-regulations.md) add seven partial models.
+
+The project has **26,954** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
