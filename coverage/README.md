@@ -1149,6 +1149,8 @@ The [historical public elementary and secondary education repeal schedule](histo
 
 The [Cree, Inuit and Naskapi education register](cree-inuit-naskapi-education/README.md) reviews positions 1–300 of 835 and links the bilingual index.
 
-The project has **42,025** partial models in total.
+The [Cree, Inuit and Naskapi education forms and schedules](cree-inuit-naskapi-education/schedules.md) have 15 checked partial models across the 26 archived units.
+
+The project has **42,040** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

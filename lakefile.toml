@@ -2068,4 +2068,5 @@ roots = [
   "QuebecLaw.CreeInuitNaskapiEducation.Provisions101To150Examples",
   "QuebecLaw.CreeInuitNaskapiEducation.Provisions201To250Examples",
   "QuebecLaw.CreeInuitNaskapiEducation.Provisions251To300Examples",
+  "QuebecLaw.CreeInuitNaskapiEducation.SchedulesExamples",
 ]
