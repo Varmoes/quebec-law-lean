@@ -1,0 +1,28 @@
+# Taxation Act archive positions 8641–8660
+
+[Chapter coverage](README.md) · [Lean models](../../QuebecLaw/TaxationAct/Provisions8641To8660.lean) · [Checked examples](../../QuebecLaw/TaxationAct/Provisions8641To8660Examples.lean)
+
+Both archived editions are dated January 1, 2026. This range covers recapture of capital and investment-project amounts and the first patent recapture provisions. The partial models require verification of the governing text, factual classifications and incorporated federal and provincial rules. Independent legal review remains open.
+
+| Provision | Status | Publisher dates FR / EN | XML IDs FR / EN | Modeled scope and remaining work |
+| --- | --- | --- | --- | --- |
+| I-3, s. 1175.19.2.2 | Partial | `20090604` / `20090604` | `220770` / `220646` | `propertyTaxDeemedAssistanceRepaid`. Same-time assistance repayment deemed under Part I. Verify the tax payment and property. |
+| I-3, s. 1175.19.3 | Partial | `20071107` / `20071107` | `220158` / `213867` | `earlierCapitalTaxRuleApplies`. Listed incorporated rules subject to compatibility. Formalize the necessary modifications. |
+| I-3, s. 1175.20 | Partial | `20071107` / `20071107` | `220159` / `213868` | `vesselTermUsesSource`. Sources for the Part’s six imported definitions. Resolve their operative text. |
+| I-3, s. 1175.21 | Partial | `20071107` / `20071107` | `220160` / `213869` | `acquisitionCostRepaymentTax`. Qualifying repayment and aggregate difference net of prior recapture. Compute differences for each year and verify the special recapture exclusion. |
+| I-3, s. 1175.21.0.1 | Partial | `20090604` / `20090604` | `220941` / `220877` | `propertyUseOrCertificateRecapture`. Alternative cessation and revocation triggers, with previous section 1175.21 tax offset. Verify the 730-day use window, involuntary events and computations. |
+| I-3, s. 1175.21.1 | Partial | `20071107` / `20071107` | `220161` / `213870` | `vesselCostRepaymentTax`. Eligible vessel repayment and aggregate difference net of earlier tax. Determine each underlying calculation and partnership allocation. |
+| I-3, s. 1175.21.2 | Partial | `20061206` / `20061206` | `220771` / `220647` | `capitalRecaptureDeemedPartFourTax`. Treats qualifying tax paid as Part IV tax for the specified uses. Verify the current definitions and year. |
+| I-3, s. 1175.21.3 | Partial | `20120509` / `20120509` | `222324` / `222261` | `propertyRevocationAssessmentBalanceDueDay`. Selects the earlier notice or ordinary balance-due date for section 1037. Verify the Minister’s assessment authority and displaced filing rules. |
+| I-3, s. 1175.22 | Partial | `20060301` / `20060301` | `220162` / `213871` | `propertyRecaptureIncorporatedRuleApplies`. Lists compatible incorporated rules, including the narrower list for this Part. Formalize modifications and interaction with section 1175.21.3. |
+| I-3, s. 1175.23 | Partial | `20071107` / `20071107` | `220163` / `213872` | `majorInvestmentProjectUsesPersonDefinition`. Uses the section 737.18.14 definition with the person substitution. Resolve the substantive definition and other incorporated terms. |
+| I-3, s. 1175.24 | Partial | `20110401` / `20110401` | `220164` / `213873` | `initialProjectCertificateRevocationTax`. Tax equals the amount determined under the Tax Administration Act. Verify revocation and taxation-year attribution. |
+| I-3, s. 1175.25 | Partial | `20110401` / `20110401` | `220165` / `213874` | `partnershipProjectCertificateRevocationTax`. Agreed partnership proportion of the determined amount. Verify the timing and membership. |
+| I-3, s. 1175.26 | Partial | `20061206` / `20061206` | `220166` / `213875` | `annualProjectCertificateRevocationTax`. Aggregates income-tax, capital-tax and contribution differences for annual revocation. Model the notional calculations, initial revocation and increased-deduction election. |
+| I-3, s. 1175.27 | Partial | `20090604` / `20090604` | `220167` / `213876` | `partnershipAnnualProjectCertificateRevocationTax`. Agreed proportion of the contribution difference not otherwise payable. Model initial certificate revocation and the underlying contribution computation. |
+| I-3, s. 1175.27.1 | Partial | `20110401` / `20110401` | `220772` / `220648` | `partnershipProjectTaxDeemedAssistanceRepaid`. Section 1175.25 payment deeming under Part I. Formalize the other payment classifications in paragraphs a, c and d. |
+| I-3, s. 1175.27.2 | Partial | `20120509` / `20120509` | `222325` / `222262` | `projectRevocationAssessmentBalanceDueDay`. Earlier notice or ordinary balance-due date after qualifying revocation. Verify the scope of the assessment power. |
+| I-3, s. 1175.28 | Partial | `20120509` / `20120509` | `220168` / `213877` | `projectAssessmentRulesIncorporated`. Models the incorporation of section 1001 and sections 1005–1024 subject to Part exceptions. Verify the remaining incorporations and adaptations. |
+| I-3, s. 1175.28.0.0.1 | Partial | `20210101` / `20210101` | `250590` / `250591` | `historicalProjectReferenceUsesYearConcerned`. Uses the text for the taxation or calendar year concerned. Verify the enumerated reference and inspect the historical version. |
+| I-3, s. 1175.28.0.1 | Partial | `20171207` / `20171207` | `234529` / `234601` | `patentRecaptureTermUsesSource`. Sources for the four imported definitions. Resolve the substantive definitions and applicable year. |
+| I-3, s. 1175.28.0.2 | Partial | `20171207` / `20171207` | `234530` / `234602` | `qualifiedPatentRecaptureTax`. Tax equals the aggregate of notional tax above real tax following a qualifying trigger. Formalize the event branches and increased-deduction rules. |
