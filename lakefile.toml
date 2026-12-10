@@ -2236,4 +2236,7 @@ roots = [
   "QuebecLaw.QuebecPensionPlan.InternationalEuropeExamples",
   "QuebecLaw.QuebecPensionPlan.InternationalAmericasAsiaExamples",
   "QuebecLaw.QuebecPensionPlan.InternationalOtherExamples",
+  "QuebecLaw.QuebecPensionPlan.AustriaSchedulesExamples",
+  "QuebecLaw.QuebecPensionPlan.JamaicaSchedulesExamples",
+  "QuebecLaw.QuebecPensionPlan.BarbadosSchedulesExamples",
 ]

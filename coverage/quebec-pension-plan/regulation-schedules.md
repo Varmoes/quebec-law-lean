@@ -2,7 +2,7 @@
 
 [Related regulations](regulations.md)
 
-Paired XML source records. Treaty and administrative agreement terms remain open for transcription and modeling. See the contributions regulation entry for the separate Gazette reference.
+Paired XML source records. The linked coverage pages record the article-level review, partial models, and remaining gaps. See the contributions regulation entry for the separate Gazette reference.
 
 | Regulation | Schedule code | French XML ID / date | English XML ID / date |
 | --- | --- | --- | --- |
@@ -27,3 +27,11 @@ Paired XML source records. Treaty and administrative agreement terms remain open
 | R-9, r. 40 | `sc-nb:1` | `158034` / `20120901` | `158027` / `20120901` |
 | R-9, r. 40 | `sc-nb:2` | `158035` / `20120901` | `158028` / `20120901` |
 | R-9, r. 40 | `sc-nb:3` | `158036` / `20120901` | `158029` / `20120901` |
+
+## Article-level coverage
+
+| Partner | Indexed articles or paragraphs | Partial Lean models |
+| --- | ---: | ---: |
+| [Austria](austria-schedules.md) | 43 | 17 |
+| [Barbados](barbados-schedules.md) | 38 | 38 |
+| [Jamaica](jamaica-schedules.md) | 35 | 35 |

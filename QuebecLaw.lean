@@ -2251,3 +2251,6 @@ import QuebecLaw.QuebecPensionPlan.Contributions013To024
 import QuebecLaw.QuebecPensionPlan.InternationalEurope
 import QuebecLaw.QuebecPensionPlan.InternationalAmericasAsia
 import QuebecLaw.QuebecPensionPlan.InternationalOther
+import QuebecLaw.QuebecPensionPlan.AustriaSchedules
+import QuebecLaw.QuebecPensionPlan.JamaicaSchedules
+import QuebecLaw.QuebecPensionPlan.BarbadosSchedules

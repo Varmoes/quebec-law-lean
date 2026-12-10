@@ -1273,6 +1273,8 @@ The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) and
 
 The [European](quebec-pension-plan/international-europe.md), [Barbados, Jamaica and Philippines](quebec-pension-plan/international-americas-asia.md), and [Croatia, Finland, France and Ireland](quebec-pension-plan/international-other.md) implementation registers account for 22 checked partial models.
 
-The project has **48,945** partial models in total.
+The [Québec Pension Plan treaty schedule register](quebec-pension-plan/regulation-schedules.md) records 90 checked partial article and paragraph models.
+
+The project has **49,035** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
