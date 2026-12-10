@@ -158,7 +158,7 @@
 | Watercourses Act | Partial Lean models | The [coverage wiki](watercourses/README.md) accounts for all 128 numbered sections. Applicable versions remain open. |
 | Natural Heritage Conservation Act | Indexed | The [coverage wiki](natural-heritage/README.md) links the bilingual inventory of 161 numbered entries. Modeling and applicability remain open. |
 | Water Resources Preservation Act | Indexed | The [coverage wiki](water-resources-preservation/README.md) links the bilingual inventory of 6 numbered entries. Modeling and applicability remain open. |
-| Act respecting threatened or vulnerable species | Indexed | The [coverage wiki](threatened-species/README.md) links the bilingual inventory of 71 numbered entries. Modeling and applicability remain open. |
+| Act respecting threatened or vulnerable species | Partial Lean models | The [coverage wiki](threatened-species/README.md) accounts for all 71 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
 | James Bay Region Development Act | Partial Lean models | The [regional development wiki](james-bay-development/README.md) accounts for 83 numbered sections and two schedules. Historical applicability remains open. |

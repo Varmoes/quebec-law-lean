@@ -303,8 +303,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Watercourses Act | 128 | 40 | 87 |
 | Natural Heritage Conservation Act | 161 | 0 | 0 |
 | Water Resources Preservation Act | 6 | 0 | 0 |
-| Act respecting threatened or vulnerable species | 71 | 0 | 0 |
-| **Total** | **37,799** | **5,103** | **28,193** |
+| Act respecting threatened or vulnerable species | 71 | 2 | 49 |
+| **Total** | **37,799** | **5,105** | **28,242** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -638,6 +638,8 @@ The [Act to affirm the collective nature of water resources and to promote bette
 
 The [Watercourses Act register](watercourses/README.md) accounts for all 128 numbered sections.
 
-The project has **33,878** partial models in total.
+The [Act respecting threatened or vulnerable species register](threatened-species/README.md) accounts for all 71 numbered sections.
+
+The project has **33,927** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

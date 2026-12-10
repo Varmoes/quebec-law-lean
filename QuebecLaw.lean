@@ -1746,3 +1746,5 @@ import QuebecLaw.Watercourses.Provisions001To064
 import QuebecLaw.Watercourses.Provisions065To128
 import QuebecLaw.NaturalHeritage.Schedules
 import QuebecLaw.ThreatenedSpecies.Schedules
+import QuebecLaw.ThreatenedSpecies.Provisions001To036
+import QuebecLaw.ThreatenedSpecies.Provisions037To071
