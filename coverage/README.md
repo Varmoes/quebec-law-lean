@@ -54,6 +54,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Insurers Act](insurers/README.md)
 - [Act respecting financial services cooperatives](financial-cooperatives/README.md)
 - [Trust Companies and Savings Companies Act](trust-companies/README.md)
+- [Real Estate Brokerage Act](real-estate-brokerage/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -106,7 +107,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Insurers Act | 577 | 5 | 571 |
 | Act respecting financial services cooperatives | 955 | 83 | 799 |
 | Trust Companies and Savings Companies Act | 329 | 3 | 326 |
-| **Total** | **18,150** | **1,513** | **14,935** |
+| Real Estate Brokerage Act | 207 | 0 | 0 |
+| **Total** | **18,357** | **1,513** | **14,935** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

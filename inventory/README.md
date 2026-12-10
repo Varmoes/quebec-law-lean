@@ -408,3 +408,16 @@ cmp /tmp/s-29.02-articles.csv inventory/2026-12-08/s-29.02-articles.csv
 
 See the [trust companies coverage wiki](../coverage/trust-companies/README.md)
 for modeled scope and remaining work.
+
+## Real Estate Brokerage Act section inventory
+
+The [bilingual section index](2026-12-08/c-73.2-articles.csv) records all 207
+numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-73.2 > /tmp/c-73.2-articles.csv
+cmp /tmp/c-73.2-articles.csv inventory/2026-12-08/c-73.2-articles.csv
+```
+
+See the [real estate brokerage coverage wiki](../coverage/real-estate-brokerage/README.md)
+for modeled scope, archive dispositions and the regulation inventory.
