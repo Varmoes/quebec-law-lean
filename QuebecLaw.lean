@@ -1876,3 +1876,4 @@ import QuebecLaw.HydroQuebec.Provisions133To174
 import QuebecLaw.ElectricPowerExport.Provisions001To012
 import QuebecLaw.HydroDomesticAssistance.Provisions001To006
 import QuebecLaw.ElectricPowerArchive.UtilitySchedules
+import QuebecLaw.EnergyEfficiencyProducts.Provisions001To073
