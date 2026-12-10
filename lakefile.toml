@@ -1588,4 +1588,7 @@ roots = [
   "QuebecLaw.PublicTransitAuthorities.Provisions286To344Examples",
   "QuebecLaw.MetropolitanTransportAuthority.RemDuesSchedulesExamples",
   "QuebecLaw.MetropolitanTransportAuthority.RemDuesExamples",
+  "QuebecLaw.MetropolitanTransportAuthority.Provisions001To052Examples",
+  "QuebecLaw.MetropolitanTransportAuthority.Provisions053To104Examples",
+  "QuebecLaw.MetropolitanTransportAuthority.Provisions105To155Examples",
 ]
