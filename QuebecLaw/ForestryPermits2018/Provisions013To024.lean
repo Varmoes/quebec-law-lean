@@ -88,13 +88,18 @@ def materialDisposalDutySatisfied (context : OriginalEditionContext)
     (wornAndUnusedMaterialRecovered disposedSoBushRemainsClean : Prop) : Prop :=
   context.applies ∧ wornAndUnusedMaterialRecovered ∧ disposedSoBushRemainsClean
 
-/-- M.O. 2018-006, s. 24(1)–(3). Diameter is recorded in whole
+/-- M.O. 2018-006, s. 24(1)–(3) and the temporary reading in s. 58. Diameter is recorded in whole
     millimetres at the legally specified point. The date and yearly
     tapping facts must already be verified. -/
 def mapleTappingQuantityCompliant (context : OriginalEditionContext)
     (withinJanuaryThroughApril soleAnnualTapping : Prop)
     (diameterMm tapholes : Nat) : Prop :=
   context.applies ∧ withinJanuaryThroughApril ∧ soleAnnualTapping ∧
-    231 ≤ diameterMm ∧ tapholes ≤ (if diameterMm < 391 then 1 else 2)
+    if context.date ≤ 20221231 then
+      191 ≤ diameterMm ∧
+        tapholes ≤ (if diameterMm < 391 then 1 else if diameterMm < 591 then 2
+          else if diameterMm < 791 then 3 else 4)
+    else
+      231 ≤ diameterMm ∧ tapholes ≤ (if diameterMm < 391 then 1 else 2)
 
 end QuebecLaw.ForestryPermits2018.Provisions013To024

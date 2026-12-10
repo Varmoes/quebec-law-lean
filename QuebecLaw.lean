@@ -1792,3 +1792,5 @@ import QuebecLaw.ForestryPermits2018.Provisions001To012
 import QuebecLaw.ForestryPermits2018.Provisions013To024
 import QuebecLaw.ForestryPermits2018.Provisions025To036
 import QuebecLaw.ForestryPermits2018.Schedules
+import QuebecLaw.ForestryPermits2018.Provisions037To048
+import QuebecLaw.ForestryPermits2018.Provisions049To060

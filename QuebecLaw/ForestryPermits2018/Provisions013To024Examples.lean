@@ -23,13 +23,22 @@ example : annualBushDues applicable (3 / 2) 80 120 := by
 example : ¬ infrastructureUseCompliant applicable True True True False := by
   simp [infrastructureUseCompliant]
 
-example : ¬ mapleTappingQuantityCompliant applicable True True 230 1 := by
+example : ¬ mapleTappingQuantityCompliant ⟨20230101, True⟩ True True 230 1 := by
   simp [mapleTappingQuantityCompliant, applicable, OriginalEditionContext.applies]
 
-example : ¬ mapleTappingQuantityCompliant applicable True True 390 2 := by
+example : ¬ mapleTappingQuantityCompliant ⟨20230101, True⟩ True True 390 2 := by
   simp [mapleTappingQuantityCompliant, applicable, OriginalEditionContext.applies]
 
-example : mapleTappingQuantityCompliant applicable True True 391 2 := by
+example : mapleTappingQuantityCompliant ⟨20230101, True⟩ True True 391 2 := by
   simp [mapleTappingQuantityCompliant, applicable, OriginalEditionContext.applies]
+
+example : mapleTappingQuantityCompliant ⟨20221231, True⟩ True True 191 1 := by
+  simp [mapleTappingQuantityCompliant, OriginalEditionContext.applies]
+
+example : mapleTappingQuantityCompliant ⟨20221231, True⟩ True True 791 4 := by
+  simp [mapleTappingQuantityCompliant, OriginalEditionContext.applies]
+
+example : ¬ mapleTappingQuantityCompliant ⟨20230101, True⟩ True True 791 4 := by
+  simp [mapleTappingQuantityCompliant, OriginalEditionContext.applies]
 
 end QuebecLaw.ForestryPermits2018.Provisions013To024
