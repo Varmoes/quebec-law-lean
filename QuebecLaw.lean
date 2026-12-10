@@ -2147,3 +2147,4 @@ import QuebecLaw.Referendum.Appendix2SupplementCountAndExpenses
 import QuebecLaw.Referendum.Appendix2SupplementFinanceAndAdministration
 import QuebecLaw.Referendum.Appendix2SupplementPenaltiesAndProcedure
 import QuebecLaw.HistoricalProvincialElections.Schedules
+import QuebecLaw.HistoricalProvincialElections.Provisions001To068
