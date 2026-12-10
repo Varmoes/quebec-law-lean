@@ -551,3 +551,12 @@ The [bilingual section index](2026-12-08/g-1.04-articles.csv) lists all 102 numb
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument G-1.04 > /tmp/g-1.04-articles.csv
 cmp /tmp/g-1.04-articles.csv inventory/2026-12-08/g-1.04-articles.csv
 ```
+
+## James Bay and New Québec hunting and fishing rights section inventory
+
+The [bilingual section index](2026-12-08/d-13.1-articles.csv) lists all 157 numbered entries in XML order with publisher IDs, dates and links. See the [coverage wiki](../coverage/james-bay-harvest-rights/README.md) for the related agreements, schedules and renewal provisions.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-13.1 > /tmp/d-13.1-articles.csv
+cmp /tmp/d-13.1-articles.csv inventory/2026-12-08/d-13.1-articles.csv
+```
