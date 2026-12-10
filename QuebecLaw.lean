@@ -2374,3 +2374,4 @@ import QuebecLaw.HealthSystemGovernance.Schedules
 import QuebecLaw.HealthSystemGovernance.TransitionRegulation
 import QuebecLaw.HealthSystemGovernance.Provisions001To100
 import QuebecLaw.HealthSystemGovernance.Provisions835To1112
+import QuebecLaw.HealthSystemGovernance.Provisions557To695

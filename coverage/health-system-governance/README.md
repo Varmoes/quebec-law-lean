@@ -9,6 +9,7 @@ The [transition regulation](transition-regulation.md) accounts for all five arch
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–100](positions-001-100.md) | 100 | 91 | 0 | 9 |
+| [557–695](positions-557-695.md) | 139 | 136 | 0 | 3 |
 | [835–1112](positions-835-1112.md) | 278 | 27 | 2 | 249 |
 | [1113–1390](positions-1113-1390.md) | 278 | 0 | 1 | 277 |
-| **Reviewed total** | **656 / 1,666** | **118** | **3** | **535** |
+| **Reviewed total** | **795 / 1,666** | **254** | **3** | **538** |
