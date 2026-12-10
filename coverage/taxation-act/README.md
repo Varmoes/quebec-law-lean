@@ -3,3 +3,8 @@
 [Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/i-3-articles.csv) · [Repeal schedules](../tax-statutory-schedules.md)
 
 Both archived XML editions carry the publisher date January 1, 2026. The publisher status lists give code J and an update date of October 15, 2026. The catalogue labels the Act repealed. Confirm operative provisions and commencement independently when applying the models. The paired inventory records 8,778 numbered entries in archive order.
+
+| Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [1–90](positions-001-090.md) | 90 | 85 | 5 | 0 |
+| **Reviewed total** | **90 / 8,778** | **85** | **5** | **0** |

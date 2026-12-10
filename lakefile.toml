@@ -2278,4 +2278,5 @@ roots = [
   "QuebecLaw.TaxAdministration.InternationalExemptionSchedulesExamples",
   "QuebecLaw.TaxationApplication.Provisions001To067Examples",
   "QuebecLaw.TaxationApplication.Provisions068To134Examples",
+  "QuebecLaw.TaxationAct.Provisions001To090Examples",
 ]

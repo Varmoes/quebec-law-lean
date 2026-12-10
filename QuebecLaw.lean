@@ -2293,3 +2293,4 @@ import QuebecLaw.TaxAdministration.InternationalExemptions
 import QuebecLaw.TaxAdministration.InternationalExemptionSchedules
 import QuebecLaw.TaxationApplication.Provisions001To067
 import QuebecLaw.TaxationApplication.Provisions068To134
+import QuebecLaw.TaxationAct.Provisions001To090
