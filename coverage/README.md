@@ -1137,8 +1137,8 @@ The [2022–2023 local needs financing regulation](public-education/local-needs-
 
 The [National Student Ombudsman Act register](national-student-ombudsman/README.md) accounts for 103 of 103 numbered entries.
 
-The [Ombudsman Act commencement order](national-student-ombudsman/commencement-2023.md) has two checked partial models for its two date assignments.
+The [Ombudsman Act commencement register](national-student-ombudsman/commencement-2023.md) has five checked partial models for the original Act’s commencement exceptions and the two commencement orders.
 
-The project has **41,796** partial models in total.
+The project has **41,799** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

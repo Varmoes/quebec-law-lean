@@ -8,7 +8,7 @@ The [school complaint regulation register](../public-education/school-complaint-
 
 The [enacting formula](preamble.md) is transcribed in both languages. The XML preamble contains no recitals.
 
-The [commencement register](commencement-2023.md) records the April 1 and August 28 assignments in O.C. 621-2023, including the separately commenced paragraphs.
+The [commencement register](commencement-2023.md) records the original Act’s two commencement exceptions and the date assignments in O.C. 1307-2022 and O.C. 621-2023, including the separately commenced paragraphs.
 
 | Topic | Numbered entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
