@@ -1756,4 +1756,6 @@ roots = [
   "QuebecLaw.HistoricalForestAct.Provisions071To140Examples",
   "QuebecLaw.HistoricalForestAct.Provisions141To210Examples",
   "QuebecLaw.HistoricalForestAct.Provisions211To280Examples",
+  "QuebecLaw.HistoricalForestAct.Provisions281To350Examples",
+  "QuebecLaw.HistoricalForestAct.Provisions351To420Examples",
 ]

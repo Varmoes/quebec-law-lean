@@ -162,7 +162,7 @@
 | Act respecting the Conseil de la conservation et de l’environnement | Indexed | The [coverage wiki](historical-conservation-council/README.md) links the bilingual inventory of 29 numbered entries. Modeling and applicability remain open. |
 | Parks Act | Indexed | The [coverage wiki](parks-act/README.md) links the bilingual inventory of 34 numbered entries. Modeling and applicability remain open. |
 | Wild-life Conservation Act | Indexed | The [coverage wiki](historical-wildlife-conservation/README.md) links the bilingual inventory of 96 numbered entries. Modeling and applicability remain open. |
-| Forest Act | Partial Lean models | The [coverage wiki](historical-forest-act/README.md) records 280 of 563 numbered entries and both schedules. Historical applicability remains open. |
+| Forest Act | Partial Lean models | The [coverage wiki](historical-forest-act/README.md) records 420 of 563 numbered entries and both schedules. Historical applicability remains open. |
 | Act respecting the forestry fund | Partial Lean models | The [coverage wiki](historical-forestry-fund/README.md) accounts for all 10 numbered sections. Applicable versions remain open. |
 | Act to establish the Northern Plan Fund | Partial Lean models | The [coverage wiki](northern-plan-fund/README.md) accounts for all 28 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |

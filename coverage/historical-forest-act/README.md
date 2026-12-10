@@ -16,4 +16,6 @@ The [schedule register](schedules.md) records two checked partial models.
 | [Historical management units, agreements and plans](positions-071-140.md), positions 71–140 | 70 | 58 | 7 | 5 |
 | [Historical forest management agreements, dues and permits](positions-141-210.md), positions 141–210 | 70 | 57 | 13 | 0 |
 | [Historical forest permits, Cree–Québec governance and reserves](positions-211-280.md), positions 211–280 | 70 | 60 | 10 | 0 |
-| **Total** | **280 / 563** | **241** | **34** | **5** |
+| [Historical forest management contracts and regional agencies](positions-281-350.md), positions 281–350 | 70 | 61 | 8 | 1 |
+| [Historical forest agency funding, protection and plant oversight](positions-351-420.md), positions 351–420 | 70 | 70 | 0 | 0 |
+| **Total** | **420 / 563** | **372** | **42** | **6** |

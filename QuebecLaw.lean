@@ -1771,3 +1771,5 @@ import QuebecLaw.HistoricalForestAct.Provisions001To070
 import QuebecLaw.HistoricalForestAct.Provisions071To140
 import QuebecLaw.HistoricalForestAct.Provisions141To210
 import QuebecLaw.HistoricalForestAct.Provisions211To280
+import QuebecLaw.HistoricalForestAct.Provisions281To350
+import QuebecLaw.HistoricalForestAct.Provisions351To420
