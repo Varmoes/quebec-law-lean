@@ -173,6 +173,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Mining Towns Act](historical-mining-towns/README.md)
 - [Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries](historical-mine-disease-indemnities/README.md)
 - [Act respecting mineral exploration partnerships](historical-mineral-exploration-partnerships/README.md)
+- [Act respecting natural gas storage and natural gas and oil pipelines](natural-gas-storage-and-pipelines/README.md)
+- [Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine](petroleum-exploration-cessation/README.md)
+- [Petroleum Products Act](petroleum-products/README.md)
+- [Petroleum Products Trade Act](historical-petroleum-products-trade/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -366,7 +370,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Mining Towns Act | 16 | 2 | 13 |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 16 |
 | Act respecting mineral exploration partnerships | 26 | 0 | 25 |
-| **Total** | **40,864** | **5,554** | **30,101** |
+| Act respecting natural gas storage and natural gas and oil pipelines | 301 | 0 | 0 |
+| Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | 78 | 0 | 0 |
+| Petroleum Products Act | 118 | 0 | 0 |
+| Petroleum Products Trade Act | 45 | 0 | 0 |
+| **Total** | **41,406** | **5,554** | **30,101** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

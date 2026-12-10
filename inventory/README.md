@@ -1452,3 +1452,33 @@ The [I-0.4, r. 1 bilingual index](2026-12-08/i-0.4-r.1-articles.csv) records fiv
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument I-0.4,R.1 --chapter-only > /tmp/i-0.4-r.1-articles.csv
 cmp /tmp/i-0.4-r.1-articles.csv inventory/2026-12-08/i-0.4-r.1-articles.csv
 ```
+
+## Petroleum products, cessation, storage and pipelines
+
+The [S-34.1 bilingual index](2026-12-08/s-34.1-articles.csv) records 301 numbered entries. The [chapter wiki](../coverage/natural-gas-storage-and-pipelines/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-34.1 --chapter-only > /tmp/s-34.1-articles.csv
+cmp /tmp/s-34.1-articles.csv inventory/2026-12-08/s-34.1-articles.csv
+```
+
+The [R-1.01 bilingual index](2026-12-08/r-1.01-articles.csv) records 78 numbered entries. The [chapter wiki](../coverage/petroleum-exploration-cessation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-1.01 --chapter-only > /tmp/r-1.01-articles.csv
+cmp /tmp/r-1.01-articles.csv inventory/2026-12-08/r-1.01-articles.csv
+```
+
+The [P-30.01 bilingual index](2026-12-08/p-30.01-articles.csv) records 118 numbered entries. The [chapter wiki](../coverage/petroleum-products/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-30.01 --chapter-only > /tmp/p-30.01-articles.csv
+cmp /tmp/p-30.01-articles.csv inventory/2026-12-08/p-30.01-articles.csv
+```
+
+The [C-31 bilingual index](2026-12-08/c-31-articles.csv) records 45 numbered entries. The [chapter wiki](../coverage/historical-petroleum-products-trade/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-31 --chapter-only > /tmp/c-31-articles.csv
+cmp /tmp/c-31-articles.csv inventory/2026-12-08/c-31-articles.csv
+```
