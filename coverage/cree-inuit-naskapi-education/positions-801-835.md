@@ -1,0 +1,49 @@
+# Naskapi school and education committee
+
+[Cree, Inuit and Naskapi education coverage](README.md)
+
+Raw numbered chapter positions 801–835 in both April 1, 2026 XML editions cover sections 687–721. Thirty-three sections have partial models. Section 720 is repealed, and section 721 ceased to have effect on July 1, 2008. Dates in the table are publisher metadata.
+
+[Lean models](../../QuebecLaw/CreeInuitNaskapiEducation/Provisions801To835.lean) · [Checked examples](../../QuebecLaw/CreeInuitNaskapiEducation/Provisions801To835Examples.lean)
+
+The model leaves applicability of the archived rules to the specific board, position and facts as an explicit input. Independent legal review remains pending. Section 696 has different French and English provision dates. Each model uses a rule reflected in both editions, and the remaining work includes review of version differences for that section.
+
+| Provision | Status and modeled scope | Publisher date FR / EN | XML ID FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| I-14, s. 687 | Partial Lean model. Minister takes measures to provide education in the Naskapi school or another school for resident children whose parents are not beneficiaries. `educationMeasuresForOtherResidentChildren`. | `19990401` / `19990401` | `204652` / `203790` | Establishment duty and measures in individual cases. |
+| I-14, s. 688 | Partial Lean model. Government may designate a different school board to assume Naskapi school administration responsibilities. `alternateBoardMayAdminister`. | `19990401` / `19990401` | `204653` / `203791` | Identify the applicable board and any designation instrument. |
+| I-14, s. 689 | Partial Lean model. This Part governs the responsible board's relevant functions. `partAppliesToBoardFunctions`. | `19990401` / `19990401` | `204654` / `203792` | Classify board act and beneficiary status. |
+| I-14, s. 690 | Partial Lean model. This Part prevails where a generally applicable law is inconsistent. `partPrevailsOverGeneralLaw`. | `19991022` / `19991022` | `204655` / `203793` | Resolve specific conflicts and oath authority. |
+| I-14, s. 691 | Partial Lean model. Statutory French name and authorized Naskapi and English names. `committeeDesignation`. | `19990401` / `19990401` | `204656` / `203794` | Legal consequences of establishment and naming in specific documents. |
+| I-14, s. 692 | Partial Lean model. Five members, four elected and one appointed by the Naskapi party. `committeeComposition`. | `19990401` / `19990401` | `204657` / `203795` | Verify roster and entry to office. |
+| I-14, s. 693 | Partial Lean model. Shared age, residence, capacity and beneficiary qualifications for voting and office. `qualifiedVoterOrMember`. | `19990401` / `19990401` | `204658` / `203796` | Prove residence, age and beneficiary status under applicable rules. |
+| I-14, s. 694 | Partial Lean model. Ordinary two-year term and one-year first-term exception. `committeeMemberTerm`. | `19990401` / `19990401` | `204659` / `203797` | Two first members drawn by lot at first meeting. |
+| I-14, s. 695 | Partial Lean model. Loss of qualification creates a vacancy to fill for remainder of term. `qualificationLossCreatesVacancy`. | `19990401` / `19990401` | `204660` / `203798` | Establish loss and residual term. |
+| I-14, s. 696 | Partial Lean model. Ministerial fallback authority beyond committee's 60-day replacement period for an elected vacancy. `electedVacancyMinisterMayAppoint`. | `19990401` / `19991022` | `204661` / `203799` | Verify office remains vacant and model Naskapi party appointments separately. |
+| I-14, s. 697 | Partial Lean model. Naskapi customs and usages and Naskapi party supervision for committee elections. `electionProcess`. | `19990401` / `19990401` | `204662` / `203800` | Evidence of local custom and date of first election. |
+| I-14, s. 698 | Partial Lean model. Committee appoints coordinator with ministerial approval of professional qualifications. `coordinatorAppointment`. | `19990401` / `19990401` | `204663` / `203801` | Qualifications and appointment process. |
+| I-14, s. 699 | Partial Lean model. Coordinator holds principal role. `coordinatorIsPrincipal`. | `19990401` / `19990401` | `204664` / `203802` | Verify coordinator appointment. |
+| I-14, s. 700 | Partial Lean model. Coordinator holds secretary and administrative officer roles. `coordinatorCommitteeRoles`. | `20050617` / `20050617` | `204665` / `203803` | Implementation, accountability and liaison duties. |
+| I-14, s. 701 | Partial Lean model. Committee chair entitled to sit on school board parents' committee. `committeeChairCanSit`. | `19990401` / `19990401` | `204666` / `203804` | School committee consultation functions. |
+| I-14, s. 702 | Partial Lean model. Budget constraint and written ministerial approval for instruction beyond Secondary II. `secondaryLevelGate`. | `19990401` / `19990401` | `204667` / `203805` | Other committee powers and independent §706 approval. |
+| I-14, s. 703 | Partial Lean model. Approval and school board consultation gate for additional committee powers. `additionalCommitteePower`. | `19990401` / `19990401` | `204668` / `203806` | Specify substantive scope of paragraphs a–d. |
+| I-14, s. 704 | Partial Lean model. Budget, location, local-authority proposal and ministerial acceptability for school site. `schoolSiteCriteria`. | `19990401` / `19990401` | `204669` / `203807` | Land allocation price, planning participation and approvals. |
+| I-14, s. 705 | Partial Lean model. Both permanent-residence and population determinations required before construction. `constructionPreconditions`. | `19990401` / `19990401` | `204670` / `203808` | Verify Agreement §20 and population evidence. |
+| I-14, s. 706 | Partial Lean model. Budget approval and §702(c) conditions for secondary programs serving children of resident beneficiaries. `secondaryProgramPrerequisites`. | `19990401` / `19990401` | `204671` / `203809` | Kindergarten, elementary and pre-kindergarten requirements. |
+| I-14, s. 707 | Partial Lean model. Need and Ministry policy for special adult courses or remedial programs for children. `specialCourseOrRemedialProgram`. | `20050617` / `20050617` | `204672` / `203810` | Verify enrollment, residence and prior schooling as applicable. |
+| I-14, s. 708 | Partial Lean model. Ministerial authority to allow qualifying exception to standard teacher credentials. `ministerMayAuthorizeTeacherException`. | `20050617` / `20050617` | `204673` / `203811` | Verify availability, credentials and authorization. |
+| I-14, s. 709 | Partial Lean model. Committee consultation before the Minister makes training available. `teacherTrainingConsultation`. | `19990401` / `19990401` | `204674` / `203812` | Training beneficiaries, qualification and location preference. |
+| I-14, s. 710 | Partial Lean model. Textual rule for Naskapi and other community instruction languages used January 31, 1978. `historicalInstructionLanguage`. | `19990401` / `19990401` | `204675` / `203813` | C-11 §88, ascertain actual languages, French objective and introduction schedule. |
+| I-14, s. 711 | Partial Lean model. Discretionary school attendance exemption after committee certification of family support. `committeeMayExemptAttendance`. | `19990401` / `19990401` | `204676` / `203814` | Scope, duration and exemption conditions. |
+| I-14, s. 712 | Partial Lean model. Exemption from moral or religious instruction on parents' conscience-based request. `conscienceBasedInstructionExemption`. | `20000701` / `20000701` | `204677` / `203815` | Underlying instruction entitlement and application to particular facts. |
+| I-14, s. 713 | Partial Lean model. Committee prepares annual budget and submits it for approval before incorporation. `budgetSubmissionBeforeIncorporation`. | `20050617` / `20050617` | `204678` / `203816` | Mandatory expense categories and ministerial decision. |
+| I-14, s. 714 | Partial Lean model. Residence for qualifying coordinator and teachers recruited outside Schefferville area. `residenceMustBeProvided`. | `19990401` / `19990401` | `204679` / `203817` | Rental standards and amounts. |
+| I-14, s. 715 | Partial Lean model. Continue services and programs under Agreement subsections 11.20 and 11.20A. `legacyProgramsContinue`. | `19990401` / `19990401` | `204680` / `203818` | Verify substantive agreement and actual programs. |
+| I-14, s. 716 | Partial Lean model. Operating and capital budgets plus school construction capital funded under Agreement subsection 11.24. `agreementFunding`. | `19990401` / `19990401` | `204681` / `203819` | Funding formula and implementation of Agreement. |
+| I-14, s. 717 | Partial Lean model. Default ten clear days before event for notice receipt by committee. `schoolNoticeTiming`. | `19990401` / `19990401` | `204682` / `203820` | Copies of all school notices, posting and contrary rules. |
+| I-14, s. 718 | Partial Lean model. School board cannot levy taxes within Category IA-N. `taxLevyProhibited`. | `19990401` / `19990401` | `204683` / `203821` | Verify territory and tax character. |
+| I-14, s. 719 | Partial Lean model. Agreement provisional measures until §§687–703 and 706–718 commence. `provisionalAgreementMeasures`. | `19990401` / `19990401` | `204684` / `203822` | Verify actual commencement and Agreement subsections 11.6, 11.11, 11.12 and final paragraph of 11.24. |
+| I-14, s. 720 | Repealed in both editions. | `20080701` / `20080701` | `204685` / `203823` | Verify earlier operative text if needed. |
+| I-14, s. 721 | Ceased to have effect on July 1, 2008 in both editions. | `20080701` / `20080701` | `204686` / `203824` | Verify former operative text and any savings provisions if needed. |
+
+[Official French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-14) · [Official English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-14)
