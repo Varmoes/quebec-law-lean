@@ -1877,3 +1877,5 @@ import QuebecLaw.ElectricPowerExport.Provisions001To012
 import QuebecLaw.HydroDomesticAssistance.Provisions001To006
 import QuebecLaw.ElectricPowerArchive.UtilitySchedules
 import QuebecLaw.EnergyEfficiencyProducts.Provisions001To073
+import QuebecLaw.ElectricAndGasPayment.Provisions001To027
+import QuebecLaw.ElectricAndGasPayment.Schedules
