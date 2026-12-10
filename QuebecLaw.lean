@@ -1665,3 +1665,6 @@ import QuebecLaw.RoadsAct.Schedules
 import QuebecLaw.OffHighwayVehicles.Provisions001To051
 import QuebecLaw.OffHighwayVehicles.Provisions052To102
 import QuebecLaw.OffHighwayVehicles.Provisions103To152
+import QuebecLaw.HistoricalOffHighwayVehicles.Provisions001To056
+import QuebecLaw.HistoricalOffHighwayVehicles.Provisions057To112
+import QuebecLaw.HistoricalOffHighwayVehicles.Provisions113To166

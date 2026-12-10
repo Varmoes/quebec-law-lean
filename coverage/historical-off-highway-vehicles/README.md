@@ -9,3 +9,10 @@ Both publisher status lists record replacement on December 30, 2020. The [succes
 The [repeal schedule](schedules.md) has a checked partial historical model.
 
 The [snowmobile regulation](snowmobile-regulation.md) and [trail signs regulation](trail-signs-regulation.md) have separate bilingual registers. Ten numbered trail sign entries have checked partial Lean models.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Historical off-highway vehicle equipment, trails and passengers](positions-001-056.md), positions 1–56 | 56 | 52 | 0 | 4 |
+| [Historical off-highway operation, enforcement and dispute resolution](positions-057-112.md), positions 57–112 | 56 | 56 | 0 | 0 |
+| [Historical offences and transitional rules](positions-113-166.md), positions 113–166 | 54 | 35 | 1 | 18 |
+| **Total** | **166 / 166** | **143** | **1** | **22** |

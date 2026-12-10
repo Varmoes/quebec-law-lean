@@ -1650,4 +1650,7 @@ roots = [
   "QuebecLaw.OffHighwayVehicles.Provisions001To051Examples",
   "QuebecLaw.OffHighwayVehicles.Provisions052To102Examples",
   "QuebecLaw.OffHighwayVehicles.Provisions103To152Examples",
+  "QuebecLaw.HistoricalOffHighwayVehicles.Provisions001To056Examples",
+  "QuebecLaw.HistoricalOffHighwayVehicles.Provisions057To112Examples",
+  "QuebecLaw.HistoricalOffHighwayVehicles.Provisions113To166Examples",
 ]
