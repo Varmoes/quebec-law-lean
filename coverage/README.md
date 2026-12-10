@@ -217,10 +217,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to enable municipalities to tax certain educational establishments | 7 | 0 | 7 |
 | Act to enable municipalities to tax hospital centres and reception centres | 7 | 0 | 7 |
 | Act respecting municipal contribution to the construction of roads | 3 | 1 | 1 |
-| Act respecting municipal contribution to railway crossing protection | 3 | 0 | 0 |
+| Act respecting municipal contribution to railway crossing protection | 3 | 0 | 2 |
 | Act respecting municipal and school tax payment | 2 | 0 | 2 |
 | Act respecting municipal and intermunicipal transit authorities | 149 | 0 | 0 |
-| **Total** | **31,984** | **4,524** | **24,237** |
+| **Total** | **31,984** | **4,524** | **24,239** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -470,6 +470,8 @@ The [Act to enable municipalities to tax hospital centres and reception centres 
 
 The [Act respecting municipal contribution to the construction of roads register](municipal-road-contributions/README.md) accounts for all 3 numbered sections.
 
-The project has **29,446** partial models in total.
+The [Act respecting municipal contribution to railway crossing protection register](municipal-railway-crossings/README.md) accounts for all 3 numbered sections.
+
+The project has **29,449** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

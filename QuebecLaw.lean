@@ -1583,3 +1583,5 @@ import QuebecLaw.MunicipalEducationTaxes.Provisions001To007
 import QuebecLaw.MunicipalHospitalTaxes.Provisions001To007
 import QuebecLaw.MunicipalRoadContributions.Provisions001To003
 import QuebecLaw.MunicipalRoadContributions.Schedules
+import QuebecLaw.MunicipalRailwayCrossings.Provisions001To003
+import QuebecLaw.MunicipalRailwayCrossings.Schedules
