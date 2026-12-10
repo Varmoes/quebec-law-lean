@@ -147,8 +147,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the lands in the domain of the State | 129 | 7 | 98 |
 | Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 17 | 84 |
 | Municipal Powers Act | 314 | 9 | 186 |
-| Act respecting contracting by municipal bodies | 266 | 0 | 0 |
-| **Total** | **24,061** | **2,408** | **19,196** |
+| Act respecting contracting by municipal bodies | 266 | 0 | 133 |
+| **Total** | **24,061** | **2,408** | **19,329** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -318,6 +318,8 @@ The [Municipal Powers Act register](municipal-powers/README.md) accounts for 314
 
 The [2026 municipal contracting commencement order](municipal-contracts/commencement-2026.md) has one checked partial model.
 
-The project has **24,227** partial models in total.
+The [municipal contracting Act register](municipal-contracts/README.md) accounts for all 266 numbered entries, including 14 additional guarded partial models for deferred sections. The [legacy construction contracts regulation](municipal-contracts/legacy-construction-regulation.md) adds 11 checked partial models.
+
+The project has **24,385** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

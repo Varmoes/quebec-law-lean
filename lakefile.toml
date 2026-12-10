@@ -1355,4 +1355,10 @@ roots = [
   "QuebecLaw.MunicipalPowers.Provisions176To210Examples",
   "QuebecLaw.MunicipalPowers.Provisions281To314Examples",
   "QuebecLaw.MunicipalContracts.Commencement2026Examples",
+  "QuebecLaw.MunicipalContracts.Provisions001To045Examples",
+  "QuebecLaw.MunicipalContracts.Provisions046To090Examples",
+  "QuebecLaw.MunicipalContracts.Provisions091To135Examples",
+  "QuebecLaw.MunicipalContracts.Provisions136To180Examples",
+  "QuebecLaw.MunicipalContracts.Provisions226To266Examples",
+  "QuebecLaw.MunicipalContracts.LegacyConstructionRegulationExamples",
 ]
