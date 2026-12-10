@@ -129,8 +129,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the land regime in the James Bay and New Québec territories | 279 | 0 | 277 |
 | Act respecting Cree, Inuit and Naskapi Native persons | 67 | 4 | 61 |
 | Act respecting the Cree Nation Government | 145 | 11 | 132 |
-| Act establishing the Eeyou Istchee James Bay Regional Government | 102 | 0 | 0 |
-| **Total** | **22,401** | **2,326** | **17,995** |
+| Act establishing the Eeyou Istchee James Bay Regional Government | 102 | 0 | 55 |
+| **Total** | **22,401** | **2,326** | **18,050** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -270,6 +270,8 @@ The [beneficiaries register](james-bay-beneficiaries/README.md) accounts for all
 
 The [Cree Nation Government register](cree-nation-government/README.md) accounts for all 145 numbered entries and includes checked partial models for both schedules.
 
-The project has **22,895** partial models in total.
+The [Eeyou Istchee James Bay Regional Government register](eeyou-istchee-james-bay/README.md) accounts for all 102 entries, including 43 integrated amendments and four omissions.
+
+The project has **22,950** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

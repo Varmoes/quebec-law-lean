@@ -1308,3 +1308,6 @@ import QuebecLaw.CreeNationGovernment.Provisions038To074
 import QuebecLaw.CreeNationGovernment.Provisions075To111
 import QuebecLaw.CreeNationGovernment.Provisions112To145
 import QuebecLaw.CreeNationGovernment.Schedules
+import QuebecLaw.EeyouIstcheeJamesBay.Provisions001To026
+import QuebecLaw.EeyouIstcheeJamesBay.Provisions027To052
+import QuebecLaw.EeyouIstcheeJamesBay.Provisions079To102

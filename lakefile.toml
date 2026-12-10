@@ -1293,4 +1293,7 @@ roots = [
   "QuebecLaw.CreeNationGovernment.Provisions075To111Examples",
   "QuebecLaw.CreeNationGovernment.Provisions112To145Examples",
   "QuebecLaw.CreeNationGovernment.SchedulesExamples",
+  "QuebecLaw.EeyouIstcheeJamesBay.Provisions001To026Examples",
+  "QuebecLaw.EeyouIstcheeJamesBay.Provisions027To052Examples",
+  "QuebecLaw.EeyouIstcheeJamesBay.Provisions079To102Examples",
 ]
