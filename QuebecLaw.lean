@@ -1010,3 +1010,5 @@ import QuebecLaw.FinancialSector.AuthoritySuccessionAndEmployment
 import QuebecLaw.FinancialSector.FinalTransitions
 import QuebecLaw.FinancialSector.TribunalMemberEthics
 import QuebecLaw.FinancialSector.OriginalTribunalTariff
+import QuebecLaw.FinancialSector.TribunalMemberRecruitment
+import QuebecLaw.FinancialSector.TribunalRecruitmentAndRenewalProcedure
