@@ -840,6 +840,8 @@ The [Act respecting the exportation of electric power register](electric-power-e
 
 The [Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec register](hydro-domestic-assistance/README.md) accounts for all 6 numbered sections.
 
-The project has **37,524** partial models in total.
+The [utility and energy conservation schedule register](electric-power-archive/utility-schedules.md) records six checked partial schedule models.
+
+The project has **37,530** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

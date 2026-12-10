@@ -1860,4 +1860,5 @@ roots = [
   "QuebecLaw.HydroQuebec.Provisions133To174Examples",
   "QuebecLaw.ElectricPowerExport.Provisions001To012Examples",
   "QuebecLaw.HydroDomesticAssistance.Provisions001To006Examples",
+  "QuebecLaw.ElectricPowerArchive.UtilitySchedulesExamples",
 ]
