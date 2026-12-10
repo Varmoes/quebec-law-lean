@@ -492,8 +492,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to ensure the occupancy and vitality of territories | 26 | 1 | 21 |
 | Act respecting the Ministère de la Métropole | 31 | 0 | 20 |
 | Act respecting the Ministère du Développement économique, de l’Innovation et de l’Exportation | 200 | 51 | 19 |
-| Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie | 221 | 0 | 0 |
-| **Total** | **45,499** | **6,369** | **33,392** |
+| Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie | 221 | 44 | 52 |
+| **Total** | **45,499** | **6,413** | **33,444** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1079,6 +1079,8 @@ The [historical research fund signature regulation](historical-economic-developm
 
 The [Act respecting the Ministère du Développement économique, de l’Innovation et de l’Exportation register](historical-economic-development-ministry/README.md) accounts for all 200 numbered sections.
 
-The project has **40,175** partial models in total.
+The [Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie register](higher-education-ministry/README.md) accounts for all 221 numbered sections.
+
+The project has **40,227** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

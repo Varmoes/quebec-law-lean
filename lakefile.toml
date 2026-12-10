@@ -1989,4 +1989,9 @@ roots = [
   "QuebecLaw.HistoricalEconomicDevelopmentMinistry.Provisions001To050Examples",
   "QuebecLaw.HistoricalEconomicDevelopmentMinistry.Provisions151To200Examples",
   "QuebecLaw.HistoricalEconomicDevelopmentMinistry.SchedulesExamples",
+  "QuebecLaw.HigherEducationMinistry.Provisions001To037Examples",
+  "QuebecLaw.HigherEducationMinistry.Provisions075To111Examples",
+  "QuebecLaw.HigherEducationMinistry.Provisions112To148Examples",
+  "QuebecLaw.HigherEducationMinistry.Provisions149To185Examples",
+  "QuebecLaw.HigherEducationMinistry.Provisions186To221Examples",
 ]
