@@ -131,8 +131,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting Cree, Inuit and Naskapi Native persons | 67 | 4 | 61 |
 | Act respecting the Cree Nation Government | 145 | 11 | 132 |
 | Act establishing the Eeyou Istchee James Bay Regional Government | 102 | 0 | 55 |
-| Act respecting hunting and fishing rights in the James Bay and New Québec territories | 157 | 0 | 0 |
-| **Total** | **22,558** | **2,326** | **18,050** |
+| Act respecting hunting and fishing rights in the James Bay and New Québec territories | 157 | 1 | 154 |
+| **Total** | **22,558** | **2,327** | **18,204** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -276,6 +276,8 @@ The [Eeyou Istchee James Bay Regional Government register](eeyou-istchee-james-b
 
 The [2025 James Bay hunting and fishing rights renewal](james-bay-harvest-rights/renewal-2025.md) has four checked Gazette clause models.
 
-The project has **22,954** partial models in total.
+The [James Bay and New Québec hunting and fishing rights register](james-bay-harvest-rights/README.md) accounts for 157 numbered provisions and ten schedules.
+
+The project has **23,113** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

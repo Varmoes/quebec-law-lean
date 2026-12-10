@@ -1312,3 +1312,9 @@ import QuebecLaw.EeyouIstcheeJamesBay.Provisions001To026
 import QuebecLaw.EeyouIstcheeJamesBay.Provisions027To052
 import QuebecLaw.EeyouIstcheeJamesBay.Provisions079To102
 import QuebecLaw.JamesBayHarvestRights.Renewal2025
+import QuebecLaw.JamesBayHarvestRights.Provisions001To037
+import QuebecLaw.JamesBayHarvestRights.Provisions038To067
+import QuebecLaw.JamesBayHarvestRights.Provisions068To097
+import QuebecLaw.JamesBayHarvestRights.Provisions098To127
+import QuebecLaw.JamesBayHarvestRights.Provisions128To157
+import QuebecLaw.JamesBayHarvestRights.Schedules

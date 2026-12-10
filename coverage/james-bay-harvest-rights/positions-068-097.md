@@ -1,0 +1,38 @@
+# Outfitting rights, transfers and licence cancellation
+
+[Coverage home](../README.md) · [Lean models](../../QuebecLaw/JamesBayHarvestRights/Provisions068To097.lean) · [Checked examples](../../QuebecLaw/JamesBayHarvestRights/Provisions068To097Examples.lean)
+
+This topic records numbered positions 68–97 of the January 1, 2026 French and English LégisQuébec archive editions of the Act respecting hunting and fishing rights in the James Bay and New Québec territories. The models cover legal classifications, authorization, and procedure. Physical geography, agreement rights and the contents of cross-referenced statutory provisions remain external. Independent legal review remains open. [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/D-13.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/D-13.1)
+
+| Provision | Status | XML dates FR / EN | XML IDs FR / EN | Modeled scope and remaining work |
+| --- | --- | --- | --- | --- |
+| D-13.1, s. 46 | Partially modeled | 1999-04-01 / 1999-04-01 | 197581 / 197413 | Models the historical operation deadline and transfer obligation upon a qualifying request. No-cost conveyance, condition and administration terms remain external. |
+| D-13.1, s. 47 | Partially modeled | 1999-04-01 / 1999-04-01 | 197582 / 197414 | Models Ministerial cancellation grounds for outfitters operating at the 1975 cutoff. The identity, offence and suitability evidence remain external. |
+| D-13.1, s. 48 | Partially modeled | 2026-01-01 / 2026-01-01 | 197583 / 197415 | Models only the latest renewal as the period beginning November 10, 2024 and ending at its fifth anniversary. Both editions record O.C. 1446-2025, (2025) 157 G.O. 2, 6814 in French and 4351 in English. Earlier six-year and three-year renewals are recorded in both XML editions and remain outside Lean. |
+| D-13.1, s. 49 | Partially modeled | 2014-01-01 / 2014-01-01 | 197584 / 197416 | Models the minimum number of eligible non-Indigenous applications within a group of ten left free of exercise. Allocation and Committee oversight remain external. |
+| D-13.1, s. 50 | Partially modeled | 1999-04-01 / 1999-04-01 | 197585 / 197417 | Models the Crees’ exclusive right in the defined Cape Jones area. Exact boundaries and actor classifications are external. |
+| D-13.1, s. 50.1 | Partially modeled | 1999-10-22 / 1999-10-22 | 197586 / 197418 | Models transfers of ownership or effective control and the more-than-four-year equivalent agreement test, including compulsory extensions. The effective-control examples remain external. |
+| D-13.1, s. 50.2 | Partially modeled | 1999-10-22 / 1999-10-22 | 197587 / 197419 | Models ten numbered exemption classes. Exact kinship, corporate relationships, ownership and timing remain external. |
+| D-13.1, s. 50.3 | Partially modeled | 1999-04-01 / 1999-04-01 | 197588 / 197420 | Models the licence-holder application requirement and separate sections 51.3 and 51.4 routes. |
+| D-13.1, s. 51 | Partially modeled | 2014-01-01 / 2014-01-01 | 197589 / 197421 | Models referral and review, the acceptance notice exception for renewal, lapse and mandatory issuance following the prescribed written response unless just cause exists. Exact filing content, substitution and date calculation remain external. |
+| D-13.1, s. 51.1 | Partially modeled | 1999-10-22 / 1999-10-22 | 197590 / 197422 | Models restriction to outfitting assets for both types of mixed transfer. Actual allocation and transfer remain external. |
+| D-13.1, s. 51.2 | Partially modeled | 1999-10-22 / 1999-10-22 | 197591 / 197423 | Models transfer of all partners’ or shareholders’ interests after exercise on a covered partial transfer. Equity verification remains external. |
+| D-13.1, s. 51.3 | Partially modeled | 2016-01-01 / 2016-01-01 | 197592 / 197424 | Models the acquirer’s sixty-day filing and the 110 percent sale-plus-costs amount. Valuation of mixed assets remains external. |
+| D-13.1, s. 51.4 | Partially modeled | 1999-04-01 / 1999-04-01 | 197593 / 197425 | Models the creditor’s sixty-day filing on realization. Actual transfer following exercise remains external. |
+| D-13.1, s. 51.5 | Partially modeled | 2014-01-01 / 2014-01-01 | 197594 / 197426 | Models applicability of the valuation procedure to cases under sections 51.1–51.4. Named parties and calculation remain external. |
+| D-13.1, s. 51.6 | Partially modeled | 2014-01-01 / 2014-01-01 | 197595 / 197427 | Models the cash payment and thirty-day timing absent agreement on sale terms. Exact payment coverage and date calculation remain external. |
+| D-13.1, s. 51.7 | Partially modeled | 1999-04-01 / 1999-04-01 | 197596 / 197428 | Models appointment on request for a specified valuation dispute. Appointment preference, binding effect and equal costs remain external. |
+| D-13.1, s. 51.8 | Partially modeled | 1999-04-01 / 1999-04-01 | 197597 / 197429 | Models the notification trigger based on the Minister’s view of irregularity or false declaration. Contents, filing and entity notice rules remain external. |
+| D-13.1, s. 51.9 | Partially modeled | 1999-04-01 / 1999-04-01 | 197598 / 197430 | Models cancellation power after timed noncompliance and opportunity for the licence holder to be heard. |
+| D-13.1, s. 51.10 | Partially modeled | 2016-01-01 / 2016-01-01 | 197599 / 197431 | Models written and reasoned cancellation sent by registered mail. |
+| D-13.1, s. 51.11 | Partially modeled | 2020-06-05 / 2020-06-05 | 197600 / 197432 | Models the thirty-day challenge and stay absent court-ordered provisional execution. Deadline calculation remains external. |
+| D-13.1, s. 51.12 | Partially modeled | 2020-06-05 / 2020-06-05 | 197601 / 197433 | Models filing in the operation’s judicial district and service on both parties. Intervention remains external. |
+| D-13.1, s. 51.13 | Partially modeled | 2020-06-05 / 2020-06-05 | 197602 / 197434 | Models Ministerial duty to send the relevant record to the Court of Québec upon application receipt. |
+| D-13.1, s. 51.14 | Partially modeled | 2021-01-01 / 2021-01-01 | 197603 / 197435 | Models availability of the alternative venue in Québec or Montréal with party consent. |
+| D-13.1, s. 51.15 | Partially modeled | 2021-01-01 / 2021-01-01 | 197604 / 197436 | Models expedited hearing and finality without appeal. Other review mechanisms remain external. |
+| D-13.1, s. 51.16 | Partially modeled | 1999-04-01 / 1999-04-01 | 197605 / 197437 | Models decision based on the transmitted record and additional evidence if tendered. |
+| D-13.1, s. 51.17 | Partially modeled | 2016-01-01 / 2016-01-01 | 197606 / 197438 | Models the Court’s procedural regulation authority under T-16 for sections 51.11–51.16. Actual regulations remain external. |
+| D-13.1, s. 51.18 | Partially modeled | 1999-04-01 / 1999-04-01 | 197607 / 197439 | Models asset transfer duty when a replacement licence is issued to a third party for the same site. Appraisal and cost sharing remain external. |
+| D-13.1, s. 52 | Partially modeled | 1999-04-01 / 1999-04-01 | 197608 / 197440 | Models the constraint against unreasonable refusal on favourable recommendation with covered Category I, I-N, II or II-N lands and section 40 consent. Consent and territorial facts are external. |
+| D-13.1, s. 53 | Partially modeled | 1999-04-01 / 1999-04-01 | 197609 / 197441 | Models duty to establish administrative rules necessary for sections 51 and 52. Exact procedural rules remain external. |
+| D-13.1, s. 53.1 | Partially modeled | 1999-04-01 / 1999-04-01 | 197610 / 197442 | Models the Schedule 7 exception for renewal or transfer involving operations existing on January 31, 1978. The schedule and historical facts are external. |

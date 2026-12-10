@@ -1297,4 +1297,10 @@ roots = [
   "QuebecLaw.EeyouIstcheeJamesBay.Provisions027To052Examples",
   "QuebecLaw.EeyouIstcheeJamesBay.Provisions079To102Examples",
   "QuebecLaw.JamesBayHarvestRights.Renewal2025Examples",
+  "QuebecLaw.JamesBayHarvestRights.Provisions001To037Examples",
+  "QuebecLaw.JamesBayHarvestRights.Provisions038To067Examples",
+  "QuebecLaw.JamesBayHarvestRights.Provisions068To097Examples",
+  "QuebecLaw.JamesBayHarvestRights.Provisions098To127Examples",
+  "QuebecLaw.JamesBayHarvestRights.Provisions128To157Examples",
+  "QuebecLaw.JamesBayHarvestRights.SchedulesExamples",
 ]
