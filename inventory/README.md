@@ -598,3 +598,14 @@ The [bilingual section index](2026-12-08/t-8.1-articles.csv) lists all 129 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-8.1 > /tmp/t-8.1-articles.csv
 cmp /tmp/t-8.1-articles.csv inventory/2026-12-08/t-8.1-articles.csv
 ```
+
+## Municipal affairs ministry and municipal powers section inventories
+
+The [M-22.1 bilingual index](2026-12-08/m-22.1-articles.csv) lists 113 numbered entries. The [C-47.1 bilingual index](2026-12-08/c-47.1-articles.csv) lists 314. Both preserve the paired publisher IDs and dates. See the [municipal affairs ministry wiki](../coverage/municipal-affairs-ministry/README.md) and [municipal powers wiki](../coverage/municipal-powers/README.md) for detailed coverage.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-22.1 > /tmp/m-22.1-articles.csv
+cmp /tmp/m-22.1-articles.csv inventory/2026-12-08/m-22.1-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-47.1 > /tmp/c-47.1-articles.csv
+cmp /tmp/c-47.1-articles.csv inventory/2026-12-08/c-47.1-articles.csv
+```
