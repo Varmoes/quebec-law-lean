@@ -1126,4 +1126,10 @@ roots = [
   "QuebecLaw.TrustCompanies.AmalgamationAndSupervisoryOrdersExamples",
   "QuebecLaw.TrustCompanies.RulemakingAndAdministrativePenaltiesExamples",
   "QuebecLaw.TrustCompanies.PenaltyEnforcementAndTransitionExamples",
+  "QuebecLaw.RealEstateBrokerage.LicensingAndResidentialContractsExamples",
+  "QuebecLaw.RealEstateBrokerage.ContractsAndOrganizationExamples",
+  "QuebecLaw.RealEstateBrokerage.OrganizationAndInspectionExamples",
+  "QuebecLaw.RealEstateBrokerage.DisciplineAndIndemnityExamples",
+  "QuebecLaw.RealEstateBrokerage.MinisterialOrdersAndPenaltiesExamples",
+  "QuebecLaw.RealEstateBrokerage.GeneralProvisionsAndBrokerageTransitionExamples",
 ]

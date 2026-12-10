@@ -107,8 +107,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Insurers Act | 577 | 5 | 571 |
 | Act respecting financial services cooperatives | 955 | 83 | 799 |
 | Trust Companies and Savings Companies Act | 329 | 3 | 326 |
-| Real Estate Brokerage Act | 207 | 0 | 0 |
-| **Total** | **18,357** | **1,513** | **14,935** |
+| Real Estate Brokerage Act | 207 | 8 | 190 |
+| **Total** | **18,357** | **1,521** | **15,125** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -202,6 +202,8 @@ The [financial services cooperatives regulation register](financial-cooperatives
 
 The trust companies register accounts for all 329 numbered entries. Three additional checked partial models cover the [original supervisory information regulation](trust-companies/original-supervisory-information.md).
 
-The project has **18,786** partial models in total.
+The [Real Estate Brokerage Act register](real-estate-brokerage/README.md) accounts for all 207 numbered entries.
+
+The project has **18,976** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
