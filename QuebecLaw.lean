@@ -1947,3 +1947,5 @@ import QuebecLaw.ConstructionComplementaryBenefits.Provisions001To006
 import QuebecLaw.InterprovincialTradeAndMobility.Provisions001To015
 import QuebecLaw.NelsonMandelaDay.Provisions001To002
 import QuebecLaw.PerinatalBereavement.AwarenessDay
+import QuebecLaw.HistoricalFloralEmblem.Provisions001To002
+import QuebecLaw.HistoricalFloralEmblem.Schedules

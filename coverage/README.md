@@ -447,8 +447,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to promote housing construction | 30 | 0 | 0 |
 | Act to proclaim Nelson Mandela Day | 2 | 0 | 1 |
 | Act to proclaim Québec Perinatal Bereavement Awareness Day | 2 | 0 | 1 |
-| Act respecting the floral emblem | 2 | 0 | 0 |
-| **Total** | **44,110** | **6,258** | **32,670** |
+| Act respecting the floral emblem | 2 | 0 | 1 |
+| **Total** | **44,110** | **6,258** | **32,671** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -972,6 +972,8 @@ The [Act to proclaim Nelson Mandela Day register](nelson-mandela-day/README.md) 
 
 The [Act to proclaim Québec Perinatal Bereavement Awareness Day register](perinatal-bereavement/README.md) accounts for all 2 numbered sections.
 
-The project has **39,418** partial models in total.
+The [Act respecting the floral emblem register](floral-emblem/README.md) accounts for all 2 numbered sections.
+
+The project has **39,420** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

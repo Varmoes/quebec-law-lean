@@ -232,7 +232,7 @@
 | Act to promote housing construction | Bilingual dispositions | The [coverage wiki](historical-housing-construction/README.md) accounts for all 30 cessation notices. The earlier operative text remains open. |
 | Act to proclaim Nelson Mandela Day | Partial Lean models | The [coverage wiki](nelson-mandela-day/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
 | Act to proclaim Québec Perinatal Bereavement Awareness Day | Partial Lean models | The [coverage wiki](perinatal-bereavement/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
-| Act respecting the floral emblem | Indexed | The [coverage wiki](floral-emblem/README.md) links the bilingual inventory of 2 numbered entries. Modeling and applicability remain open. |
+| Act respecting the floral emblem | Partial Lean models | The [coverage wiki](floral-emblem/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
