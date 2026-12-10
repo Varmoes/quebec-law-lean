@@ -813,3 +813,5 @@ import QuebecLaw.HighwaySafety.RegistrationCertificates
 import QuebecLaw.HighwaySafety.RoadUseAndRegistration
 import QuebecLaw.HighwaySafety.RegistrationCompliance
 import QuebecLaw.HighwaySafety.Licensing
+import QuebecLaw.HighwaySafety.LicenceConditions
+import QuebecLaw.HighwaySafety.LearnerRestrictionsAndLicenceReplacement

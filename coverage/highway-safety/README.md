@@ -9,8 +9,10 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Road use and registration](road-use-and-registration.md), positions 55–81. 24 checked partial models and three repeals.
 - [Driver licensing and reinstatement](registration-compliance.md), positions 82–108. 21 checked partial models and six repeals.
 - [Licensing](licensing.md), positions 109–135. 20 checked partial models and seven repeals.
+- [Licence conditions](licence-conditions.md), positions 136–162. 23 checked partial models and four repeals.
+- [Learner restrictions and licence replacement](learner-restrictions-and-licence-replacement.md), positions 163–175. 12 checked partial models and one repeal.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for 135 numbered entries, including 116 checked partial models and 19 repeals. Independent legal review remains open.
+The topic pages account for 175 numbered entries, including 151 checked partial models and 24 repeals. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)

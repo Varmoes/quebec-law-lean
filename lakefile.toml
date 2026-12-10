@@ -798,4 +798,6 @@ roots = [
   "QuebecLaw.HighwaySafety.RoadUseAndRegistrationExamples",
   "QuebecLaw.HighwaySafety.RegistrationComplianceExamples",
   "QuebecLaw.HighwaySafety.LicensingExamples",
+  "QuebecLaw.HighwaySafety.LicenceConditionsExamples",
+  "QuebecLaw.HighwaySafety.LearnerRestrictionsAndLicenceReplacementExamples",
 ]
