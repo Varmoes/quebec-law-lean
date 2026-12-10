@@ -168,8 +168,8 @@ The credit assessment register also includes 54 partial models from three origin
 
 The financial sector register accounts for all 938 numbered entries and includes four checked partial schedule models. [Schedule coverage](financial-sector/schedules.md)
 
-The financial sector regulations register has 154 checked partial models from the Tribunal ethics, recruitment, procedure and tariff texts and the 2026 compensation fund amendment and its predecessor regulation. [Regulation coverage](financial-sector/regulations.md)
+The financial sector regulations register has 245 checked partial models covering original and historical Tribunal texts and the compensation fund regulation and its 2026 amendment. [Regulation coverage](financial-sector/regulations.md)
 
-The project has **15,913** partial models in total.
+The project has **16,004** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
