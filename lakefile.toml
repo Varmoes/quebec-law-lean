@@ -1958,4 +1958,6 @@ roots = [
   "QuebecLaw.HistoricalTechnologyInfrastructure.SchedulesExamples",
   "QuebecLaw.GovernmentProcurementCentre.Provisions001To033Examples",
   "QuebecLaw.GovernmentProcurementCentre.Provisions034To066Examples",
+  "QuebecLaw.CybersecurityAndDigitalMinistry.Provisions001To019Examples",
+  "QuebecLaw.CybersecurityAndDigitalMinistry.Provisions020To038Examples",
 ]
