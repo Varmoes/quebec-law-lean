@@ -320,6 +320,8 @@ The [2026 municipal contracting commencement order](municipal-contracts/commence
 
 The [municipal contracting Act register](municipal-contracts/README.md) accounts for all 266 numbered entries, including 14 additional guarded partial models for deferred sections. The [legacy construction contracts regulation](municipal-contracts/legacy-construction-regulation.md) adds 11 checked partial models.
 
-The project has **24,385** partial models in total.
+The [March 2026 municipal contracting regulation register](municipal-contracts/regulations.md) adds 40 checked partial models across five Gazette instruments.
+
+The project has **24,425** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
