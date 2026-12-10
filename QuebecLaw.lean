@@ -2411,3 +2411,4 @@ import QuebecLaw.PublicHealth.Provisions145To189
 import QuebecLaw.PublicHealth.Provisions049To096
 import QuebecLaw.HealthInsurance.HearingAidTariff
 import QuebecLaw.HealthInsurance.Provisions001To117
+import QuebecLaw.HealthInsurance.Provisions118To234

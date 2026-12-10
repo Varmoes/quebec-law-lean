@@ -2396,4 +2396,5 @@ roots = [
   "QuebecLaw.PublicHealth.Provisions049To096Examples",
   "QuebecLaw.HealthInsurance.HearingAidTariffExamples",
   "QuebecLaw.HealthInsurance.Provisions001To117Examples",
+  "QuebecLaw.HealthInsurance.Provisions118To234Examples",
 ]
