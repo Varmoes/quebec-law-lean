@@ -12,11 +12,14 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Licence conditions](licence-conditions.md), positions 136–162. 23 checked partial models and four repeals.
 - [Learner restrictions and licence replacement](learner-restrictions-and-licence-replacement.md), positions 163–175. 12 checked partial models and one repeal.
 - [Demerit points and restricted licences](driver-assessments-and-records.md), positions 176–202. 19 checked partial models and eight repeals.
+- [Licence records and penalties](licence-records-and-penalties.md), positions 203–229. 16 checked partial models and 11 repeals.
 - [Vehicle recyclers, dealers and accident duties](licence-suspensions.md), positions 230–256. 17 checked partial models and ten repeals.
 - [Licence sanctions and travel restrictions](suspension-reviews.md), positions 257–283. 21 checked partial models and six repeals.
+- [Licence suspension and registration restrictions](seizure-and-impoundment.md), positions 284–310. 23 checked partial models, three repeals and one provision marked not in force.
+- [Immediate suspension and vehicle seizure](impoundment-and-recovery.md), positions 311–337. 19 checked partial models, seven repeals and one provision marked not in force.
 - [Impoundment notice and custody](impoundment-notice-and-custody.md), positions 338–349. 12 checked partial models.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for 268 numbered entries, including 220 checked partial models and 48 repeals. Independent legal review remains open.
+The topic pages account for the first 349 numbered entries, including 278 checked partial models, 69 repeals and two provisions marked not in force. Prospective models for the two provisions require verified commencement and are outside the tally. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)

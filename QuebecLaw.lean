@@ -819,3 +819,6 @@ import QuebecLaw.HighwaySafety.DriverAssessmentsAndRecords
 import QuebecLaw.HighwaySafety.LicenceSuspensions
 import QuebecLaw.HighwaySafety.SuspensionReviews
 import QuebecLaw.HighwaySafety.ImpoundmentNoticeAndCustody
+import QuebecLaw.HighwaySafety.LicenceRecordsAndPenalties
+import QuebecLaw.HighwaySafety.SeizureAndImpoundment
+import QuebecLaw.HighwaySafety.ImpoundmentAndRecovery

@@ -804,4 +804,7 @@ roots = [
   "QuebecLaw.HighwaySafety.LicenceSuspensionsExamples",
   "QuebecLaw.HighwaySafety.SuspensionReviewsExamples",
   "QuebecLaw.HighwaySafety.ImpoundmentNoticeAndCustodyExamples",
+  "QuebecLaw.HighwaySafety.LicenceRecordsAndPenaltiesExamples",
+  "QuebecLaw.HighwaySafety.SeizureAndImpoundmentExamples",
+  "QuebecLaw.HighwaySafety.ImpoundmentAndRecoveryExamples",
 ]
