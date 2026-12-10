@@ -1340,4 +1340,9 @@ roots = [
   "QuebecLaw.StateDomainLands.RegistryFeeRepeal2026Examples",
   "QuebecLaw.StateDomainLands.DispositionAmendments2025Examples",
   "QuebecLaw.MunicipalAffairsMinistry.TrainingRegulationExamples",
+  "QuebecLaw.MunicipalAffairsMinistry.Provisions001To028Examples",
+  "QuebecLaw.MunicipalAffairsMinistry.Provisions029To056Examples",
+  "QuebecLaw.MunicipalAffairsMinistry.Provisions057To084Examples",
+  "QuebecLaw.MunicipalAffairsMinistry.Provisions085To113Examples",
+  "QuebecLaw.MunicipalAffairsMinistry.SchedulesExamples",
 ]

@@ -144,9 +144,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | James Bay Region Development Act | 83 | 33 | 49 |
 | Act respecting the James Bay Native Development Corporation | 25 | 0 | 23 |
 | Act respecting the lands in the domain of the State | 129 | 7 | 98 |
-| Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 0 | 0 |
+| Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 17 | 84 |
 | Municipal Powers Act | 314 | 0 | 0 |
-| **Total** | **23,795** | **2,382** | **18,926** |
+| **Total** | **23,795** | **2,399** | **19,010** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -308,6 +308,8 @@ The [2025 State land disposition amendment](state-domain-lands/disposition-amend
 
 The [elected municipal officers training regulation](municipal-affairs-ministry/training-regulation.md) has eight checked partial section models and two checked partial schedule models.
 
-The project has **23,924** partial models in total.
+The [municipal affairs ministry register](municipal-affairs-ministry/README.md) accounts for all 113 numbered sections and all three schedules.
+
+The project has **24,010** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
