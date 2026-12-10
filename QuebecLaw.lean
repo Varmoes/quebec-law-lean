@@ -788,3 +788,5 @@ import QuebecLaw.PenalProcedure.RectificationAndReview
 import QuebecLaw.PenalProcedure.SuperiorCourtAppeal
 import QuebecLaw.PenalProcedure.FurtherAppealAndPayment
 import QuebecLaw.PenalProcedure.CollectionAndCompensatoryWork
+import QuebecLaw.PenalProcedure.EnforcementAndSpecialRecovery
+import QuebecLaw.PenalProcedure.ImplementationAndTransition

@@ -72,8 +72,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Court Bailiffs Act | 38 | 0 | 29 |
 | Former Municipal Courts Act | 20 | 1 | 18 |
 | Jurors Act | 61 | 1 | 59 |
-| Code of Penal Procedure | 496 | 3 | 431 |
-| **Total** | **10,710** | **801** | **9,136** |
+| Code of Penal Procedure | 496 | 3 | 490 |
+| **Total** | **10,710** | **801** | **9,195** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -113,8 +113,8 @@ One checked historical model covers [former small claims enforcement fees](civil
 
 The court bailiff regulations add 80 checked numbered partial models and six checked partial schedule models. Two numbered entries are omitted. [Court bailiffs coverage](court-bailiffs/README.md)
 
-The Code of Penal Procedure has two checked partial schedule models. Its penal appeal regulation adds 82 checked numbered partial models.
+The Code of Penal Procedure accounts for all 496 numbered entries, including two omissions and one article marked not in force, and has two checked partial schedule models. Its penal appeal regulation adds 82 checked numbered partial models.
 
-The project has **11,809** partial models in total.
+The project has **11,868** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
