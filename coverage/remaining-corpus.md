@@ -308,7 +308,7 @@
 | Government and Public Employees Retirement Plan (R-10) | Partial Lean models | The [coverage wiki](government-employees-retirement/README.md) accounts for 627 of 627 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Pension Plan of Management Personnel (R-12.1) | Partial Lean models | The [coverage wiki](management-personnel-pension/README.md) accounts for 552 of 552 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Pension Plan of Certain Teachers (R-9.1) | Partial Lean models | The [coverage wiki](certain-teachers-pension/README.md) accounts for 165 of 165 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| Pension Plan of Peace Officers in Correctional Services (R-9.2) | Partial Lean models | The [coverage wiki](correctional-peace-officers-pension/README.md) accounts for 220 of 438 numbered entries and links the archived schedules. Applicable historical versions remain open. |
+| Pension Plan of Peace Officers in Correctional Services (R-9.2) | Partial Lean models | The [coverage wiki](correctional-peace-officers-pension/README.md) accounts for 438 of 438 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

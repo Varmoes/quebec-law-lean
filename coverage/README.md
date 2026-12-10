@@ -574,8 +574,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Government and Public Employees Retirement Plan (R-10) | 627 | 115 | 463 |
 | Pension Plan of Management Personnel (R-12.1) | 552 | 18 | 351 |
 | Pension Plan of Certain Teachers (R-9.1) | 165 | 1 | 121 |
-| Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 12 | 186 |
-| **Total** | **55,671** | **7,374** | **40,780** |
+| Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 13 | 286 |
+| **Total** | **55,671** | **7,375** | **40,880** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1259,6 +1259,6 @@ The [management personnel pension schedules](management-personnel-pension/schedu
 
 The [certain teachers pension schedules](certain-teachers-pension/schedules.md) and [correctional peace officer pension schedules](correctional-peace-officers-pension/schedules.md) account for seven checked partial models.
 
-The project has **48,152** partial models in total.
+The project has **48,252** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

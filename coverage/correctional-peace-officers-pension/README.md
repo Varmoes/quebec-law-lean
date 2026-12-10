@@ -8,4 +8,6 @@ Both XML editions identify June 1, 2026 as their document date and contain 438 n
 | --- | ---: | ---: | ---: | ---: |
 | [1–110](positions-001-110.md) | 110 | 96 | 6 | 8 |
 | [111–220](positions-111-220.md) | 110 | 90 | 6 | 14 |
-| **Reviewed total** | **220 / 438** | **186** | **12** | **22** |
+| [221–330](positions-221-330.md) | 110 | 96 | 1 | 13 |
+| [331–438](positions-331-438.md) | 108 | 4 | 0 | 104 |
+| **Reviewed total** | **438 / 438** | **286** | **13** | **139** |
