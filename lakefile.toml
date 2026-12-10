@@ -1228,4 +1228,9 @@ roots = [
   "QuebecLaw.EnvironmentQuality.HistoricalWaterworksTransitionsExamples",
   "QuebecLaw.EnvironmentQuality.JamesBayEnvironmentalBodiesExamples",
   "QuebecLaw.EnvironmentQuality.ContaminatedSoilTraceabilityExamples",
+  "QuebecLaw.EnvironmentQuality.HistoricalWaterworksServiceAccountsExamples",
+  "QuebecLaw.EnvironmentQuality.HistoricalSewerServiceRatesExamples",
+  "QuebecLaw.EnvironmentQuality.HistoricalWaterworksSchedulesExamples",
+  "QuebecLaw.EnvironmentQuality.IndustrialEstablishmentComplianceExamples",
+  "QuebecLaw.EnvironmentQuality.IndustrialDischargeFeeSchedulesExamples",
 ]
