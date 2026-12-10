@@ -184,7 +184,7 @@
 | Mining Tax Act | Indexed | The [coverage wiki](mining-tax/README.md) links the bilingual inventory of 269 numbered entries. Modeling and applicability remain open. |
 | Act respecting the Institut national des mines | Indexed | The [coverage wiki](mining-institute/README.md) links the bilingual inventory of 37 numbered entries. Modeling and applicability remain open. |
 | Act respecting transparency measures in the mining, oil and gas industries | Indexed | The [coverage wiki](extractive-transparency/README.md) links the bilingual inventory of 55 numbered entries. Modeling and applicability remain open. |
-| Mining Companies Act | Indexed | The [coverage wiki](mining-companies/README.md) links the bilingual inventory of 25 numbered entries. Modeling and applicability remain open. |
+| Mining Companies Act | Partial Lean models | The [coverage wiki](mining-companies/README.md) accounts for all 25 numbered sections. Applicable versions remain open. |
 | Geologists Act | Partial Lean models | The [coverage wiki](geologists/README.md) accounts for all 25 numbered sections. Applicable versions remain open. |
 | Mining Villages Act | Indexed | The [coverage wiki](historical-mining-villages/README.md) links the bilingual inventory of 11 numbered entries. Modeling and applicability remain open. |
 | Mining Towns Act | Indexed | The [coverage wiki](historical-mining-towns/README.md) links the bilingual inventory of 16 numbered entries. Modeling and applicability remain open. |
