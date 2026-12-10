@@ -75,6 +75,16 @@ def councilMayBringAccountingAction (employeeResponsibleForMunicipalMoney : Prop
 /-- C-19, s. 84. Tariff authority for services without fees already fixed by law. -/
 def municipalServiceTariffAllowed (coveredMunicipalService feesFixedByLaw : Prop) : Prop := coveredMunicipalService ∧ ¬ feesFixedByLaw
 
+/-- C-19, s. 84.1. Both archived editions flag this section as deferred. -/
+def labourRelationsServiceFundingRequired
+    (commenced municipality eeyouIstcheeJamesBayRegionalGovernment : Prop) : Prop :=
+  commenced ∧ municipality ∧ ¬ eeyouIstcheeJamesBayRegionalGovernment
+
+/-- At least one qualifying service must be financed under its supplier's rules. -/
+def labourRelationsServiceFundingSatisfied {Service : Type}
+    (qualifyingService contributes followsSupplierRules : Service → Prop) : Prop :=
+  ∃ service, qualifyingService service ∧ contributes service ∧ followsSupplierRules service
+
 /-- C-19, s. 85. Council must have a clerk as office and archive keeper. -/
 def clerkIsMunicipalOfficeAndArchiveKeeper (municipalOfficerOrEmployee keepsOfficeAndArchives : Prop) : Prop := municipalOfficerOrEmployee ∧ keepsOfficeAndArchives
 

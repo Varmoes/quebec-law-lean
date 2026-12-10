@@ -326,6 +326,8 @@ The [March 2026 municipal contracting regulation register](municipal-contracts/r
 
 The [Cities and Towns Act register](cities-and-towns/README.md) accounts for 875 of 1,291 numbered sections and includes a checked partial repeal schedule model.
 
-The project has **24,806** partial models in total.
+The Cities and Towns Act also has a guarded partial model for deferred §84.1. [Section coverage](cities-and-towns/positions-141-175.md)
+
+The project has **24,807** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

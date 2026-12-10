@@ -27,4 +27,14 @@ example : ¬ delegatedHiringEffective True True False := fun h => h.2.2
 example : ¬ departingOfficerDeliveryTimely True 9 := fun h => (by decide : ¬ 9 ≤ 8) h.2
 example : clerkMayRelinquishCustody False True := .inr trivial
 
+example : ¬ labourRelationsServiceFundingRequired False True False := by
+  simp [labourRelationsServiceFundingRequired]
+
+example : ¬ labourRelationsServiceFundingRequired True True True := by
+  simp [labourRelationsServiceFundingRequired]
+
+example : labourRelationsServiceFundingSatisfied
+    (fun service : Bool => service = true) (fun _ => True) (fun _ => True) :=
+  ⟨true, rfl, trivial, trivial⟩
+
 end QuebecLaw.CitiesAndTowns.Provisions141To175

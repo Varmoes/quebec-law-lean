@@ -6,6 +6,8 @@ The paired June 12, 2026 XML editions of C-19 contain 1,291 numbered entries and
 
 The December 2026 regulations archive contains C-19, r. 3, documented in the [legacy construction regulation register](../municipal-contracts/legacy-construction-regulation.md). The [municipal contracting regulations register](../municipal-contracts/regulations.md) tracks C-19, r. 5 and its Gazette revocations, with its original text absent from the December XML export. The [Cree and Naskapi village law register](../cree-naskapi-villages/README.md) records its embedded historical adaptations of the Cities and Towns Act. The baseline versions incorporated into that chapter remain open.
 
+Section 84.1 is recorded as deferred and has a separate commencement-guarded partial model. The provision table preserves its deferred status.
+
 | Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [Municipal scope, interpretation and charter powers](positions-001-035.md), positions 1–35 | 35 | 15 | 20 | 0 |

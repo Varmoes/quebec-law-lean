@@ -1,6 +1,6 @@
 # Executive committee and municipal officers and employees
 
-This topic covers 29 partial models, five repeal records and one deferred provision for C-19 archive positions 141–175 (§§70.3–89, including inserts), in both XML editions dated June 12, 2026. Legal review remains pending.
+This topic covers 29 partial models, five repeal records and one deferred provision with a commencement-guarded model for C-19 archive positions 141–175 (§§70.3–89, including inserts), in both XML editions dated June 12, 2026. Legal review remains pending.
 
 [Lean models](../../QuebecLaw/CitiesAndTowns/Provisions141To175.lean) · [Checked examples](../../QuebecLaw/CitiesAndTowns/Provisions141To175Examples.lean) · [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-19) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-19)
 
@@ -35,7 +35,7 @@ This topic covers 29 partial models, five repeal records and one deferred provis
 | C-19, s. 82 | Partial | `officerWrittenReportComplies`. Written duties report; collection and disbursement accounting remain open. | `se:82` | `191353` / `19990401` | `190101` / `19990401` |
 | C-19, s. 83 | Partial | `councilMayBringAccountingAction`. Accounting action authority; liability, interest, expenses and costs remain open. | `se:83` | `191354` / `20160101` | `190102` / `20160101` |
 | C-19, s. 84 | Partial | `municipalServiceTariffAllowed`. Tariff authority for services without fees already fixed by law; payor allocation and amount remain external. | `se:84` | `191355` / `19990401` | `190103` / `19990401` |
-| C-19, s. 84.1 | Deferred | Both editions carry a 9999-01-01 in-force marker, even though their date-eev fields read 19990401. Financing obligation, supplier terms and Eeyou Istchee James Bay Regional Government exception remain deferred. | `se:84_1` | `191356` / `19990401` | `190104` / `19990401` |
+| C-19, s. 84.1 | Deferred | Both editions carry a 9999-01-01 in-force marker, even though their date-eev fields read 19990401. The guarded Lean model covers the financing obligation, supplier rules and Eeyou Istchee James Bay Regional Government exception. A commencement order, qualifying providers, and exact amounts remain open. | `se:84_1` | `191356` / `19990401` | `190104` / `19990401` |
 | C-19, s. 85 | Partial | `clerkIsMunicipalOfficeAndArchiveKeeper`. Council must have a clerk as office and archive keeper; appointment and continuity remain external. | `se:85` | `191357` / `19990401` | `190105` / `19990401` |
 | C-19, s. 86 | Partial | `validClerksOfficeLocation`. Council sitting locale or alternate resolved locale; proof remains external. | `se:86` | `191358` / `19990401` | `190106` / `19990401` |
 | C-19, s. 87 | Partial | `recordInClerkCustody`. Custody based on municipal ownership or office connection; record classification remains external. | `se:87` | `191359` / `19990401` | `190107` / `19991022` |
