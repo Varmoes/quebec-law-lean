@@ -1688,4 +1688,8 @@ roots = [
   "QuebecLaw.PublicAdministration.Provisions231To274Examples",
   "QuebecLaw.FinancialAdministration.SchedulesExamples",
   "QuebecLaw.HistoricalFinancialAdministration.SchedulesExamples",
+  "QuebecLaw.FinancialAdministration.Provisions001To052Examples",
+  "QuebecLaw.FinancialAdministration.Provisions053To104Examples",
+  "QuebecLaw.FinancialAdministration.Provisions105To156Examples",
+  "QuebecLaw.FinancialAdministration.Provisions157To206Examples",
 ]

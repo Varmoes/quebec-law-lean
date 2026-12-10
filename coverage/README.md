@@ -280,11 +280,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to promote the maintenance and renewal of public infrastructures | 9 | 0 | 8 |
 | Railway Act | 60 | 0 | 45 |
 | Public Administration Act | 274 | 15 | 110 |
-| Financial Administration Act | 206 | 0 | 0 |
+| Financial Administration Act | 206 | 2 | 116 |
 | Financial Administration Act (historical) | 160 | 53 | 0 |
 | Public Service Act | 205 | 0 | 0 |
 | Act respecting contracting by public bodies | 244 | 0 | 0 |
-| **Total** | **36,958** | **4,948** | **27,376** |
+| **Total** | **36,958** | **4,950** | **27,492** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -598,6 +598,8 @@ The [Public Administration Act register](public-administration/README.md) accoun
 
 The [Financial Administration Act (historical) register](historical-financial-administration/README.md) accounts for all 160 numbered sections.
 
-The project has **32,697** partial models in total.
+The [Financial Administration Act register](financial-administration/README.md) accounts for all 206 numbered sections.
+
+The project has **32,813** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

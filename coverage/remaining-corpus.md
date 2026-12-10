@@ -145,7 +145,7 @@
 | Act to promote the maintenance and renewal of public infrastructures | Partial Lean models | The [coverage wiki](historical-public-infrastructure/README.md) accounts for all 9 numbered sections. Applicable versions remain open. |
 | Railway Act | Partial Lean models | The [coverage wiki](railways/README.md) accounts for all 60 numbered sections. Applicable versions remain open. |
 | Public Administration Act | Partial Lean models | The [coverage wiki](public-administration/README.md) accounts for all 274 numbered sections. Applicable versions remain open. |
-| Financial Administration Act | Indexed | The [coverage wiki](financial-administration/README.md) links the bilingual inventory of 206 numbered entries. Modeling and applicability remain open. |
+| Financial Administration Act | Partial Lean models | The [coverage wiki](financial-administration/README.md) accounts for all 206 numbered sections. Applicable versions remain open. |
 | Financial Administration Act (historical) | Archived dispositions and partial schedule model | The [coverage wiki](historical-financial-administration/README.md) accounts for all 160 numbered disposition notices. Modeling the underlying provisions requires earlier editions. |
 | Public Service Act | Indexed | The [coverage wiki](public-service/README.md) links the bilingual inventory of 205 numbered entries. Modeling and applicability remain open. |
 | Act respecting contracting by public bodies | Indexed | The [coverage wiki](public-contracting/README.md) links the bilingual inventory of 244 numbered entries. Modeling and applicability remain open. |
