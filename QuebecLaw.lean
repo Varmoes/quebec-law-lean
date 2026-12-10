@@ -1423,3 +1423,9 @@ import QuebecLaw.MunicipalTerritory.Provisions321To360
 import QuebecLaw.MunicipalTerritory.Provisions361To400
 import QuebecLaw.MunicipalTerritory.Provisions401To440
 import QuebecLaw.MunicipalTerritory.Provisions441To484
+import QuebecLaw.MunicipalCode.Schedules
+import QuebecLaw.MunicipalCode.Provisions001To045
+import QuebecLaw.MunicipalCode.Provisions046To090
+import QuebecLaw.MunicipalCode.Provisions091To135
+import QuebecLaw.MunicipalCode.Provisions136To180
+import QuebecLaw.MunicipalCode.Provisions181To225
