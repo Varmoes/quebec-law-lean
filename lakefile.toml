@@ -1247,4 +1247,5 @@ roots = [
   "QuebecLaw.EnvironmentQuality.ForestOffsetAccountingExamples",
   "QuebecLaw.EnvironmentQuality.ForestOffsetReportingExamples",
   "QuebecLaw.EnvironmentQuality.WaterAndForestOffsetSchedulesExamples",
+  "QuebecLaw.LandUsePlanning.RepealSchedulesExamples",
 ]

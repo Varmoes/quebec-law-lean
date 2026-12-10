@@ -469,3 +469,16 @@ cmp /tmp/q-2-articles.csv inventory/2026-12-08/q-2-articles.csv
 ```
 
 See the [environment quality coverage wiki](../coverage/environment-quality/README.md) for models, dispositions and related instruments.
+
+## Land use planning and development section inventory
+
+The [bilingual section index](2026-12-08/a-19.1-articles.csv) lists all 765
+numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-19.1 > /tmp/a-19.1-articles.csv
+cmp /tmp/a-19.1-articles.csv inventory/2026-12-08/a-19.1-articles.csv
+```
+
+See the [land use planning wiki](../coverage/land-use-planning/README.md)
+for modeled scope and the repeal schedule.
