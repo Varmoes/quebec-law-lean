@@ -569,3 +569,12 @@ The [bilingual section index](2026-12-08/v-5.1-articles.csv) lists 71 numbered c
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-5.1 --chapter-only > /tmp/v-5.1-articles.csv
 cmp /tmp/v-5.1-articles.csv inventory/2026-12-08/v-5.1-articles.csv
 ```
+
+## Northern villages and Kativik Regional Government section inventory
+
+The [bilingual section index](2026-12-08/v-6.1-articles.csv) lists all 502 numbered entries with paired publisher IDs, dates and links. See the [coverage wiki](../coverage/northern-villages/README.md) for models, dispositions and the repeal schedule.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-6.1 --chapter-only > /tmp/v-6.1-articles.csv
+cmp /tmp/v-6.1-articles.csv inventory/2026-12-08/v-6.1-articles.csv
+```
