@@ -6,7 +6,7 @@ The paired April 1, 1999 XML editions of E-8.1 contain 661 numbered entries and 
 
 The [repeal schedule register](schedules.md) records the two earlier consolidation clauses.
 
-The [statutory part index](structure.md) maps the 661 numbered entries to their eight bilingual archive groups and links the successor repeal notice.
+The [statutory part index](structure.md) links the [40 embedded amendment sections](embedded-amendments.md) and maps the 661 numbered entries to their eight bilingual archive groups and links the successor repeal notice.
 
 | Topic | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: | ---: |

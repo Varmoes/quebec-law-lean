@@ -2,7 +2,7 @@
 
 [Chapter coverage](README.md) · [Bilingual provision inventory](../../inventory/2026-12-08/e-8.1-articles.csv)
 
-The two April 1, 1999 XML editions use the same boundaries for all 661 numbered chapter entries. Archive positions identify the order in the bilingual inventory. The 40 embedded amendment sections belong to the provisions that contain them.
+The two April 1, 1999 XML editions use the same boundaries for all 661 numbered chapter entries. Archive positions identify the order in the bilingual inventory. The [40 embedded amendment sections](embedded-amendments.md) belong to the provisions that contain them.
 
 | Part | Subject | First and last section labels | Archive positions | Numbered chapter entries |
 | --- | --- | --- | --- | ---: |
