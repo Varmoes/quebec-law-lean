@@ -662,6 +662,8 @@ The [Sustainable Forest Development Act register](sustainable-forest-development
 
 The [historical forestry regulation register](sustainable-forest-development/regulations.md) records 28 partial section models and two partial schedule models. The [2013 forest protection successor register](sustainable-forest-development/protection-successor-2013.md) adds ten partial models from the original Gazette decree.
 
-The project has **34,396** partial models in total.
+The [former Forest Act schedules](historical-forest-act/schedules.md) have two checked partial models.
+
+The project has **34,398** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
