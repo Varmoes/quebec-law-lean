@@ -762,3 +762,26 @@ The [P-42.1.1 bilingual index](2026-12-08/p-42.1.1-articles.csv) records nine nu
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-42.1.1 --chapter-only > /tmp/p-42.1.1-articles.csv
 cmp /tmp/p-42.1.1-articles.csv inventory/2026-12-08/p-42.1.1-articles.csv
 ```
+
+## Municipal aid, works and administrative penalties
+
+The [I-15 bilingual index](2026-12-08/i-15-articles.csv) records 3 numbered entries. The [chapter wiki](../coverage/municipal-aid-prohibition/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-15 --chapter-only > /tmp/i-15-articles.csv
+cmp /tmp/i-15-articles.csv inventory/2026-12-08/i-15-articles.csv
+```
+
+The [T-14 bilingual index](2026-12-08/t-14-articles.csv) records 8 numbered entries. The [chapter wiki](../coverage/municipal-works/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-14 --chapter-only > /tmp/t-14-articles.csv
+cmp /tmp/t-14-articles.csv inventory/2026-12-08/t-14-articles.csv
+```
+
+The [S-2.01 bilingual index](2026-12-08/s-2.01-articles.csv) records 11 numbered entries. The [chapter wiki](../coverage/municipal-administrative-penalties/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-2.01 --chapter-only > /tmp/s-2.01-articles.csv
+cmp /tmp/s-2.01-articles.csv inventory/2026-12-08/s-2.01-articles.csv
+```

@@ -83,6 +83,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the remuneration of elected municipal officers](municipal-remuneration/README.md)
 - [Act respecting municipal industrial immovables](municipal-industrial-immovables/README.md)
 - [Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions](municipal-officer-protection/README.md)
+- [Municipal Aid Prohibition Act](municipal-aid-prohibition/README.md)
+- [Municipal Works Act](municipal-works/README.md)
+- [Act respecting monetary administrative penalties in municipal matters](municipal-administrative-penalties/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -186,7 +189,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the remuneration of elected municipal officers | 108 | 27 | 58 |
 | Act respecting municipal industrial immovables | 32 | 6 | 21 |
 | Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions | 9 | 0 | 9 |
-| **Total** | **31,479** | **4,509** | **24,048** |
+| Municipal Aid Prohibition Act | 3 | 0 | 0 |
+| Municipal Works Act | 8 | 0 | 0 |
+| Act respecting monetary administrative penalties in municipal matters | 11 | 0 | 0 |
+| **Total** | **31,501** | **4,509** | **24,048** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
