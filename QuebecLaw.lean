@@ -1943,3 +1943,4 @@ import QuebecLaw.WorkforceSkills.FundInvestmentRegulation
 import QuebecLaw.WorkforceQualifications.Provisions001To059
 import QuebecLaw.WorkforceSkills.Provisions001To046
 import QuebecLaw.WorkforceSkills.Provisions047To091
+import QuebecLaw.ConstructionComplementaryBenefits.Provisions001To006
