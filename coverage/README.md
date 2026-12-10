@@ -429,10 +429,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the protection of persons and property in the event of disaster | 64 | 5 | 44 |
 | Act respecting emergency communication centres | 219 | 171 | 28 |
 | Act respecting piping installations | 34 | 14 | 19 |
-| Engineers Act | 38 | 0 | 0 |
+| Engineers Act | 38 | 8 | 29 |
 | Act respecting land survey | 22 | 0 | 0 |
 | Land Surveyors Act | 69 | 22 | 46 |
-| **Total** | **43,903** | **6,198** | **32,522** |
+| **Total** | **43,903** | **6,206** | **32,551** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -932,6 +932,8 @@ The [Act respecting piping installations register](historical-piping-installatio
 
 The [Land Surveyors Act register](land-surveyors/README.md) accounts for all 69 numbered sections.
 
-The project has **39,173** partial models in total.
+The [Engineers Act register](engineers/README.md) accounts for all 38 numbered sections.
+
+The project has **39,202** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
