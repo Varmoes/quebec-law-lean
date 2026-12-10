@@ -12,4 +12,8 @@ The paired January 1, 2026 chapter XML editions contain 502 numbered sections an
 | [Northern village elections, council sittings and notices](positions-109-144.md), positions 109–144 | 36 | 36 | 0 | 0 |
 | [Northern village by-laws, enforcement and elector challenges](positions-145-180.md), positions 145–180 | 36 | 33 | 3 | 0 |
 | [Municipal powers, water, lighting and streets](positions-181-216.md), positions 181–216 | 36 | 36 | 0 | 0 |
-| **Total** | **216 / 502** | **210** | **4** | **2** |
+| [Northern village procurement, budgets and taxation](positions-217-252.md), positions 217–252 | 36 | 36 | 0 | 0 |
+| [Municipal taxation, audits and regional government](positions-253-288.md), positions 253–288 | 36 | 34 | 2 | 0 |
+| [Regional Government council and executive committee](positions-289-324.md), positions 289–324 | 36 | 33 | 3 | 0 |
+| [Regional executive committee, officers and remuneration](positions-325-360.md), positions 325–360 | 36 | 36 | 0 | 0 |
+| **Total** | **360 / 502** | **349** | **9** | **2** |

@@ -1,0 +1,44 @@
+# Regional executive committee, officers and remuneration
+
+This topic covers 36 partial models for V-6.1 archive positions 325–360 (§§280.2–302.2, including inserts). Both XML editions are dated January 1, 2026. Legal review remains pending.
+
+[Lean models](../../QuebecLaw/NorthernVillages/Provisions325To360.lean) · [Checked examples](../../QuebecLaw/NorthernVillages/Provisions325To360Examples.lean) · [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/V-6.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/V-6.1)
+
+| Provision | Status | Scope and remaining work | XML code | French ID / date | English ID / date |
+| --- | --- | --- | --- | --- | --- |
+| V-6.1, s. 280.2 | Partial | `postResignationPensionNoticeTimely`. Written notice after resignation to both recipients; effective dates for continuing versus new participation and R-9.3 adaptations remain open. | `se:280_2` | `178182` / `20160101` | `177694` / `20160101` |
+| V-6.1, s. 280.3 | Partial | `participationElectionNotice`. Election notice to village, Regional Government and Retraite Québec; salary choices, employer obligations and effective dates remain open. | `se:280_3` | `178343` / `20160101` | `177855` / `20160101` |
+| V-6.1, s. 281 | Partial | `ministerFixedPensionEntitlement`. Alternative pension fixed by minister and paid by Regional Government; expense authorization and §260 adaptations remain open. | `se:281` | `178183` / `20041101` | `177695` / `20041101` |
+| V-6.1, s. 282 | Partial | `committeeMayRequireOfficerInformation`. Executive committee power to require needed information directly; wider management mandate remains open. | `se:282` | `178184` / `19990401` | `177696` / `19990401` |
+| V-6.1, s. 283 | Partial | `internalManagementResolutionAllowed`. Council approval and statutory compliance conditions for executive committee internal management resolutions. | `se:283` | `178185` / `19990401` | `177697` / `19990401` |
+| V-6.1, s. 284 | Partial | `submissionForCouncilApprovalRequired`. All four submission classes; preparation and content remain classified. | `se:284` | `178186` / `19990401` | `177698` / `19990401` |
+| V-6.1, s. 285 | Partial | `committeeReportRequired`. Report duty on request of four council members; distinct written-information duty and own-motion power remain open. | `se:285` | `178187` / `19990401` | `177699` / `19990401` |
+| V-6.1, s. 286 | Partial | `draftContractSubmissionRequired`. Strict $5,000 threshold or unbudgeted expense; amounts use whole-dollar examples and contract status remains classified. | `se:286` | `178188` / `19990401` | `177700` / `19990401` |
+| V-6.1, s. 286.1 | Partial | `delegatedCouncilFunctionAllowed`. Defined ordinance object and ceiling with bylaw exception; lowest timely bid rule for covered tenders remains open. | `se:286_1` | `178189` / `20180419` | `177701` / `20180419` |
+| V-6.1, s. 286.2 | Partial | `committeeMayImplementCouncilAgreement`. Implementation power; validity and scope of agreement remain external. | `se:286_2` | `178190` / `19990401` | `177702` / `19990401` |
+| V-6.1, s. 287 | Partial | `committeeMayUseVotedAppropriation`. Use without further council approval for the voted purpose, subject to applicable exceptions. | `se:287` | `178191` / `19990401` | `177703` / `19990401` |
+| V-6.1, s. 288 | Partial | `mustAuthorizeRegionalPayment`. Payment authorization duty; classification of sums and statutory requirements remain external. | `se:288` | `178192` / `19990401` | `177704` / `19990401` |
+| V-6.1, s. 289 | Partial | `chairIsExOfficioMember`. Ex officio committee membership; chair’s direction and oversight duties remain open. | `se:289` | `178193` / `19990401` | `177705` / `19990401` |
+| V-6.1, s. 290 | Partial | `viceChairExercisesChairPowers`. Vice-chair substitution triggers; office vacancies and meeting chair rules remain separate. | `se:290` | `178194` / `19991022` | `177706` / `19990401` |
+| V-6.1, s. 291 | Partial | `membersChooseTemporaryPresider`. Fallback choice from members present when neither chair nor vice-chair can preside; ordinary precedence remains open. | `se:291` | `178195` / `19991022` | `177707` / `19990401` |
+| V-6.1, s. 292 | Partial | `meetingMatchesResolution`. Meeting details fixed by §283 resolution; validity of resolution remains external. | `se:292` | `178196` / `19990401` | `177708` / `19990401` |
+| V-6.1, s. 293 | Partial | `executiveQuorum`. Three-member quorum; legal presence is determined separately. | `se:293` | `178197` / `19990401` | `177709` / `19990401` |
+| V-6.1, s. 294 | Partial | `remoteMemberDeemedPresent`. Remote participation, voting and deemed presence conditions; validity of meeting and technical evidence remain open. | `se:294` | `178198` / `20131206` | `177710` / `20131206` |
+| V-6.1, s. 295 | Partial | `executiveVotesPerMember`. One vote per member; participation and decision validity remain separate. | `se:295` | `178199` / `19990401` | `177711` / `19990401` |
+| V-6.1, s. 296 | Partial | `reportOrResolutionSigned`. Dual signatures for reports and resolutions; verification of adoption remains external. | `se:296` | `178200` / `19990401` | `177712` / `19990401` |
+| V-6.1, s. 296.1 | Partial | `councilFunctionRemuneration2026`. 2026 indexed amounts in order: basic, speaker, deputy-speaker, executive chair, vice-chair and other executive member. English executive chair annotation prints $120.930, interpreted via French 120 930 $. General entitlement and role aggregation remain open. | `se:296_1` | `178350` / `20260101` | `177862` / `20260101` |
+| V-6.1, s. 296.2 | Partial | `expenseIndemnity`. Lesser-of cap with precomputed half-remuneration and remaining municipal capacity; qualification and money precision remain open. | `se:296_2` | `178351` / `20180101` | `177863` / `20180101` |
+| V-6.1, s. 296.3 | Partial | `regionalMaySetPaymentConditions`. Regional Government determines payment conditions; terms remain external. | `se:296_3` | `178352` / `20041101` | `177864` / `20041101` |
+| V-6.1, s. 296.4 | Partial | `cpiIndexedAmount`. Upward CPI index with nearest-integer rounding, half up; use only for positive prior CPI and verified increase. Unchanged fallback is separate. | `se:296_4` | `178354` / `20061214` | `177866` / `20061214` |
+| V-6.1, s. 296.5 | Partial | `amountWhenIncreaseImpossible`. No-increase fallback; evidence that increase is impossible remains external. | `se:296_5` | `178355` / `20061214` | `177867` / `20061214` |
+| V-6.1, s. 296.6 | Partial | `indexationNoticeCompliant`. Gazette timing and content; proof of publication and applicable amount remain external. | `se:296_6` | `178356` / `20090617` | `177868` / `20090617` |
+| V-6.1, s. 296.7 | Partial | `severanceAllowanceEligible`. Eligibility for T-11.001 §30.1 severance; amount and timing remain open. | `se:296_7` | `178359` / `20090617` | `177871` / `20090617` |
+| V-6.1, s. 296.8 | Partial | `transitionAllowanceAuthorized`. Discretion by order or bylaw and minimum immediately preceding tenure; T-11.001 §31 adaptations remain open. | `se:296_8` | `178360` / `20090617` | `177872` / `20090617` |
+| V-6.1, s. 297 | Partial | `departmentHeadAppointmentEffective`. Appointment and ratification; establishment and departmental duties remain open. | `se:297` | `178201` / `20021219` | `177713` / `19990401` |
+| V-6.1, s. 298 | Partial | `officerVacancyFilledTimely`. Thirty-day vacancy appointment for secretary, director general and treasurer; role combination, duties and employment terms remain open. | `se:298` | `178202` / `20021219` | `177714` / `20021219` |
+| V-6.1, s. 299 | Partial | `oathRequiredBeforeDuties`. Pre-duty oath for covered officer; form and consequence of refusal remain open. | `se:299` | `178203` / `19990401` | `177715` / `19990401` |
+| V-6.1, s. 300 | Partial | `officialActProtectedAgainstTitleChallenge`. Protection against setting aside on sole office-title ground; other grounds remain independent. | `se:300` | `178204` / `19990401` | `177716` / `19990401` |
+| V-6.1, s. 301 | Partial | `regionalOfficerLiabilityGround`. Regional responsibility for official acts or resulting damage from refusal/negligence; proof and preserved recourses remain open. | `se:301` | `178205` / `19991022` | `177717` / `19990401` |
+| V-6.1, s. 302 | Partial | `committeeOfficerPensionFundAuthority`. Fund or pension plan authority subject to R-15.1; general officer compensation duty remains open. | `se:302` | `178206` / `19990401` | `177718` / `19990401` |
+| V-6.1, s. 302.1 | Partial | `officerMayAuthorizeDelegatedExpenditure`. Delegated expenditure scope and current fiscal period limit; procurement and reporting remain open. | `se:302_1` | `178207` / `19990401` | `177719` / `19990401` |
+| V-6.1, s. 302.2 | Partial | `secretaryMayAwardDelegatedProjectContract`. Secretary award gate; procurement, ministerial authorization and reporting remain open. | `se:302_2` | `178208` / `19990401` | `177720` / `19990401` |
