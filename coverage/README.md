@@ -423,8 +423,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
 | Stationary Enginemen Act | 26 | 2 | 23 |
 | Act respecting the protection of persons and property in the event of disaster | 64 | 0 | 0 |
-| Act respecting emergency communication centres | 219 | 0 | 0 |
-| **Total** | **43,740** | **5,958** | **32,070** |
+| Act respecting emergency communication centres | 219 | 171 | 28 |
+| **Total** | **43,740** | **6,129** | **32,098** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -906,6 +906,8 @@ The [Public Buildings Safety Act register](historical-public-building-safety/REA
 
 The [fire safety and emergency communications repeal schedules](public-safety-archive/schedules.md) have two checked partial models.
 
-The project has **38,643** partial models in total.
+The [Act respecting emergency communication centres register](emergency-communication-centres/README.md) accounts for all 219 numbered sections.
+
+The project has **38,671** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
