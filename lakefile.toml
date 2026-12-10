@@ -1074,4 +1074,6 @@ roots = [
   "QuebecLaw.Insurers.FederationSupervisionAndLiquidationExamples",
   "QuebecLaw.Insurers.SupervisoryPowersAndRestrictionsExamples",
   "QuebecLaw.Insurers.AdministrativePenaltiesAndOffencesExamples",
+  "QuebecLaw.Insurers.SegregatedFundFeesExamples",
+  "QuebecLaw.Insurers.SegregatedFundStatementsOriginalExamples",
 ]

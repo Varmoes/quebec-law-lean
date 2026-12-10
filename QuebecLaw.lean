@@ -1089,3 +1089,5 @@ import QuebecLaw.Insurers.FederationMembershipAndFunds
 import QuebecLaw.Insurers.FederationSupervisionAndLiquidation
 import QuebecLaw.Insurers.SupervisoryPowersAndRestrictions
 import QuebecLaw.Insurers.AdministrativePenaltiesAndOffences
+import QuebecLaw.Insurers.SegregatedFundFees
+import QuebecLaw.Insurers.SegregatedFundStatementsOriginal
