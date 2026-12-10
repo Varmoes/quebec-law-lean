@@ -2163,3 +2163,6 @@ import QuebecLaw.ElectoralLists.Schedules
 import QuebecLaw.ElectoralLists.Provisions001To077
 import QuebecLaw.ElectoralLists.Provisions078To154
 import QuebecLaw.ElectoralLists.Provisions386To461
+import QuebecLaw.HistoricalElectoralDistricts.Commission
+import QuebecLaw.HistoricalElectoralDistricts.Schedules
+import QuebecLaw.HistoricalPoliticalFinancing.Schedules

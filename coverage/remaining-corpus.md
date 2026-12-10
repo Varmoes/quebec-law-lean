@@ -286,6 +286,9 @@
 | Historical Québec Election Act (E-3.1) | Partial Lean models | The [coverage wiki](historical-provincial-elections/README.md) accounts for 338 of 338 numbered E-3.1 entries. Applicable versions and independent legal review remain open. |
 | Historical Québec Election Act (E-3.2) | Partial Lean models | The [coverage wiki](election-act-1984/README.md) accounts for 570 of 570 numbered E-3.2 entries. Applicable versions and independent legal review remain open. |
 | Historical Act respecting electoral lists (L-4.1) | Partial Lean models | The [coverage wiki](electoral-lists/README.md) accounts for 461 of 461 numbered L-4.1 entries. Applicable versions and independent legal review remain open. |
+| Historical Electoral Districts Commission (C-36) | Partial Lean models | The [coverage page](historical-electoral-districts/commission.md) accounts for all 12 numbered entries. Applicable historical versions remain open. |
+| Historical Political Financing (F-2) | Numbered entries indexed | The [coverage wiki](historical-political-financing/README.md) indexes 146 numbered entries and tracks the schedule and replacement note. |
+| Historical Electoral Representation (R-24.1) | Numbered entries indexed | The [coverage wiki](historical-electoral-districts/README.md) indexes 70 numbered entries and tracks the three schedules. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
