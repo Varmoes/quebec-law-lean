@@ -282,7 +282,7 @@
 | Act respecting school elections | Partial Lean models | The [coverage wiki](school-elections/README.md) accounts for 525 of 525 numbered E-2.3 entries and records all four schedules. Reconciliation with the later publisher metadata and independent legal review remain open. |
 | Act respecting elections in certain municipalities | Partial Lean models | The [coverage wiki](historical-municipal-elections/README.md) accounts for 191 of 191 numbered E-2.1 entries. Historical applicability and independent legal review remain open. |
 | Québec Election Act | Partial Lean models | The [coverage wiki](provincial-elections/README.md) accounts for 939 of 939 numbered E-3.3 entries. Applicable versions and independent legal review remain open. |
-| Québec Referendum Act | Partial Lean models | The [coverage wiki](referendum/README.md) accounts for 54 of 54 numbered C-64.1 entries. Applicable versions and independent legal review remain open. |
+| Québec Referendum Act | Partial Lean models | The [coverage wiki](referendum/README.md) accounts for 54 of 54 numbered C-64.1 entries. The [Appendix 2 register](referendum/appendix-2.md) records 265 table rows and 54 checked partial models. Applicable versions and independent legal review remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

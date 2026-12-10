@@ -2137,3 +2137,6 @@ import QuebecLaw.ProvincialElections.Provisions851To939
 import QuebecLaw.Referendum.Provisions001To027
 import QuebecLaw.Referendum.Provisions028To054
 import QuebecLaw.Referendum.Schedules
+import QuebecLaw.Referendum.Appendix2Positions001To088
+import QuebecLaw.Referendum.Appendix2Positions089To176
+import QuebecLaw.Referendum.Appendix2Positions177To265

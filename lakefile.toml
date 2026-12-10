@@ -2122,4 +2122,7 @@ roots = [
   "QuebecLaw.Referendum.Provisions001To027Examples",
   "QuebecLaw.Referendum.Provisions028To054Examples",
   "QuebecLaw.Referendum.SchedulesExamples",
+  "QuebecLaw.Referendum.Appendix2Positions001To088Examples",
+  "QuebecLaw.Referendum.Appendix2Positions089To176Examples",
+  "QuebecLaw.Referendum.Appendix2Positions177To265Examples",
 ]
