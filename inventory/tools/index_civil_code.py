@@ -21,7 +21,8 @@ def articles(archive, instrument, language, include_unpaired=False, chapter_only
         raise ValueError(f"Missing statute body in {member}")
 
     def included(section):
-        return not chapter_only or "-am-se:" not in section.attrib["Code"]
+        code = section.attrib["Code"]
+        return not chapter_only or ("-am-se:" not in code and "-am-gc:" not in code)
 
     result = {}
     section_count = 0

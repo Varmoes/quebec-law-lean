@@ -1494,4 +1494,5 @@ roots = [
   "QuebecLaw.HistoricalLandTransfer.Provisions031To059Examples",
   "QuebecLaw.HistoricalLandTransfer.RepealScheduleExamples",
   "QuebecLaw.MunicipalTaxExemptions.Provisions001To006Examples",
+  "QuebecLaw.MunicipalAgglomerations.RepealScheduleExamples",
 ]

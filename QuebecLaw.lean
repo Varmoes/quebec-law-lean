@@ -1509,3 +1509,4 @@ import QuebecLaw.HistoricalLandTransfer.Provisions001To030
 import QuebecLaw.HistoricalLandTransfer.Provisions031To059
 import QuebecLaw.HistoricalLandTransfer.RepealSchedule
 import QuebecLaw.MunicipalTaxExemptions.Provisions001To006
+import QuebecLaw.MunicipalAgglomerations.RepealSchedule

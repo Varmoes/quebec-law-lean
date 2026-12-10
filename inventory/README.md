@@ -676,3 +676,12 @@ cmp /tmp/d-17-articles.csv inventory/2026-12-08/d-17-articles.csv
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-20 --chapter-only > /tmp/e-20-articles.csv
 cmp /tmp/e-20-articles.csv inventory/2026-12-08/e-20-articles.csv
 ```
+
+## Urban agglomerations section inventory
+
+The [E-20.001 bilingual index](2026-12-08/e-20.001-articles.csv) lists 314 numbered chapter sections. The [agglomeration wiki](../coverage/municipal-agglomerations/README.md) covers the 16 embedded amendments and the repeal schedule.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-20.001 --chapter-only > /tmp/e-20.001-articles.csv
+cmp /tmp/e-20.001-articles.csv inventory/2026-12-08/e-20.001-articles.csv
+```
