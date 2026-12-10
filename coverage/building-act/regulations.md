@@ -16,4 +16,4 @@ This register covers both Building Act instruments supplied as paired XML in the
 | Schedule | FR ID / date | EN ID / date | Coverage |
 | --- | --- | --- | --- |
 | I, `sc-nb:1` | 44285 / 20150101 | 44106 / 20150101 | Revoked. Earlier text remains open. |
-| II, `sc-nb:2` | 44286 / 20150101 | 44107 / 20150101 | Partial. Corrective-work gate and dispute exception in item 4, earliest of the three registration and premium events in item 6, and reporting of each covered partial payment under item 8. Actual guarantee coverage, premium assessment, precise timing, the remaining obligations, and independent legal review remain open. |
+| II, `sc-nb:2` | 44286 / 20150101 | 44107 / 20150101 | Partial. Legal predicates cover all 19 undertaking categories. They include the corrective-work dispute exception, actual registration and premium payment at the earliest trigger, payment reporting, document requests, end-of-work notices, inspections, emergency preservation and fees. Actual guarantee coverage, engineering standards, recipient and document adequacy, fee assessment, precise timing and independent legal review remain open. |

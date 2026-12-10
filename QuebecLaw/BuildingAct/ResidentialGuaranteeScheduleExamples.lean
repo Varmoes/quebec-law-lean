@@ -17,4 +17,22 @@ example : ¬ registrationTrigger True ⟨none, none, none⟩ 3 := by
 example : ¬ partialPaymentReportingComplies True True False := by
   simp [partialPaymentReportingComplies]
 
+example : ¬ registrationAndPremiumGateMet True False True True ⟨some 3, none, none⟩ 3 := by
+  simp [registrationAndPremiumGateMet]
+
+example : basicContractorUndertakingsMet True True True False False False False := by
+  simp [basicContractorUndertakingsMet]
+
+example : ¬ basicContractorUndertakingsMet True True True True False False False := by
+  simp [basicContractorUndertakingsMet]
+
+example : ¬ requestedDocumentsComply True True True False False False False False := by
+  simp [requestedDocumentsComply]
+
+example : ¬ endOfWorkNoticesComply True False False False True False := by
+  simp [endOfWorkNoticesComply]
+
+example : preservationAndFeesUndertakingsMet True True False True True True := by
+  simp [preservationAndFeesUndertakingsMet]
+
 end QuebecLaw.BuildingAct.ResidentialGuaranteeSchedule
