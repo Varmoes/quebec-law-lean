@@ -2114,3 +2114,4 @@ import QuebecLaw.SchoolElections.Provisions181To270
 import QuebecLaw.SchoolElections.Provisions271To360
 import QuebecLaw.SchoolElections.Provisions361To450
 import QuebecLaw.SchoolElections.Provisions451To525
+import QuebecLaw.HistoricalMunicipalElections.Schedules

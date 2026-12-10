@@ -1161,6 +1161,8 @@ The [school elections register](school-elections/README.md) accounts for 525 of 
 
 The [historical municipal elections register](historical-municipal-elections/README.md) indexes 191 numbered entries.
 
-The project has **43,563** partial models in total.
+The [historical municipal elections schedules](historical-municipal-elections/schedules.md) have two checked partial models.
+
+The project has **43,565** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

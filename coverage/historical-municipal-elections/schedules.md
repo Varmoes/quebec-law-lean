@@ -1,0 +1,13 @@
+# Historical municipal election schedules
+
+[Chapter coverage](README.md) · [Lean model](../../QuebecLaw/HistoricalMunicipalElections/Schedules.lean) · [Checked examples](../../QuebecLaw/HistoricalMunicipalElections/SchedulesExamples.lean)
+
+Both April 1, 1999 XML editions of E-2.1 contain two schedules and a chapter-level repeal notice. Neither contains a preamble or a standalone appended instrument. The examples use verified facts about historical applicability.
+
+| Record | Status | Publisher dates FR / EN | XML IDs FR / EN | Modeled scope |
+| --- | --- | --- | --- | --- |
+| E-2.1, sc-nb:1 | Partial historical model | `19990401` / `19990401` | `198094` / `197900` | Schedule A is the public notice for a potential vacancy election. The form gives the election date subject to statutory necessity, lists every vacant office, records place and date of issue, and contains the returning officer's signature. Section 33.7 (FR ID `198168`, EN ID `197974`) calls for this form for Montréal and Québec when a mayoral or councillor vacancy occurs more than twelve months before the fixed election date, with publication within eight days of the vacancy. The applicable calendar, election necessity and statutory routing facts are external inputs. The form cites S.Q. 1980, c. 16, s. 35. |
+| E-2.1, sc-nb:2 | Partial historical model | `19990401` / `19990401` | `198095` / `197901` | The repeal schedule invokes R-3, s. 17 and repeals S.Q. 1978, c. 63 as in force on November 1, 1980, except s. 123, effective upon commencement of revised chapter E-2.1. The eligible predecessor version and trigger require verification. |
+| E-2.1, chapter repeal notice | Repealed | Chapter metadata `19990401` / `19990401` | Unnumbered `Repealed` child of `Statute` in both editions | Both editions record repeal citing S.Q. 1987, c. 57, s. 795. The successor archive prints s. 795 as omitted (FR ID `165173`, EN ID `164116`). This is the later repeal of E-2.1 itself, distinct from the schedule's repeal of predecessor text. [Successor coverage](../municipal-elections/positions-961-1000.md) |
+
+Both source XML identification blocks contain registration date June 23, 1987 and an in-force metadata date of January 1, 1988. The model takes the predecessor schedule's revised chapter commencement as an independently verified fact, and does not assign either metadata date to that trigger. The exact repeal commencement of S.Q. 1987, c. 57, s. 795 also needs the applicable source enactment or commencement instrument. [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-2.1) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-2.1) · [Historical consolidation coverage](../historical-statutes-consolidation/README.md)
