@@ -1914,3 +1914,8 @@ import QuebecLaw.HistoricalPublicBuildingSafety.Provisions001To050
 import QuebecLaw.HistoricalPublicBuildingSafety.Schedules
 import QuebecLaw.PublicSafetyArchive.Schedules
 import QuebecLaw.EmergencyCommunicationCentres.Provisions001To073
+import QuebecLaw.FireSafety.Provisions001To067
+import QuebecLaw.FireSafety.Provisions068To134
+import QuebecLaw.FireSafety.Provisions135To200
+import QuebecLaw.FireSafety.MunicipalFunctions
+import QuebecLaw.FireSafety.TuitionFees

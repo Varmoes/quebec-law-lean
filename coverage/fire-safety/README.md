@@ -7,3 +7,10 @@ The paired January 1, 2025 XML editions of S-3.4 contain 200 numbered entries an
 The [repeal schedule register](../public-safety-archive/schedules.md) records a checked partial model.
 
 The [fire safety regulation register](regulations.md) records all five archived instrument pairs.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Fire safety duties, regional planning, and school governance](positions-001-067.md), positions 1–67 | 67 | 64 | 3 | 0 |
+| [Fire safety school administration and investigation procedure](positions-068-134.md), positions 68–134 | 67 | 65 | 2 | 0 |
+| [Fire safety oversight, forest protection and transitions](positions-135-200.md), positions 135–200 | 66 | 47 | 1 | 18 |
+| **Total** | **200 / 200** | **176** | **6** | **18** |

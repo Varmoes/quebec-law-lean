@@ -1899,4 +1899,9 @@ roots = [
   "QuebecLaw.HistoricalPublicBuildingSafety.SchedulesExamples",
   "QuebecLaw.PublicSafetyArchive.SchedulesExamples",
   "QuebecLaw.EmergencyCommunicationCentres.Provisions001To073Examples",
+  "QuebecLaw.FireSafety.Provisions001To067Examples",
+  "QuebecLaw.FireSafety.Provisions068To134Examples",
+  "QuebecLaw.FireSafety.Provisions135To200Examples",
+  "QuebecLaw.FireSafety.MunicipalFunctionsExamples",
+  "QuebecLaw.FireSafety.TuitionFeesExamples",
 ]
