@@ -498,8 +498,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie | 221 | 44 | 52 |
 | Act respecting educational institutions at the university level | 18 | 0 | 13 |
 | Act respecting the Ministère de l’Éducation, du Loisir et du Sport | 55 | 11 | 40 |
-| Act respecting the Université du Québec | 76 | 0 | 0 |
-| **Total** | **45,648** | **6,424** | **33,497** |
+| Act respecting the Université du Québec | 76 | 1 | 74 |
+| **Total** | **45,648** | **6,425** | **33,571** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1093,6 +1093,8 @@ The education statute batch has checked partial models for the [university-level
 
 The [Act respecting educational institutions at the university level register](university-level-institutions/README.md) accounts for all 18 numbered sections.
 
-The project has **40,284** partial models in total.
+The [Act respecting the Université du Québec register](universite-du-quebec/README.md) accounts for all 76 numbered sections.
+
+The project has **40,358** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
