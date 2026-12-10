@@ -306,7 +306,7 @@
 | Civil Service Superannuation Plan (R-12) | Partial Lean models | The [coverage wiki](civil-service-superannuation/README.md) accounts for 274 of 274 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Teachers Pension Plan (R-11) | Partial Lean models | The [coverage wiki](teachers-pension/README.md) accounts for 199 of 199 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Government and Public Employees Retirement Plan (R-10) | Partial Lean models | The [coverage wiki](government-employees-retirement/README.md) accounts for 627 of 627 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| Pension Plan of Management Personnel (R-12.1) | Partial Lean models | The [coverage wiki](management-personnel-pension/README.md) accounts for 276 of 552 numbered entries and links the archived schedules. Applicable historical versions remain open. |
+| Pension Plan of Management Personnel (R-12.1) | Partial Lean models | The [coverage wiki](management-personnel-pension/README.md) accounts for 552 of 552 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
