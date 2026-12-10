@@ -1369,3 +1369,4 @@ import QuebecLaw.MunicipalPowers.Provisions106To140
 import QuebecLaw.MunicipalPowers.Provisions141To175
 import QuebecLaw.MunicipalPowers.Provisions176To210
 import QuebecLaw.MunicipalPowers.Provisions281To314
+import QuebecLaw.MunicipalContracts.Commencement2026

@@ -316,6 +316,8 @@ The [municipal affairs signing regulation](municipal-affairs-ministry/signing-re
 
 The [Municipal Powers Act register](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model.
 
-The project has **24,226** partial models in total.
+The [2026 municipal contracting commencement order](municipal-contracts/commencement-2026.md) has one checked partial model.
+
+The project has **24,227** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

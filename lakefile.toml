@@ -1354,4 +1354,5 @@ roots = [
   "QuebecLaw.MunicipalPowers.Provisions141To175Examples",
   "QuebecLaw.MunicipalPowers.Provisions176To210Examples",
   "QuebecLaw.MunicipalPowers.Provisions281To314Examples",
+  "QuebecLaw.MunicipalContracts.Commencement2026Examples",
 ]
