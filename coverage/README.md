@@ -290,6 +290,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Pension Plan of Management Personnel](management-personnel-pension/README.md)
 - [Pension Plan of Certain Teachers (R-9.1)](certain-teachers-pension/README.md)
 - [Pension Plan of Peace Officers in Correctional Services (R-9.2)](correctional-peace-officers-pension/README.md)
+- [Pension Plan of Elected Municipal Officers (R-9.3)](elected-municipal-pension/README.md)
+- [Municipal defined benefit pension sustainability (S-2.1.1)](municipal-pension-sustainability/README.md)
+- [University pension restructuring (R-26.2.1)](university-pension-restructuring/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -575,7 +578,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Management Personnel (R-12.1) | 552 | 18 | 351 |
 | Pension Plan of Certain Teachers (R-9.1) | 165 | 1 | 121 |
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 13 | 286 |
-| **Total** | **55,671** | **7,375** | **40,880** |
+| Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 0 | 0 |
+| Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 0 |
+| University pension restructuring (R-26.2.1) | 100 | 0 | 0 |
+| **Total** | **56,009** | **7,375** | **40,880** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1259,6 +1265,8 @@ The [management personnel pension schedules](management-personnel-pension/schedu
 
 The [certain teachers pension schedules](certain-teachers-pension/schedules.md) and [correctional peace officer pension schedules](correctional-peace-officers-pension/schedules.md) account for seven checked partial models.
 
-The project has **48,252** partial models in total.
+The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for seven checked partial models.
+
+The project has **48,259** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
