@@ -1205,4 +1205,11 @@ roots = [
   "QuebecLaw.WildlifeConservation.HistoricalTrappingFurTradeLicencesExamples",
   "QuebecLaw.WildlifeConservation.SalmonRiverLeaseRentExamples",
   "QuebecLaw.WildlifeConservation.TrackingDogPilotExamples",
+  "QuebecLaw.EnvironmentQuality.GeneralAdministrationExamples",
+  "QuebecLaw.EnvironmentQuality.EnvironmentalAuthorizationsExamples",
+  "QuebecLaw.EnvironmentQuality.EnvironmentalApprovalsExamples",
+  "QuebecLaw.EnvironmentQuality.Batch136To180Examples",
+  "QuebecLaw.EnvironmentQuality.Batch181To225Examples",
+  "QuebecLaw.EnvironmentQuality.Batch226To270Examples",
+  "QuebecLaw.EnvironmentQuality.AssessmentAndRepealSchedulesExamples",
 ]

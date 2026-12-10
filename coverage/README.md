@@ -115,8 +115,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Cooperatives Act | 557 | 71 | 442 |
 | Act respecting the distribution of financial products and services | 689 | 333 | 314 |
 | Act respecting the conservation and development of wildlife | 340 | 34 | 289 |
-| Environment Quality Act | 781 | 0 | 0 |
-| **Total** | **20,724** | **1,959** | **16,170** |
+| Environment Quality Act | 781 | 46 | 207 |
+| **Total** | **20,724** | **2,005** | **16,377** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -228,6 +228,8 @@ The [wildlife conservation register](wildlife-conservation/README.md) accounts f
 
 The [wildlife regulation register](wildlife-conservation/regulations.md) accounts for all 230 numbered entries and 17 schedules retained in the archive. It includes 147 checked partial models for numbered provisions and seven for schedules. Two historical partial models cover the original 2025 lease commencement and rent formula.
 
-The project has **20,449** partial models in total.
+The [Environment Quality Act register](environment-quality/README.md) accounts for 270 of 781 numbered records, with three checked partial schedule models.
+
+The project has **20,659** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
