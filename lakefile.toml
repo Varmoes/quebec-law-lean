@@ -1817,4 +1817,5 @@ roots = [
   "QuebecLaw.HistoricalMineDiseaseIndemnities.SchedulesExamples",
   "QuebecLaw.HistoricalMineralExplorationPartnerships.Provisions001To026Examples",
   "QuebecLaw.HistoricalMineralExplorationPartnerships.SchedulesExamples",
+  "QuebecLaw.HistoricalMiningAct.SchedulesExamples",
 ]
