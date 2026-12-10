@@ -565,9 +565,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Civil Service Act (F-3.1) | 152 | 1 | 8 |
 | National coordination of public-sector bargaining (N-0.1) | 151 | 0 | 80 |
 | Historical public-sector bargaining (R-8.2) | 102 | 24 | 62 |
-| Civil Service Superannuation Plan (R-12) | 274 | 38 | 125 |
+| Civil Service Superannuation Plan (R-12) | 274 | 53 | 199 |
 | Teachers Pension Plan (R-11) | 199 | 13 | 109 |
-| **Total** | **53,889** | **7,202** | **39,532** |
+| **Total** | **53,889** | **7,217** | **39,606** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1245,6 +1245,6 @@ The [Civil Service Act](civil-service-act-1978/schedules.md), [national bargaini
 
 The [civil service pension schedules](civil-service-superannuation/schedules.md) and [teachers pension schedules](teachers-pension/schedules.md) account for twelve records, including nine checked partial models.
 
-The project has **46,871** partial models in total.
+The project has **46,945** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

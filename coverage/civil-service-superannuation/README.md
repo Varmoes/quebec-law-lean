@@ -8,4 +8,5 @@ Both XML editions identify October 1, 2026 as their document date and contain 27
 | --- | ---: | ---: | ---: | ---: |
 | [1–92](positions-001-092.md) | 92 | 57 | 15 | 20 |
 | [93–184](positions-093-184.md) | 92 | 68 | 23 | 1 |
-| **Reviewed total** | **184 / 274** | **125** | **38** | **21** |
+| [185–274](positions-185-274.md) | 90 | 74 | 15 | 1 |
+| **Reviewed total** | **274 / 274** | **199** | **53** | **22** |
