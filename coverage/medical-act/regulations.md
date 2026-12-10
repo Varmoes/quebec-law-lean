@@ -7,8 +7,8 @@ The December 8, 2026 export contains French and English XML members for each reg
 | Instrument | Catalogue title and annotation | FR XML date | EN XML date | Numbered entries FR / EN | Schedules FR / EN |
 | --- | --- | --- | --- | ---: | ---: |
 | [M-9, r. 3](perfusionist-authorization.md) | Regulation respecting the professional activities which may be performed by a clinical perfusionist replaced | 2012-09-01 | 2012-09-01 | 5 / 5 | 0 / 0 |
-| M-9, r. 5 | Regulation respecting the professional activities that may be engaged in by a physician assistant in the Canadian Forces | 2024-12-01 | 2024-12-01 | 7 / 7 | 0 / 0 |
-| M-9, r. 10 | Regulation respecting certain professional activities that may be engaged in by a medical technologist | 2024-12-01 | 2024-12-01 | 9 / 9 | 0 / 0 |
+| [M-9, r. 5](forces-assistant-authorization.md) | Regulation respecting the professional activities that may be engaged in by a physician assistant in the Canadian Forces | 2024-12-01 | 2024-12-01 | 7 / 7 | 0 / 0 |
+| [M-9, r. 10](technologist-authorization.md) | Regulation respecting certain professional activities that may be engaged in by a medical technologist | 2024-12-01 | 2024-12-01 | 9 / 9 | 0 / 0 |
 | M-9, r. 12.001 | Regulation respecting certain professional activities that may be engaged in by a nurse | 2018-07-12 | 2018-07-12 | 12 / 12 | 1 / 1 |
 | [M-9, r. 24.1](training-supervision.md) | Règlement sur les modalités de contrôle des personnes effectuant un stage de formation professionnelle en médecine | 2016-01-01 | 2016-01-01 | 11 / 11 | 0 / 0 |
 | [M-9, r. 25.1](prescription-standards.md) | Règlement sur les normes relatives aux ordonnances faites par un médecin | 2024-12-01 | 2015-10-22 | 27 / 27 | 0 / 0 |

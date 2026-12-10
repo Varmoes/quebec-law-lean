@@ -1387,6 +1387,10 @@ The [M-9, r. 25.2 coverage register](medical-act/board-organization.md) records 
 
 The [P-10, r. 7 coverage register](pharmacy-act/code-of-ethics.md) records 108 checked partial models.
 
-The project has **62,179** partial models in total.
+The [M-9, r. 10 coverage register](medical-act/technologist-authorization.md) records 8 checked partial models.
+
+The [M-9, r. 5 coverage register](medical-act/forces-assistant-authorization.md) records 6 checked partial models.
+
+The project has **62,193** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
