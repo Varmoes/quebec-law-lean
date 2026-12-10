@@ -1,22 +1,28 @@
 # Regulations under the Québec Pension Plan Act
 
-[Chapter coverage](README.md)
+[Chapter coverage](README.md) · [Paired schedule index](regulation-schedules.md)
 
 The paired archive contains twelve regulations under chapter R-9. Counts describe numbered XML entries and top-level schedules. Treaty implementation can also appear inline. Each regulation requires separate effective-date verification.
 
 | Code | Subject | XML edition | Numbered entries | Schedules | Coverage |
 | --- | --- | --- | ---: | ---: | --- |
-| R-9, r. 2 | Contributions | 2025-01-01 | 24 | 1 | Identified |
-| R-9, r. 3 | Phased retirement | 2012-09-01 | 5 | 0 | Identified |
-| R-9, r. 7.1 | Germany | 2016-01-01 | 4 | 3 | Identified |
-| R-9, r. 8.1 | Austria | 2024-02-01 | 4 | 2 | Identified |
-| R-9, r. 10 | Barbados | 2012-09-01 | 3 | 2 | Identified |
-| R-9, r. 14 | Croatia | 2012-09-01 | 3 | 2 | Identified |
-| R-9, r. 19 | Finland | 2012-09-01 | 4 | 0 | Identified |
-| R-9, r. 20.1 | France | 2017-12-01 | 3 | 2 | Identified |
-| R-9, r. 23 | Ireland | 2012-09-01 | 3 | 2 | Identified |
-| R-9, r. 25 | Jamaica | 2012-09-01 | 3 | 2 | Identified |
-| R-9, r. 32 | Philippines | 2012-09-01 | 3 | 2 | Identified |
-| R-9, r. 40 | Switzerland | 2012-09-01 | 3 | 3 | Identified |
+| [R-9, r. 2](../../inventory/2026-12-08/r-9-r.2-articles.csv) | Contributions | 2025-01-01 | 24 | 1 | Identified |
+| [R-9, r. 3](../../inventory/2026-12-08/r-9-r.3-articles.csv) | Phased retirement | 2012-09-01 | 5 | 0 | Identified |
+| [R-9, r. 7.1](../../inventory/2026-12-08/r-9-r.7.1-articles.csv) | Germany | 2016-01-01 | 4 | 3 | Identified |
+| [R-9, r. 8.1](../../inventory/2026-12-08/r-9-r.8.1-articles.csv) | Austria | 2024-02-01 | 4 | 2 | Identified |
+| [R-9, r. 10](../../inventory/2026-12-08/r-9-r.10-articles.csv) | Barbados | 2012-09-01 | 3 | 2 | Identified |
+| [R-9, r. 14](../../inventory/2026-12-08/r-9-r.14-articles.csv) | Croatia | 2012-09-01 | 3 | 2 | Identified |
+| [R-9, r. 19](../../inventory/2026-12-08/r-9-r.19-articles.csv) | Finland | 2012-09-01 | 4 | 0 | Identified |
+| [R-9, r. 20.1](../../inventory/2026-12-08/r-9-r.20.1-articles.csv) | France | 2017-12-01 | 3 | 2 | Identified |
+| [R-9, r. 23](../../inventory/2026-12-08/r-9-r.23-articles.csv) | Ireland | 2012-09-01 | 3 | 2 | Identified |
+| [R-9, r. 25](../../inventory/2026-12-08/r-9-r.25-articles.csv) | Jamaica | 2012-09-01 | 3 | 2 | Identified |
+| [R-9, r. 32](../../inventory/2026-12-08/r-9-r.32-articles.csv) | Philippines | 2012-09-01 | 3 | 2 | Identified |
+| [R-9, r. 40](../../inventory/2026-12-08/r-9-r.40-articles.csv) | Switzerland | 2012-09-01 | 3 | 3 | Identified |
 
 The publisher catalogue describes the contributions regulation as revoked. Confirm the legal effect and relevant dates independently of the XML edition date.
+
+## Contributions schedule
+
+| Record | Coverage | Sources and remaining work |
+| --- | --- | --- |
+| R-9, r. 2, Schedule 1 | Source reference indexed | Both XML records carry February 17, 2016. French ID `22553`, English ID `22528`. The schedule refers to Tables A and B for deductions at source, citing 2008 G.O. 2, 5971 in French and 2008 G.O. 2, 5155 in English. Obtain and compare the Gazette tables before translating their rows, and establish the years for which the archived tables apply. |
