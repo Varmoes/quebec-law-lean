@@ -3,3 +3,13 @@
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/a-19.1-articles.csv)
 
 The paired XML chapter entries dated June 12, 2026 contain 765 numbered sections and one schedule. The October 15, 2026 status files classify the instrument as J, while the catalogs append a repeal label. Applicable versions and the discrepancy remain to be verified. The [Repeal Schedules](repeal-schedules.md) have a checked partial model. The December 8, 2026 bilingual export has no regulations classified under A-19.1. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-19.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-19.1)
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Planning responsibilities and strategic vision](positions-001-045.md), positions 1–45 | 45 | 40 | 4 | 1 |
+| [Planning program conformity and plan amendments](positions-046-090.md), positions 46–90 | 45 | 22 | 22 | 1 |
+| [Plan amendments and revision](positions-091-135.md), positions 91–135 | 45 | 39 | 5 | 1 |
+| [Revised plans, metropolitan review and concordance](positions-136-180.md), positions 136–180 | 45 | 40 | 5 | 0 |
+| [Interim control, national planning and joint commissions](positions-181-225.md), positions 181–225 | 45 | 40 | 3 | 2 |
+| [Regional standards and bylaw review](positions-226-270.md), positions 226–270 | 45 | 38 | 3 | 4 |
+| **Total** | **270 / 765** | **219** | **42** | **9** |

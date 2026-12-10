@@ -1,0 +1,55 @@
+# Plan amendments and revision
+
+[Land use planning](README.md) · [Coverage home](../README.md)
+
+The paired June 12, 2026 XML editions at archive positions 91–135 contain 39 partial models, five repeals and one replacement, from sections 53.2 through 56.6. These predicates model legal thresholds and authorities. Independent legal review and real-world fact classification remain open. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-19.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-19.1)
+
+[Lean models](../../QuebecLaw/LandUsePlanning/Provisions091To135.lean) · [Checked examples](../../QuebecLaw/LandUsePlanning/Provisions091To135Examples.lean)
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| A-19.1, s. 53.2 | Partially modeled | `publicMeetingArrangementsComply`. Meeting territories, settings and delegation. | `20100602` / `20100602` | `1698` / `1025` | Model decision details and scope of delegation. |
+| A-19.1, s. 53.3 | Partially modeled | `publicMeetingPublicationTimely`. Minimum lead time and publication territory. | `20100602` / `20100602` | `1699` / `1026` | Model published particulars, summaries and coverage of all applicable territories. |
+| A-19.1, s. 53.4 | Partially modeled | `publicMeetingConductComplies`. Explanation and opportunity to be heard. | `20100602` / `20100602` | `1700` / `1027` | Determine affected plans and meeting records. |
+| A-19.1, s. 53.5 | Partially modeled | `planAmendmentAdoptionTimely`. Later of the two earliest adoption dates. | `20100602` / `20100602` | `1701` / `1028` | Compute receipt, expiration and next-day dates for each stage. |
+| A-19.1, s. 53.6 | Partially modeled | `amendmentCopiesTransmitted`. Certified instruments sent to both recipient classes. | `20160101` / `20160101` | `1702` / `1029` | Model promptness and ministerial acknowledgement date. |
+| A-19.1, s. 53.7 | Partially modeled | `ministerialOpinionTimely`. Minister’s 45-day period for consistency opinion. | `20250925` / `20250925` | `1703` / `1030` | Model mining incompatibility and failure-to-act notices. |
+| A-19.1, s. 53.8 | Partially modeled | `replacementConsultationExceptionApplies`. Limited replacement and exception to earlier procedures. | `20100602` / `20100602` | `1704` / `1031` | Verify excluded sections and scope of consistency cure. |
+| A-19.1, s. 53.8.1 | Partially modeled | `unchangedDraftExemptFromReview`. Four conditions bypass ministerial review under sections 53.7–53.8. | `20250925` / `20250925` | `273331` / `273339` | Verify opinions, original draft, resolution and notice history. |
+| A-19.1, s. 53.9 | Partially modeled | `planAmendmentInForce`. Ordinary commencement and adoption route under section 53.8.1. | `20250925` / `20250925` | `1705` / `1032` | Resolve actual date and effect of missing action. |
+| A-19.1, s. 53.10 | Partially modeled | `renewedMinisterNotificationPermitted`. Renotification after remedy by resolution. | `20231201` / `20231201` | `1706` / `1033` | Apply adapted section 53.6. |
+| A-19.1, s. 53.11 | Partially modeled | `effectiveDatePublicationComplies`. Notice publication and simultaneous sending. | `20100602` / `20100602` | `1707` / `1034` | Verify promptness and recipient scope. |
+| A-19.1, s. 53.11.1 | Partially modeled | `metropolitanPublicMeetingCommitteePermitted`. Two statutory committee routes for public meetings. | `20100602` / `20100602` | `2254` / `1581` | Verify territorial authority and constitution under enabling Act. |
+| A-19.1, s. 53.11.2 | Partially modeled | `metropolitanConcordanceDocumentsRequired`. Two stages requiring concordance documentation. | `20160101` / `20160101` | `2255` / `1582` | Distinguish forecast and actual amendments, timing and recipients. |
+| A-19.1, s. 53.11.3 | Partially modeled | `metropolitanApprovalThresholdMet`. Two-thirds vote and two additional Québec majorities. | `20100602` / `20100602` | `2256` / `1583` | Compute representative subgroups and votes cast. |
+| A-19.1, s. 53.11.4 | Partially modeled | `rcmDraftConcordanceDocumentComplies`. Draft concordance description and associated certified dispatch. | `20230601` / `20230601` | `2257` / `1584` | Model post-commencement document and reference to draft. |
+| A-19.1, s. 53.11.5 | Partially modeled | `agriculturalOpinionContentsComply`. Additional opinion contents for RCMs with an agricultural zone. | `20230601` / `20230601` | `2258` / `1585` | Verify territory and relevant policy guidelines. |
+| A-19.1, s. 53.11.6 | Partially modeled | `rcmMeetingNoticePostingComplies`. Extra coordination and deadline for office postings. | `20100602` / `20100602` | `2259` / `1586` | Determine relevant local offices and documentary proof. |
+| A-19.1, s. 53.11.6.1 | Partially modeled | `metropolitanDraftOpinionRequestPermitted`. RCM may request a metropolitan opinion with resolution. | `20250925` / `20250925` | `273332` / `273340` | Verify geographic overlap and certified transmission. |
+| A-19.1, s. 53.11.6.2 | Partially modeled | `metropolitanDraftOpinionComplies`. Deadline, conformity assessment and reasons. | `20250925` / `20250925` | `273333` / `273341` | Model certified dispatch and failure-to-act notice. |
+| A-19.1, s. 53.11.7 | Partially modeled | `metropolitanFinalApprovalRequired`. Conformity and failure-to-act gate on approval. | `20250925` / `20250925` | `2260` / `1587` | Represent forty-five days, refusal, reserved exceptions and resolution contents. |
+| A-19.1, s. 53.11.7.1 | Partially modeled | `renewedMetropolitanNotificationPermitted`. RCM resolution after remedy for renotification. | `20231201` / `20231201` | `261207` / `261210` | Apply adapted section 53.6. |
+| A-19.1, s. 53.11.8 | Partially modeled | `commissionAssessmentRequestTimely`. Conformity assessment referral and 45-day receipt deadline. | `20160101` / `20160101` | `2261` / `1588` | Verify starting event, both recipients and resolution contents. |
+| A-19.1, s. 53.11.9 | Partially modeled | `splitByLawRoutePermitted`. Undisputed-only or separate disputed and undisputed by-laws. | `20100602` / `20100602` | `2262` / `1589` | Verify content split, procedure exclusions and later assessment. |
+| A-19.1, s. 53.11.10 | Partially modeled | `commissionAssessmentTimely`. Sixty-day period for Commission’s assessment. | `20100602` / `20100602` | `2263` / `1590` | Model recipient duties, certificate and permitted conformity suggestions. |
+| A-19.1, s. 53.11.11 | Partially modeled | `requiredReplacementTriggered`. Duty to request replacement following two triggering outcomes. | `20100602` / `20100602` | `2264` / `1591` | Model replacement deadline, notice and certified copy. |
+| A-19.1, s. 53.11.12 | Partially modeled | `conformityReplacementConsultationException`. Exception to earlier amendment procedure for limited replacement. | `20100602` / `20100602` | `2265` / `1592` | Verify exact statutory references and scope of changes. |
+| A-19.1, s. 53.11.12.1 | Partially modeled | `unchangedDraftExemptFromMetropolitanReview`. Four conditions bypass metropolitan review stages. | `20250925` / `20250925` | `273334` / `273342` | Verify form and conditions of opinion and resolution. |
+| A-19.1, s. 53.11.13 | Partially modeled | `metropolitanSubstituteAdoptionPermitted`. Substitute adoption following RCM default. | `20100602` / `20100602` | `2266` / `1593` | Model deemed status, excluded procedures, certificate and service. |
+| A-19.1, s. 53.11.14 | Partially modeled | `rcmMetropolitanEffectiveDate`. Later applicable commencement date or adoption when both exemptions apply. | `20250925` / `20250925` | `2267` / `1594` | Verify inputs and deemed conformity. |
+| A-19.1, s. 53.12 | Partially modeled | `ministerPlanAmendmentRequestGrounds`. Three grounds for requesting a plan amendment. | `20241129` / `20241129` | `1708` / `1035` | Model Minister’s judgment, interim control, opinion and deadlines. |
+| A-19.1, s. 53.13 | Partially modeled | `wetlandProtectionAmendmentRequestGrounds`. Request based on deficient protection and reasoned opinion. | `20230601` / `20230601` | `2132` / `1459` | Model adapted procedure and exception for minimal changes. |
+| A-19.1, s. 53.14 | Repealed | Both editions record repeal. | `20230601` / `20230601` | `2169` / `1496` | Verify former text and applicability if historical coverage is required. |
+| A-19.1, s. 53.15 | Partially modeled | `specialSubdivisionRulesPrevail`. Priority of special provisions. | `20100602` / `20100602` | `2268` / `1595` | Enumerate affected rule pairs and conflicts. |
+| A-19.1, s. 53.16 | Repealed | Both editions record repeal. | `20170616` / `20170616` | `2269` / `1596` | Verify former text and applicability if historical coverage is required. |
+| A-19.1, s. 53.17 | Partially modeled | `metropolitanRevisionPartnerBody`. Partner body status for metropolitan plan revision. | `20200615` / `20200615` | `2270` / `1597` | Model separate RCM partner classes and scope exceptions. |
+| A-19.1, s. 53.18 | Partially modeled | `schoolBoardCouncilDefinition`. School board council defined by commissioners. | `20100602` / `20100602` | `2271` / `1598` | Integrate school-body classes and current terminology. |
+| A-19.1, s. 54 | Partially modeled | `revisionIntentionNoticeComplies`. Revision initiation and notice to all specified recipients. | `20230601` / `20230601` | `1709` / `1036` | Model council decision and evidence of notice. |
+| A-19.1, s. 55 | Replaced | Both editions record replacement. | `20230601` / `20230601` | `1710` / `1037` | Consult 2023, c. 12, s. 24 and verify the former text if historical coverage is required. |
+| A-19.1, s. 56 | Repealed | Both editions record repeal. | `19990401` / `19990401` | `1711` / `1038` | Verify former text and applicability if historical coverage is required. |
+| A-19.1, s. 56.1 | Repealed | Both editions record repeal. | `20100602` / `20100602` | `1712` / `1039` | Verify former text and applicability if historical coverage is required. |
+| A-19.1, s. 56.2 | Repealed | Both editions record repeal. | `20100602` / `20100602` | `1713` / `1040` | Verify former text and applicability if historical coverage is required. |
+| A-19.1, s. 56.3 | Partially modeled | `firstDraftDispatchComplies`. First draft adoption and certified dispatch. | `20230601` / `20230601` | `1714` / `1041` | Verify timing and written acknowledgement. |
+| A-19.1, s. 56.4 | Partially modeled | `firstDraftMinisterOpinionTimely`. Separate ministerial deadlines for metropolitan and RCM revisions. | `20160101` / `20160101` | `1715` / `1042` | Model prescribed content and reasons for objections. |
+| A-19.1, s. 56.5 | Partially modeled | `partnerFirstDraftOpinionTimely`. Certified resolution and 120-day deadline. | `20100602` / `20100602` | `1716` / `1043` | Verify recipient and dispatch dates. |
+| A-19.1, s. 56.6 | Partially modeled | `secondDraftAdoptionComplies`. Adoption after first opinion stage and required changes. | `20160101` / `20160101` | `1717` / `1044` | Model exact date, notice, dispatch and procedure of public consultation. |

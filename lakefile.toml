@@ -1248,4 +1248,10 @@ roots = [
   "QuebecLaw.EnvironmentQuality.ForestOffsetReportingExamples",
   "QuebecLaw.EnvironmentQuality.WaterAndForestOffsetSchedulesExamples",
   "QuebecLaw.LandUsePlanning.RepealSchedulesExamples",
+  "QuebecLaw.LandUsePlanning.Provisions001To045Examples",
+  "QuebecLaw.LandUsePlanning.Provisions046To090Examples",
+  "QuebecLaw.LandUsePlanning.Provisions091To135Examples",
+  "QuebecLaw.LandUsePlanning.Provisions136To180Examples",
+  "QuebecLaw.LandUsePlanning.Provisions181To225Examples",
+  "QuebecLaw.LandUsePlanning.Provisions226To270Examples",
 ]

@@ -1263,3 +1263,9 @@ import QuebecLaw.EnvironmentQuality.ForestOffsetAccounting
 import QuebecLaw.EnvironmentQuality.ForestOffsetReporting
 import QuebecLaw.EnvironmentQuality.WaterAndForestOffsetSchedules
 import QuebecLaw.LandUsePlanning.RepealSchedules
+import QuebecLaw.LandUsePlanning.Provisions001To045
+import QuebecLaw.LandUsePlanning.Provisions046To090
+import QuebecLaw.LandUsePlanning.Provisions091To135
+import QuebecLaw.LandUsePlanning.Provisions136To180
+import QuebecLaw.LandUsePlanning.Provisions181To225
+import QuebecLaw.LandUsePlanning.Provisions226To270
