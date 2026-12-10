@@ -16,6 +16,10 @@ The [schedule register](schedules.md) records the repeal of Schedule I and a che
 | [School service centre board designation and meetings](positions-251-300.md) | 251–300 | 50 | 37 | 13 | 0 |
 | [Public education board vacancies, duties and advisory committees](positions-301-350.md) | 301–350 | 50 | 45 | 5 | 0 |
 | [School service centre administration and service duties](positions-351-400.md) | 351–400 | 50 | 48 | 2 | 0 |
-| **Reviewed total** | **1–400** | **400 / 1,126** | **338** | **53** | **9** |
+| [School service centre duties, admissions and support services](positions-401-450.md) | 401–450 | 50 | 39 | 11 | 0 |
+| [Education Act archive positions 451–500](positions-451-500.md) | 451–500 | 50 | 48 | 2 | 0 |
+| [School service centre finance, transportation and taxation](positions-501-550.md) | 501–550 | 50 | 43 | 7 | 0 |
+| [School taxes, enforcement and sale](positions-551-600.md) | 551–600 | 50 | 35 | 15 | 0 |
+| **Reviewed total** | **1–600** | **600 / 1,126** | **503** | **88** | **9** |
 
-Other dispositions recorded in the reviewed range include 9 replaced. Positions 401–1,126 are indexed and await provision review.
+Other dispositions recorded in the reviewed range include 9 replaced. Positions 601–1,126 are indexed and await provision review.

@@ -1,0 +1,61 @@
+# School service centre duties, admissions and support services
+
+This topic records I-13.3 archive positions 401–450, sections 221–258.0.1 with inserts. Both French and English chapter editions bear XML date `20260723`. There are 39 partial models, 11 repealed provisions. Every modeled rule requires verified applicability of the archived edition to the facts. Legal review remains pending.
+
+- [Lean model](../../QuebecLaw/PublicEducation/Provisions401To450.lean)
+- [Checked examples](../../QuebecLaw/PublicEducation/Provisions401To450Examples.lean)
+- [French source](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3)
+- [English source](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-13.3)
+
+| Provision | Status and modeled scope | XML date-eev (FR / EN) | XML full-id (FR / EN) | Remaining work |
+| --- | --- | --- | --- | --- |
+| I-13.3, s. 221 | Partial model. General education subdivision excludes vocational training and adult education. | `19990401` / `19990401` | `168435` / `167454` | The basic school regulation reference is to section 447; exact scope open. |
+| I-13.3, s. 221.1 | Partial model. Centre ensures adoption of each school project while respecting school powers. | `20200615` / `20200615` | `169062` / `168081` | Project contents, timing and evidence open. |
+| I-13.3, s. 222 | Partial model. General regulation exemption gate and separate requirement to apply to Minister for certification rules. | `20200615` / `20200615` | `168436` / `167455` | Ministerial approval, progressive implementation and special projects open. |
+| I-13.3, s. 222.1 | Partial model. Subject exemption for qualified special support student, excluding language of instruction, second language and mathematics programs. | `20200615` / `20200615` | `168437` / `167456` | Other program implementation and local replacement pathways open. |
+| I-13.3, s. 223 | Partial model. Authority to offer classified additional study programs with ministerial permission and conditions. | `20200615` / `20200615` | `168438` / `167457` | Attestation and application of the basic regulation open. |
+| I-13.3, s. 224 | Partial model. Centre establishes program for every covered service within education jurisdiction. | `20200615` / `20200615` | `168439` / `167458` | Basic regulation conformity and outside-jurisdiction agreements open. |
+| I-13.3, s. 224.1 | Partial model. Classified centre organizes preschool services, enrolment and parent support under ministerial arrangements. | `20200615` / `20200615` | `169122` / `168141` | Objectives and exemption based on inability to provide quality service open. |
+| I-13.3, s. 225 | Repealed in both editions by S.Q. 2005, c. 20, s. 3. | `20080701` / `20080701` | `168440` / `167459` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 226 | Repealed in both editions by S.Q. 2020, c. 1, s. 109. | `20200701` / `20200701` | `168441` / `167460` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 227 | Repealed in both editions by S.Q. 2000, c. 24, s. 29. | `20000701` / `20000701` | `168442` / `167461` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 228 | Repealed in both editions by S.Q. 2000, c. 24, s. 30. | `20000701` / `20000701` | `168443` / `167462` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 229 | Repealed in both editions by S.Q. 1997, c. 96, s. 68. | `19990401` / `19990401` | `168444` / `167463` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 230 | Partial model. Approved materials for Minister programs and specified resources made accessible free. | `20200615` / `20200615` | `168445` / `167464` | Section 7 limitations, approved lists and evaluation remain open. |
+| I-13.3, s. 231 | Partial model. Internal examinations in centre-determined subjects at permitted cycle ends. | `20200615` / `20200615` | `168446` / `167465` | Student evaluation duties, mandatory ministerial exams and consultation under section 244 open. |
+| I-13.3, s. 232 | Partial model. Recognize qualified learning acquired outside basic school regulation. | `20200615` / `20200615` | `168447` / `167466` | Applicable recognition criteria and proof open. |
+| I-13.3, s. 233 | Partial model. Centre rules cover elementary-to-secondary and first-to-second secondary cycle promotion under basic school regulation. | `20210715` / `20210715` | `168448` / `167467` | Promotion standards and section 244 consultation open. |
+| I-13.3, s. 234 | Partial model. Require services adapted to assessed needs and abilities of covered students subject to sections 222 and 222.1. | `20200615` / `20200615` | `168449` / `167468` | Assessment process under section 235 and individual adaptations open. |
+| I-13.3, s. 235 | Partial model. Statutory conditions for harmonious regular class or group integration under centre policy. | `20200615` / `20200615` | `168450` / `167469` | Consultation, policy contents, support and individualized plans open. |
+| I-13.3, s. 236 | Partial model. Centre determines educational offerings in each school. | `20200615` / `20200615` | `168451` / `167470` | Offerings and section 244 consultation open. |
+| I-13.3, s. 237 | Repealed in both editions by S.Q. 1997, c. 96, s. 74. | `19990401` / `19990401` | `168452` / `167471` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 238 | Partial model. Centre establishes school calendar taking basic school regulation into account. | `20200615` / `20200615` | `168453` / `167472` | Dates and teacher consultation open. |
+| I-13.3, s. 239 | Partial model. Consultation, adoption, commencement and board circulation at least 15 days before enrolment. | `20210701` / `20210701` | `168454` / `167473` | Choice, capacity and priority criteria, special-project restriction and deadline computation open. |
+| I-13.3, s. 240 | Partial model. Exceptional nonreligious project school with parent initiation, consultation and ministerial approval. | `20231207` / `20231207` | `168455` / `167474` | Enrolment priority for jurisdictional students and non-project services open. |
+| I-13.3, s. 241 | Repealed in both editions by S.Q. 2005, c. 20, s. 3. | `20080701` / `20080701` | `168456` / `167475` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 241.1 | Partial model. Humanitarian or serious-prejudice exception for early admission under classified preschool or elementary routes. | `20200615` / `20200615` | `168457` / `167476` | Ministerial regulation, age and school-year criteria, and Minister override after refusal open. |
+| I-13.3, s. 241.2 | Repealed in both editions by S.Q. 1997, c. 96, s. 77. | `19990401` / `19990401` | `168458` / `167477` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 241.3 | Repealed in both editions by S.Q. 1997, c. 96, s. 77. | `19990401` / `19990401` | `168459` / `167478` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 241.4 | Partial model. Annual exceptional-admissions count report to Minister no later than March 31. | `20200615` / `20200615` | `168460` / `167479` | Counting and delivery evidence open. |
+| I-13.3, s. 242 | Partial model. Principal request, just and sufficient cause, hearing opportunity and prompt decision within ten days. Separate model records notice duties on expulsion. | `20260611` / `20260611` | `168461` / `167480` | Procedural scope, evidence and disposition review open. |
+| I-13.3, s. 243 | Partial model. Participate in periodic evaluations and transmit ministerial examination results. | `20200615` / `20200615` | `168462` / `167481` | Regulations, programs, materials and transmission modalities open. |
+| I-13.3, s. 244 | Partial model. Teacher consultation on listed powers under collective agreement or centre-established default procedure. | `20200615` / `20200615` | `168463` / `167482` | Exact categorization of sections and timing open. |
+| I-13.3, s. 245 | Partial model. Vocational/adult subdivision scope and its relation to section 448 basic regulation. | `19990401` / `19990401` | `168464` / `167483` | Regulatory content and service classification open. |
+| I-13.3, s. 245.1 | Partial model. School service centre ensures project adoption without encroaching on centre powers. | `20200615` / `20200615` | `169063` / `168082` | Individual projects and applicability open. |
+| I-13.3, s. 246 | Partial model. Vocational/adult exemption procedural gate and application to Minister for certification. | `20200615` / `20200615` | `168465` / `167484` | Approval, basic regulations and curricular implementation open. |
+| I-13.3, s. 246.1 | Partial model. Authority to develop and offer additional programs subject to ministerial authorization and conditions. | `20200615` / `20200615` | `168466` / `167485` | Attestation issuance and nonapplication of basic regulations open. |
+| I-13.3, s. 247 | Partial model. Programs for student and popular education services must meet regulation objectives. | `20200615` / `20200615` | `168467` / `167486` | Service definitions, programs and consultation open. |
+| I-13.3, s. 248 | Repealed in both editions by S.Q. 1997, c. 96, s. 84. | `19990401` / `19990401` | `168468` / `167487` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 249 | Partial model. Internal exams available for compulsory diploma-credit subjects without Minister exam. | `20200615` / `20200615` | `168469` / `167488` | Achievement evaluation and administration of mandatory exams open. |
+| I-13.3, s. 250 | Partial model. Recognize scholastic or experiential learning under ministerial criteria. | `20200615` / `20200615` | `168470` / `167489` | Centre reception, referral, counselling and support services open. |
+| I-13.3, s. 251 | Partial model. Determination of services at each vocational/adult education centre. | `20200615` / `20200615` | `168471` / `167490` | Actual offerings and section 254 consultation open. |
+| I-13.3, s. 252 | Partial model. School service centre determines vocational/adult calendar subject to regulation. | `20200615` / `20200615` | `168472` / `167491` | Calendar computation and regulation open. |
+| I-13.3, s. 253 | Partial model. Periodic evaluation participation and student examination results delivery. | `20200615` / `20200615` | `168473` / `167492` | Basic regulation, program and school system evaluation procedure open. |
+| I-13.3, s. 254 | Partial model. Consultation before exercising subdivision functions, using collective agreement or default procedure. | `20200615` / `20200615` | `168474` / `167493` | Collective agreement and exercise timing open. |
+| I-13.3, s. 255 | Partial model. Listed innovation, cultural, external cooperation or regional activities, excluding commercial main objective. | `20200615` / `20200615` | `168475` / `167494` | Precisely enumerated powers and policy/government agreements open. |
+| I-13.3, s. 255.1 | Partial model. Centre may entrust management of classified activity other than workforce training to eligible committee or body. | `20200615` / `20200615` | `168476` / `167495` | Delegation instruments and scope open. |
+| I-13.3, s. 256 | Partial model. Centre provides covered childcare on request of governing board. Separate model covers parent committee composition. | `20200615` / `20200615` | `168477` / `167496` | Agreed arrangements, premises selection and committee recommendations open. |
+| I-13.3, s. 256.1 | Repealed in both editions by S.Q. 1997, c. 96, s. 92. | `19990401` / `19990401` | `168478` / `167497` | Consult the historical text and repeal date if relevant. |
+| I-13.3, s. 257 | Partial model. Centre may provide access-promoting services such as lodging or meals. | `20200615` / `20200615` | `168479` / `167498` | Actual offerings and access criteria open. |
+| I-13.3, s. 258 | Partial model. Staffing or agreement power for sections 255–257 purposes. | `20200615` / `20200615` | `168480` / `167499` | User fees, contracting terms and employment rules open. |
+| I-13.3, s. 258.0.1 | Partial model. Centre ethics code adoption, coverage, expected conduct, report duty and public accessibility. | `20250305` / `20250305` | `272362` / `272643` | Ministerial form, identified covered persons and threshold of reasonable safety threat open. |

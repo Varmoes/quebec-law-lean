@@ -2052,3 +2052,7 @@ import QuebecLaw.PublicEducation.Provisions251To300
 import QuebecLaw.PublicEducation.ImmovableDisposalRegulation
 import QuebecLaw.PublicEducation.Provisions301To350
 import QuebecLaw.PublicEducation.Provisions351To400
+import QuebecLaw.PublicEducation.Provisions401To450
+import QuebecLaw.PublicEducation.Provisions451To500
+import QuebecLaw.PublicEducation.Provisions501To550
+import QuebecLaw.PublicEducation.Provisions551To600
