@@ -71,6 +71,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the exercise of certain municipal powers in certain urban agglomerations](municipal-agglomerations/README.md)
 - [Charter of Ville de Longueuil](longueuil-charter/README.md)
 - [Charter of Ville de Montréal, metropolis of Québec](montreal-charter/README.md)
+- [Charter of Ville de Québec, national capital of Québec](quebec-city-charter/README.md)
 - [Act respecting municipal taxation](municipal-taxation/README.md)
 - [Act respecting elections and referendums in municipalities](municipal-elections/README.md)
 - [Municipal Code of Québec](municipal-code/README.md)
@@ -170,7 +171,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the exercise of certain municipal powers in certain urban agglomerations | 314 | 9 | 289 |
 | Charter of Ville de Longueuil | 205 | 26 | 179 |
 | Charter of Ville de Montréal, metropolis of Québec | 349 | 79 | 270 |
-| **Total** | **30,505** | **4,370** | **23,251** |
+| Charter of Ville de Québec, national capital of Québec | 252 | 20 | 80 |
+| **Total** | **30,757** | **4,390** | **23,331** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -378,6 +380,8 @@ The [Charter of Ville de Montréal, metropolis of Québec register](montreal-cha
 
 The [Montréal Charter schedule register](montreal-charter/schedules.md) adds six checked partial schedule models.
 
-The project has **28,435** partial models in total.
+The [Charter of Ville de Québec, national capital of Québec register](quebec-city-charter/README.md) accounts for 100 of 252 numbered sections.
+
+The project has **28,515** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

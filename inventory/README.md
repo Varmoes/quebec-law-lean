@@ -696,3 +696,12 @@ cmp /tmp/c-11.3-articles.csv inventory/2026-12-08/c-11.3-articles.csv
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.4 --chapter-only > /tmp/c-11.4-articles.csv
 cmp /tmp/c-11.4-articles.csv inventory/2026-12-08/c-11.4-articles.csv
 ```
+
+## Québec City charter
+
+The [C-11.5 bilingual index](2026-12-08/c-11.5-articles.csv) records 252 numbered sections. The [Québec City charter wiki](../coverage/quebec-city-charter/README.md) tracks section and schedule coverage.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.5 --chapter-only > /tmp/c-11.5-articles.csv
+cmp /tmp/c-11.5-articles.csv inventory/2026-12-08/c-11.5-articles.csv
+```
