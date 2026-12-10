@@ -1647,4 +1647,7 @@ roots = [
   "QuebecLaw.HistoricalOffHighwayVehicles.SchedulesExamples",
   "QuebecLaw.HistoricalOffHighwayVehicles.TrailSignsExamples",
   "QuebecLaw.RoadsAct.SchedulesExamples",
+  "QuebecLaw.OffHighwayVehicles.Provisions001To051Examples",
+  "QuebecLaw.OffHighwayVehicles.Provisions052To102Examples",
+  "QuebecLaw.OffHighwayVehicles.Provisions103To152Examples",
 ]

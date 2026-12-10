@@ -134,7 +134,7 @@
 | Act respecting transportation services by taxi | Partial Lean models | The [coverage wiki](historical-taxi-services/README.md) accounts for all 188 numbered sections. Applicable versions remain open. |
 | Act respecting transportation by taxi | Partial Lean models | The [coverage wiki](historical-taxi-transport/README.md) accounts for all 197 numbered sections. Applicable versions remain open. |
 | Former Act respecting off-highway vehicles | Indexed | The [coverage wiki](historical-off-highway-vehicles/README.md) links the bilingual inventory of 166 numbered entries. Modeling and applicability remain open. |
-| Act respecting off-highway vehicles | Indexed | The [coverage wiki](off-highway-vehicles/README.md) links the bilingual inventory of 152 numbered entries. Modeling and applicability remain open. |
+| Act respecting off-highway vehicles | Partial Lean models | The [coverage wiki](off-highway-vehicles/README.md) accounts for all 152 numbered sections. Applicable versions remain open. |
 | Act respecting roads | Indexed | The [coverage wiki](roads-act/README.md) links the bilingual inventory of 83 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
