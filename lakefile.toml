@@ -1723,4 +1723,6 @@ roots = [
   "QuebecLaw.WaterGovernance.SchedulesExamples",
   "QuebecLaw.DamSafety.SchedulesExamples",
   "QuebecLaw.Watercourses.SchedulesExamples",
+  "QuebecLaw.DamSafety.Provisions001To036Examples",
+  "QuebecLaw.DamSafety.Provisions037To072Examples",
 ]

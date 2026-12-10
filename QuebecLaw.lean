@@ -1738,3 +1738,5 @@ import QuebecLaw.BuildingsEnvironmentalPerformance.Provisions001To032
 import QuebecLaw.WaterGovernance.Schedules
 import QuebecLaw.DamSafety.Schedules
 import QuebecLaw.Watercourses.Schedules
+import QuebecLaw.DamSafety.Provisions001To036
+import QuebecLaw.DamSafety.Provisions037To072
