@@ -2371,4 +2371,6 @@ roots = [
   "QuebecLaw.InuitNaskapiHealthServices.IntermediateResourceCompensationExamples",
   "QuebecLaw.InuitNaskapiHealthServices.Provisions211To315Examples",
   "QuebecLaw.InuitNaskapiHealthServices.ConstructionRegulationExamples",
+  "QuebecLaw.InuitNaskapiHealthServices.Provisions001To210Examples",
+  "QuebecLaw.InuitNaskapiHealthServices.Provisions421To630Examples",
 ]
