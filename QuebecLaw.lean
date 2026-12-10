@@ -900,3 +900,4 @@ import QuebecLaw.AutomobileInsurance.HistoricalContributionSchedules
 import QuebecLaw.AutomobileInsurance.LaterContributionScope
 import QuebecLaw.AutomobileInsurance.LaterContributionPayments
 import QuebecLaw.AutomobileInsurance.LaterContributionSchedules
+import QuebecLaw.ConsumerProtection.RepealSchedules

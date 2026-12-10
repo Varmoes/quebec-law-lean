@@ -41,6 +41,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Legal aid and other legal services](legal-aid/README.md)
 - [Highway Safety Code](highway-safety/README.md)
 - [Automobile Insurance Act](automobile-insurance/README.md)
+- [Consumer Protection Act](consumer-protection/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -137,6 +138,8 @@ The Automobile Insurance Act register accounts for all 348 numbered entries and 
 
 The three archived automobile insurance regulations account for 110 numbered entries and six schedules, with 109 checked numbered partial models and five checked partial schedule models. [Regulation inventory](automobile-insurance/regulations.md)
 
-The project has **13,965** partial models in total.
+The Consumer Protection Act has one checked partial repeal schedule model and 15 repealed schedules.
+
+The project has **13,966** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
