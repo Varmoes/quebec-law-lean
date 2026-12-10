@@ -230,8 +230,8 @@
 | Act respecting complementary social benefits plans in the construction industry | Partial Lean models | The [coverage wiki](construction-complementary-benefits/README.md) accounts for all 6 numbered sections. Applicable versions remain open. |
 | Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada | Partial Lean models | The [coverage wiki](interprovincial-trade-and-mobility/README.md) accounts for all 15 numbered sections. Applicable versions remain open. |
 | Act to promote housing construction | Bilingual dispositions | The [coverage wiki](historical-housing-construction/README.md) accounts for all 30 cessation notices. The earlier operative text remains open. |
-| Act to proclaim Nelson Mandela Day | Indexed | The [coverage wiki](nelson-mandela-day/README.md) links the bilingual inventory of 2 numbered entries. Modeling and applicability remain open. |
-| Act to proclaim Québec Perinatal Bereavement Awareness Day | Indexed | The [coverage wiki](perinatal-bereavement/README.md) links the bilingual inventory of 2 numbered entries. Modeling and applicability remain open. |
+| Act to proclaim Nelson Mandela Day | Partial Lean models | The [coverage wiki](nelson-mandela-day/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
+| Act to proclaim Québec Perinatal Bereavement Awareness Day | Partial Lean models | The [coverage wiki](perinatal-bereavement/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
 | Act respecting the floral emblem | Indexed | The [coverage wiki](floral-emblem/README.md) links the bilingual inventory of 2 numbered entries. Modeling and applicability remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |

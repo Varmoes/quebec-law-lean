@@ -1930,4 +1930,6 @@ roots = [
   "QuebecLaw.WorkforceSkills.Provisions047To091Examples",
   "QuebecLaw.ConstructionComplementaryBenefits.Provisions001To006Examples",
   "QuebecLaw.InterprovincialTradeAndMobility.Provisions001To015Examples",
+  "QuebecLaw.NelsonMandelaDay.Provisions001To002Examples",
+  "QuebecLaw.PerinatalBereavement.AwarenessDayExamples",
 ]

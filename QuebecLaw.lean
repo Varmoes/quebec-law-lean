@@ -1945,3 +1945,5 @@ import QuebecLaw.WorkforceSkills.Provisions001To046
 import QuebecLaw.WorkforceSkills.Provisions047To091
 import QuebecLaw.ConstructionComplementaryBenefits.Provisions001To006
 import QuebecLaw.InterprovincialTradeAndMobility.Provisions001To015
+import QuebecLaw.NelsonMandelaDay.Provisions001To002
+import QuebecLaw.PerinatalBereavement.AwarenessDay

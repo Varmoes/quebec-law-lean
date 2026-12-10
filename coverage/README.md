@@ -445,10 +445,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting complementary social benefits plans in the construction industry | 6 | 0 | 5 |
 | Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada | 15 | 0 | 14 |
 | Act to promote housing construction | 30 | 0 | 0 |
-| Act to proclaim Nelson Mandela Day | 2 | 0 | 0 |
-| Act to proclaim Québec Perinatal Bereavement Awareness Day | 2 | 0 | 0 |
+| Act to proclaim Nelson Mandela Day | 2 | 0 | 1 |
+| Act to proclaim Québec Perinatal Bereavement Awareness Day | 2 | 0 | 1 |
 | Act respecting the floral emblem | 2 | 0 | 0 |
-| **Total** | **44,110** | **6,258** | **32,668** |
+| **Total** | **44,110** | **6,258** | **32,670** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -968,6 +968,10 @@ The [Act respecting complementary social benefits plans in the construction indu
 
 The [Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada register](interprovincial-trade-and-mobility/README.md) accounts for all 15 numbered sections.
 
-The project has **39,416** partial models in total.
+The [Act to proclaim Nelson Mandela Day register](nelson-mandela-day/README.md) accounts for all 2 numbered sections.
+
+The [Act to proclaim Québec Perinatal Bereavement Awareness Day register](perinatal-bereavement/README.md) accounts for all 2 numbered sections.
+
+The project has **39,418** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
