@@ -251,7 +251,7 @@
 | Act respecting the Ministère des Relations internationales (former chapter M-25.1) | Partial Lean models | The [coverage wiki](historical-international-relations/README.md) accounts for all 38 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère des Relations internationales | Partial Lean models | The [coverage wiki](international-relations/README.md) accounts for all 128 numbered sections. Applicable versions remain open. |
 | Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State | Partial Lean models | The [coverage wiki](quebec-rights-and-prerogatives/README.md) accounts for all 15 numbered sections. Applicable versions remain open. |
-| Act respecting the Ministère des Régions | Indexed | The [coverage wiki](historical-regions-ministry/README.md) links the bilingual inventory of 76 numbered entries. Modeling and applicability remain open. |
+| Act respecting the Ministère des Régions | Partial Lean models | The [coverage wiki](historical-regions-ministry/README.md) accounts for all 76 numbered sections. Applicable versions remain open. |
 | Act to ensure the occupancy and vitality of territories | Partial Lean models | The [coverage wiki](territorial-vitality/README.md) accounts for all 26 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère de la Métropole | Partial Lean models | The [coverage wiki](historical-greater-montreal-ministry/README.md) accounts for all 31 numbered sections. Applicable versions remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |

@@ -486,10 +486,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère des Relations internationales (former chapter M-25.1) | 38 | 3 | 34 |
 | Act respecting the Ministère des Relations internationales | 128 | 14 | 61 |
 | Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State | 15 | 0 | 14 |
-| Act respecting the Ministère des Régions | 76 | 0 | 0 |
+| Act respecting the Ministère des Régions | 76 | 0 | 63 |
 | Act to ensure the occupancy and vitality of territories | 26 | 1 | 21 |
 | Act respecting the Ministère de la Métropole | 31 | 0 | 20 |
-| **Total** | **45,078** | **6,318** | **33,310** |
+| **Total** | **45,078** | **6,318** | **33,373** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1067,6 +1067,8 @@ The [Act respecting the Ministère de la Métropole register](historical-greater
 
 The [historical Regions ministry schedules](historical-regions-ministry/schedules.md) and [historical Greater Montréal ministry schedules](historical-greater-montreal-ministry/schedules.md) contain four checked partial models.
 
-The project has **40,077** partial models in total.
+The [Act respecting the Ministère des Régions register](historical-regions-ministry/README.md) accounts for all 76 numbered sections.
+
+The project has **40,140** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

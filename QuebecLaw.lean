@@ -1996,3 +1996,5 @@ import QuebecLaw.TerritorialVitality.Provisions001To026
 import QuebecLaw.HistoricalGreaterMontrealMinistry.Provisions001To031
 import QuebecLaw.HistoricalRegionsMinistry.Schedules
 import QuebecLaw.HistoricalGreaterMontrealMinistry.Schedules
+import QuebecLaw.HistoricalRegionsMinistry.Provisions001To038
+import QuebecLaw.HistoricalRegionsMinistry.Provisions039To076
