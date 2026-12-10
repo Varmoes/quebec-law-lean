@@ -6,6 +6,12 @@ The French and English E-2.3 XML files identify December 1, 2024 as their docume
 
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
-| **Reviewed total** | **0 / 525** | **0** | **0** | **0** |
+| [1–90](positions-001-090.md) | 90 | 83 | 6 | 1 |
+| [91–180](positions-091-180.md) | 90 | 79 | 10 | 1 |
+| [181–270](positions-181-270.md) | 90 | 89 | 1 | 0 |
+| [271–360](positions-271-360.md) | 90 | 87 | 3 | 0 |
+| [361–450](positions-361-450.md) | 90 | 86 | 4 | 0 |
+| [451–525](positions-451-525.md) | 75 | 17 | 3 | 55 |
+| **Reviewed total** | **525 / 525** | **441** | **27** | **57** |
 
-All 525 numbered entries are indexed and await provision review. The schedule page has two checked partial models and two repealed entries outside the numbered totals.
+The schedule page has two checked partial models and two repealed entries outside the numbered totals.
