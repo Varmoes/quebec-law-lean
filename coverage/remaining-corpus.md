@@ -117,7 +117,7 @@
 | Act respecting municipal contribution to railway crossing protection | Partial Lean models | The [coverage wiki](municipal-railway-crossings/README.md) accounts for all 3 numbered sections. Applicable versions remain open. |
 | Act respecting municipal and school tax payment | Partial Lean models | The [coverage wiki](municipal-school-tax-payment/README.md) accounts for all 2 numbered sections. Applicable versions remain open. |
 | Act respecting municipal and intermunicipal transit authorities | Partial Lean models | The [coverage wiki](municipal-transit-authorities/README.md) accounts for all 149 numbered sections. Applicable versions remain open. |
-| Act respecting public transit authorities | Indexed | The [coverage wiki](public-transit-authorities/README.md) links the bilingual inventory of 344 numbered entries. Modeling and applicability remain open. |
+| Act respecting public transit authorities | Partial Lean models | The [coverage wiki](public-transit-authorities/README.md) accounts for all 344 numbered sections. Applicable versions remain open. |
 | Act respecting the Autorité régionale de transport métropolitain | Indexed | The [coverage wiki](metropolitan-transport-authority/README.md) links the bilingual inventory of 155 numbered entries. Modeling and applicability remain open. |
 | Act respecting the Réseau de transport métropolitain | Indexed | The [coverage wiki](metropolitan-transit-network/README.md) links the bilingual inventory of 107 numbered entries. Modeling and applicability remain open. |
 | Act respecting Mobilité Infra Québec | Indexed | The [coverage wiki](mobilite-infra-quebec/README.md) links the bilingual inventory of 104 numbered entries. Modeling and applicability remain open. |

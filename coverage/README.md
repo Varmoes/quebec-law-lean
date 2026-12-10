@@ -225,12 +225,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal contribution to railway crossing protection | 3 | 0 | 2 |
 | Act respecting municipal and school tax payment | 2 | 0 | 2 |
 | Act respecting municipal and intermunicipal transit authorities | 149 | 5 | 143 |
-| Act respecting public transit authorities | 344 | 0 | 0 |
+| Act respecting public transit authorities | 344 | 91 | 215 |
 | Act respecting the Autorité régionale de transport métropolitain | 155 | 0 | 0 |
 | Act respecting the Réseau de transport métropolitain | 107 | 0 | 0 |
 | Act respecting Mobilité Infra Québec | 104 | 0 | 0 |
 | Act to modify mainly the organization and governance of shared transportation in the Montréal metropolitan area | 142 | 0 | 0 |
-| **Total** | **32,836** | **4,532** | **24,462** |
+| **Total** | **32,836** | **4,623** | **24,677** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -486,6 +486,8 @@ The [Act respecting intermunicipal boards of transport in the area of Montréal 
 
 The [Act respecting municipal and intermunicipal transit authorities register](municipal-transit-authorities/README.md) accounts for all 149 numbered sections.
 
-The project has **29,676** partial models in total.
+The [Act respecting public transit authorities register](public-transit-authorities/README.md) accounts for all 344 numbered sections.
+
+The project has **29,891** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

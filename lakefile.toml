@@ -1580,4 +1580,10 @@ roots = [
   "QuebecLaw.MunicipalTransitAuthorities.Provisions115To149Examples",
   "QuebecLaw.MunicipalTransitAuthorities.SchedulesExamples",
   "QuebecLaw.PublicTransitAuthorities.SchedulesExamples",
+  "QuebecLaw.PublicTransitAuthorities.Provisions001To057Examples",
+  "QuebecLaw.PublicTransitAuthorities.Provisions058To114Examples",
+  "QuebecLaw.PublicTransitAuthorities.Provisions115To171Examples",
+  "QuebecLaw.PublicTransitAuthorities.Provisions172To228Examples",
+  "QuebecLaw.PublicTransitAuthorities.Provisions229To285Examples",
+  "QuebecLaw.PublicTransitAuthorities.Provisions286To344Examples",
 ]
