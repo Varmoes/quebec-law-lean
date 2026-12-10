@@ -1939,3 +1939,4 @@ import QuebecLaw.LandSurveyors.ContinuingEducation
 import QuebecLaw.LandSurveyors.MarkersAndMonuments
 import QuebecLaw.LandSurveyors.PracticeOffice
 import QuebecLaw.WorkforceArchive.Schedules
+import QuebecLaw.WorkforceSkills.FundInvestmentRegulation

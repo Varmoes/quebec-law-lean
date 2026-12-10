@@ -950,6 +950,8 @@ The [engineering regulation register](engineers/regulations.md) and [land survey
 
 The [workforce and construction schedule register](workforce-archive/schedules.md) records five checked partial models.
 
-The project has **39,319** partial models in total.
+The [historical workforce fund investment regulation](workforce-skills/fund-investment-regulation.md) records one checked partial model.
+
+The project has **39,320** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

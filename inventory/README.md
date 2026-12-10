@@ -1853,3 +1853,10 @@ The [C-64.01 bilingual index](2026-12-08/c-64.01-articles.csv) records 30 number
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-64.01 --chapter-only > /tmp/c-64.01-articles.csv
 cmp /tmp/c-64.01-articles.csv inventory/2026-12-08/c-64.01-articles.csv
 ```
+
+The [D-8.3, r. 8 union index](2026-12-08/d-8.3-r.8-articles.csv) records two historical French sections. The English archive file supplies no numbered text. [Coverage](../coverage/workforce-skills/fund-investment-regulation.md)
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --chapter-only --include-unpaired --instrument D-8.3,R.8 > /tmp/d-8.3-r.8-articles.csv
+cmp /tmp/d-8.3-r.8-articles.csv inventory/2026-12-08/d-8.3-r.8-articles.csv
+```
