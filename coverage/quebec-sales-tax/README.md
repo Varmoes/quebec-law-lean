@@ -10,4 +10,5 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [86–170](positions-086-170.md) | 85 | 72 | 13 | 0 |
 | [171–270](positions-171-270.md) | 100 | 81 | 19 | 0 |
 | [271–370](positions-271-370.md) | 100 | 93 | 7 | 0 |
-| **Reviewed total** | **370 / 2,080** | **317** | **53** | **0** |
+| [371–470](positions-371-470.md) | 100 | 93 | 7 | 0 |
+| **Reviewed total** | **470 / 2,080** | **410** | **60** | **0** |
