@@ -1271,6 +1271,8 @@ The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [par
 
 The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) and the [phased retirement](quebec-pension-plan/phased-retirement.md) and [contributions](quebec-pension-plan/regulations.md) regulations account for 26 checked partial models.
 
-The project has **48,923** partial models in total.
+The [European](quebec-pension-plan/international-europe.md), [Barbados, Jamaica and Philippines](quebec-pension-plan/international-americas-asia.md), and [Croatia, Finland, France and Ireland](quebec-pension-plan/international-other.md) implementation registers account for 22 checked partial models.
+
+The project has **48,945** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
