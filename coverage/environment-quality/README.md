@@ -12,6 +12,13 @@ The paired chapter XML entries dated June 11, 2026 contain four schedules, with 
 | [Land rehabilitation and water](positions-136-180.md), positions 136–180 | 45 | 42 | 2 | 1 |
 | [Water withdrawals](positions-181-225.md), positions 181–225 | 45 | 33 | 11 | 1 |
 | [Waterworks and climate](positions-226-270.md), positions 226–270 | 45 | 31 | 11 | 3 |
-| **Total** | **270 / 781** | **207** | **46** | **17** |
+| [Wetlands, flood protection and air quality](positions-271-315.md), positions 271–315 | 45 | 40 | 4 | 1 |
+| [Residual materials management](positions-316-360.md), positions 316–360 | 45 | 41 | 4 | 0 |
+| [Returnable containers and disposal](positions-361-405.md), positions 361–405 | 45 | 19 | 25 | 1 |
+| [Disposal sites and hazardous materials](positions-406-450.md), positions 406–450 | 45 | 31 | 14 | 0 |
+| [Waste and environmental management](positions-451-495.md), positions 451–495 | 45 | 21 | 18 | 6 |
+| [Administrative review and orders](positions-496-540.md), positions 496–540 | 45 | 10 | 26 | 9 |
+| [Environmental orders and penalties](positions-541-585.md), positions 541–585 | 45 | 23 | 22 | 0 |
+| **Total** | **585 / 781** | **392** | **159** | **34** |
 
 The [statute schedules](statute-schedules.md) include three checked partial models and one indexed map.

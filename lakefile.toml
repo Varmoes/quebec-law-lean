@@ -1212,4 +1212,11 @@ roots = [
   "QuebecLaw.EnvironmentQuality.Batch181To225Examples",
   "QuebecLaw.EnvironmentQuality.Batch226To270Examples",
   "QuebecLaw.EnvironmentQuality.AssessmentAndRepealSchedulesExamples",
+  "QuebecLaw.EnvironmentQuality.Provisions271To315Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions316To360Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions361To405Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions406To450Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions451To495Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions496To540Examples",
+  "QuebecLaw.EnvironmentQuality.Provisions541To585Examples",
 ]

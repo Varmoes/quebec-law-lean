@@ -1227,3 +1227,10 @@ import QuebecLaw.EnvironmentQuality.Batch136To180
 import QuebecLaw.EnvironmentQuality.Batch181To225
 import QuebecLaw.EnvironmentQuality.Batch226To270
 import QuebecLaw.EnvironmentQuality.AssessmentAndRepealSchedules
+import QuebecLaw.EnvironmentQuality.Provisions271To315
+import QuebecLaw.EnvironmentQuality.Provisions316To360
+import QuebecLaw.EnvironmentQuality.Provisions361To405
+import QuebecLaw.EnvironmentQuality.Provisions406To450
+import QuebecLaw.EnvironmentQuality.Provisions451To495
+import QuebecLaw.EnvironmentQuality.Provisions496To540
+import QuebecLaw.EnvironmentQuality.Provisions541To585
