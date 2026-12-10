@@ -1005,4 +1005,11 @@ roots = [
   "QuebecLaw.FinancialSector.HistoricalBureauIncidentalProcedureExamples",
   "QuebecLaw.FinancialSector.HistoricalBureauHearingsAndWitnessesExamples",
   "QuebecLaw.FinancialSector.HistoricalBureauEvidenceAndDecisionsExamples",
+  "QuebecLaw.Securities.InvestmentScopeAndControlExamples",
+  "QuebecLaw.Securities.ProspectusAndRescissionExamples",
+  "QuebecLaw.Securities.DistributionOrdersAndProspectusExemptionsExamples",
+  "QuebecLaw.Securities.ReportingIssuerDisclosureExamples",
+  "QuebecLaw.Securities.InsiderStatusAndReportingExamples",
+  "QuebecLaw.Securities.InvestmentFundsAndBidsExamples",
+  "QuebecLaw.Securities.RepealScheduleExamples",
 ]

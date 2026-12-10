@@ -48,6 +48,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Health and social services information](health-information/README.md)
 - [Credit Assessment Agents Act](credit-assessment/README.md)
 - [Regulation of the financial sector](financial-sector/README.md)
+- [Securities Act](securities/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -94,7 +95,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting health and social services information | 283 | 18 | 184 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
-| **Total** | **15,010** | **1,182** | **12,354** |
+| Securities Act | 645 | 172 | 85 |
+| **Total** | **15,655** | **1,354** | **12,439** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -170,6 +172,8 @@ The financial sector register accounts for all 938 numbered entries and includes
 
 The financial sector regulations register has 245 checked partial models covering original and historical Tribunal texts and the compensation fund regulation and its 2026 amendment. [Regulation coverage](financial-sector/regulations.md)
 
-The project has **16,004** partial models in total.
+The Securities Act register includes a checked partial model of its Repeal Schedules. [Schedule coverage](securities/repeal-schedule.md)
+
+The project has **16,090** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

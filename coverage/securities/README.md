@@ -1,0 +1,23 @@
+# Securities Act
+
+[Coverage home](../README.md) · [Financial sector regulation](../financial-sector/README.md)
+
+The June 11, 2026 French and English XML archives of V-1.1 each contain 645 numbered entries and one repeal schedule. The tracked chapter lists append a repeal label, while the status files list the chapter as updated on October 15, 2026 and the archive has no chapter-level repeal notice. Applicable versions and independent legal review remain open. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/V-1.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/V-1.1)
+
+| Topic | Numbered entries recorded | Partial models | Repeals |
+| --- | ---: | ---: | ---: |
+| [Investment scope and control](investment-scope-and-control.md), positions 1–28 | 28 | 20 | 7 |
+| [Prospectus and rescission](prospectus-and-rescission.md), positions 29–56 | 28 | 19 | 9 |
+| [Distribution orders and prospectus exemptions](distribution-orders-and-prospectus-exemptions.md), positions 57–84 | 28 | 8 | 20 |
+| [Reporting issuer disclosure](reporting-issuer-disclosure.md), positions 85–112 | 28 | 14 | 11 |
+| [Insider status and reporting](insider-status-and-reporting.md), positions 113–140 | 28 | 12 | 7 |
+| [Investment funds and bids](investment-funds-and-bids.md), positions 141–168 | 28 | 12 | 16 |
+| [Archived dispositions](dispositions-169-280.md), positions 169–280 | 71 | 0 | 17 |
+| [Archived dispositions](dispositions-281-392.md), positions 281–392 | 29 | 0 | 7 |
+| [Archived dispositions](dispositions-393-504.md), positions 393–504 | 23 | 0 | 22 |
+| [Archived dispositions](dispositions-505-645.md), positions 505–645 | 70 | 0 | 56 |
+| **Total** | **361 / 645** | **85** | **172** |
+
+The 361 numbered entries also include 87 replacements, eight integrated amendments, four entries displaying repeals awaiting commencement, three omissions, one inoperative section, and one section that ceased to have effect. The [repeal schedule](repeal-schedule.md) has one checked partial model.
+
+The [related instrument inventory](regulations.md) records six reference-only entries in the bilingual regulations export. Their source texts and the full related instrument list remain to be reconciled.
