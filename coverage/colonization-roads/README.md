@@ -7,3 +7,8 @@ The paired April 1, 1999 XML editions of C-13 contain 17 numbered entries and on
 Both publisher status lists record repeal on April 1, 1993.
 
 The [repeal schedule](schedules.md) has a checked partial historical model.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Historical colonization road administration and works](positions-001-017.md), positions 1–17 | 17 | 16 | 0 | 1 |
+| **Total** | **17 / 17** | **16** | **0** | **1** |
