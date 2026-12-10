@@ -28,7 +28,7 @@ The paired official XML archives contain 11 numbered entries across these three 
 
 ## Schedules
 
-See [Austria schedule coverage](austria-schedules.md). Germany and Switzerland schedule models remain open.
+See [Austria schedule coverage](austria-schedules.md). The [Germany agreement](germany-agreement.md) and [Germany protocol and arrangement](germany-protocol-arrangement.md) have article-level models. Switzerland schedule models remain open.
 
 | Regulation and schedule | Scope | XML code | XML date-eev FR / EN | XML full-id FR / EN |
 | --- | --- | --- | --- | --- |

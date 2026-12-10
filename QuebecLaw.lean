@@ -2258,3 +2258,5 @@ import QuebecLaw.QuebecPensionPlan.CroatiaSchedules
 import QuebecLaw.QuebecPensionPlan.FranceSchedules
 import QuebecLaw.QuebecPensionPlan.IrelandSchedules
 import QuebecLaw.QuebecPensionPlan.PhilippinesSchedules
+import QuebecLaw.QuebecPensionPlan.GermanyAgreement
+import QuebecLaw.QuebecPensionPlan.GermanyProtocolArrangement
