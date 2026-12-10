@@ -913,4 +913,5 @@ roots = [
   "QuebecLaw.ConsumerProtection.InvestigationsAndPermitsExamples",
   "QuebecLaw.ConsumerProtection.PermitReviewAndRegulationsExamples",
   "QuebecLaw.ConsumerProtection.FinalProvisionsExamples",
+  "QuebecLaw.ConsumerProtection.RegulationAndTransitionExamples",
 ]

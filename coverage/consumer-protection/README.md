@@ -30,9 +30,10 @@ The October 5, 2026 French and English XML snapshots each contain 647 numbered e
 - [Consumer Protection Office](consumer-protection-office.md), positions 562–580. 18 checked partial models and one repeal.
 - [Investigations and permits](investigations-and-permits.md), positions 581–599. 19 checked partial models.
 - [Permit review and regulations](permit-review-and-regulations.md), positions 600–618. 13 checked partial models and six repeals.
+- [Tribunal review, regulation-making and transition](regulation-and-transition.md), positions 619–637. Eight checked partial models, two repeals, eight replacements and one omission.
 - [Final provisions](final-provisions.md), positions 638–647. Five checked partial models, three integrated amendments, one omission and one provision that ceased to have effect.
 - [Statutory schedules](schedules.md). Fifteen repealed schedules and one checked partial repeal schedule model.
 
-The topic pages account for 628 numbered entries, including 596 checked partial models, 27 repeals, three integrated amendments, one omission and one provision that ceased to have effect. Independent legal review and contract-specific applicability remain open.
+The topic pages account for all 647 numbered entries, including 604 checked partial models, 29 repeals, eight replacements, three integrated amendments, two omissions and one provision that ceased to have effect. Independent legal review and contract-specific applicability remain open.
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1)

@@ -928,3 +928,4 @@ import QuebecLaw.ConsumerProtection.ConsumerProtectionOffice
 import QuebecLaw.ConsumerProtection.InvestigationsAndPermits
 import QuebecLaw.ConsumerProtection.PermitReviewAndRegulations
 import QuebecLaw.ConsumerProtection.FinalProvisions
+import QuebecLaw.ConsumerProtection.RegulationAndTransition
