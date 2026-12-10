@@ -200,6 +200,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Fire Safety Act](fire-safety/README.md)
 - [Act respecting building contractors vocational qualifications](historical-building-contractor-qualifications/README.md)
 - [Stationary Enginemen Act](stationary-enginemen/README.md)
+- [Act respecting the protection of persons and property in the event of disaster](historical-disaster-protection/README.md)
+- [Act respecting emergency communication centres](emergency-communication-centres/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -420,7 +422,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Fire Safety Act | 200 | 0 | 0 |
 | Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
 | Stationary Enginemen Act | 26 | 2 | 23 |
-| **Total** | **43,457** | **5,935** | **31,942** |
+| Act respecting the protection of persons and property in the event of disaster | 64 | 0 | 0 |
+| Act respecting emergency communication centres | 219 | 0 | 0 |
+| **Total** | **43,740** | **5,935** | **31,942** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

@@ -1682,3 +1682,19 @@ The [B-1.1, r. 8 bilingual index](2026-12-08/b-1.1-r.8-articles.csv) records 176
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument B-1.1,R.8 --chapter-only > /tmp/b-1.1-r.8-articles.csv
 cmp /tmp/b-1.1-r.8-articles.csv inventory/2026-12-08/b-1.1-r.8-articles.csv
 ```
+
+## Historical disaster protection and emergency communication centres
+
+The [P-38.1 bilingual index](2026-12-08/p-38.1-articles.csv) records 64 numbered entries. The [chapter wiki](../coverage/historical-disaster-protection/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-38.1 --chapter-only > /tmp/p-38.1-articles.csv
+cmp /tmp/p-38.1-articles.csv inventory/2026-12-08/p-38.1-articles.csv
+```
+
+The [C-8.2.1 bilingual index](2026-12-08/c-8.2.1-articles.csv) records 219 numbered entries. The [chapter wiki](../coverage/emergency-communication-centres/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-8.2.1 --chapter-only > /tmp/c-8.2.1-articles.csv
+cmp /tmp/c-8.2.1-articles.csv inventory/2026-12-08/c-8.2.1-articles.csv
+```
