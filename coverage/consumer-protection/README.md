@@ -4,6 +4,15 @@
 
 The October 5, 2026 French and English XML snapshots each contain 647 numbered entries and 16 schedule entries. The instrument lists append a repeal label also present for the Civil Code. The chapter XML lacks a chapter-level repeal notice. Current applicability requires verification against the authoritative consolidation and commencement instruments.
 
+- [Scope and contract terms](scope-and-contract-terms.md), positions 1–27. 27 checked partial models.
+- [Contract formation and warranties](contract-formation-and-warranties.md), positions 28–54. 24 checked partial models and three repeals.
+- [Warranties and repairs](warranties-and-repairs.md), positions 55–81. 27 checked partial models.
+- [Distance and itinerant contracts](distance-and-itinerant-contracts.md), positions 82–108. 27 checked partial models.
+- [Credit contracts](credit-contracts.md), positions 109–135. 26 checked partial models and one repeal.
+- [Credit disclosures and remedies](credit-disclosures-and-remedies.md), positions 136–162. 27 checked partial models.
+- [Credit insurance and loan terms](credit-insurance-and-loan-terms.md), positions 163–175. 11 checked partial models and two repeals.
 - [Statutory schedules](schedules.md). Fifteen repealed schedules and one checked partial repeal schedule model.
+
+The topic pages account for the first 175 numbered entries, including 169 checked partial models and six repeals. Independent legal review and contract-specific applicability remain open.
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1)

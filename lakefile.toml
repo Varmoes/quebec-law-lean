@@ -886,4 +886,11 @@ roots = [
   "QuebecLaw.AutomobileInsurance.LaterContributionPaymentsExamples",
   "QuebecLaw.AutomobileInsurance.LaterContributionSchedulesExamples",
   "QuebecLaw.ConsumerProtection.RepealSchedulesExamples",
+  "QuebecLaw.ConsumerProtection.ScopeAndContractTermsExamples",
+  "QuebecLaw.ConsumerProtection.ContractFormationAndWarrantiesExamples",
+  "QuebecLaw.ConsumerProtection.WarrantiesAndRepairsExamples",
+  "QuebecLaw.ConsumerProtection.DistanceAndItinerantContractsExamples",
+  "QuebecLaw.ConsumerProtection.CreditContractsExamples",
+  "QuebecLaw.ConsumerProtection.CreditDisclosuresAndRemediesExamples",
+  "QuebecLaw.ConsumerProtection.CreditInsuranceAndLoanTermsExamples",
 ]
