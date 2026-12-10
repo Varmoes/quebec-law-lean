@@ -1668,4 +1668,6 @@ roots = [
   "QuebecLaw.Expropriation.Provisions064To126Examples",
   "QuebecLaw.Expropriation.Provisions127To188Examples",
   "QuebecLaw.Expropriation.Provisions189To249Examples",
+  "QuebecLaw.HistoricalExpropriation.Provisions001To073Examples",
+  "QuebecLaw.HistoricalExpropriation.Provisions074To145Examples",
 ]

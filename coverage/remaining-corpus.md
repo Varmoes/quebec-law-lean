@@ -139,7 +139,7 @@
 | Roads Act (historical) | Partial Lean models | The [coverage wiki](historical-roads/README.md) accounts for all 119 numbered sections. Applicable versions remain open. |
 | Colonization Roads Act | Partial Lean models | The [coverage wiki](colonization-roads/README.md) accounts for all 17 numbered sections. Applicable versions remain open. |
 | Roadside Advertising Act | Partial Lean models | The [coverage wiki](roadside-advertising/README.md) accounts for all 39 numbered sections. Applicable versions remain open. |
-| Expropriation Act | Indexed | The [coverage wiki](historical-expropriation/README.md) links the bilingual inventory of 145 numbered entries. Modeling and applicability remain open. |
+| Expropriation Act | Partial Lean models | The [coverage wiki](historical-expropriation/README.md) accounts for all 145 numbered sections. Applicable versions remain open. |
 | Act respecting expropriation | Partial Lean models | The [coverage wiki](expropriation/README.md) accounts for all 249 numbered sections. Applicable versions remain open. |
 | Public Infrastructure Act | Indexed | The [coverage wiki](public-infrastructure/README.md) links the bilingual inventory of 179 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |

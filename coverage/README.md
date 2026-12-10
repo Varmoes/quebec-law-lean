@@ -267,10 +267,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Roads Act (historical) | 119 | 5 | 112 |
 | Colonization Roads Act | 17 | 0 | 16 |
 | Roadside Advertising Act | 39 | 1 | 35 |
-| Expropriation Act | 145 | 0 | 0 |
+| Expropriation Act | 145 | 39 | 87 |
 | Act respecting expropriation | 249 | 0 | 184 |
 | Public Infrastructure Act | 179 | 0 | 0 |
-| **Total** | **35,800** | **4,839** | **26,999** |
+| **Total** | **35,800** | **4,878** | **27,086** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -572,6 +572,8 @@ The [Roads Act (historical) register](historical-roads/README.md) accounts for a
 
 The [Act respecting expropriation register](expropriation/README.md) accounts for all 249 numbered sections.
 
-The project has **32,302** partial models in total.
+The [Expropriation Act register](historical-expropriation/README.md) accounts for all 145 numbered sections.
+
+The project has **32,389** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

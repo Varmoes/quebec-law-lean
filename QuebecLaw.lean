@@ -1683,3 +1683,5 @@ import QuebecLaw.Expropriation.Provisions001To063
 import QuebecLaw.Expropriation.Provisions064To126
 import QuebecLaw.Expropriation.Provisions127To188
 import QuebecLaw.Expropriation.Provisions189To249
+import QuebecLaw.HistoricalExpropriation.Provisions001To073
+import QuebecLaw.HistoricalExpropriation.Provisions074To145
