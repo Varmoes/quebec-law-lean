@@ -1980,3 +1980,6 @@ import QuebecLaw.GovernmentDepartments.Schedules
 import QuebecLaw.ExecutiveCouncil.Provisions001To041
 import QuebecLaw.ExecutiveCouncil.Provisions042To081
 import QuebecLaw.ExecutiveCouncil.Schedules
+import QuebecLaw.InformationResourcesGovernance.Provisions001To034
+import QuebecLaw.InformationResourcesGovernance.Provisions035To067
+import QuebecLaw.InformationResourcesGovernance.Provisions068To100

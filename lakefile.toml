@@ -1965,4 +1965,7 @@ roots = [
   "QuebecLaw.ExecutiveCouncil.Provisions001To041Examples",
   "QuebecLaw.ExecutiveCouncil.Provisions042To081Examples",
   "QuebecLaw.ExecutiveCouncil.SchedulesExamples",
+  "QuebecLaw.InformationResourcesGovernance.Provisions001To034Examples",
+  "QuebecLaw.InformationResourcesGovernance.Provisions035To067Examples",
+  "QuebecLaw.InformationResourcesGovernance.Provisions068To100Examples",
 ]
