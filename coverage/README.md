@@ -86,8 +86,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Automobile Insurance Act | 348 | 55 | 278 |
 | Consumer Protection Act | 647 | 29 | 604 |
 | Act respecting Access to documents held by public bodies and the Protection of personal information | 269 | 21 | 240 |
-| Act respecting the protection of personal information in the private sector | 179 | 4 | 102 |
-| **Total** | **13,673** | **1,088** | **11,684** |
+| Act respecting the protection of personal information in the private sector | 179 | 4 | 155 |
+| **Total** | **13,673** | **1,088** | **11,737** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -149,6 +149,6 @@ The access and privacy register has three checked partial statutory schedule mod
 
 The archived access fees regulation accounts for all 17 numbered entries and three schedules, with 15 checked partial numbered models and three checked partial schedule models. [Fees regulation](access-and-privacy/access-fees-regulation.md)
 
-The project has **14,934** partial models in total.
+The project has **14,987** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

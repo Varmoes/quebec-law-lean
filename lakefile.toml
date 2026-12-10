@@ -944,4 +944,6 @@ roots = [
   "QuebecLaw.PrivateSectorPrivacy.IndividualInformationRequestsExamples",
   "QuebecLaw.PrivateSectorPrivacy.DisagreementAndCourtReviewExamples",
   "QuebecLaw.PrivateSectorPrivacy.InformationAgentsAndOversightExamples",
+  "QuebecLaw.PrivateSectorPrivacy.InformationUseAndDisclosureExamples",
+  "QuebecLaw.PrivateSectorPrivacy.AdministrativeAndPenalEnforcementExamples",
 ]
