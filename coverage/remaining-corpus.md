@@ -169,7 +169,7 @@
 | Original 2017 forestry standards | Partial Lean models | The [regulation register](forest-standards-2017/README.md) accounts for all 167 sections and 13 schedules, with partial models for all 167 sections and 13 schedules. Later amendments and independent legal review remain open. |
 | Timber-Driving Companies Act | Partial Lean models | The [coverage wiki](timber-driving-companies/README.md) accounts for all 70 numbered sections. Applicable versions remain open. |
 | Act to promote forest credit by private institutions | Partial Lean models | The [coverage wiki](private-forestry-credit/README.md) accounts for all 73 numbered sections. Applicable versions remain open. |
-| Forestry Credit Act | Indexed | The [coverage wiki](forestry-credit/README.md) links the bilingual inventory of 64 numbered entries. Modeling and applicability remain open. |
+| Forestry Credit Act | Partial Lean models | The [coverage wiki](forestry-credit/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
 | Lands and Forests Act | Bilingual dispositions | The [coverage wiki](historical-lands-and-forests/README.md) accounts for all 169 numbered entries, with a checked replacement classifier. Earlier operative text remains open. |
 | Forest Engineers Act | Partial Lean models | The [coverage wiki](forest-engineers/README.md) accounts for all 15 numbered sections. Applicable versions remain open. |
 | Forestry Merit Act (M-11) | Indexed | The [coverage wiki](historical-forestry-merit/README.md) links the bilingual inventory of 8 numbered entries. Modeling and applicability remain open. |
