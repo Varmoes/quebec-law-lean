@@ -481,9 +481,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère du Conseil exécutif | 81 | 14 | 66 |
 | Government Departments Act | 2 | 0 | 1 |
 | Act respecting the Ministère des Relations internationales (former chapter M-25.1) | 38 | 3 | 34 |
-| Act respecting the Ministère des Relations internationales | 128 | 0 | 0 |
+| Act respecting the Ministère des Relations internationales | 128 | 14 | 61 |
 | Act respecting the exercise of the fundamental rights and prerogatives of the Québec people and the Québec State | 15 | 0 | 14 |
-| **Total** | **44,945** | **6,303** | **33,208** |
+| **Total** | **44,945** | **6,317** | **33,269** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1053,6 +1053,8 @@ The [former international relations schedules](historical-international-relation
 
 The [Québec rights and prerogatives preamble](quebec-rights-and-prerogatives/preamble.md) has a checked partial model.
 
-The project has **39,971** partial models in total.
+The [Act respecting the Ministère des Relations internationales register](international-relations/README.md) accounts for all 128 numbered sections.
+
+The project has **40,032** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
