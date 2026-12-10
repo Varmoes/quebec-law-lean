@@ -1868,4 +1868,5 @@ roots = [
   "QuebecLaw.UtilityCompanies.Provisions052To102Examples",
   "QuebecLaw.EconomyInnovationEnergyMinistry.Provisions001To082Examples",
   "QuebecLaw.EnergyBoard.MediationRulesExamples",
+  "QuebecLaw.MasterElectricians.Provisions001To070Examples",
 ]

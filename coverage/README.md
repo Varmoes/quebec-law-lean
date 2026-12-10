@@ -401,8 +401,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting electrical installations | 56 | 0 | 0 |
 | Act respecting the conservation of energy in buildings | 28 | 0 | 0 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 82 |
-| Master Electricians Act | 70 | 0 | 0 |
-| **Total** | **42,390** | **5,814** | **31,379** |
+| Master Electricians Act | 70 | 19 | 48 |
+| **Total** | **42,390** | **5,833** | **31,427** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -852,6 +852,8 @@ The [Act respecting the Ministère de l’Économie, de l’Innovation et de l�
 
 The [Régie mediation rules register](energy-board/mediation-rules.md) records 15 checked partial section models.
 
-The project has **37,767** partial models in total.
+The [Master Electricians Act register](master-electricians/README.md) accounts for all 70 numbered sections.
+
+The project has **37,815** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
