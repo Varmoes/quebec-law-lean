@@ -1320,4 +1320,6 @@ roots = [
   "QuebecLaw.NorthernVillages.Provisions253To288Examples",
   "QuebecLaw.NorthernVillages.Provisions289To324Examples",
   "QuebecLaw.NorthernVillages.Provisions325To360Examples",
+  "QuebecLaw.NorthernVillages.Provisions361To396Examples",
+  "QuebecLaw.NorthernVillages.Provisions397To432Examples",
 ]

@@ -16,4 +16,6 @@ The paired January 1, 2026 chapter XML editions contain 502 numbered sections an
 | [Municipal taxation, audits and regional government](positions-253-288.md), positions 253–288 | 36 | 34 | 2 | 0 |
 | [Regional Government council and executive committee](positions-289-324.md), positions 289–324 | 36 | 33 | 3 | 0 |
 | [Regional executive committee, officers and remuneration](positions-325-360.md), positions 325–360 | 36 | 36 | 0 | 0 |
-| **Total** | **360 / 502** | **349** | **9** | **2** |
+| [Regional officers, finances, notices and ordinances](positions-361-396.md), positions 361–396 | 36 | 33 | 3 | 0 |
+| [Regional ordinances, powers and procurement](positions-397-432.md), positions 397–432 | 36 | 36 | 0 | 0 |
+| **Total** | **432 / 502** | **418** | **12** | **2** |
