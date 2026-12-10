@@ -14,3 +14,5 @@ The December 8, 2026 bilingual archive contains the six records below. The dates
 | D-9.2, r. 19 | Keeping and preservation of books and registers | 2023-12-02 | 19 | 0 | Revoked |
 
 [Archive and catalog sources](../../inventory/README.md#sources-and-remaining-inventory)
+
+The [claims adjustment experience regulation](claims-adjustment-experience.md) has two checked partial models and one recorded omission.

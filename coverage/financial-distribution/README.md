@@ -8,6 +8,9 @@ The French and English chapter XML entries dated July 1, 2026 each contain 689 n
 | --- | ---: | ---: | ---: |
 | [Representatives and client duties](representatives-and-client-duties.md), positions 1–35 | 35 | 33 | 2 |
 | [Insurance disclosure and broker duties](insurance-disclosure-and-broker-duties.md), positions 36–70 | 35 | 24 | 11 |
-| **Total** | **70 / 689** | **57** | **13** |
+| [Firm registration and duties](firm-registration-and-duties.md), positions 71–105 | 35 | 25 | 10 |
+| [Firm records, complaints and oversight](firm-records-complaints-and-oversight.md), positions 106–140 | 35 | 31 | 4 |
+| [Enforcement, recovery and registration](enforcement-recovery-and-registration.md), positions 141–175 | 35 | 25 | 10 |
+| **Total** | **175 / 689** | **138** | **37** |
 
 The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model.
