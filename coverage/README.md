@@ -343,8 +343,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Forest Resources Utilization Act | 9 | 0 | 0 |
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 5 | 35 |
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 4 |
-| Act respecting farm-loan insurance and forestry-loan insurance | 64 | 0 | 0 |
-| **Total** | **39,508** | **5,223** | **29,426** |
+| Act respecting farm-loan insurance and forestry-loan insurance | 64 | 6 | 37 |
+| **Total** | **39,508** | **5,229** | **29,463** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -718,6 +718,8 @@ The [Act respecting the sales price of pulpwood sold by farmers register](histor
 
 The [Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec register](historical-forestry-corporation/README.md) accounts for all 41 numbered sections.
 
-The project has **35,409** partial models in total.
+The [Act respecting farm-loan insurance and forestry-loan insurance register](historical-farm-forestry-loan-insurance/README.md) accounts for all 64 numbered sections.
+
+The project has **35,446** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
