@@ -2419,3 +2419,4 @@ import QuebecLaw.PharmacyAct.RepealSchedule
 import QuebecLaw.PrescriptionDrugInsurance.GenericProcurement
 import QuebecLaw.PrescriptionDrugInsurance.Provisions131To187
 import QuebecLaw.MedicalAct.Provisions001To051
+import QuebecLaw.PharmacyAct.Provisions001To043
