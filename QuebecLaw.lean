@@ -836,3 +836,7 @@ import QuebecLaw.HighwaySafety.RacingSanctionsAndVehicleOccupancy
 import QuebecLaw.HighwaySafety.SpeedAndLaneUse
 import QuebecLaw.HighwaySafety.StoppingAndParking
 import QuebecLaw.HighwaySafety.RoadUsersAndVisibility
+import QuebecLaw.HighwaySafety.OccupantProtection
+import QuebecLaw.HighwaySafety.VehicleRestrictions
+import QuebecLaw.HighwaySafety.TrafficOffences
+import QuebecLaw.HighwaySafety.HeavyVehicleCircleChecks

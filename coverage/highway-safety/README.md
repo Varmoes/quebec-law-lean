@@ -32,8 +32,12 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Stopping, parking, occupant safety and priority](stopping-and-parking.md), positions 632–658. 26 checked partial models and one repeal.
 - [Road users and visibility](road-users-and-visibility.md), positions 659–685. 27 checked partial models.
 - [Racing sanctions and vehicle occupancy](racing-sanctions-and-vehicle-occupancy.md), positions 686–697. 12 checked partial models.
+- [Occupant protection](occupant-protection.md), positions 698–724. 24 checked partial models and three repeals.
+- [Vehicle restrictions](vehicle-restrictions.md), positions 752–778. 24 checked partial models and three repeals.
+- [Traffic offences](traffic-offences.md), positions 779–805. 26 checked partial models and one repeal.
+- [Heavy vehicle circle checks](heavy-vehicle-circle-checks.md), positions 860–870. 11 checked partial models.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for the first 697 numbered entries, including 611 checked partial models, 83 repeals and three provisions marked not in force. Prospective models for the three provisions require verified commencement and are outside the tally. Independent legal review remains open.
+The topic pages account for 789 numbered entries, including 696 checked partial models, 90 repeals and three provisions marked not in force. Prospective models for the three provisions require verified commencement and are outside the tally. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)

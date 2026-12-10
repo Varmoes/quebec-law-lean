@@ -78,8 +78,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Code of Penal Procedure | 496 | 3 | 490 |
 | Act respecting the Director of Criminal and Penal Prosecutions | 103 | 0 | 54 |
 | Act respecting legal aid and the provision of certain other legal services | 166 | 12 | 153 |
-| Highway Safety Code | 1,251 | 83 | 611 |
-| **Total** | **12,230** | **896** | **10,013** |
+| Highway Safety Code | 1,251 | 90 | 696 |
+| **Total** | **12,230** | **903** | **10,098** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -129,6 +129,6 @@ The former notarial regulation adds one checked numbered partial model and 46 ch
 
 The Highway Safety Code has one checked partial repeal schedule model. The register separately records three numbered provisions marked not in force.
 
-The project has **12,815** partial models in total.
+The project has **12,900** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
