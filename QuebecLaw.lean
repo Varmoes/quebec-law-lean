@@ -1923,3 +1923,5 @@ import QuebecLaw.FireSafety.PolicyPlanAppendix
 import QuebecLaw.FireSafety.TrainingPlanRegulation
 import QuebecLaw.HistoricalDisasterProtection.Provisions001To064
 import QuebecLaw.ProfessionalArchive.Schedules
+import QuebecLaw.HistoricalBuildingContractorQualifications.Provisions001To048
+import QuebecLaw.HistoricalBuildingContractorQualifications.Provisions049To096

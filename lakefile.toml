@@ -1908,4 +1908,6 @@ roots = [
   "QuebecLaw.FireSafety.TrainingPlanRegulationExamples",
   "QuebecLaw.HistoricalDisasterProtection.Provisions001To064Examples",
   "QuebecLaw.ProfessionalArchive.SchedulesExamples",
+  "QuebecLaw.HistoricalBuildingContractorQualifications.Provisions001To048Examples",
+  "QuebecLaw.HistoricalBuildingContractorQualifications.Provisions049To096Examples",
 ]
