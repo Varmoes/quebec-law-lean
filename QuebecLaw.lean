@@ -1325,3 +1325,9 @@ import QuebecLaw.CreeNaskapiVillages.Provisions079To104
 import QuebecLaw.CreeNaskapiVillages.Provisions105To129
 import QuebecLaw.CreeNaskapiVillages.Schedule
 import QuebecLaw.NorthernVillages.Schedule
+import QuebecLaw.NorthernVillages.Provisions001To036
+import QuebecLaw.NorthernVillages.Provisions037To072
+import QuebecLaw.NorthernVillages.Provisions073To108
+import QuebecLaw.NorthernVillages.Provisions109To144
+import QuebecLaw.NorthernVillages.Provisions145To180
+import QuebecLaw.NorthernVillages.Provisions181To216

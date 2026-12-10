@@ -1310,4 +1310,10 @@ roots = [
   "QuebecLaw.CreeNaskapiVillages.Provisions105To129Examples",
   "QuebecLaw.CreeNaskapiVillages.ScheduleExamples",
   "QuebecLaw.NorthernVillages.ScheduleExamples",
+  "QuebecLaw.NorthernVillages.Provisions001To036Examples",
+  "QuebecLaw.NorthernVillages.Provisions037To072Examples",
+  "QuebecLaw.NorthernVillages.Provisions073To108Examples",
+  "QuebecLaw.NorthernVillages.Provisions109To144Examples",
+  "QuebecLaw.NorthernVillages.Provisions145To180Examples",
+  "QuebecLaw.NorthernVillages.Provisions181To216Examples",
 ]
