@@ -51,6 +51,7 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [6041–6240](positions-6041-6240.md) | 200 | 95 | 105 | 0 |
 | [6241–6640](positions-6241-6640.md) | 400 | 146 | 252 | 2 |
 | [6641–6840](positions-6641-6840.md) | 200 | 146 | 54 | 0 |
+| [6841–7040](positions-6841-7040.md) | 200 | 114 | 86 | 0 |
 | [7041–7240](positions-7041-7240.md) | 200 | 168 | 32 | 0 |
 | [7241–7440](positions-7241-7440.md) | 200 | 105 | 95 | 0 |
 | [7441–7640](positions-7441-7640.md) | 200 | 151 | 49 | 0 |
@@ -59,5 +60,6 @@ Both archived XML editions carry the publisher date January 1, 2026. The publish
 | [8041–8290](positions-8041-8290.md) | 250 | 245 | 5 | 0 |
 | [8641–8660](positions-8641-8660.md) | 20 | 20 | 0 | 0 |
 | [8661–8687](positions-8661-8687.md) | 27 | 27 | 0 | 0 |
+| [8688–8705](positions-8688-8705.md) | 18 | 17 | 1 | 0 |
 | [8706–8778](positions-8706-8778.md) | 73 | 13 | 59 | 1 |
-| **Reviewed total** | **8210 / 8,778** | **5794** | **2406** | **10** |
+| **Reviewed total** | **8428 / 8,778** | **5925** | **2493** | **10** |
