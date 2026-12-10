@@ -224,8 +224,8 @@ The representatives’ certificates register also includes ten historical transi
 
 The [wildlife conservation register](wildlife-conservation/README.md) accounts for all 340 numbered entries and includes a checked partial repeal schedule model. The [historical Papineau-Labelle order](wildlife-conservation/historical-papineau-labelle-sanctuary.md) has two additional checked partial models.
 
-The [wildlife regulation register](wildlife-conservation/regulations.md) accounts for all 230 numbered entries and 17 schedules retained in the archive. It includes 147 checked partial models for numbered provisions and seven for schedules.
+The [wildlife regulation register](wildlife-conservation/regulations.md) accounts for all 230 numbered entries and 17 schedules retained in the archive. It includes 147 checked partial models for numbered provisions and seven for schedules. Two historical partial models cover the original 2025 lease commencement and rent formula.
 
-The project has **20,447** partial models in total.
+The project has **20,449** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
