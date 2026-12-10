@@ -202,6 +202,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Stationary Enginemen Act](stationary-enginemen/README.md)
 - [Act respecting the protection of persons and property in the event of disaster](historical-disaster-protection/README.md)
 - [Act respecting emergency communication centres](emergency-communication-centres/README.md)
+- [Act respecting piping installations](historical-piping-installations/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -424,7 +425,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Stationary Enginemen Act | 26 | 2 | 23 |
 | Act respecting the protection of persons and property in the event of disaster | 64 | 5 | 44 |
 | Act respecting emergency communication centres | 219 | 171 | 28 |
-| **Total** | **43,740** | **6,140** | **32,318** |
+| Act respecting piping installations | 34 | 0 | 0 |
+| **Total** | **43,774** | **6,140** | **32,318** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

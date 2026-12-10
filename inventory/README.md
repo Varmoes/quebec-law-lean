@@ -1726,3 +1726,19 @@ The [S-3.4, r. 3 paired index](2026-12-08/s-3.4-r.3-articles.csv) records 55 num
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument S-3.4,R.3 --chapter-only > /tmp/s-3.4-r.3-articles.csv
 cmp /tmp/s-3.4-r.3-articles.csv inventory/2026-12-08/s-3.4-r.3-articles.csv
 ```
+
+## Historical piping installations
+
+The [I-12.1 bilingual index](2026-12-08/i-12.1-articles.csv) records 34 numbered entries. The [chapter wiki](../coverage/historical-piping-installations/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-12.1 --chapter-only > /tmp/i-12.1-articles.csv
+cmp /tmp/i-12.1-articles.csv inventory/2026-12-08/i-12.1-articles.csv
+```
+
+The [M-4, r. 2 union index](2026-12-08/m-4-r.2-articles.csv) records 37 numbered entries, including five that appear only in the later French XML. The [regulation register](../coverage/master-pipe-mechanics/provincial-board-regulation.md) records the edition differences.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument M-4,R.2 --chapter-only --include-unpaired > /tmp/m-4-r.2-articles.csv
+cmp /tmp/m-4-r.2-articles.csv inventory/2026-12-08/m-4-r.2-articles.csv
+```
