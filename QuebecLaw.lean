@@ -1734,3 +1734,4 @@ import QuebecLaw.EnvironmentMinistry.Provisions058To114
 import QuebecLaw.EnvironmentMinistry.Provisions115To171
 import QuebecLaw.EnvironmentalEnforcement.Provisions001To049
 import QuebecLaw.EnvironmentalEnforcement.Provisions050To098
+import QuebecLaw.BuildingsEnvironmentalPerformance.Provisions001To032

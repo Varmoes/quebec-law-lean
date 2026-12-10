@@ -1719,4 +1719,5 @@ roots = [
   "QuebecLaw.EnvironmentMinistry.Provisions115To171Examples",
   "QuebecLaw.EnvironmentalEnforcement.Provisions001To049Examples",
   "QuebecLaw.EnvironmentalEnforcement.Provisions050To098Examples",
+  "QuebecLaw.BuildingsEnvironmentalPerformance.Provisions001To032Examples",
 ]

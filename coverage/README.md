@@ -294,11 +294,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Sustainable Development Act | 38 | 0 | 19 |
 | Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs | 171 | 12 | 65 |
 | Act respecting certain measures enabling the enforcement of environmental and dam safety legislation | 98 | 0 | 98 |
-| Act respecting the environmental performance of buildings | 32 | 0 | 0 |
+| Act respecting the environmental performance of buildings | 32 | 0 | 31 |
 | Act to affirm the collective nature of water resources and to promote better governance of water and associated environments | 64 | 0 | 0 |
 | Dam Safety Act | 72 | 0 | 0 |
 | Watercourses Act | 128 | 0 | 0 |
-| **Total** | **37,561** | **5,060** | **27,963** |
+| **Total** | **37,561** | **5,060** | **27,994** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -624,6 +624,8 @@ The [Act respecting the Ministère du Développement durable, de l’Environneme
 
 The [Act respecting certain measures enabling the enforcement of environmental and dam safety legislation register](environmental-enforcement/README.md) accounts for all 98 numbered sections.
 
-The project has **33,642** partial models in total.
+The [Act respecting the environmental performance of buildings register](buildings-environmental-performance/README.md) accounts for all 32 numbered sections.
+
+The project has **33,673** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -152,7 +152,7 @@
 | Sustainable Development Act | Partial Lean models | The [coverage wiki](sustainable-development/README.md) accounts for all 38 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs | Partial Lean models | The [coverage wiki](environment-ministry/README.md) accounts for all 171 numbered sections. Applicable versions remain open. |
 | Act respecting certain measures enabling the enforcement of environmental and dam safety legislation | Partial Lean models | The [coverage wiki](environmental-enforcement/README.md) accounts for all 98 numbered sections. Applicable versions remain open. |
-| Act respecting the environmental performance of buildings | Indexed | The [coverage wiki](buildings-environmental-performance/README.md) links the bilingual inventory of 32 numbered entries. Modeling and applicability remain open. |
+| Act respecting the environmental performance of buildings | Partial Lean models | The [coverage wiki](buildings-environmental-performance/README.md) accounts for all 32 numbered sections. Applicable versions remain open. |
 | Act to affirm the collective nature of water resources and to promote better governance of water and associated environments | Indexed | The [coverage wiki](water-governance/README.md) links the bilingual inventory of 64 numbered entries. Modeling and applicability remain open. |
 | Dam Safety Act | Indexed | The [coverage wiki](dam-safety/README.md) links the bilingual inventory of 72 numbered entries. Modeling and applicability remain open. |
 | Watercourses Act | Indexed | The [coverage wiki](watercourses/README.md) links the bilingual inventory of 128 numbered entries. Modeling and applicability remain open. |
