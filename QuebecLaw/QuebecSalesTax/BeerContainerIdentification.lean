@@ -69,6 +69,30 @@ def laserMarkComplies (applies contrastingUppercaseHelveticaLaserMark : Prop)
 def stampDimensions (paperPounds backingPounds widthMm heightMm : Nat) : Prop :=
   37 ≤ paperPounds ∧ 40 ≤ backingPounds ∧ widthMm = 20 ∧ heightMm = 15
 
+structure StampFacts where
+  paperPounds : Nat
+  backingPounds : Nat
+  widthMm : Nat
+  heightMm : Nat
+  matteWhitePaper : Prop
+  pregluedWithRH1OrEquivalent : Prop
+  entireSurfaceAdheresDirectly : Prop
+  adhesiveWithstandsDistribution : Prop
+  redPrescribedInscription : Prop
+  firstLineHelveticaBold12Point : Prop
+  secondLineHelveticaCondensedBold7Point : Prop
+  interveningBlackVendorRegistrationNumber : Prop
+  dottedCruciformCutPreventsIntactRemoval : Prop
+
+/-- Section 12, ordinary stamp route. Section 13's SAQ option is modeled separately. -/
+def ordinaryStampComplies (applies : Prop) (stamp : StampFacts) : Prop :=
+  applies ∧ stampDimensions stamp.paperPounds stamp.backingPounds stamp.widthMm stamp.heightMm ∧
+    stamp.matteWhitePaper ∧ stamp.pregluedWithRH1OrEquivalent ∧
+    stamp.entireSurfaceAdheresDirectly ∧ stamp.adhesiveWithstandsDistribution ∧
+    stamp.redPrescribedInscription ∧ stamp.firstLineHelveticaBold12Point ∧
+    stamp.secondLineHelveticaCondensedBold7Point ∧
+    stamp.interveningBlackVendorRegistrationNumber ∧ stamp.dottedCruciformCutPreventsIntactRemoval
+
 def saqMayUseStatutoryStamp (applies soldBySAQ isStampUnderAlcoholicBeverageOffencesAct : Prop) : Prop :=
   applies ∧ soldBySAQ ∧ isStampUnderAlcoholicBeverageOffencesAct
 

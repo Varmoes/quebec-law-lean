@@ -17,7 +17,7 @@ The archived regulation (T-0.1, r. 1) carries a July 1, 2018 publisher date in b
 | T-0.1, r. 1, s. 9 | Partial | `20120901` / `20120901` | `169120` / `169102` | Models glass placement and both capacity-specific height ranges with the label-obstruction exception. Verify the container and placement under the operative version. |
 | T-0.1, r. 1, s. 10 | Partial | `20120901` / `20120901` | `169121` / `169103` | Models the alternative main-label dimensions and printing with other information. Verify the incorporated graphic. |
 | T-0.1, r. 1, s. 11 | Partial | `20120901` / `20120901` | `169122` / `169104` | Models the laser mark dimensions and type. Verify the embedded graphic, the optional code and the French Gazette erratum. |
-| T-0.1, r. 1, s. 12 | Partial | `20120901` / `20120901` | `169123` / `169105` | Models the material strengths and exact size. Adhesive, full-surface contact, ink, lettering and cruciform cut remain open. |
+| T-0.1, r. 1, s. 12 | Partial | `20120901` / `20120901` | `169123` / `169105` | Models paper, strength, size, adhesion, lettering, vendor number and cruciform-cut requirements. Verify the physical stamp and the governing version. |
 | T-0.1, r. 1, s. 13 | Partial | `20120901` / `20120901` | `169124` / `169106` | Models the alternative stamp for Société sales. Verify the stamp under I-8.1. |
 | T-0.1, r. 1, s. 14 | Partial | `20120901` / `20120901` | `169125` / `169107` | Models the approval requirement and the entitlement to approval when section 12 is met. Verify the section 12 conditions. |
 | T-0.1, r. 1, s. 15 | Revoked | `20120901` / `20120901` | `169126` / `169108` | Both editions mark this section revoked. |
