@@ -1291,8 +1291,8 @@ The [2009 Gazette deduction tables](quebec-pension-plan/contribution-tables-2009
 
 The [pension statute schedule register](pension-statutory-schedules.md) records seven checked partial models.
 
-The [supplemental pension exemption regulation](supplemental-pensions/regulations.md) records 73 checked partial models.
+The [supplemental pension exemption regulation](supplemental-pensions/regulations.md) records 125 checked partial models.
 
-The project has **50,300** partial models in total.
+The project has **50,352** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
