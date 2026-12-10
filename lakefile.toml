@@ -1677,4 +1677,7 @@ roots = [
   "QuebecLaw.Railways.Provisions001To030Examples",
   "QuebecLaw.Railways.Provisions031To060Examples",
   "QuebecLaw.Railways.SchedulesExamples",
+  "QuebecLaw.PublicInfrastructure.Provisions001To060Examples",
+  "QuebecLaw.PublicInfrastructure.Provisions061To120Examples",
+  "QuebecLaw.PublicInfrastructure.Provisions121To179Examples",
 ]

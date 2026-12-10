@@ -141,7 +141,7 @@
 | Roadside Advertising Act | Partial Lean models | The [coverage wiki](roadside-advertising/README.md) accounts for all 39 numbered sections. Applicable versions remain open. |
 | Expropriation Act | Partial Lean models | The [coverage wiki](historical-expropriation/README.md) accounts for all 145 numbered sections. Applicable versions remain open. |
 | Act respecting expropriation | Partial Lean models | The [coverage wiki](expropriation/README.md) accounts for all 249 numbered sections. Applicable versions remain open. |
-| Public Infrastructure Act | Indexed | The [coverage wiki](public-infrastructure/README.md) links the bilingual inventory of 179 numbered entries. Modeling and applicability remain open. |
+| Public Infrastructure Act | Partial Lean models | The [coverage wiki](public-infrastructure/README.md) accounts for all 179 numbered sections. Applicable versions remain open. |
 | Act to promote the maintenance and renewal of public infrastructures | Partial Lean models | The [coverage wiki](historical-public-infrastructure/README.md) accounts for all 9 numbered sections. Applicable versions remain open. |
 | Railway Act | Partial Lean models | The [coverage wiki](railways/README.md) accounts for all 60 numbered sections. Applicable versions remain open. |
 | Public Administration Act | Indexed | The [coverage wiki](public-administration/README.md) links the bilingual inventory of 274 numbered entries. Modeling and applicability remain open. |
