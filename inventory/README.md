@@ -1241,3 +1241,12 @@ The [A-18.1 bilingual index](2026-12-08/a-18.1-articles.csv) records 411 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-18.1 --chapter-only > /tmp/a-18.1-articles.csv
 cmp /tmp/a-18.1-articles.csv inventory/2026-12-08/a-18.1-articles.csv
 ```
+
+The A-18.1 regulation archive supplies two replaced instruments. The [regulations register](../coverage/sustainable-forest-development/regulations.md) links their section inventories and identifies their successor instruments.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-18.1,R.10 --chapter-only > /tmp/a-18.1-r.10-articles.csv
+cmp /tmp/a-18.1-r.10-articles.csv inventory/2026-12-08/a-18.1-r.10-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-18.1,R.11 --chapter-only > /tmp/a-18.1-r.11-articles.csv
+cmp /tmp/a-18.1-r.11-articles.csv inventory/2026-12-08/a-18.1-r.11-articles.csv
+```

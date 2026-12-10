@@ -1,4 +1,4 @@
-"""Write article metadata from the official Québec statutes ZIP to stdout."""
+"""Write article metadata from the official Québec legislative ZIP to stdout."""
 
 import argparse
 import csv
@@ -10,15 +10,17 @@ from zipfile import ZipFile
 LANGUAGES = ("FR", "EN")
 
 
-def articles(archive, instrument, language, include_unpaired=False, chapter_only=False):
-    member = f"Statutes/{instrument}/{language}/{instrument}_{language}.xml"
+def articles(archive, instrument, language, include_unpaired=False, chapter_only=False,
+             regulation=False):
+    directory, document = ("Regulations", "Regulation") if regulation else ("Statutes", "Statute")
+    member = f"{directory}/{instrument}/{language}/{instrument}_{language}.xml"
     candidates = [name for name in archive.namelist() if name.replace("\\", "/") == member]
     if len(candidates) != 1:
         raise ValueError(f"Expected one XML member for {member}")
 
-    body = ET.fromstring(archive.read(candidates[0])).find("./Statute/Body")
+    body = ET.fromstring(archive.read(candidates[0])).find(f"./{document}/Body")
     if body is None:
-        raise ValueError(f"Missing statute body in {member}")
+        raise ValueError(f"Missing legislative body in {member}")
 
     def included(section):
         code = section.attrib["Code"]
@@ -69,16 +71,18 @@ def paired_articles(french, english):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("archive", help="official statutes ZIP file")
+    parser.add_argument("archive", help="official statutes or regulations ZIP file")
     parser.add_argument("--instrument", default="CCQ-1991", help="publisher instrument code")
     parser.add_argument("--include-unpaired", action="store_true",
                         help="retain unmatched editions and reconcile repeated codes by date")
     parser.add_argument("--chapter-only", action="store_true",
                         help="exclude adapted provisions embedded within numbered chapter sections")
+    parser.add_argument("--regulation", action="store_true", help="read a regulation archive")
     args = parser.parse_args()
     with ZipFile(args.archive) as archive:
         french, english = [
-            articles(archive, args.instrument, language, args.include_unpaired, args.chapter_only)
+            articles(archive, args.instrument, language, args.include_unpaired, args.chapter_only,
+                     args.regulation)
             for language in LANGUAGES
         ]
 
@@ -91,6 +95,11 @@ def main():
         "xml_id_fr", "xml_id_en", "xml_date_eev_fr", "xml_date_eev_en",
         "source_url_fr", "source_url_en",
     ])
+    french_path, english_path = ("rc", "cr") if args.regulation else ("lc", "cs")
+    instrument_url = quote(args.instrument)
+    if args.regulation:
+        code, number = args.instrument.split(",R.")
+        instrument_url = quote(f"{code}, r. {number}", safe=",")
     for code, fr, en in paired_articles(french, english):
         book = (fr or en)[0]
         if fr and en and fr[0] != en[0]:
@@ -100,8 +109,8 @@ def main():
         anchor = quote(code, safe=":_")
         writer.writerow([
             args.instrument, code, book, label_fr, label_en, id_fr, id_en, date_fr, date_en,
-            f"https://www.legisquebec.gouv.qc.ca/fr/document/lc/{quote(args.instrument)}#{anchor}" if fr else "",
-            f"https://www.legisquebec.gouv.qc.ca/en/document/cs/{quote(args.instrument)}#{anchor}" if en else "",
+            f"https://www.legisquebec.gouv.qc.ca/fr/document/{french_path}/{instrument_url}#{anchor}" if fr else "",
+            f"https://www.legisquebec.gouv.qc.ca/en/document/{english_path}/{instrument_url}#{anchor}" if en else "",
         ])
 
 
