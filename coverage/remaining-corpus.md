@@ -209,6 +209,15 @@
 | Act respecting the conservation of energy in buildings | Partial Lean models | The [coverage wiki](historical-building-energy/README.md) accounts for all 28 numbered sections. Applicable versions remain open. |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | Partial Lean models | The [coverage wiki](economy-innovation-energy-ministry/README.md) accounts for all 82 numbered sections. Applicable versions remain open. |
 | Master Electricians Act | Partial Lean models | The [coverage wiki](master-electricians/README.md) accounts for all 70 numbered sections. Applicable versions remain open. |
+| Building Act | Indexed | The [coverage wiki](building-act/README.md) links the bilingual inventory of 488 numbered entries. Modeling and applicability remain open. |
+| Public Buildings Safety Act | Indexed | The [coverage wiki](historical-public-building-safety/README.md) links the bilingual inventory of 50 numbered entries. Modeling and applicability remain open. |
+| Act respecting civil protection to promote disaster resilience | Indexed | The [coverage wiki](civil-protection/README.md) links the bilingual inventory of 98 numbered entries. Modeling and applicability remain open. |
+| Civil Protection Act (P-33) | Indexed | The [coverage wiki](historical-civil-protection/README.md) links the bilingual inventory of 7 numbered entries. Modeling and applicability remain open. |
+| Architects Act | Indexed | The [coverage wiki](architects/README.md) links the bilingual inventory of 33 numbered entries. Modeling and applicability remain open. |
+| Master Pipe-Mechanics Act | Indexed | The [coverage wiki](master-pipe-mechanics/README.md) links the bilingual inventory of 69 numbered entries. Modeling and applicability remain open. |
+| Fire Safety Act | Indexed | The [coverage wiki](fire-safety/README.md) links the bilingual inventory of 200 numbered entries. Modeling and applicability remain open. |
+| Act respecting building contractors vocational qualifications | Indexed | The [coverage wiki](historical-building-contractor-qualifications/README.md) links the bilingual inventory of 96 numbered entries. Modeling and applicability remain open. |
+| Stationary Enginemen Act | Indexed | The [coverage wiki](stationary-enginemen/README.md) links the bilingual inventory of 26 numbered entries. Modeling and applicability remain open. |
 | Sustainable Forest Development Act | Partial Lean models | The [coverage wiki](sustainable-forest-development/README.md) accounts for all 411 numbered sections. Applicable versions remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |

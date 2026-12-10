@@ -191,6 +191,15 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the conservation of energy in buildings](historical-building-energy/README.md)
 - [Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie](economy-innovation-energy-ministry/README.md)
 - [Master Electricians Act](master-electricians/README.md)
+- [Building Act](building-act/README.md)
+- [Public Buildings Safety Act](historical-public-building-safety/README.md)
+- [Act respecting civil protection to promote disaster resilience](civil-protection/README.md)
+- [Civil Protection Act (P-33)](historical-civil-protection/README.md)
+- [Architects Act](architects/README.md)
+- [Master Pipe-Mechanics Act](master-pipe-mechanics/README.md)
+- [Fire Safety Act](fire-safety/README.md)
+- [Act respecting building contractors vocational qualifications](historical-building-contractor-qualifications/README.md)
+- [Stationary Enginemen Act](stationary-enginemen/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -402,7 +411,16 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the conservation of energy in buildings | 28 | 1 | 24 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 82 |
 | Master Electricians Act | 70 | 19 | 48 |
-| **Total** | **42,390** | **5,848** | **31,546** |
+| Building Act | 488 | 0 | 0 |
+| Public Buildings Safety Act | 50 | 0 | 0 |
+| Act respecting civil protection to promote disaster resilience | 98 | 0 | 0 |
+| Civil Protection Act (P-33) | 7 | 0 | 0 |
+| Architects Act | 33 | 0 | 0 |
+| Master Pipe-Mechanics Act | 69 | 0 | 0 |
+| Fire Safety Act | 200 | 0 | 0 |
+| Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
+| Stationary Enginemen Act | 26 | 0 | 0 |
+| **Total** | **43,457** | **5,848** | **31,546** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

@@ -1603,3 +1603,68 @@ The [R-6.01, r. 4.2 bilingual index](2026-12-08/r-6.01-r.4.2-articles.csv) recor
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument R-6.01,R.4.2 --chapter-only > /tmp/r-6.01-r.4.2-articles.csv
 cmp /tmp/r-6.01-r.4.2-articles.csv inventory/2026-12-08/r-6.01-r.4.2-articles.csv
 ```
+
+## Building, building professions and public safety
+
+The [B-1.1 bilingual index](2026-12-08/b-1.1-articles.csv) records 488 numbered entries. The [chapter wiki](../coverage/building-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument B-1.1 --chapter-only > /tmp/b-1.1-articles.csv
+cmp /tmp/b-1.1-articles.csv inventory/2026-12-08/b-1.1-articles.csv
+```
+
+The [S-3 bilingual index](2026-12-08/s-3-articles.csv) records 50 numbered entries. The [chapter wiki](../coverage/historical-public-building-safety/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-3 --chapter-only > /tmp/s-3-articles.csv
+cmp /tmp/s-3-articles.csv inventory/2026-12-08/s-3-articles.csv
+```
+
+The [S-2.4 bilingual index](2026-12-08/s-2.4-articles.csv) records 98 numbered entries. The [chapter wiki](../coverage/civil-protection/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-2.4 --chapter-only > /tmp/s-2.4-articles.csv
+cmp /tmp/s-2.4-articles.csv inventory/2026-12-08/s-2.4-articles.csv
+```
+
+The [P-33 bilingual index](2026-12-08/p-33-articles.csv) records 7 numbered entries. The [chapter wiki](../coverage/historical-civil-protection/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-33 --chapter-only > /tmp/p-33-articles.csv
+cmp /tmp/p-33-articles.csv inventory/2026-12-08/p-33-articles.csv
+```
+
+The [A-21 bilingual index](2026-12-08/a-21-articles.csv) records 33 numbered entries. The [chapter wiki](../coverage/architects/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-21 --chapter-only > /tmp/a-21-articles.csv
+cmp /tmp/a-21-articles.csv inventory/2026-12-08/a-21-articles.csv
+```
+
+The [M-4 bilingual index](2026-12-08/m-4-articles.csv) records 69 numbered entries. The [chapter wiki](../coverage/master-pipe-mechanics/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-4 --chapter-only > /tmp/m-4-articles.csv
+cmp /tmp/m-4-articles.csv inventory/2026-12-08/m-4-articles.csv
+```
+
+The [S-3.4 bilingual index](2026-12-08/s-3.4-articles.csv) records 200 numbered entries. The [chapter wiki](../coverage/fire-safety/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-3.4 --chapter-only > /tmp/s-3.4-articles.csv
+cmp /tmp/s-3.4-articles.csv inventory/2026-12-08/s-3.4-articles.csv
+```
+
+The [Q-1 bilingual index](2026-12-08/q-1-articles.csv) records 96 numbered entries. The [chapter wiki](../coverage/historical-building-contractor-qualifications/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument Q-1 --chapter-only > /tmp/q-1-articles.csv
+cmp /tmp/q-1-articles.csv inventory/2026-12-08/q-1-articles.csv
+```
+
+The [M-6 bilingual index](2026-12-08/m-6-articles.csv) records 26 numbered entries. The [chapter wiki](../coverage/stationary-enginemen/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-6 --chapter-only > /tmp/m-6-articles.csv
+cmp /tmp/m-6-articles.csv inventory/2026-12-08/m-6-articles.csv
+```
