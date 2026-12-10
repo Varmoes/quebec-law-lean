@@ -37,6 +37,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Court Bailiffs Act](court-bailiffs/README.md)
 - [Jurors Act](jurors/README.md)
 - [Code of Penal Procedure](penal-procedure/README.md)
+- [Director of Criminal and Penal Prosecutions](public-prosecutions/README.md)
+- [Legal aid and other legal services](legal-aid/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -115,6 +117,8 @@ The court bailiff regulations add 80 checked numbered partial models and six che
 
 The Code of Penal Procedure accounts for all 496 numbered entries, including two omissions and one article marked not in force, and has two checked partial schedule models. Its penal appeal regulation adds 82 checked numbered partial models.
 
-The project has **11,868** partial models in total.
+The public prosecutions and legal aid Acts have four checked partial schedule models between them.
+
+The project has **11,872** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

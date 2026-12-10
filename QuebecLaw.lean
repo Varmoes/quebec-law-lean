@@ -790,3 +790,5 @@ import QuebecLaw.PenalProcedure.FurtherAppealAndPayment
 import QuebecLaw.PenalProcedure.CollectionAndCompensatoryWork
 import QuebecLaw.PenalProcedure.EnforcementAndSpecialRecovery
 import QuebecLaw.PenalProcedure.ImplementationAndTransition
+import QuebecLaw.PublicProsecutions.Schedules
+import QuebecLaw.LegalAid.RepealSchedule
