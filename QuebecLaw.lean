@@ -2420,3 +2420,5 @@ import QuebecLaw.PrescriptionDrugInsurance.GenericProcurement
 import QuebecLaw.PrescriptionDrugInsurance.Provisions131To187
 import QuebecLaw.MedicalAct.Provisions001To051
 import QuebecLaw.PharmacyAct.Provisions001To043
+import QuebecLaw.PrescriptionDrugInsurance.Provisions001To065
+import QuebecLaw.PrescriptionDrugInsurance.Provisions066To130

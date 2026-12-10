@@ -2405,4 +2405,6 @@ roots = [
   "QuebecLaw.PrescriptionDrugInsurance.Provisions131To187Examples",
   "QuebecLaw.MedicalAct.Provisions001To051Examples",
   "QuebecLaw.PharmacyAct.Provisions001To043Examples",
+  "QuebecLaw.PrescriptionDrugInsurance.Provisions001To065Examples",
+  "QuebecLaw.PrescriptionDrugInsurance.Provisions066To130Examples",
 ]

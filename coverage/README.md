@@ -362,7 +362,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Health Insurance Act (A-29) | 234 | 37 | 183 |
 | Pharmacy Act (P-10) | 43 | 8 | 34 |
 | Medical Act (M-9) | 51 | 8 | 42 |
-| Act respecting prescription drug insurance (A-29.01) | 187 | 1 | 31 |
+| Act respecting prescription drug insurance (A-29.01) | 187 | 24 | 137 |
 | Public Health Act (S-2.2) | 189 | 17 | 146 |
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
@@ -619,7 +619,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **72,968** | **10,826** | **53,584** |
+| **Total** | **72,968** | **10,849** | **53,690** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1363,6 +1363,6 @@ The [Pharmacy Act repeal schedule](pharmacy-act/repeal-schedule.md) records one 
 
 The [generic medication procurement regulation](prescription-drug-insurance/generic-procurement.md) records one checked partial model.
 
-The project has **61,822** partial models in total.
+The project has **61,928** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

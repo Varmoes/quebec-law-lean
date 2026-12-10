@@ -6,7 +6,11 @@ Both archived XML editions carry the publisher date July 1, 2026. Both publisher
 
 The [generic medication procurement regulation](generic-procurement.md) has one partial Lean model and one archived omission.
 
+All 187 numbered entries have coverage records, including 137 partial models, 24 repeals, 19 integrated amendments, six omissions and one deferred provision. Full rule coverage, historical applicability and independent legal review remain open.
+
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
+| [1–65](positions-001-065.md) | 65 | 63 | 1 | 1 |
+| [66–130](positions-066-130.md) | 65 | 43 | 22 | 0 |
 | [131–187](positions-131-187.md) | 57 | 31 | 1 | 25 |
-| **Reviewed total** | **57 / 187** | **31** | **1** | **25** |
+| **Reviewed total** | **187 / 187** | **137** | **24** | **26** |
