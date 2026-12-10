@@ -761,4 +761,7 @@ roots = [
   "QuebecLaw.PenalProcedure.PenalAppealInitiationExamples",
   "QuebecLaw.PenalProcedure.ArrestAndWarrantsExamples",
   "QuebecLaw.PenalProcedure.PenalAppealHearingsExamples",
+  "QuebecLaw.PenalProcedure.SearchAuthorizationsExamples",
+  "QuebecLaw.PenalProcedure.PenaltyNoticesExamples",
+  "QuebecLaw.PenalProcedure.TrialEvidenceAndFitnessExamples",
 ]

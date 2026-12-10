@@ -54,7 +54,7 @@
 | Court Bailiffs Act | Partial Lean models | The [court bailiffs page](court-bailiffs/court-bailiffs-act.md) accounts for all 38 numbered entries and the Repeal Schedule. The [regulation register](court-bailiffs/README.md) accounts for both regulations filed under H-4.1 in this archive. |
 | Former Municipal Courts Act | Historical partial Lean models | The [predecessor page](municipal-courts/predecessor.md) accounts for all 20 numbered entries and the Repeal Schedule. |
 | Jurors Act | Partial Lean models | The [jurors wiki](jurors/README.md) accounts for all 61 numbered entries and the Repeal Schedule, and links to the sheriff’s prescribed forms. |
-| Code of Penal Procedure | Partial Lean models | The [penal procedure wiki](penal-procedure/README.md) accounts for 120 of 496 numbered entries and both schedules, and all 82 numbered entries of the penal appeal regulation. |
+| Code of Penal Procedure | Partial Lean models | The [penal procedure wiki](penal-procedure/README.md) accounts for 185 of 496 numbered entries and both schedules, and all 82 numbered entries of the penal appeal regulation. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

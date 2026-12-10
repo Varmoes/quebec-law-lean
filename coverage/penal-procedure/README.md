@@ -8,9 +8,12 @@ The December 2026 archive contains 496 numbered entries and two schedule entries
 - [Service, applications and witnesses](service-and-witnesses.md), positions 31–60. 30 checked partial models.
 - [Witnesses, evidence and identification](evidence.md), positions 61–90. 29 checked partial models and one repeal.
 - [Arrest, custody and warrants](arrest-and-warrants.md), positions 91–120. 30 checked partial models.
+- [Search authorizations](search-authorizations.md), positions 121–145. 25 checked partial models.
+- [Penalty notices](penalty-notices.md), positions 171–195. 25 checked partial models.
+- [Trial evidence, jurisdiction and fitness](trial-evidence-and-fitness.md), positions 271–285. 15 checked partial models.
 - [Compensatory work and repeal schedules](schedules.md). Two checked partial schedule models.
 
-The Code pages account for 120 of 496 numbered entries, with 119 checked partial models and one repealed entry.
+The Code pages account for 185 of 496 numbered entries, with 184 checked partial models and one repealed entry.
 
 The [appeal initiation and briefs](penal-appeal-initiation.md) and [appeal applications and hearings](penal-appeal-hearings.md) pages account for all 82 numbered entries in C-25.1, r. 0.2. Each entry has a checked partial model. Section 82 omits part of the commencement language and preserves the replacement provision.
 

@@ -776,3 +776,6 @@ import QuebecLaw.PenalProcedure.Evidence
 import QuebecLaw.PenalProcedure.PenalAppealInitiation
 import QuebecLaw.PenalProcedure.ArrestAndWarrants
 import QuebecLaw.PenalProcedure.PenalAppealHearings
+import QuebecLaw.PenalProcedure.SearchAuthorizations
+import QuebecLaw.PenalProcedure.PenaltyNotices
+import QuebecLaw.PenalProcedure.TrialEvidenceAndFitness
