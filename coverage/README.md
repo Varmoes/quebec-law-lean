@@ -158,6 +158,8 @@ The health and social services information register accounts for all 283 numbere
 
 Three implementation orders have checked partial models. [Health information orders](health-information/implementation-orders.md)
 
-The project has **15,225** partial models in total.
+The original health information application and governance regulations have 39 checked partial models. [Regulation coverage](health-information/regulations.md)
+
+The project has **15,264** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
