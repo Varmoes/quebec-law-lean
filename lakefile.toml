@@ -1738,4 +1738,10 @@ roots = [
   "QuebecLaw.NaturalHeritage.Provisions001To054Examples",
   "QuebecLaw.NaturalHeritage.Provisions055To108Examples",
   "QuebecLaw.NaturalHeritage.Provisions109To161Examples",
+  "QuebecLaw.SustainableForestDevelopment.Provisions001To069Examples",
+  "QuebecLaw.SustainableForestDevelopment.Provisions070To138Examples",
+  "QuebecLaw.SustainableForestDevelopment.Provisions139To207Examples",
+  "QuebecLaw.SustainableForestDevelopment.Provisions208To276Examples",
+  "QuebecLaw.SustainableForestDevelopment.Provisions277To345Examples",
+  "QuebecLaw.SustainableForestDevelopment.Provisions346To411Examples",
 ]

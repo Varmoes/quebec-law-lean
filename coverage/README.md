@@ -311,8 +311,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Conseil de la conservation et de l’environnement | 29 | 0 | 0 |
 | Parks Act | 34 | 0 | 0 |
 | Wild-life Conservation Act | 96 | 0 | 0 |
-| Sustainable Forest Development Act | 411 | 0 | 0 |
-| **Total** | **38,369** | **5,129** | **28,360** |
+| Sustainable Forest Development Act | 411 | 18 | 310 |
+| **Total** | **38,369** | **5,147** | **28,670** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -652,6 +652,8 @@ The [Water Resources Preservation Act register](water-resources-preservation/REA
 
 The [Natural Heritage Conservation Act register](natural-heritage/README.md) accounts for all 161 numbered sections.
 
-The project has **34,046** partial models in total.
+The [Sustainable Forest Development Act register](sustainable-forest-development/README.md) accounts for all 411 numbered sections.
+
+The project has **34,356** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
