@@ -589,3 +589,12 @@ cmp /tmp/d-8.0.1-articles.csv inventory/2026-12-08/d-8.0.1-articles.csv
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-9.1 > /tmp/s-9.1-articles.csv
 cmp /tmp/s-9.1-articles.csv inventory/2026-12-08/s-9.1-articles.csv
 ```
+
+## State domain lands section inventory
+
+The [bilingual section index](2026-12-08/t-8.1-articles.csv) lists all 129 numbered entries with paired publisher IDs, dates and links. See the [state domain lands wiki](../coverage/state-domain-lands/README.md) for models, dispositions, and schedules.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-8.1 > /tmp/t-8.1-articles.csv
+cmp /tmp/t-8.1-articles.csv inventory/2026-12-08/t-8.1-articles.csv
+```

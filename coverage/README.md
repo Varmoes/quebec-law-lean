@@ -62,6 +62,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting land use planning and development](land-use-planning/README.md)
 - [Act respecting the preservation of agricultural land and agricultural activities](agricultural-land/README.md)
 - [Act respecting the acquisition of farm land by non-residents](farm-land-acquisition/README.md)
+- [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
 - [Act respecting the James Bay Native Development Corporation](james-bay-native-development/README.md)
 - [Act respecting Northern villages and the Kativik Regional Government](northern-villages/README.md)
@@ -140,7 +141,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting Northern villages and the Kativik Regional Government | 502 | 13 | 485 |
 | James Bay Region Development Act | 83 | 33 | 49 |
 | Act respecting the James Bay Native Development Corporation | 25 | 0 | 23 |
-| **Total** | **23,239** | **2,375** | **18,828** |
+| Act respecting the lands in the domain of the State | 129 | 0 | 0 |
+| **Total** | **23,368** | **2,375** | **18,828** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
