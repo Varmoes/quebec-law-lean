@@ -1873,3 +1873,4 @@ import QuebecLaw.HydroQuebec.Provisions001To044
 import QuebecLaw.HydroQuebec.Provisions045To088
 import QuebecLaw.HydroQuebec.Provisions089To132
 import QuebecLaw.HydroQuebec.Provisions133To174
+import QuebecLaw.ElectricPowerExport.Provisions001To012
