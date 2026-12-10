@@ -1879,3 +1879,5 @@ import QuebecLaw.ElectricPowerArchive.UtilitySchedules
 import QuebecLaw.EnergyEfficiencyProducts.Provisions001To073
 import QuebecLaw.ElectricAndGasPayment.Provisions001To027
 import QuebecLaw.ElectricAndGasPayment.Schedules
+import QuebecLaw.UtilityCompanies.Provisions001To051
+import QuebecLaw.UtilityCompanies.Provisions052To102
