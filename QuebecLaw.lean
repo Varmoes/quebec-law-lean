@@ -1594,3 +1594,4 @@ import QuebecLaw.MunicipalTransitAuthorities.Provisions039To076
 import QuebecLaw.MunicipalTransitAuthorities.Provisions077To114
 import QuebecLaw.MunicipalTransitAuthorities.Provisions115To149
 import QuebecLaw.MunicipalTransitAuthorities.Schedules
+import QuebecLaw.PublicTransitAuthorities.Schedules

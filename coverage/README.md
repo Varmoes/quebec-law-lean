@@ -482,6 +482,6 @@ The [Act respecting intermunicipal boards of transport in the area of Montréal 
 
 The [Act respecting municipal and intermunicipal transit authorities register](municipal-transit-authorities/README.md) accounts for all 149 numbered sections.
 
-The project has **29,675** partial models in total.
+The project has **29,676** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
