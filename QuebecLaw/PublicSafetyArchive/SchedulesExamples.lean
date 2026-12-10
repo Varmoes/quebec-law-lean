@@ -17,4 +17,10 @@ example : civilProtectionConsolidationRepeals True True True .april2003 191 := b
 example : ¬ civilProtectionConsolidationRepeals True True True .april2003 190 := by
   simp [civilProtectionConsolidationRepeals, civilProtectionRepealLists]
 
+example : ¬ disasterProtectionConsolidationRepeals True True True 60 := by
+  simp [disasterProtectionConsolidationRepeals]
+
+example : disasterProtectionConsolidationRepeals True True True 59 := by
+  simp [disasterProtectionConsolidationRepeals]
+
 end QuebecLaw.PublicSafetyArchive

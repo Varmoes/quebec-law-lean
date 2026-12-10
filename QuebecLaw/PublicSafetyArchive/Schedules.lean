@@ -22,4 +22,10 @@ def civilProtectionConsolidationRepeals
   verifiedScheduleApplies ∧ provisionInNamedEdition ∧ consolidationOrUpdateInForce ∧
     civilProtectionRepealLists snapshot sectionNumber
 
+/-- P-38.1 repeal schedule for 1979, c. 64 as in force November 1, 1980. -/
+def disasterProtectionConsolidationRepeals
+    (verifiedScheduleApplies provisionInNamedEdition revisedChapterInForce : Prop)
+    (sectionNumber : Nat) : Prop :=
+  verifiedScheduleApplies ∧ provisionInNamedEdition ∧ revisedChapterInForce ∧ sectionNumber ≠ 60
+
 end QuebecLaw.PublicSafetyArchive
