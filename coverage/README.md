@@ -1167,6 +1167,8 @@ The [historical municipal elections schedules](historical-municipal-elections/sc
 
 The [provincial elections register](provincial-elections/README.md) indexes 939 numbered entries.
 
-The project has **43,746** partial models in total.
+The [provincial election regulation register](provincial-elections/regulations.md) indexes 34 numbered entries across three instruments and records five checked partial models.
+
+The project has **43,751** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
