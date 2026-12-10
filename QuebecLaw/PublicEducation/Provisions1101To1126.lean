@@ -78,6 +78,35 @@ def specificEducationBodiesGeneralExclusion (c : Context) (sectionNumber : Nat) 
   c.sectionApplies "722" ∧
     (coveredCreeKativikOrNaskapiBody ∧ ¬ (620 ≤ sectionNumber ∧ sectionNumber ≤ 656) ∧ ¬ extendsByApplicableRegulation)
 
+inductive EducationBody where
+  | creeSchoolBoard
+  | kativikSchoolBoard
+  | naskapiEducationCommittee
+
+/-- Section 722. Historical reference dates for I-14, expressed as YYYYMMDD. -/
+def formerActReferenceDate : EducationBody → Nat
+  | .creeSchoolBoard | .kativikSchoolBoard => 19780608
+  | .naskapiEducationCommittee => 19790622
+
+/-- Section 722. A later amendment to I-14 or a regulation under I-14 must
+    be expressly applicable to the body for that source to govern it. -/
+def formerActSourceGoverns (c : Context) (inBodyReferenceEdition
+    laterAmendmentExpresslyApplies formerActRegulationExpresslyApplies : Prop) : Prop :=
+  c.sectionApplies "722" ∧
+    (inBodyReferenceEdition ∨ laterAmendmentExpresslyApplies ∨ formerActRegulationExpresslyApplies)
+
+/-- Section 722. The Government's extending regulation takes effect at Gazette
+    publication or a later date stated in the regulation. The target and the
+    request of the relevant body must be verified separately from those dates. -/
+def extensionByRegulationApplies (c : Context)
+    (requestedByRelevantBody verifiedPublishedGovernmentRegulation namesTarget : Prop)
+    (publicationDate assessmentDate : Nat) (laterDateSpecified : Option Nat) : Prop :=
+  c.sectionApplies "722" ∧ requestedByRelevantBody ∧ verifiedPublishedGovernmentRegulation ∧
+    namesTarget ∧
+    match laterDateSpecified with
+    | none => publicationDate ≤ assessmentDate
+    | some laterDate => publicationDate < laterDate ∧ laterDate ≤ assessmentDate
+
 /-- Section 723. Replacement of I-14 except for three specified bodies. -/
 def replacementOfFormerEducationAct (c : Context) (coveredException : Prop) : Prop :=
   c.sectionApplies "723" ∧

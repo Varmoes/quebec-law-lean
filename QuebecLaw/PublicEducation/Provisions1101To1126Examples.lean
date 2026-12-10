@@ -29,6 +29,20 @@ example : ¬ specificEducationBodiesGeneralExclusion verified 620 True False := 
 example : ¬ specificEducationBodiesGeneralExclusion verified 657 True True := by
   simp [specificEducationBodiesGeneralExclusion, verified]
 
+example : formerActReferenceDate .kativikSchoolBoard = 19780608 := rfl
+
+example : formerActReferenceDate .naskapiEducationCommittee = 19790622 := rfl
+
+example : ¬ formerActSourceGoverns verified False False False := by
+  simp [formerActSourceGoverns, verified]
+
+example : extensionByRegulationApplies verified True True True 20260601 20260601 none := by
+  simp [extensionByRegulationApplies, verified]
+
+example : ¬ extensionByRegulationApplies verified True True True
+    20260601 20260630 (some 20260701) := by
+  simp [extensionByRegulationApplies, verified]
+
 example : montrealTransitionalStandardizedAssessment verified 2002 500 (3 / 2) 750 :=
   ⟨trivial, Or.inr rfl, by decide⟩
 
