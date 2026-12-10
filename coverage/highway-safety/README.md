@@ -57,4 +57,6 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 
 The topic pages account for 1,191 numbered entries, including 1,011 checked partial models, 154 repeals, six replacements, seven provisions marked not in force, nine integrated amendments and four omissions. Any prospective models require verified commencement and are outside the tally. Independent legal review remains open.
 
+[Archived regulations](regulations.md) tracks the 21 associated chapters separately.
+
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)

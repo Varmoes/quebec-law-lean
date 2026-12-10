@@ -857,3 +857,8 @@ import QuebecLaw.HighwaySafety.RegulationAndDelegation
 import QuebecLaw.HighwaySafety.FinalProvisions
 import QuebecLaw.HighwaySafety.RegulatoryPenaltiesAndTransition
 import QuebecLaw.HighwaySafety.TransitionalProvisions
+import QuebecLaw.HighwaySafety.EquipmentOrders
+import QuebecLaw.HighwaySafety.DetectionSystemAdministration
+import QuebecLaw.HighwaySafety.FlashingGreenLights
+import QuebecLaw.HighwaySafety.MotorcycleSoundEmissions
+import QuebecLaw.HighwaySafety.ReservedLaneStopping

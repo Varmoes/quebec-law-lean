@@ -1,0 +1,29 @@
+# Highway Safety Code regulations in the archive
+
+[Highway Safety Code coverage](README.md)
+
+The December 8, 2026 export contains 21 regulation chapters filed under C-24.2. The table records chapter-level archive markers. Legal applicability requires separate verification. Linked topics contain the provision-level records and checked Lean examples.
+
+| Instrument | Scope | Numbered entries FR / EN | Schedules FR / EN | Archive chapter status |
+|---|---|---|---|---|
+| C-24.2, r. 0.1.2 | [Former order on motorcycle or moped lookalikes](equipment-orders.md) | 4 / 4 | 0 / 0 | Revoked in chapter notice |
+| C-24.2, r. 0.2 | Former order on low-speed vehicles | 21 / 21 | 3 / 3 | Revoked in chapter notice |
+| C-24.2, r. 0.2.1 | Later former order on low-speed vehicles | 20 / 20 | 3 / 3 | Revoked in chapter notice |
+| C-24.2, r. 1.001 | [Detection systems](detection-system-administration.md) | 6 / 6 | 0 / 0 | In force flag in archive |
+| C-24.2, r. 3.01 | [Breath screening devices](equipment-orders.md) | 3 / 3 | 0 / 0 | No chapter status marker |
+| C-24.2, r. 4 | Weigh scales | 20 / 20 | 6 / 6 | No chapter status marker |
+| C-24.2, r. 5 | Former photo radar approvals | 5 / 5 | 0 / 0 | Replaced in chapter notice |
+| C-24.2, r. 8 | Former driver health standards | 65 / 65 | 2 / 2 | Replaced in chapter notice |
+| C-24.2, r. 9.001 | [Motorcycle and moped sound emissions](motorcycle-sound-emissions.md) | 11 / 11 | 0 / 0 | In force flag in archive |
+| C-24.2, r. 15 | Swiss licence exchange | 3 / 3 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 15.1 | Austrian licence recognition | 3 / 3 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 18 | UK licence exchange | 3 / 3 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 19 | New York bus inspection agreement | 2 / 2 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 21 | Defence driver memorandum | 2 / 2 | 1 / 1 | No chapter status marker |
+| C-24.2, r. 25 | [Former pre-departure inspection exemptions](equipment-orders.md) | 3 / 3 | 0 / 0 | Replaced in chapter notice |
+| C-24.2, r. 25.1 | [Flashing green lights](flashing-green-lights.md) | 9 / 9 | 1 / 1 | In force flag in archive |
+| C-24.2, r. 29.1 | [Reserved-lane stopping](reserved-lane-stopping.md) | 8 / 8 | 0 / 0 | In force flag in archive |
+| C-24.2, r. 31.1 | Vehicle load and size limits | 61 / 61 | 4 / 4 | In force flag in archive |
+| C-24.2, r. 39.1 | Former bicycle rack pilot | 5 / 5 | 0 / 0 | Revoked in chapter notice |
+| C-24.2, r. 39.1.1 | Former motorized mobility aid pilot | 33 / 33 | 0 / 0 | Revoked in chapter notice |
+| C-24.2, r. 39.2 | Former low-speed vehicle pilot | 32 / 32 | 2 / 2 | Revoked in chapter notice |
