@@ -1975,3 +1975,5 @@ import QuebecLaw.GovernmentProcurementCentre.Provisions001To033
 import QuebecLaw.GovernmentProcurementCentre.Provisions034To066
 import QuebecLaw.CybersecurityAndDigitalMinistry.Provisions001To019
 import QuebecLaw.CybersecurityAndDigitalMinistry.Provisions020To038
+import QuebecLaw.GovernmentDepartments.Provisions001To002
+import QuebecLaw.GovernmentDepartments.Schedules

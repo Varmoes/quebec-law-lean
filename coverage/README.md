@@ -476,8 +476,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère de la Cybersécurité et du Numérique | 38 | 0 | 38 |
 | Act respecting the governance and management of the information resources of public bodies and government enterprises | 100 | 0 | 0 |
 | Act respecting the Ministère du Conseil exécutif | 81 | 0 | 0 |
-| Government Departments Act | 2 | 0 | 0 |
-| **Total** | **44,764** | **6,283** | **33,015** |
+| Government Departments Act | 2 | 0 | 1 |
+| **Total** | **44,764** | **6,283** | **33,016** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1033,6 +1033,8 @@ The [Act respecting the Centre d’acquisitions gouvernementales register](gover
 
 The [Act respecting the Ministère de la Cybersécurité et du Numérique register](cybersecurity-and-digital-ministry/README.md) accounts for all 38 numbered sections.
 
-The project has **39,772** partial models in total.
+The [Government Departments Act register](government-departments/README.md) accounts for all 2 numbered sections.
+
+The project has **39,774** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
