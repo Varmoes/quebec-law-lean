@@ -833,3 +833,6 @@ import QuebecLaw.HighwaySafety.RoadSignsAndTrafficDuties
 import QuebecLaw.HighwaySafety.LaneChangesAndPassing
 import QuebecLaw.HighwaySafety.IntersectionsAndCrossing
 import QuebecLaw.HighwaySafety.RacingSanctionsAndVehicleOccupancy
+import QuebecLaw.HighwaySafety.SpeedAndLaneUse
+import QuebecLaw.HighwaySafety.StoppingAndParking
+import QuebecLaw.HighwaySafety.RoadUsersAndVisibility
