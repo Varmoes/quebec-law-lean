@@ -170,7 +170,7 @@
 | Timber-Driving Companies Act | Indexed | The [coverage wiki](timber-driving-companies/README.md) links the bilingual inventory of 70 numbered entries. Modeling and applicability remain open. |
 | Act to promote forest credit by private institutions | Indexed | The [coverage wiki](private-forestry-credit/README.md) links the bilingual inventory of 73 numbered entries. Modeling and applicability remain open. |
 | Forestry Credit Act | Indexed | The [coverage wiki](forestry-credit/README.md) links the bilingual inventory of 64 numbered entries. Modeling and applicability remain open. |
-| Lands and Forests Act | Indexed | The [coverage wiki](historical-lands-and-forests/README.md) links the bilingual inventory of 169 numbered entries. Modeling and applicability remain open. |
+| Lands and Forests Act | Bilingual dispositions | The [coverage wiki](historical-lands-and-forests/README.md) accounts for all 169 numbered entries, with a checked replacement classifier. Earlier operative text remains open. |
 | Forest Engineers Act | Partial Lean models | The [coverage wiki](forest-engineers/README.md) accounts for all 15 numbered sections. Applicable versions remain open. |
 | Forestry Merit Act (M-11) | Indexed | The [coverage wiki](historical-forestry-merit/README.md) links the bilingual inventory of 8 numbered entries. Modeling and applicability remain open. |
 | Forestry Merit Act (M-11.1) | Indexed | The [coverage wiki](forestry-merit/README.md) links the bilingual inventory of 14 numbered entries. Modeling and applicability remain open. |
