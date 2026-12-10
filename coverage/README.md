@@ -464,8 +464,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the consolidation of the statutes and regulations | 37 | 4 | 20 |
 | Act respecting the government air service fund | 60 | 18 | 20 |
 | Act respecting the Ministère des Approvisionnements et Services | 47 | 0 | 36 |
-| Act respecting the Centre de services partagés du Québec | 111 | 0 | 0 |
-| **Total** | **44,435** | **6,281** | **32,805** |
+| Act respecting the Centre de services partagés du Québec | 111 | 0 | 66 |
+| **Total** | **44,435** | **6,281** | **32,871** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1013,6 +1013,8 @@ The [government supplies repeal schedule](historical-government-communications/s
 
 The [Act respecting the Ministère des Approvisionnements et Services register](historical-government-communications/README.md) accounts for all 47 numbered sections.
 
-The project has **39,561** partial models in total.
+The [Act respecting the Centre de services partagés du Québec register](historical-shared-services/README.md) accounts for all 111 numbered sections.
+
+The project has **39,627** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

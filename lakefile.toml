@@ -1950,4 +1950,7 @@ roots = [
   "QuebecLaw.HistoricalGovernmentCommunications.SchedulesExamples",
   "QuebecLaw.HistoricalSharedServices.SchedulesExamples",
   "QuebecLaw.HistoricalGovernmentCommunications.Provisions001To047Examples",
+  "QuebecLaw.HistoricalSharedServices.Provisions001To037Examples",
+  "QuebecLaw.HistoricalSharedServices.Provisions038To074Examples",
+  "QuebecLaw.HistoricalSharedServices.Provisions075To111Examples",
 ]
