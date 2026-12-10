@@ -1992,3 +1992,4 @@ import QuebecLaw.QuebecRightsAndPrerogatives.Preamble
 import QuebecLaw.InternationalRelations.Provisions001To043
 import QuebecLaw.InternationalRelations.Provisions044To086
 import QuebecLaw.InternationalRelations.Provisions087To128
+import QuebecLaw.TerritorialVitality.Provisions001To026
