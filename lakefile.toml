@@ -1114,4 +1114,10 @@ roots = [
   "QuebecLaw.FinancialCooperatives.PredecessorTariffAmendment2000Examples",
   "QuebecLaw.FinancialCooperatives.HistoricalTariffIndexing2002Examples",
   "QuebecLaw.FinancialCooperatives.HistoricalSavingsAndCreditUnionsTariffExamples",
+  "QuebecLaw.TrustCompanies.ScopeAndAuthorizationExamples",
+  "QuebecLaw.TrustCompanies.ClientProtectionAndTrustAdministrationExamples",
+  "QuebecLaw.TrustCompanies.InvestmentsAndGovernanceExamples",
+  "QuebecLaw.TrustCompanies.RestrictedPartiesAndAuditExamples",
+  "QuebecLaw.TrustCompanies.AuthorizationReviewAndRevocationExamples",
+  "QuebecLaw.TrustCompanies.OriginalSupervisoryInformationExamples",
 ]

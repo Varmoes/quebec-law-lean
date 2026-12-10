@@ -53,6 +53,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Deposit Institutions and Deposit Protection Act](deposit-protection/README.md)
 - [Insurers Act](insurers/README.md)
 - [Act respecting financial services cooperatives](financial-cooperatives/README.md)
+- [Trust Companies and Savings Companies Act](trust-companies/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -104,7 +105,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Deposit Institutions and Deposit Protection Act | 360 | 58 | 300 |
 | Insurers Act | 577 | 5 | 571 |
 | Act respecting financial services cooperatives | 955 | 83 | 799 |
-| **Total** | **17,821** | **1,510** | **14,609** |
+| Trust Companies and Savings Companies Act | 329 | 3 | 150 |
+| **Total** | **18,150** | **1,513** | **14,759** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -196,6 +198,8 @@ The financial services cooperatives register accounts for all 955 numbered entri
 
 The [financial services cooperatives regulation register](financial-cooperatives/regulations.md) includes 17 checked partial models for the original share acquisition, security fund investment and supervisory information regulations, plus two for the 2001 commencement order and seven for the original predecessor tariff and two amendments.
 
-The project has **18,457** partial models in total.
+The trust companies register accounts for 153 of 329 numbered entries. Three additional checked partial models cover the [original supervisory information regulation](trust-companies/original-supervisory-information.md).
+
+The project has **18,610** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

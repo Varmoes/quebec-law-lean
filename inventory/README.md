@@ -395,3 +395,16 @@ cmp /tmp/c-67.3-articles.csv inventory/2026-12-08/c-67.3-articles.csv
 
 See the [financial services cooperatives coverage wiki](../coverage/financial-cooperatives/README.md)
 for modeled scope, archive dispositions and related regulations.
+
+## Trust Companies and Savings Companies Act section inventory
+
+The [bilingual section index](2026-12-08/s-29.02-articles.csv) lists all 329
+numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-29.02 > /tmp/s-29.02-articles.csv
+cmp /tmp/s-29.02-articles.csv inventory/2026-12-08/s-29.02-articles.csv
+```
+
+See the [trust companies coverage wiki](../coverage/trust-companies/README.md)
+for modeled scope and remaining work.
