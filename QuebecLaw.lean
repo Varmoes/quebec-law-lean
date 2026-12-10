@@ -862,3 +862,5 @@ import QuebecLaw.HighwaySafety.DetectionSystemAdministration
 import QuebecLaw.HighwaySafety.FlashingGreenLights
 import QuebecLaw.HighwaySafety.MotorcycleSoundEmissions
 import QuebecLaw.HighwaySafety.ReservedLaneStopping
+import QuebecLaw.HighwaySafety.WeighScaleApprovals
+import QuebecLaw.HighwaySafety.HistoricalMobilityAidPilot
