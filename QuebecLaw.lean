@@ -1568,3 +1568,5 @@ import QuebecLaw.MunicipalOfficerDismissal.Provisions001To013
 import QuebecLaw.MunicipalOfficerDismissal.Schedules
 import QuebecLaw.MunicipalBribery.Provisions001To030
 import QuebecLaw.MunicipalBribery.Schedules
+import QuebecLaw.MunicipalPublicBuildings.Provisions001To008
+import QuebecLaw.MunicipalPublicBuildings.Schedules

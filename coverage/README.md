@@ -203,10 +203,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Franchises Act | 5 | 1 | 3 |
 | Act respecting municipal bribery and corruption | 30 | 0 | 29 |
 | Act respecting municipal debts and loans | 68 | 0 | 0 |
-| Act respecting municipal regulation of public buildings | 8 | 0 | 0 |
+| Act respecting municipal regulation of public buildings | 8 | 0 | 7 |
 | Act respecting municipal organization of certain territories | 22 | 0 | 0 |
 | Act to promote the regrouping of municipalities | 29 | 0 | 0 |
-| **Total** | **31,676** | **4,510** | **24,113** |
+| **Total** | **31,676** | **4,510** | **24,120** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -440,6 +440,8 @@ The [Municipal Officers Dismissal Act register](municipal-officer-dismissal/READ
 
 The [Act respecting municipal bribery and corruption register](municipal-bribery/README.md) accounts for all 30 numbered sections.
 
-The project has **29,316** partial models in total.
+The [Act respecting municipal regulation of public buildings register](municipal-public-buildings/README.md) accounts for all 8 numbered sections.
+
+The project has **29,324** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
