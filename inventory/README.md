@@ -1997,3 +1997,26 @@ The [M-34 bilingual index](2026-12-08/m-34-articles.csv) records 2 numbered entr
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-34 --chapter-only > /tmp/m-34-articles.csv
 cmp /tmp/m-34-articles.csv inventory/2026-12-08/m-34-articles.csv
 ```
+
+## International relations, rights and prerogatives
+
+The [M-25.1 bilingual index](2026-12-08/m-25.1-articles.csv) records 38 numbered entries. The [chapter wiki](../coverage/historical-international-relations/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-25.1 --chapter-only > /tmp/m-25.1-articles.csv
+cmp /tmp/m-25.1-articles.csv inventory/2026-12-08/m-25.1-articles.csv
+```
+
+The [M-25.1.1 bilingual index](2026-12-08/m-25.1.1-articles.csv) records 128 numbered entries. The [chapter wiki](../coverage/international-relations/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-25.1.1 --chapter-only > /tmp/m-25.1.1-articles.csv
+cmp /tmp/m-25.1.1-articles.csv inventory/2026-12-08/m-25.1.1-articles.csv
+```
+
+The [E-20.2 bilingual index](2026-12-08/e-20.2-articles.csv) records 15 numbered entries. The [chapter wiki](../coverage/quebec-rights-and-prerogatives/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-20.2 --chapter-only > /tmp/e-20.2-articles.csv
+cmp /tmp/e-20.2-articles.csv inventory/2026-12-08/e-20.2-articles.csv
+```
