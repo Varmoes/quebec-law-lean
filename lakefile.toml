@@ -2201,4 +2201,7 @@ roots = [
   "QuebecLaw.GovernmentEmployeesRetirement.Provisions526To627Examples",
   "QuebecLaw.ManagementPersonnelPension.SchedulesExamples",
   "QuebecLaw.ManagementPersonnelPension.SupplementaryBenefitsRegulationExamples",
+  "QuebecLaw.ManagementPersonnelPension.Provisions001To092Examples",
+  "QuebecLaw.ManagementPersonnelPension.Provisions093To184Examples",
+  "QuebecLaw.ManagementPersonnelPension.Provisions185To276Examples",
 ]
