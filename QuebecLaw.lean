@@ -2422,3 +2422,4 @@ import QuebecLaw.MedicalAct.Provisions001To051
 import QuebecLaw.PharmacyAct.Provisions001To043
 import QuebecLaw.PrescriptionDrugInsurance.Provisions001To065
 import QuebecLaw.PrescriptionDrugInsurance.Provisions066To130
+import QuebecLaw.PharmacyAct.InstitutionMedicationSales
