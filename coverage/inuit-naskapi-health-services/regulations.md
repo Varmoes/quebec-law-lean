@@ -2,7 +2,7 @@
 
 [Chapter coverage](README.md) · [Provincial inventory](../../inventory/README.md)
 
-All eight catalogue entries under S-4.2 have paired regulation XML in the December 8, 2026 export. Dates and entry counts below describe those files, including editorial entries. The catalogue annotations and the XML commencement metadata can refer to different scopes or dates. The catalogue marks r. 16.1 as replaced, while its archived XML root has `in-force="true"` in both languages. Applicable versions remain open. All eight regulations have provision-level coverage, accounting for 169 numbered entries and 16 schedules or forms. The register records 178 checked partial models and seven editorial omissions. Full rule coverage and legal review remain open.
+All eight catalogue entries under S-4.2 have paired regulation XML in the December 8, 2026 export. Dates and entry counts below describe those files, including editorial entries. The catalogue annotations and the XML commencement metadata can refer to different scopes or dates. The catalogue marks r. 16.1 as replaced, while its archived XML root has `in-force="true"` in both languages. Applicable versions remain open. All eight regulations have provision-level coverage, accounting for 169 numbered entries and 16 schedules or forms. The register records 177 checked partial models and eight editorial omissions. Full rule coverage and legal review remain open.
 
 | Instrument | Catalogue title and annotation | XML date FR and EN | Numbered entries | Schedules |
 | --- | --- | --- | ---: | ---: |
