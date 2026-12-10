@@ -600,6 +600,6 @@ The [Financial Administration Act (historical) register](historical-financial-ad
 
 The [Financial Administration Act register](financial-administration/README.md) accounts for all 206 numbered sections.
 
-The project has **32,813** partial models in total.
+The project has **32,822** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

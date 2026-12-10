@@ -1707,3 +1707,6 @@ import QuebecLaw.FinancialAdministration.Provisions001To052
 import QuebecLaw.FinancialAdministration.Provisions053To104
 import QuebecLaw.FinancialAdministration.Provisions105To156
 import QuebecLaw.FinancialAdministration.Provisions157To206
+import QuebecLaw.PublicService.Schedules
+import QuebecLaw.PublicService.EthicsRegulation
+import QuebecLaw.PublicContracting.Schedules
