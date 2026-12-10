@@ -1346,3 +1346,9 @@ import QuebecLaw.JamesBayDevelopment.Provisions043To063
 import QuebecLaw.JamesBayDevelopment.Provisions064To083
 import QuebecLaw.JamesBayDevelopment.Schedules
 import QuebecLaw.JamesBayNativeDevelopment.Provisions001To025
+import QuebecLaw.StateDomainLands.Provisions001To026
+import QuebecLaw.StateDomainLands.Provisions027To052
+import QuebecLaw.StateDomainLands.Provisions053To078
+import QuebecLaw.StateDomainLands.Provisions079To104
+import QuebecLaw.StateDomainLands.Provisions105To129
+import QuebecLaw.StateDomainLands.Schedules

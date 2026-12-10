@@ -1331,4 +1331,10 @@ roots = [
   "QuebecLaw.JamesBayDevelopment.Provisions064To083Examples",
   "QuebecLaw.JamesBayDevelopment.SchedulesExamples",
   "QuebecLaw.JamesBayNativeDevelopment.Provisions001To025Examples",
+  "QuebecLaw.StateDomainLands.Provisions001To026Examples",
+  "QuebecLaw.StateDomainLands.Provisions027To052Examples",
+  "QuebecLaw.StateDomainLands.Provisions053To078Examples",
+  "QuebecLaw.StateDomainLands.Provisions079To104Examples",
+  "QuebecLaw.StateDomainLands.Provisions105To129Examples",
+  "QuebecLaw.StateDomainLands.SchedulesExamples",
 ]

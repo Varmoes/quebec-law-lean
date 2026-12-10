@@ -141,8 +141,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting Northern villages and the Kativik Regional Government | 502 | 13 | 485 |
 | James Bay Region Development Act | 83 | 33 | 49 |
 | Act respecting the James Bay Native Development Corporation | 25 | 0 | 23 |
-| Act respecting the lands in the domain of the State | 129 | 0 | 0 |
-| **Total** | **23,368** | **2,375** | **18,828** |
+| Act respecting the lands in the domain of the State | 129 | 7 | 98 |
+| **Total** | **23,368** | **2,382** | **18,926** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -296,6 +296,8 @@ The [James Bay Native Development Corporation register](james-bay-native-develop
 
 The [James Bay Region Development register](james-bay-development/README.md) accounts for all 83 numbered sections and both schedules.
 
-The project has **23,801** partial models in total.
+The [State domain lands register](state-domain-lands/README.md) accounts for 129 numbered sections, including a separate §74 historical model, and three schedules. Its regulation register links independently verified Gazette sources.
+
+The project has **23,903** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
