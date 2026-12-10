@@ -1303,6 +1303,10 @@ The [supplemental pension exemption regulation](supplemental-pensions/regulation
 
 The [tax statute schedule register](tax-statutory-schedules.md) records four checked partial repeal schedule models.
 
-The project has **50,804** partial models in total.
+The [beer container identification register](quebec-sales-tax/beer-container-identification.md) records 15 checked partial models.
+
+The [international tax exemption regulation](tax-administration/international-exemptions.md) and its [schedules](tax-administration/international-exemption-schedules.md) record 37 checked partial models.
+
+The project has **50,856** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

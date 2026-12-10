@@ -7,7 +7,7 @@
 | [Tax exemptions for certain international governmental organizations, employees and family members (A-6.002, r. 3)](../inventory/2026-12-08/a-6.002-r.3-articles.csv) | 2024-12-11 | 32 | 11 |
 | [Prescribed manner of identifying a beer container (T-0.1, r. 1)](../inventory/2026-12-08/t-0.1-r.1-articles.csv) | 2018-07-01 | 17 | 0 |
 
-Both regulation titles carry a revoked label in the publisher catalogue. Verify effective dates and the operative versions separately from the archived edition dates. The tables index the paired archive records.
+Both regulation titles carry a revoked label in the publisher catalogue. Verify effective dates and the operative versions separately from the archived edition dates. The [beer container coverage](quebec-sales-tax/beer-container-identification.md) records 15 partial models, one revocation and one omission. The [international tax exemption review](tax-administration/international-exemptions.md) records 26 partial models, five revocations and one omission. The [schedule review](tax-administration/international-exemption-schedules.md) records 11 partial schedule models.
 
 ## Tax exemption schedules
 

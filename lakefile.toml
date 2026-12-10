@@ -2273,4 +2273,7 @@ roots = [
   "QuebecLaw.TaxAdministration.Provisions262To348Examples",
   "QuebecLaw.TaxAdministration.Provisions349To435Examples",
   "QuebecLaw.TaxAdministration.Provisions436To519Examples",
+  "QuebecLaw.QuebecSalesTax.BeerContainerIdentificationExamples",
+  "QuebecLaw.TaxAdministration.InternationalExemptionsExamples",
+  "QuebecLaw.TaxAdministration.InternationalExemptionSchedulesExamples",
 ]

@@ -2288,3 +2288,6 @@ import QuebecLaw.TaxAdministration.Provisions175To261
 import QuebecLaw.TaxAdministration.Provisions262To348
 import QuebecLaw.TaxAdministration.Provisions349To435
 import QuebecLaw.TaxAdministration.Provisions436To519
+import QuebecLaw.QuebecSalesTax.BeerContainerIdentification
+import QuebecLaw.TaxAdministration.InternationalExemptions
+import QuebecLaw.TaxAdministration.InternationalExemptionSchedules
