@@ -302,9 +302,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Dam Safety Act | 72 | 2 | 67 |
 | Watercourses Act | 128 | 40 | 87 |
 | Natural Heritage Conservation Act | 161 | 0 | 0 |
-| Water Resources Preservation Act | 6 | 0 | 0 |
+| Water Resources Preservation Act | 6 | 0 | 5 |
 | Act respecting threatened or vulnerable species | 71 | 2 | 49 |
-| **Total** | **37,799** | **5,105** | **28,242** |
+| **Total** | **37,799** | **5,105** | **28,247** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -640,6 +640,8 @@ The [Watercourses Act register](watercourses/README.md) accounts for all 128 num
 
 The [Act respecting threatened or vulnerable species register](threatened-species/README.md) accounts for all 71 numbered sections.
 
-The project has **33,927** partial models in total.
+The [Water Resources Preservation Act register](water-resources-preservation/README.md) accounts for all 6 numbered sections.
+
+The project has **33,933** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

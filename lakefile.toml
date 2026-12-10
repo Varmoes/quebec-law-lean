@@ -1733,4 +1733,6 @@ roots = [
   "QuebecLaw.ThreatenedSpecies.SchedulesExamples",
   "QuebecLaw.ThreatenedSpecies.Provisions001To036Examples",
   "QuebecLaw.ThreatenedSpecies.Provisions037To071Examples",
+  "QuebecLaw.WaterResourcesPreservation.Provisions001To006Examples",
+  "QuebecLaw.WaterResourcesPreservation.SchedulesExamples",
 ]
