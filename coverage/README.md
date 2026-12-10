@@ -880,6 +880,8 @@ The [Act respecting the energy efficiency of electrical or hydrocarbon-fuelled a
 
 The [Act respecting electrical installations register](historical-electrical-installations/README.md) accounts for all 56 numbered sections.
 
-The project has **37,934** partial models in total.
+The [Building Act repeal schedule register](building-act/schedules.md) records one checked partial model.
+
+The project has **37,935** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

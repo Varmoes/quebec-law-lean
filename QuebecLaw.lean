@@ -1888,3 +1888,4 @@ import QuebecLaw.HistoricalElectricityComplaints.Provisions001To034
 import QuebecLaw.HistoricalBuildingEnergy.Provisions001To028
 import QuebecLaw.HistoricalApplianceEfficiency.Provisions001To022
 import QuebecLaw.HistoricalElectricalInstallations.Provisions001To056
+import QuebecLaw.BuildingAct.Schedules
