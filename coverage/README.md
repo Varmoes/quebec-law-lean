@@ -1333,6 +1333,10 @@ The [S-4.2, r. 3 coverage register](inuit-naskapi-health-services/intermediate-r
 
 The [S-4.2, r. 8 coverage register](inuit-naskapi-health-services/permits-regulation.md) records 6 checked partial models.
 
-The project has **60,977** partial models in total.
+The [S-4.2, r. 11 coverage register](inuit-naskapi-health-services/board-elections.md) records 45 checked partial models.
+
+The [S-4.2, r. 16.1 coverage register](inuit-naskapi-health-services/monitoring-mechanisms.md) records 23 checked partial models.
+
+The project has **61,045** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

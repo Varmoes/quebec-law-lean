@@ -1,0 +1,57 @@
+# Historical public elections to institutional boards
+
+The bilingual publisher inventory labels S-4.2, r. 11 repealed. Both archived regulation XML roots are dated `20151021` and carry an `Nif` value of October 21, 2015. The numbered sections and schedules have separate publisher metadata listed below. The exact repeal instrument and any savings require independent verification. The 36 numbered sections include 35 partial Lean models and one publisher omission. All ten archival schedule forms have partial models. Every model requires verified historical applicability. Legal review remains pending.
+
+- [Lean model](../../QuebecLaw/InuitNaskapiHealthServices/BoardElections.lean)
+- [Checked examples](../../QuebecLaw/InuitNaskapiHealthServices/BoardElectionsExamples.lean)
+- [French regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/S-4.2,%20r.%2011)
+- [English regulation](https://www.legisquebec.gouv.qc.ca/en/document/cr/S-4.2,%20r.%2011)
+
+| Provision | Status | XML code | XML date-eev (FR / EN) | XML full-id (FR / EN) | Scope | Remaining work |
+| --- | --- | --- | --- | --- | --- | --- |
+| S-4.2, r. 11, s. 1 | Partial | `se:1` | `20120901` / `20120901` | `165871` / `165824` | Models the covered public institution board election. `electionScope`. | Verify historical statutory scope. |
+| S-4.2, r. 11, s. 2 | Partial | `se:2` | `20120901` / `20120901` | `165872` / `165825` | Models initial location designation deadline and agency notice. `initialPollingLocations`. | Changed polling location and separate publication. |
+| S-4.2, r. 11, s. 3 | Partial | `se:3` | `20120901` / `20120901` | `165873` / `165826` | Models appointment authority and initial deadline. `returningOfficerAppointment`. | Replacement upon inability to act. |
+| S-4.2, r. 11, s. 4 | Partial | `se:4` | `20120901` / `20120901` | `165874` / `165827` | Models deputy appointments when an institution election has multiple polling places. `deputiesAtPollingLocations`. | Combined boards and appointment authority. |
+| S-4.2, r. 11, s. 5 | Partial | `se:5` | `20120901` / `20120901` | `165875` / `165828` | Models duties to receive and determine nomination papers. `returningOfficerNominationRole`. | Other officer functions. |
+| S-4.2, r. 11, s. 6 | Partial | `se:6` | `20120901` / `20120901` | `165876` / `165829` | Models forwarding by the deputy under the officer’s authority. `deputyNominationForwarding`. | Other deputy functions. |
+| S-4.2, r. 11, s. 7 | Partial | `se:7` | `20120901` / `20120901` | `165877` / `165830` | Models all three restrictions on an election officer. `officerElectionDisqualification`. | Verify whether the person serves as returning officer or deputy. |
+| S-4.2, r. 11, s. 8 | Partial | `se:8` | `20120901` / `20120901` | `165878` / `165831` | Models executive provision of technical and administrative support. `executiveSupport`. | Facilities and implementation. |
+| S-4.2, r. 11, s. 9 | Partial | `se:9` | `20120901` / `20120901` | `165879` / `165832` | Models deadline, media minimum and facility posting for notice. `electionNoticeCore`. | Content and timely copies to officers. |
+| S-4.2, r. 11, s. 10 | Partial | `se:10` | `20120901` / `20120901` | `165880` / `165833` | Models nomination deadline, signature and two qualifying countersignatures. `nominationPaperCore`. | Valid date and clock time, recipients and elector facts. |
+| S-4.2, r. 11, s. 11 | Partial | `se:11` | `20120901` / `20120901` | `165881` / `165834` | Models optional candidate information sheet and statutory form. `candidateInformationSheet`. | Actual submission and recipient. |
+| S-4.2, r. 11, s. 12 | Partial | `se:12` | `20120901` / `20120901` | `165882` / `165835` | Models prompt transmission with any information sheet. `promptNominationForwarding`. | Assess promptness and delivery. |
+| S-4.2, r. 11, s. 13 | Partial | `se:13` | `20120901` / `20120901` | `165883` / `165836` | Models decision deadline and written notice. `nominationDecisionNotice`. | Documented decision and candidate-name confidentiality. |
+| S-4.2, r. 11, s. 14 | Partial | `se:14` | `20120901` / `20120901` | `165884` / `165837` | Models election by acclamation where at least one valid candidate and no contested seat. `acclamationGate`. | Certificate, dispatch and publication. |
+| S-4.2, r. 11, s. 15 | Partial | `se:15` | `20120901` / `20120901` | `165885` / `165838` | Models zero valid candidates and transmission deadline. `noElectionDeclarationGate`. | Send specific originals or copies to assigned recipients. |
+| S-4.2, r. 11, s. 16 | Partial | `se:16` | `20120901` / `20120901` | `165886` / `165839` | Models contested election and candidate-list dispatch deadline. `contestedElectionGate`. | Polling notice, media, hours and posting. |
+| S-4.2, r. 11, s. 17 | Partial | `se:17` | `20120901` / `20120901` | `165887` / `165840` | Models notifying agency and public of chosen Schedule V procedure. `candidateOutreachNotice`. | Promptness and form. |
+| S-4.2, r. 11, s. 18 | Partial | `se:18` | `20120901` / `20120901` | `165888` / `165841` | Models period for implementing the chosen outreach procedures. `outreachImplementationWindow`. | Verify actual implementation. |
+| S-4.2, r. 11, s. 19 | Partial | `se:19` | `20120901` / `20120901` | `165889` / `165842` | Models payment allocation for classified procedure and other promotional expenses. `advertisingCostAllocation`. | Verify costs and exclusive payment by candidates. |
+| S-4.2, r. 11, s. 20 | Partial | `se:20` | `20120901` / `20120901` | `165890` / `165843` | Models the polling-day advertising bar and information-sheet exception. `pollingPremisesAdvertisingBar`. | Determine neighbouring visibility and audibility. |
+| S-4.2, r. 11, s. 21 | Partial | `se:21` | `20120901` / `20120901` | `165891` / `165844` | Models representative appointment requirements. `candidateRepresentativeAppointment`. | Candidate may observe personally. |
+| S-4.2, r. 11, s. 22 | Partial | `se:22` | `20120901` / `20120901` | `165892` / `165845` | Models minimum polling duration under force majeure. `forceMajeurePollingDuration`. | Opening location and schedule. |
+| S-4.2, r. 11, s. 23 | Partial | `se:23` | `20120901` / `20120901` | `165893` / `165846` | Models prohibition on proxy voting. `proxyVotingBar`. | Confirm identity of elector and representative. |
+| S-4.2, r. 11, s. 24 | Partial | `se:24` | `20120901` / `20120901` | `165894` / `165847` | Models assistance on request. `votingAssistanceGate`. | Detailed assistance and ballot template rules. |
+| S-4.2, r. 11, s. 25 | Partial | `se:25` | `20120901` / `20120901` | `165895` / `165848` | Models completion and prior delivery of elector declaration. `preVoteDeclaration`. | Check Schedule VI contents. |
+| S-4.2, r. 11, s. 26 | Partial | `se:26` | `20120901` / `20120901` | `165896` / `165849` | Models mandatory secret ballot. `secretBallotRule`. | Secrecy safeguards and procedure. |
+| S-4.2, r. 11, s. 27 | Partial | `se:27` | `20120901` / `20120901` | `165897` / `165850` | Models scrutineer’s ballot issuance requirements. `ballotDeliveryProcedure`. | Act of delivery and initials location. |
+| S-4.2, r. 11, s. 28 | Partial | `se:28` | `20120901` / `20120901` | `165898` / `165851` | Models handling sequence to protect ballot secrecy. `electorBallotHandling`. | Inspection of initials and depositing ballot. |
+| S-4.2, r. 11, s. 29 | Partial | `se:29` | `20120901` / `20120901` | `165899` / `165852` | Models count timing and scrutineer presence. `countOpeningConditions`. | Returning officer or deputy as counter. |
+| S-4.2, r. 11, s. 30 | Partial | `se:30` | `20120901` / `20120901` | `165900` / `165853` | Models who may observe vote counting. `candidateCountObservation`. | Practical access arrangements. |
+| S-4.2, r. 11, s. 31 | Partial | `se:31` | `20120901` / `20120901` | `165901` / `165854` | Models eight rejection grounds and the count-equality exception to missing initials. `ballotRejectionGround`. | Classify fanciful or injurious entries and apply correction and rejection procedures. |
+| S-4.2, r. 11, s. 32 | Partial | `se:32` | `20120901` / `20120901` | `165902` / `165855` | Models deadline and originals to transmit. `deputyCountTransmission`. | Per-location report and prompt preliminary notification. |
+| S-4.2, r. 11, s. 33 | Partial | `se:33` | `20120901` / `20120901` | `165903` / `165856` | Models when tied candidates outnumber available seats. `tieDrawGate`. | Rank by votes, apply recount and complete report. |
+| S-4.2, r. 11, s. 34 | Partial | `se:34` | `20120901` / `20120901` | `165904` / `165857` | Models request deadline, standing and form. `recountRequestRequirements`. | Separate five-day recount deadline and observation. |
+| S-4.2, r. 11, s. 35 | Partial | `se:35` | `20120901` / `20120901` | `165905` / `165858` | Models deadline and agency documents. `electionCertificateTransmission`. | Other originals, non-elected papers and public posting. |
+| S-4.2, r. 11, s. 36 | Omitted | `se:36` | `20120901` / `20120901` | `165906` / `165859` | Both publisher editions show the section as omitted. | Consult the original order for the omitted provision if relevant. |
+| S-4.2, r. 11, Schedule I | Partial | `sc-nb:1` | `20120901` / `20120901` | `165861` / `165814` | Models statutory form’s nominator attestations. `nominatorAttestation`. | Candidate information, eligibility, signatures and data notice. |
+| S-4.2, r. 11, Schedule II | Partial | `sc-nb:2` | `20120901` / `20120901` | `165862` / `165815` | Models consent field for disclosure as part of election. `candidateSheetConsent`. | Other fields, signatures and dates. |
+| S-4.2, r. 11, Schedule III | Partial | `sc-nb:3` | `20120901` / `20120901` | `165863` / `165816` | Models relationship between the certified candidates and remaining positions. `acclamationCertificateCounts`. | Names, location and officer certification. |
+| S-4.2, r. 11, Schedule IV | Partial | `sc-nb:4` | `20120901` / `20120901` | `165864` / `165817` | Models enumerated reason fields for election not held. `noElectionFormReasons`. | Names, date and signature. |
+| S-4.2, r. 11, Schedule V | Partial | `sc-nb:5` | `20120901` / `20120901` | `165865` / `165818` | Models alternatives for candidate communication. `candidateOutreachOptions`. | Event and publication counts, chosen media and signature. |
+| S-4.2, r. 11, Schedule VI | Partial | `sc-nb:6` | `20120901` / `20120901` | `165866` / `165819` | Models age, principal residence and employment declarations. `voterDeclarationAttestation`. | Postal code, signatures and scrutineer. |
+| S-4.2, r. 11, Schedule VII | Partial | `sc-nb:7` | `20120901` / `20120901` | `165867` / `165820` | Models candidate order and selected required template fields. `ballotTemplateCore`. | Visual layout and ballot identifiers. |
+| S-4.2, r. 11, Schedule VIII | Partial | `sc-nb:8` | `20120901` / `20120901` | `165868` / `165821` | Models reconciliation of per-location ballot subtotals. `pollCountReportTotals`. | Candidate tallies, identity and authentication. |
+| S-4.2, r. 11, Schedule IX | Partial | `sc-nb:9` | `20120901` / `20120901` | `165869` / `165822` | Models aggregate ballot reconciliation and record of actual draws. `compiledCountAndDrawForm`. | Candidate tallies, dates, names and signature. |
+| S-4.2, r. 11, Schedule X | Partial | `sc-nb:10` | `20120901` / `20120901` | `165870` / `165823` | Models core election certificate declarations. `certificateCore`. | Address, place and form layout. |
