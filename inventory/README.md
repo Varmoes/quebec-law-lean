@@ -1947,3 +1947,19 @@ The [C-8.1.1 bilingual index](2026-12-08/c-8.1.1-articles.csv) records 111 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-8.1.1 --chapter-only > /tmp/c-8.1.1-articles.csv
 cmp /tmp/c-8.1.1-articles.csv inventory/2026-12-08/c-8.1.1-articles.csv
 ```
+
+## Government procurement and technology infrastructure
+
+The [C-7.01 bilingual index](2026-12-08/c-7.01-articles.csv) records 66 numbered entries. The [chapter wiki](../coverage/government-procurement-centre/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-7.01 --chapter-only > /tmp/c-7.01-articles.csv
+cmp /tmp/c-7.01-articles.csv inventory/2026-12-08/c-7.01-articles.csv
+```
+
+The [I-8.4 bilingual index](2026-12-08/i-8.4-articles.csv) records 42 numbered entries. The [chapter wiki](../coverage/historical-technology-infrastructure/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-8.4 --chapter-only > /tmp/i-8.4-articles.csv
+cmp /tmp/i-8.4-articles.csv inventory/2026-12-08/i-8.4-articles.csv
+```

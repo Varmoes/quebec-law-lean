@@ -223,6 +223,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Former government services chapter S-6.1](historical-government-services/README.md)
 - [Act respecting the Ministère des Approvisionnements et Services](historical-government-communications/README.md)
 - [Act respecting the Centre de services partagés du Québec](historical-shared-services/README.md)
+- [Act respecting the Centre d’acquisitions gouvernementales](government-procurement-centre/README.md)
+- [Act respecting Infrastructures technologiques Québec](historical-technology-infrastructure/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -465,7 +467,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the government air service fund | 60 | 18 | 20 |
 | Act respecting the Ministère des Approvisionnements et Services | 47 | 0 | 36 |
 | Act respecting the Centre de services partagés du Québec | 111 | 0 | 66 |
-| **Total** | **44,435** | **6,281** | **32,871** |
+| Act respecting the Centre d’acquisitions gouvernementales | 66 | 0 | 0 |
+| Act respecting Infrastructures technologiques Québec | 42 | 0 | 0 |
+| **Total** | **44,543** | **6,281** | **32,871** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
