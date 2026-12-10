@@ -76,6 +76,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Charter of Ville de Québec, national capital of Québec](quebec-city-charter/README.md)
 - [Act respecting municipal taxation](municipal-taxation/README.md)
 - [Act respecting elections and referendums in municipalities](municipal-elections/README.md)
+- [Act respecting elections in certain municipalities](historical-municipal-elections/README.md)
 - [Municipal Code of Québec](municipal-code/README.md)
 - [Cities and Towns Act](cities-and-towns/README.md)
 - [Act respecting the Commission municipale](municipal-commission/README.md)
@@ -517,7 +518,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | The Education Act for Cree, Inuit and Naskapi Native Persons | 835 | 164 | 667 |
 | Act respecting public elementary and secondary education | 661 | 3 | 607 |
 | Act respecting school elections | 525 | 27 | 441 |
-| **Total** | **49,431** | **6,935** | **36,505** |
+| Act respecting elections in certain municipalities | 191 | 0 | 0 |
+| **Total** | **49,622** | **6,935** | **36,505** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1156,6 +1158,8 @@ The [Cree, Inuit and Naskapi education forms and schedules](cree-inuit-naskapi-e
 The [historical public elementary and secondary education register](historical-public-elementary-secondary-education/README.md) reviews positions 1–661 of 661 and links the bilingual index.
 
 The [school elections register](school-elections/README.md) accounts for 525 of 525 numbered entries. Its [schedule page](school-elections/schedules.md) records two checked partial models across four schedule units.
+
+The [historical municipal elections register](historical-municipal-elections/README.md) indexes 191 numbered entries.
 
 The project has **43,563** partial models in total.
 
