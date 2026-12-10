@@ -976,3 +976,4 @@ import QuebecLaw.HealthInformation.InternalUseAndAuthorizedCommunication
 import QuebecLaw.HealthInformation.GovernanceCertificationAndProtection
 import QuebecLaw.HealthInformation.OversightInvestigationsAndReview
 import QuebecLaw.HealthInformation.AppealAndPenalResponsibility
+import QuebecLaw.HealthInformation.ImplementationOrders

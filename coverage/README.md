@@ -156,6 +156,8 @@ The original bilingual Gazette texts of the anonymization regulation, confidenti
 
 The health and social services information register accounts for all 283 numbered entries and has two checked partial schedule models. [Act coverage](health-information/README.md)
 
-The project has **15,222** partial models in total.
+Three implementation orders have checked partial models. [Health information orders](health-information/implementation-orders.md)
+
+The project has **15,225** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -961,4 +961,5 @@ roots = [
   "QuebecLaw.HealthInformation.GovernanceCertificationAndProtectionExamples",
   "QuebecLaw.HealthInformation.OversightInvestigationsAndReviewExamples",
   "QuebecLaw.HealthInformation.AppealAndPenalResponsibilityExamples",
+  "QuebecLaw.HealthInformation.ImplementationOrdersExamples",
 ]

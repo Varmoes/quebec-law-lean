@@ -18,4 +18,4 @@ The French and English XML archives of chapter R-22.1 are dated June 11, 2026 an
 
 The 283 numbered entries include 68 integrated amendments, 12 entries marked not in force, and one omission. Two paragraphs of section 90 are separately marked not in force within an otherwise partially modeled provision. Both [schedules](schedules.md) have checked partial models.
 
-No regulation chapter filed under R-22.1 appears in the bilingual regulations export. The live subordinate instrument list remains to be reconciled.
+No regulation chapter filed under R-22.1 appears in the bilingual regulations export. The [regulation inventory](regulations.md) lists two original bilingual Gazette instruments. The [implementation orders](implementation-orders.md) page records three partial models for commencement and research access designations. Later instruments remain to be reconciled.
