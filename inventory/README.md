@@ -609,3 +609,12 @@ cmp /tmp/m-22.1-articles.csv inventory/2026-12-08/m-22.1-articles.csv
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-47.1 > /tmp/c-47.1-articles.csv
 cmp /tmp/c-47.1-articles.csv inventory/2026-12-08/c-47.1-articles.csv
 ```
+
+## Municipal contracting section inventory
+
+The [C-65.01 bilingual index](2026-12-08/c-65.01-articles.csv) lists 266 numbered entries with paired publisher IDs and dates. The [municipal contracting wiki](../coverage/municipal-contracts/README.md) tracks commencement, integrated amendments and subordinate instruments.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-65.01 > /tmp/c-65.01-articles.csv
+cmp /tmp/c-65.01-articles.csv inventory/2026-12-08/c-65.01-articles.csv
+```

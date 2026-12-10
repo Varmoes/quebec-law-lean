@@ -63,6 +63,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the preservation of agricultural land and agricultural activities](agricultural-land/README.md)
 - [Act respecting the acquisition of farm land by non-residents](farm-land-acquisition/README.md)
 - [Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire](municipal-affairs-ministry/README.md)
+- [Act respecting contracting by municipal bodies](municipal-contracts/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -146,7 +147,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the lands in the domain of the State | 129 | 7 | 98 |
 | Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire | 113 | 17 | 84 |
 | Municipal Powers Act | 314 | 9 | 186 |
-| **Total** | **23,795** | **2,408** | **19,196** |
+| Act respecting contracting by municipal bodies | 266 | 0 | 0 |
+| **Total** | **24,061** | **2,408** | **19,196** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
