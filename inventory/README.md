@@ -482,3 +482,16 @@ cmp /tmp/a-19.1-articles.csv inventory/2026-12-08/a-19.1-articles.csv
 
 See the [land use planning wiki](../coverage/land-use-planning/README.md)
 for modeled scope and the repeal schedule.
+
+## Agricultural land and activities section inventory
+
+The [bilingual section index](2026-12-08/p-41.1-articles.csv) lists all 273
+numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-41.1 > /tmp/p-41.1-articles.csv
+cmp /tmp/p-41.1-articles.csv inventory/2026-12-08/p-41.1-articles.csv
+```
+
+See the [agricultural land wiki](../coverage/agricultural-land/README.md)
+for modeled scope and the schedules.
