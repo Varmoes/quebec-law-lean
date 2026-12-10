@@ -1027,4 +1027,8 @@ roots = [
   "QuebecLaw.Derivatives.MarketScopeAndRecognitionExamples",
   "QuebecLaw.Derivatives.MarketOversightAndRegistrationExamples",
   "QuebecLaw.Derivatives.RulemakingAndTransitionExamples",
+  "QuebecLaw.Derivatives.ClientDutiesAndQualificationExamples",
+  "QuebecLaw.Derivatives.AuthorityPowersAndReviewExamples",
+  "QuebecLaw.Derivatives.InvestigationsAndRemediesExamples",
+  "QuebecLaw.Derivatives.OffencesAndRegulationExamples",
 ]

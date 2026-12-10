@@ -1042,3 +1042,7 @@ import QuebecLaw.Securities.ReviewAndFinalRules
 import QuebecLaw.Derivatives.MarketScopeAndRecognition
 import QuebecLaw.Derivatives.MarketOversightAndRegistration
 import QuebecLaw.Derivatives.RulemakingAndTransition
+import QuebecLaw.Derivatives.ClientDutiesAndQualification
+import QuebecLaw.Derivatives.AuthorityPowersAndReview
+import QuebecLaw.Derivatives.InvestigationsAndRemedies
+import QuebecLaw.Derivatives.OffencesAndRegulation

@@ -97,8 +97,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Credit Assessment Agents Act | 116 | 4 | 107 |
 | Act respecting the regulation of the financial sector | 938 | 72 | 326 |
 | Securities Act | 645 | 172 | 369 |
-| Derivatives Act | 274 | 4 | 82 |
-| **Total** | **15,929** | **1,358** | **12,805** |
+| Derivatives Act | 274 | 10 | 216 |
+| **Total** | **15,929** | **1,364** | **12,939** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -176,8 +176,8 @@ The financial sector regulations register has 245 checked partial models coverin
 
 The Securities Act register accounts for all 645 numbered entries and includes a checked partial model of its Repeal Schedules. [Schedule coverage](securities/repeal-schedule.md)
 
-The Derivatives Act register includes a checked partial repeal schedule model. [Schedule coverage](derivatives/repeal-schedule.md)
+The Derivatives Act register accounts for all 274 numbered entries and includes a checked partial repeal schedule model. [Schedule coverage](derivatives/repeal-schedule.md)
 
-The project has **16,457** partial models in total.
+The project has **16,591** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
