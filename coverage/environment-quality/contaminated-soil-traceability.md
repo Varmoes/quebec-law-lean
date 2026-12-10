@@ -1,0 +1,45 @@
+# Traceability of excavated contaminated soils
+
+[Coverage home](../README.md) · [Lean models](../../QuebecLaw/EnvironmentQuality/ContaminatedSoilTraceability.lean) · [Checked examples](../../QuebecLaw/EnvironmentQuality/ContaminatedSoilTraceabilityExamples.lean)
+
+The French and English editions of Q-2, r. 47.01 are marked in force and dated July 6, 2023 in the LégisQuébec XML archive. Both identify O.C. 877-2021, made June 23, 2021 with a November 1, 2021 in-force date and phased application under section 37. All 37 numbered entries are represented. The models cover administrative and legal requirements. Quantities represented as kilograms must be supplied without rounding across a legal threshold. Independent legal review remains open. [French regulation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/Q-2,%20r.%2047.01) · [English regulation](https://www.legisquebec.gouv.qc.ca/en/document/cr/Q-2,%20r.%2047.01)
+
+| Provision | Status | XML dates FR / EN | XML IDs FR / EN | Modeled scope and remaining work |
+| --- | --- | --- | --- | --- |
+| Q-2, r. 47.01, s. 1 | Partially modeled | 2021-11-01 / 2021-11-01 | 228520 / 228482 | Models the traceability and lawful receiving-site objective. |
+| Q-2, r. 47.01, s. 2 | Partially modeled | 2021-11-01 / 2021-11-01 | 228521 / 228483 | Models human-origin contamination without a concentration gate, the covered sediment category and aircraft exclusion. Sediment classification remains external. |
+| Q-2, r. 47.01, s. 3 | Partially modeled | 2021-11-01 / 2021-11-01 | 228522 / 228484 | Models the delayed commencement gates for covered storage and dedicated authorized facilities. Applicable r. 46 situations and authorizations remain external. |
+| Q-2, r. 47.01, s. 4 | Partially modeled | 2021-11-01 / 2021-11-01 | 228523 / 228485 | Models the project-owner definition and identifies the three originating roles. Other definitions and complete linear infrastructure categories remain open. |
+| Q-2, r. 47.01, s. 5 | Partially modeled | 2021-11-01 / 2021-11-01 | 228524 / 228486 | Models delegation scope and incorporates the section 22 delegate exclusion as a fact. |
+| Q-2, r. 47.01, s. 6 | Partially modeled | 2021-11-01 / 2021-11-01 | 228525 / 228487 | Models the ordinary temporary-site outbound rule and return-to-origin arrival gate. The allocation of adapted steps after refusal remains open. |
+| Q-2, r. 47.01, s. 7 | Partially modeled | 2021-11-01 / 2021-11-01 | 228526 / 228488 | Models prescribed electronic filing and signature. |
+| Q-2, r. 47.01, s. 8 | Partially modeled | 2021-11-01 / 2021-11-01 | 228527 / 228489 | Models registration roles, threshold, required representation for an unregistered original party below or at threshold, and 72-hour advance registration. Part of the carrier route is commencement-dependent under section 37. |
+| Q-2, r. 47.01, s. 9 | Partially modeled | 2021-11-01 / 2021-11-01 | 228528 / 228490 | Models legal-form-specific identifying information as a fact and communication consent. Exact identity fields are external. |
+| Q-2, r. 47.01, s. 10 | Partially modeled | 2021-11-01 / 2021-11-01 | 228529 / 228491 | Models exemption disclosure and copy of an applicable supporting document. The Q-2 documentary classifications remain external. |
+| Q-2, r. 47.01, s. 11 | Partially modeled | 2021-11-01 / 2021-11-01 | 228530 / 228492 | Models notice within seven days of knowledge and communication consent. Proof of knowledge remains external. |
+| Q-2, r. 47.01, s. 12 | Partially modeled | 2021-11-01 / 2021-11-01 | 228531 / 228493 | Models completion before departure, fields, signature, date and statement. Exact fields and contaminant-band computations remain open. |
+| Q-2, r. 47.01, s. 13 | Partially modeled | 2021-11-01 / 2021-11-01 | 228532 / 228494 | Models exceptions to section 12 numbered fields. Capture of the specific contaminant and assessment of unexpected discovery remain external. |
+| Q-2, r. 47.01, s. 14 | Partially modeled | 2021-11-01 / 2021-11-01 | 228533 / 228495 | Models the responsible originating party as soil owner, linear project owner or accidental discharge causer. |
+| Q-2, r. 47.01, s. 15 | Partially modeled | 2021-11-01 / 2021-11-01 | 228534 / 228496 | Models the signatory’s advance notice of the estimated total quantity. |
+| Q-2, r. 47.01, s. 16 | Partially modeled | 2023-07-06 / 2023-07-06 | 228535 / 228497 | Models the three alternative qualifications and 15-day final attestation for quantities over 200 metric tonnes. Proof of accreditation, independence and experience remains external. |
+| Q-2, r. 47.01, s. 17 | Partially modeled | 2021-11-01 / 2021-11-01 | 228536 / 228498 | Models commencement, loading entry threshold and same-address exception. Device telephone data and signature statement remain open. |
+| Q-2, r. 47.01, s. 18 | Partially modeled | 2021-11-01 / 2021-11-01 | 228537 / 228499 | Models advance confirmation and agreement above 200 metric tonnes. Confirmation evidence and source-site timing remain external. |
+| Q-2, r. 47.01, s. 19 | Partially modeled | 2021-11-01 / 2021-11-01 | 228538 / 228500 | Models receipt data, prompt quantity, signed and dated statement and ship/train exception. Exact fields remain external. |
+| Q-2, r. 47.01, s. 20 | Partially modeled | 2021-11-01 / 2021-11-01 | 228539 / 228501 | Models the prohibition before the section 19(1) entry, with the ship/train exception and commencement guard. |
+| Q-2, r. 47.01, s. 21 | Partially modeled | 2021-11-01 / 2021-11-01 | 228540 / 228502 | Models original and successor slips recording the refusal and its reason. Exact sequencing and proof remain external. |
+| Q-2, r. 47.01, s. 22 | Partially modeled | 2021-11-01 / 2021-11-01 | 228541 / 228503 | Models attendance, signed quantity receipt, 24-hour delivery, tracking record and disqualified delegate. Exact entry fields remain external. |
+| Q-2, r. 47.01, s. 23 | Partially modeled | 2021-11-01 / 2021-11-01 | 228542 / 228504 | Models pre-discharge completion of the five ship/train fields. The fields and the fact of coverage are external. |
+| Q-2, r. 47.01, s. 24 | Partially modeled | 2021-11-01 / 2021-11-01 | 228543 / 228505 | Models the commencement, threshold and exceptions to the duty to track positions. Device compatibility and continuity remain external. |
+| Q-2, r. 47.01, s. 25 | Partially modeled | 2021-11-01 / 2021-11-01 | 228544 / 228506 | Models $500 / $2,500 amounts. The triggering contravention class remains an input. |
+| Q-2, r. 47.01, s. 26 | Partially modeled | 2021-11-01 / 2021-11-01 | 228545 / 228507 | Models $750 / $3,500 amounts. The triggering contravention class remains an input. |
+| Q-2, r. 47.01, s. 27 | Partially modeled | 2021-11-01 / 2021-11-01 | 228546 / 228508 | Models $1,000 / $5,000 amounts. The triggering contravention class remains an input. |
+| Q-2, r. 47.01, s. 28 | Partially modeled | 2021-11-01 / 2021-11-01 | 228547 / 228509 | Models $1,500 / $7,500 amounts. The triggering contravention class remains an input. |
+| Q-2, r. 47.01, s. 29 | Partially modeled | 2021-11-01 / 2021-11-01 | 228548 / 228510 | Models $2,000 / $10,000 amounts. The triggering contravention class remains an input. |
+| Q-2, r. 47.01, s. 30 | Partially modeled | 2021-11-01 / 2021-11-01 | 228549 / 228511 | Models $250 / $1,000 residual amounts and applicability when no other administrative penalty is provided. |
+| Q-2, r. 47.01, s. 31 | Partially modeled | 2021-11-01 / 2021-11-01 | 228550 / 228512 | Models the fine ranges by person type. Individual offence elements remain external. |
+| Q-2, r. 47.01, s. 32 | Partially modeled | 2021-11-01 / 2021-11-01 | 228551 / 228513 | Models fine ranges by person type. The archive’s English “either” wording for section 16 qualifications differs from the French “aucune” formulation and section 16 now lists three alternative qualifications. The model leaves offence-element interpretation open. |
+| Q-2, r. 47.01, s. 33 | Partially modeled | 2021-11-01 / 2021-11-01 | 228552 / 228514 | Models the fine ranges by person type. Individual offence elements remain external. |
+| Q-2, r. 47.01, s. 34 | Partially modeled | 2021-11-01 / 2021-11-01 | 228553 / 228515 | Models the fine ranges by person type. Individual offence elements remain external. |
+| Q-2, r. 47.01, s. 35 | Partially modeled | 2021-11-01 / 2021-11-01 | 228554 / 228516 | Models the fine ranges by person type. Individual offence elements remain external. |
+| Q-2, r. 47.01, s. 36 | Partially modeled | 2021-11-01 / 2021-11-01 | 228555 / 228517 | Models the residual fine ranges and applicability when the Division and the Act provide no other fine. |
+| Q-2, r. 47.01, s. 37 | Partially modeled | 2021-11-01 / 2021-11-01 | 228556 / 228518 | Both editions mark the section omitted in part and retain substantive phase-in text. Models the initial 2021 gate, part of the 2022 quantity/contract gate and the January 1, 2023 full phase, including the delayed carrier and transport provisions via a commencement input. Receiving-site transition rules and production of contract records remain open. |

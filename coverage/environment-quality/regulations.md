@@ -20,3 +20,7 @@ The bilingual export contains 12 instruments classified under Q-2. The table rec
 | Q-2, r. 47.01 | Regulation respecting the traceability of excavated contaminated soils | 20230706 | 37 | 0 |  | — |
 
 The [James Bay procedure and collection transition topic](james-bay-procedure-and-collection-transitions.md) covers every numbered entry in rr. 25 and 32.1.1, with 14 checked partial models and one omission.
+
+- The [historical waterworks application](historical-waterworks-application.md) and [waterworks certification and enforcement](historical-waterworks-transitions.md) topics account for all 44 numbered r. 2 entries. They record 41 checked partial models, one revocation, one integrated amendment and one omission. The archived notes preserve Chapter III for the unexpired portion of authorizations issued for the covered five-year plans.
+- The [James Bay and Northern Québec environmental bodies](james-bay-environmental-bodies.md) topic has 22 checked partial models for r. 34.
+- The [excavated contaminated soil traceability](contaminated-soil-traceability.md) topic has 37 checked partial models for r. 47.01, including retained phased rules in §37 alongside a partial omission marker.

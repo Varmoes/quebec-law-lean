@@ -232,6 +232,8 @@ The [Environment Quality Act register](environment-quality/README.md) accounts f
 
 The [James Bay procedure and collection transition topics](environment-quality/james-bay-procedure-and-collection-transitions.md) contain 14 checked partial models.
 
-The project has **20,987** partial models in total.
+The [environmental regulation register](environment-quality/regulations.md) also records 41 checked historical partial models for waterworks approvals, 22 for James Bay and Northern Québec environmental bodies and 37 for contaminated soil traceability.
+
+The project has **21,087** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
