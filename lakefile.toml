@@ -922,4 +922,8 @@ roots = [
   "QuebecLaw.AccessAndPrivacy.AdministrationAndPublicSafetyRecordsExamples",
   "QuebecLaw.AccessAndPrivacy.RequestProcessingExamples",
   "QuebecLaw.AccessAndPrivacy.PersonalInformationExamples",
+  "QuebecLaw.AccessAndPrivacy.DisclosureWithoutConsentExamples",
+  "QuebecLaw.AccessAndPrivacy.InterBodyCommunicationsExamples",
+  "QuebecLaw.AccessAndPrivacy.AuthorizedCommunicationsExamples",
+  "QuebecLaw.AccessAndPrivacy.DisclosureAgreementsExamples",
 ]

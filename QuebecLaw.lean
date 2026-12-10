@@ -937,3 +937,7 @@ import QuebecLaw.AccessAndPrivacy.RequestProcedure
 import QuebecLaw.AccessAndPrivacy.AdministrationAndPublicSafetyRecords
 import QuebecLaw.AccessAndPrivacy.RequestProcessing
 import QuebecLaw.AccessAndPrivacy.PersonalInformation
+import QuebecLaw.AccessAndPrivacy.DisclosureWithoutConsent
+import QuebecLaw.AccessAndPrivacy.InterBodyCommunications
+import QuebecLaw.AccessAndPrivacy.AuthorizedCommunications
+import QuebecLaw.AccessAndPrivacy.DisclosureAgreements

@@ -14,6 +14,10 @@ The April 2, 2026 [French](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-2
 | [Request procedure](request-procedure.md), ss. 42–47 | 6 | 5 | 1 |
 | [Request processing](request-processing.md), ss. 48–52.2 | 7 | 7 | 0 |
 | [Personal information](personal-information.md), ss. 53–58 | 7 | 7 | 0 |
-| **Total** | **72 / 269** | **70** | **2** |
+| [Disclosure without consent](disclosure-without-consent.md), ss. 59–60.1 | 4 | 4 | 0 |
+| [Police communications and privacy safeguards](inter-body-communications.md), ss. 61–66 | 24 | 23 | 1 |
+| [Authorized communications](authorized-communications.md), ss. 67–67.4 | 8 | 8 | 0 |
+| [Disclosure agreements](disclosure-agreements.md), ss. 68–68.1 | 2 | 1 | 1 |
+| **Total** | **110 / 269** | **106** | **4** |
 
 Other numbered entries and all three schedules await review. The related regulation A-2.1, r. 3 appears in both languages in the export and awaits detailed coverage. Independent legal review remains open for the whole chapter.
