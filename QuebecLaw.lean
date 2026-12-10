@@ -2400,3 +2400,4 @@ import QuebecLaw.InuitNaskapiHealthServices.PermitsRegulation
 import QuebecLaw.InuitNaskapiHealthServices.BoardElections
 import QuebecLaw.InuitNaskapiHealthServices.MonitoringMechanisms
 import QuebecLaw.InuitNaskapiHealthServices.SeniorsResidence
+import QuebecLaw.CreeHealthServices.Provisions201To302
