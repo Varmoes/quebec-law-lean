@@ -142,6 +142,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Natural Heritage Conservation Act](natural-heritage/README.md)
 - [Water Resources Preservation Act](water-resources-preservation/README.md)
 - [Act respecting threatened or vulnerable species](threatened-species/README.md)
+- [Act respecting the Conseil de la conservation et de l’environnement](historical-conservation-council/README.md)
+- [Parks Act](parks-act/README.md)
+- [Wild-life Conservation Act](historical-wildlife-conservation/README.md)
+- [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -304,7 +308,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Natural Heritage Conservation Act | 161 | 0 | 0 |
 | Water Resources Preservation Act | 6 | 0 | 5 |
 | Act respecting threatened or vulnerable species | 71 | 2 | 49 |
-| **Total** | **37,799** | **5,105** | **28,247** |
+| Act respecting the Conseil de la conservation et de l’environnement | 29 | 0 | 0 |
+| Parks Act | 34 | 0 | 0 |
+| Wild-life Conservation Act | 96 | 0 | 0 |
+| Sustainable Forest Development Act | 411 | 0 | 0 |
+| **Total** | **38,369** | **5,105** | **28,247** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

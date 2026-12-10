@@ -1211,3 +1211,33 @@ The [E-12.01 bilingual index](2026-12-08/e-12.01-articles.csv) records 71 number
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-12.01 --chapter-only > /tmp/e-12.01-articles.csv
 cmp /tmp/e-12.01-articles.csv inventory/2026-12-08/e-12.01-articles.csv
 ```
+
+## Conservation council, parks, wildlife and forest development
+
+The [C-56.1 bilingual index](2026-12-08/c-56.1-articles.csv) records 29 numbered entries. The [chapter wiki](../coverage/historical-conservation-council/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-56.1 --chapter-only > /tmp/c-56.1-articles.csv
+cmp /tmp/c-56.1-articles.csv inventory/2026-12-08/c-56.1-articles.csv
+```
+
+The [P-9 bilingual index](2026-12-08/p-9-articles.csv) records 34 numbered entries. The [chapter wiki](../coverage/parks-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-9 --chapter-only > /tmp/p-9-articles.csv
+cmp /tmp/p-9-articles.csv inventory/2026-12-08/p-9-articles.csv
+```
+
+The [C-61 bilingual index](2026-12-08/c-61-articles.csv) records 96 numbered entries. The [chapter wiki](../coverage/historical-wildlife-conservation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-61 --chapter-only > /tmp/c-61-articles.csv
+cmp /tmp/c-61-articles.csv inventory/2026-12-08/c-61-articles.csv
+```
+
+The [A-18.1 bilingual index](2026-12-08/a-18.1-articles.csv) records 411 numbered entries. The [chapter wiki](../coverage/sustainable-forest-development/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-18.1 --chapter-only > /tmp/a-18.1-articles.csv
+cmp /tmp/a-18.1-articles.csv inventory/2026-12-08/a-18.1-articles.csv
+```
