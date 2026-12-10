@@ -1626,4 +1626,7 @@ roots = [
   "QuebecLaw.HistoricalTruckTransport.Provisions001To044Examples",
   "QuebecLaw.HistoricalTruckTransport.Provisions045To088Examples",
   "QuebecLaw.HistoricalTruckTransport.Provisions089To131Examples",
+  "QuebecLaw.HeavyVehicles.Provisions001To066Examples",
+  "QuebecLaw.HeavyVehicles.Provisions067To132Examples",
+  "QuebecLaw.HeavyVehicles.Provisions133To198Examples",
 ]

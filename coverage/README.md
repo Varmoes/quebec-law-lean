@@ -247,12 +247,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Transport Act | 279 | 79 | 184 |
 | Act to ensure safety in guided land transport | 91 | 3 | 86 |
 | Act respecting the Ministère des Transports | 99 | 35 | 63 |
-| Act respecting owners, operators and drivers of heavy vehicles | 198 | 0 | 0 |
+| Act respecting owners, operators and drivers of heavy vehicles | 198 | 9 | 67 |
 | Act respecting remunerated passenger transportation by automobile | 323 | 0 | 0 |
 | Act respecting truck transportation | 131 | 8 | 95 |
 | Act respecting transportation services by taxi | 188 | 0 | 0 |
 | Act respecting transportation by taxi | 197 | 0 | 0 |
-| **Total** | **34,651** | **4,763** | **25,707** |
+| **Total** | **34,651** | **4,772** | **25,774** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -532,6 +532,8 @@ The [Act to ensure safety in guided land transport register](guided-land-transpo
 
 The [Act respecting truck transportation register](historical-truck-transport/README.md) accounts for all 131 numbered sections.
 
-The project has **30,981** partial models in total.
+The [Act respecting owners, operators and drivers of heavy vehicles register](heavy-vehicles/README.md) accounts for all 198 numbered sections.
+
+The project has **31,048** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

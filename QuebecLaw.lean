@@ -1641,3 +1641,6 @@ import QuebecLaw.HistoricalTruckTransport.Schedules
 import QuebecLaw.HistoricalTruckTransport.Provisions001To044
 import QuebecLaw.HistoricalTruckTransport.Provisions045To088
 import QuebecLaw.HistoricalTruckTransport.Provisions089To131
+import QuebecLaw.HeavyVehicles.Provisions001To066
+import QuebecLaw.HeavyVehicles.Provisions067To132
+import QuebecLaw.HeavyVehicles.Provisions133To198
