@@ -840,3 +840,6 @@ import QuebecLaw.HighwaySafety.OccupantProtection
 import QuebecLaw.HighwaySafety.VehicleRestrictions
 import QuebecLaw.HighwaySafety.TrafficOffences
 import QuebecLaw.HighwaySafety.HeavyVehicleCircleChecks
+import QuebecLaw.HighwaySafety.TrafficRequirements
+import QuebecLaw.HighwaySafety.TrafficPenalties
+import QuebecLaw.HighwaySafety.TrafficEnforcement
