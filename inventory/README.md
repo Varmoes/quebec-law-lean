@@ -1974,3 +1974,26 @@ The [M-17.1.1 bilingual index](2026-12-08/m-17.1.1-articles.csv) records 38 numb
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-17.1.1 --chapter-only > /tmp/m-17.1.1-articles.csv
 cmp /tmp/m-17.1.1-articles.csv inventory/2026-12-08/m-17.1.1-articles.csv
 ```
+
+## Information resources, executive council and departments
+
+The [G-1.03 bilingual index](2026-12-08/g-1.03-articles.csv) records 100 numbered entries. The [chapter wiki](../coverage/information-resources-governance/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument G-1.03 --chapter-only > /tmp/g-1.03-articles.csv
+cmp /tmp/g-1.03-articles.csv inventory/2026-12-08/g-1.03-articles.csv
+```
+
+The [M-30 bilingual index](2026-12-08/m-30-articles.csv) records 81 numbered entries. The [chapter wiki](../coverage/executive-council/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-30 --chapter-only > /tmp/m-30-articles.csv
+cmp /tmp/m-30-articles.csv inventory/2026-12-08/m-30-articles.csv
+```
+
+The [M-34 bilingual index](2026-12-08/m-34-articles.csv) records 2 numbered entries. The [chapter wiki](../coverage/government-departments/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-34 --chapter-only > /tmp/m-34-articles.csv
+cmp /tmp/m-34-articles.csv inventory/2026-12-08/m-34-articles.csv
+```

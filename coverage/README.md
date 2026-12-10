@@ -226,6 +226,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Centre d’acquisitions gouvernementales](government-procurement-centre/README.md)
 - [Act respecting Infrastructures technologiques Québec](historical-technology-infrastructure/README.md)
 - [Act respecting the Ministère de la Cybersécurité et du Numérique](cybersecurity-and-digital-ministry/README.md)
+- [Act respecting the governance and management of the information resources of public bodies and government enterprises](information-resources-governance/README.md)
+- [Act respecting the Ministère du Conseil exécutif](executive-council/README.md)
+- [Government Departments Act](government-departments/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -471,7 +474,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Centre d’acquisitions gouvernementales | 66 | 2 | 64 |
 | Act respecting Infrastructures technologiques Québec | 42 | 0 | 42 |
 | Act respecting the Ministère de la Cybersécurité et du Numérique | 38 | 0 | 38 |
-| **Total** | **44,581** | **6,283** | **33,015** |
+| Act respecting the governance and management of the information resources of public bodies and government enterprises | 100 | 0 | 0 |
+| Act respecting the Ministère du Conseil exécutif | 81 | 0 | 0 |
+| Government Departments Act | 2 | 0 | 0 |
+| **Total** | **44,764** | **6,283** | **33,015** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
