@@ -25,8 +25,12 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Vehicle standards](vehicle-standards.md), positions 458–484. 25 checked partial models, one repeal and one provision marked not in force.
 - [Vehicle equipment fines and traffic signs](vehicle-inspection.md), positions 485–511. 25 checked partial models and two repeals.
 - [Traffic signs and work zones](traffic-signs-and-work-zones.md), positions 512–523. 12 checked partial models.
+- [Road signs and traffic duties](road-signs-and-traffic-duties.md), positions 524–550. 27 checked partial models.
+- [Lane changes and passing](lane-changes-and-passing.md), positions 578–604. 25 checked partial models and two repeals.
+- [Intersections and crossing](intersections-and-crossing.md), positions 605–631. 26 checked partial models and one repeal.
+- [Racing sanctions and vehicle occupancy](racing-sanctions-and-vehicle-occupancy.md), positions 686–697. 12 checked partial models.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for the first 523 numbered entries, including 442 checked partial models, 78 repeals and three provisions marked not in force. Prospective models for the three provisions require verified commencement and are outside the tally. Independent legal review remains open.
+The topic pages account for 616 numbered entries, including 532 checked partial models, 81 repeals and three provisions marked not in force. Prospective models for the three provisions require verified commencement and are outside the tally. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)

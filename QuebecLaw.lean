@@ -829,3 +829,7 @@ import QuebecLaw.HighwaySafety.VehicleStandards
 import QuebecLaw.HighwaySafety.TrafficSignsAndWorkZones
 import QuebecLaw.HighwaySafety.VehicleInspection
 import QuebecLaw.HighwaySafety.RecoveryAndLighting
+import QuebecLaw.HighwaySafety.RoadSignsAndTrafficDuties
+import QuebecLaw.HighwaySafety.LaneChangesAndPassing
+import QuebecLaw.HighwaySafety.IntersectionsAndCrossing
+import QuebecLaw.HighwaySafety.RacingSanctionsAndVehicleOccupancy
