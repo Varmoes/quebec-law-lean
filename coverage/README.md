@@ -244,11 +244,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Agence métropolitaine de transport | 185 | 3 | 128 |
 | Transport Act | 279 | 79 | 184 |
 | Act to ensure safety in guided land transport | 91 | 0 | 0 |
-| Act respecting the Ministère des Transports | 99 | 0 | 0 |
+| Act respecting the Ministère des Transports | 99 | 35 | 63 |
 | Act respecting owners, operators and drivers of heavy vehicles | 198 | 0 | 0 |
 | Act respecting remunerated passenger transportation by automobile | 323 | 0 | 0 |
 | Act respecting truck transportation | 131 | 0 | 0 |
-| **Total** | **34,266** | **4,717** | **25,463** |
+| **Total** | **34,266** | **4,752** | **25,526** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -522,6 +522,8 @@ The [Act respecting the Agence métropolitaine de transport register](metropolit
 
 The [Transport Act register](transport-act/README.md) accounts for all 279 numbered sections.
 
-The project has **30,725** partial models in total.
+The [Act respecting the Ministère des Transports register](transport-ministry/README.md) accounts for all 99 numbered sections.
+
+The project has **30,788** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

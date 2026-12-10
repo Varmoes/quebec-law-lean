@@ -127,7 +127,7 @@
 | Act respecting the Agence métropolitaine de transport | Partial Lean models | The [coverage wiki](metropolitan-transport-agency/README.md) accounts for all 185 numbered sections. Applicable versions remain open. |
 | Transport Act | Partial Lean models | The [coverage wiki](transport-act/README.md) accounts for all 279 numbered sections. Applicable versions remain open. |
 | Act to ensure safety in guided land transport | Indexed | The [coverage wiki](guided-land-transport-safety/README.md) links the bilingual inventory of 91 numbered entries. Modeling and applicability remain open. |
-| Act respecting the Ministère des Transports | Indexed | The [coverage wiki](transport-ministry/README.md) links the bilingual inventory of 99 numbered entries. Modeling and applicability remain open. |
+| Act respecting the Ministère des Transports | Partial Lean models | The [coverage wiki](transport-ministry/README.md) accounts for all 99 numbered sections. Applicable versions remain open. |
 | Act respecting owners, operators and drivers of heavy vehicles | Indexed | The [coverage wiki](heavy-vehicles/README.md) links the bilingual inventory of 198 numbered entries. Modeling and applicability remain open. |
 | Act respecting remunerated passenger transportation by automobile | Indexed | The [coverage wiki](remunerated-passenger-transport/README.md) links the bilingual inventory of 323 numbered entries. Modeling and applicability remain open. |
 | Act respecting truck transportation | Indexed | The [coverage wiki](historical-truck-transport/README.md) links the bilingual inventory of 131 numbered entries. Modeling and applicability remain open. |
