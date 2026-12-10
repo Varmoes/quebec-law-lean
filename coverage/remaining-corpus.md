@@ -215,7 +215,7 @@
 | Act respecting civil protection to promote disaster resilience | Partial Lean models | The [coverage wiki](civil-protection/README.md) accounts for all 98 numbered sections. Applicable versions remain open. |
 | Civil Protection Act (P-33) | Partial Lean models | The [coverage wiki](historical-civil-protection/README.md) accounts for all 7 numbered sections. Applicable versions remain open. |
 | Architects Act | Partial Lean models | The [coverage wiki](architects/README.md) accounts for all 33 numbered sections. Applicable versions remain open. |
-| Master Pipe-Mechanics Act | Indexed | The [coverage wiki](master-pipe-mechanics/README.md) links the bilingual inventory of 69 numbered entries. Modeling and applicability remain open. |
+| Master Pipe-Mechanics Act | Partial Lean models | The [coverage wiki](master-pipe-mechanics/README.md) accounts for all 69 numbered sections. Applicable versions remain open. |
 | Fire Safety Act | Partial Lean models | The [coverage wiki](fire-safety/README.md) accounts for all 200 numbered sections. Applicable versions remain open. |
 | Act respecting building contractors vocational qualifications | Partial Lean models | The [coverage wiki](historical-building-contractor-qualifications/README.md) accounts for all 96 numbered sections. Applicable versions remain open. |
 | Stationary Enginemen Act | Partial Lean models | The [coverage wiki](stationary-enginemen/README.md) accounts for all 26 numbered sections. Applicable versions remain open. |

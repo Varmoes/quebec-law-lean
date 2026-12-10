@@ -422,7 +422,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting civil protection to promote disaster resilience | 98 | 0 | 96 |
 | Civil Protection Act (P-33) | 7 | 0 | 7 |
 | Architects Act | 33 | 5 | 27 |
-| Master Pipe-Mechanics Act | 69 | 0 | 0 |
+| Master Pipe-Mechanics Act | 69 | 18 | 48 |
 | Fire Safety Act | 200 | 6 | 176 |
 | Act respecting building contractors vocational qualifications | 96 | 4 | 91 |
 | Stationary Enginemen Act | 26 | 2 | 23 |
@@ -432,7 +432,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Engineers Act | 38 | 0 | 0 |
 | Act respecting land survey | 22 | 0 | 0 |
 | Land Surveyors Act | 69 | 0 | 0 |
-| **Total** | **43,903** | **6,144** | **32,409** |
+| **Total** | **43,903** | **6,162** | **32,457** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -926,6 +926,8 @@ The [professional repeal schedule register](professional-archive/schedules.md) r
 
 The [Act respecting building contractors vocational qualifications register](historical-building-contractor-qualifications/README.md) accounts for all 96 numbered sections.
 
-The project has **39,060** partial models in total.
+The [Master Pipe-Mechanics Act register](master-pipe-mechanics/README.md) accounts for all 69 numbered sections.
+
+The project has **39,108** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

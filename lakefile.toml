@@ -1910,4 +1910,6 @@ roots = [
   "QuebecLaw.ProfessionalArchive.SchedulesExamples",
   "QuebecLaw.HistoricalBuildingContractorQualifications.Provisions001To048Examples",
   "QuebecLaw.HistoricalBuildingContractorQualifications.Provisions049To096Examples",
+  "QuebecLaw.MasterPipeMechanics.Provisions001To035Examples",
+  "QuebecLaw.MasterPipeMechanics.Provisions036To069Examples",
 ]
