@@ -11,5 +11,6 @@ The paired chapter XML editions carry the publisher date October 1, 2026. The Fr
 | [421–630](positions-421-630.md) | 210 | 203 | 7 | 0 |
 | [631–840](positions-631-840.md) | 210 | 152 | 50 | 8 |
 | [841–950](positions-841-950.md) | 110 | 57 | 53 | 0 |
+| [951–1060](positions-951-1060.md) | 110 | 92 | 8 | 10 |
 | [1061–1278](positions-1061-1278.md) | 218 | 166 | 12 | 40 |
-| **Reviewed total** | **1063 / 1,278** | **830** | **176** | **57** |
+| **Reviewed total** | **1173 / 1,278** | **922** | **184** | **67** |
