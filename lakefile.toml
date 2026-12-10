@@ -2428,4 +2428,5 @@ roots = [
   "QuebecLaw.HealthInsuranceBoard.SchedulesExamples",
   "QuebecLaw.HealthMinistry.Provisions001To042Examples",
   "QuebecLaw.MentalStateProtection.Provisions001To061Examples",
+  "QuebecLaw.HealthInsuranceBoard.Provisions001To090Examples",
 ]
