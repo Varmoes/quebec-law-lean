@@ -216,6 +216,8 @@ The [financial distribution register](financial-distribution/README.md) accounts
 
 The [alternative distribution regulation](financial-distribution/regulations.md) accounts for all 40 numbered entries with 39 checked partial models and one recorded omission. Three additional checked partial models cover notice schedules.
 
-The project has **19,855** partial models in total.
+The [financial distribution regulation inventory](financial-distribution/regulations.md) also records 51 checked partial models for certificate rules, 16 for historical damage insurance training and 13 for books and records.
+
+The project has **19,935** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

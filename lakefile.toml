@@ -1175,4 +1175,8 @@ roots = [
   "QuebecLaw.FinancialDistribution.AlternativeDistributionChannelsExamples",
   "QuebecLaw.FinancialDistribution.AlternativeDistributionNoticesExamples",
   "QuebecLaw.FinancialDistribution.DistributorInsuranceOffersAndSupervisionExamples",
+  "QuebecLaw.FinancialDistribution.RepresentativeExaminationsAndProbationExamples",
+  "QuebecLaw.FinancialDistribution.RepresentativeTrainingAndCertificationExamples",
+  "QuebecLaw.FinancialDistribution.HistoricalDamageInsuranceTrainingExamples",
+  "QuebecLaw.FinancialDistribution.AccountingAndRecordsRetentionExamples",
 ]

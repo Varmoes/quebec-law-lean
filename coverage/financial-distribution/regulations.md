@@ -18,3 +18,7 @@ The December 8, 2026 bilingual archive contains the six records below. The dates
 The [claims adjustment experience regulation](claims-adjustment-experience.md) has two checked partial models and one recorded omission.
 
 The r. 16.1 register accounts for all 40 numbered entries. It has 39 checked partial models across [alternative distribution channels](alternative-distribution-channels.md) and [distributor insurance offers and supervision](distributor-insurance-offers-and-supervision.md), with §38 recorded as omitted. The [notices in Schedules 1, 4 and 5](alternative-distribution-notices.md) also have checked partial models. Schedules 2 and 3 reference separate fact sheet and consent PDFs. The export stores the references, with the corresponding PDF files absent.
+
+The representative certificate regulation register includes [examinations and probation](representative-examinations-and-probation.md), [training and certification](representative-training-and-certification.md), and the [revoked Schedule I](representative-certificate-schedule.md). The two provision topics record 61 of 91 numbered entries with 51 checked partial models.
+
+The [damage insurance training topic](historical-damage-insurance-training.md) records all 17 entries of r. 12 with 16 historical partial models and one omission. The [record retention topic](accounting-and-records-retention.md) records all 19 entries of r. 19 with 13 checked partial models and six revocations.
