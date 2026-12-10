@@ -612,6 +612,6 @@ The [Public Service Act register](public-service/README.md) accounts for all 205
 
 The [Act respecting contracting by public bodies register](public-contracting/README.md) accounts for all 244 numbered sections.
 
-The project has **33,454** partial models in total.
+The project has **33,460** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

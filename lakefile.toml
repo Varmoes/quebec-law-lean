@@ -1710,4 +1710,7 @@ roots = [
   "QuebecLaw.PublicContracting.ConstructionContracts001To056Examples",
   "QuebecLaw.PublicContracting.ConstructionContracts057To111Examples",
   "QuebecLaw.PublicContracting.ConstructionContractSchedulesExamples",
+  "QuebecLaw.SustainableDevelopment.SchedulesExamples",
+  "QuebecLaw.EnvironmentMinistry.SchedulesExamples",
+  "QuebecLaw.EnvironmentalEnforcement.BuildingReportingExamples",
 ]

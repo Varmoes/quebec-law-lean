@@ -1725,3 +1725,6 @@ import QuebecLaw.PublicContracting.PromptPayment048To094
 import QuebecLaw.PublicContracting.ConstructionContracts001To056
 import QuebecLaw.PublicContracting.ConstructionContracts057To111
 import QuebecLaw.PublicContracting.ConstructionContractSchedules
+import QuebecLaw.SustainableDevelopment.Schedules
+import QuebecLaw.EnvironmentMinistry.Schedules
+import QuebecLaw.EnvironmentalEnforcement.BuildingReporting
