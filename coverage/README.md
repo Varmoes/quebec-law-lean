@@ -452,9 +452,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to proclaim Québec Perinatal Bereavement Awareness Day | 2 | 0 | 1 |
 | Act respecting the floral emblem | 2 | 0 | 1 |
 | Act respecting the flag and emblems of Québec | 16 | 0 | 0 |
-| Regulations Act | 33 | 0 | 0 |
+| Regulations Act | 33 | 0 | 29 |
 | Act respecting the Compilation of Québec Laws and Regulations | 18 | 0 | 0 |
-| **Total** | **44,177** | **6,258** | **32,671** |
+| **Total** | **44,177** | **6,258** | **32,700** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -982,6 +982,8 @@ The [Act respecting the floral emblem register](floral-emblem/README.md) account
 
 The [Québec flag and emblems repeal schedule](quebec-flag-and-emblems/schedules.md) and [Regulations Act repeal schedule](regulations-act/schedules.md) each have a checked partial model.
 
-The project has **39,422** partial models in total.
+The [Regulations Act register](regulations-act/README.md) accounts for all 33 numbered sections.
+
+The project has **39,451** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
