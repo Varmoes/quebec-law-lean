@@ -518,8 +518,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | The Education Act for Cree, Inuit and Naskapi Native Persons | 835 | 164 | 667 |
 | Act respecting public elementary and secondary education | 661 | 3 | 607 |
 | Act respecting school elections | 525 | 27 | 441 |
-| Act respecting elections in certain municipalities | 191 | 0 | 0 |
-| **Total** | **49,622** | **6,935** | **36,505** |
+| Act respecting elections in certain municipalities | 191 | 7 | 181 |
+| **Total** | **49,622** | **6,942** | **36,686** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1159,10 +1159,10 @@ The [historical public elementary and secondary education register](historical-p
 
 The [school elections register](school-elections/README.md) accounts for 525 of 525 numbered entries. Its [schedule page](school-elections/schedules.md) records two checked partial models across four schedule units.
 
-The [historical municipal elections register](historical-municipal-elections/README.md) indexes 191 numbered entries.
+The [historical municipal elections register](historical-municipal-elections/README.md) accounts for 191 of 191 numbered entries.
 
 The [historical municipal elections schedules](historical-municipal-elections/schedules.md) have two checked partial models.
 
-The project has **43,565** partial models in total.
+The project has **43,746** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

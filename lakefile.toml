@@ -2100,4 +2100,8 @@ roots = [
   "QuebecLaw.SchoolElections.Provisions361To450Examples",
   "QuebecLaw.SchoolElections.Provisions451To525Examples",
   "QuebecLaw.HistoricalMunicipalElections.SchedulesExamples",
+  "QuebecLaw.HistoricalMunicipalElections.Provisions001To048Examples",
+  "QuebecLaw.HistoricalMunicipalElections.Provisions049To096Examples",
+  "QuebecLaw.HistoricalMunicipalElections.Provisions097To144Examples",
+  "QuebecLaw.HistoricalMunicipalElections.Provisions145To191Examples",
 ]
