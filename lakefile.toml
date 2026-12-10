@@ -1162,4 +1162,9 @@ roots = [
   "QuebecLaw.FinancialDistribution.FirmRecordsComplaintsAndOversightExamples",
   "QuebecLaw.FinancialDistribution.EnforcementRecoveryAndRegistrationExamples",
   "QuebecLaw.FinancialDistribution.ClaimsAdjustmentExperienceExamples",
+  "QuebecLaw.FinancialDistribution.IndependentPracticeAndBrokerageOwnershipExamples",
+  "QuebecLaw.FinancialDistribution.AuthorityMissionAndComplaintIntakeExamples",
+  "QuebecLaw.FinancialDistribution.AuthorityBulletinsAndRulemakingExamples",
+  "QuebecLaw.FinancialDistribution.CertificatesAndAuthorityRegistersExamples",
+  "QuebecLaw.FinancialDistribution.AdministrationCostsAndLimitationExamples",
 ]
