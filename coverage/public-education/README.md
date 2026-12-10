@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/i-13.3-articles.csv)
 
-The paired July 23, 2026 XML editions of I-13.3 contain 1126 numbered entries and 2 schedules. Both October status lists report an update to October 15, 2026. Both December catalogs append a repeal label, while neither XML has a chapter-wide repeal notice. Applicable versions and the status discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-13.3)
+The paired July 23, 2026 XML editions of I-13.3 contain 1,126 numbered entries and two schedules. Both October status lists report an update to October 15, 2026. Both December catalogs append a repeal label, while neither XML has a chapter-wide repeal notice. Applicable versions and the status discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-13.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-13.3)
 
 The [schedule register](schedules.md) records the repeal of Schedule I and a checked partial model of the four clauses in the consolidation repeal schedule. The [regulation inventory](regulations.md) links 74 numbered entries across five archived regulations.
 
@@ -33,4 +33,4 @@ The [schedule register](schedules.md) records the repeal of Schedule I and a che
 | [Public education historical transitions and final provisions](positions-1101-1126.md) | 1101–1126 | 26 | 17 | 7 | 2 |
 | **Reviewed total** | **1–1,126** | **1,126 / 1,126** | **659** | **299** | **168** |
 
-Other dispositions recorded in the reviewed range include 1 entries that ceased to have effect, 142 integrated amendments, 16 omissions, 9 replacements.
+The other dispositions are 142 integrated amendments, 16 omissions, nine replacements, and one entry that ceased to have effect.
