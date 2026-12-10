@@ -1,0 +1,42 @@
+# Cooperative practices and reserves
+
+[Financial cooperatives](README.md) · [Coverage home](../README.md)
+
+The archived French and English editions of the [Act respecting financial services cooperatives](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-67.3) contain 24 partially modeled sections and six repealed sections at positions 91–120, from sections 63 through 87, including sections 63.1, 63.2, 66.1, 66.2 and 81.1. The editions carry publisher date 2026-04-02. Sections 64, 67, 68, 74, 75 and 78 carry repeal markers in both editions. Neither edition marks a section or nested provision in the range as deferred.
+
+[Lean models](../../QuebecLaw/FinancialCooperatives/CooperativePracticesAndReserves.lean) · [Checked examples](../../QuebecLaw/FinancialCooperatives/CooperativePracticesAndReservesExamples.lean)
+
+Institution classifications, legal process and factual findings are inputs. Bilingual source comparison was performed. Independent legal review remains pending.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| C-67.3, s. 63 | Partially modeled | `federationMayPayMemberShareInterest`. Federation power to pay interest on a member credit union’s shares. | `20180713` / `20180713` | `70902` / `70133` | Verify membership, share issue and limits on payment under section 63.1. |
+| C-67.3, s. 63.1 | Partially modeled | `networkInterestProhibited`. Network capital, credit-union asset and federation capital or liquidity bars to determining or paying interest. | `20190613` / `20190613` | `235870` / `236324` | Link the grounds to sections 440.1, 461 and 466 and evaluate pre- and post-payment figures. |
+| C-67.3, s. 63.2 | Partially modeled | `nonNetworkInterestProhibited`. Non-network cooperative’s capital and asset bars to determining or paying interest. | `20190613` / `20190613` | `235871` / `236325` | Link the grounds to sections 451 and 464. |
+| C-67.3, s. 64 | Repealed | Repeal marker in both editions. | `20180713` / `20180713` | `70903` / `70134` | Verify the former operative text if historical modeling is in scope. |
+| C-67.3, s. 65 | Partially modeled | `mayPursueActivitiesOutsideQuebec`. Extraprovincial capacity to exercise activities. | `20010701` / `20010701` | `70904` / `70135` | Distinguish legal capacity from regulatory permission in another jurisdiction. |
+| C-67.3, s. 66 | Partially modeled | `managementPracticesComply`. Sound management and credit union’s standards compliance. | `20190613` / `20190613` | `70905` / `70136` | Model governance, applicable laws and relevant standards. |
+| C-67.3, s. 66.1 | Partially modeled | `commercialPracticesComply`. Fair treatment through information, complaint policy and register. | `20190613` / `20190613` | `71587` / `70818` | Define fair dealing, register content and applicable complaint obligations. |
+| C-67.3, s. 66.2 | Partially modeled | `demonstrationDutyMet`. Evidence of both practice standards to the relevant bodies. | `20190613` / `20190613` | `241366` / `241375` | Specify sufficient evidence of actual adherence. |
+| C-67.3, s. 67 | Repealed | Repeal marker in both editions. | `20180713` / `20180713` | `70906` / `70137` | Verify the former operative text if historical modeling is in scope. |
+| C-67.3, s. 68 | Repealed | Repeal marker in both editions. | `20180713` / `20180713` | `70907` / `70138` | Verify the former operative text if historical modeling is in scope. |
+| C-67.3, s. 69 | Partially modeled | `cooperativeSetOffAvailable`. Withholding and set-off criteria, with the qualifying-share redemption exception. | `20010701` / `20010701` | `70908` / `70139` | Model amount limits and the link with Civil Code compensation. |
+| C-67.3, s. 70 | Partially modeled | `documentKnowledgeNotPresumed`. Registration or legal availability alone does not establish presumed knowledge. | `20010701` / `20021211` | `70909` / `70140` | Integrate knowledge grounds and section 72 exceptions. |
+| C-67.3, s. 71 | Partially modeled | `presumptionAvailable`. Protection for outsiders on eligible presumptions. | `20180713` / `20180713` | `70910` / `70141` | Enumerate subjects, filing and status predicates and integrate section 72. |
+| C-67.3, s. 72 | Partially modeled | `outsiderProtectionExceptionApplies`. Three grounds for loss of sections 70–71 protections. | `20010701` / `20010701` | `70911` / `70142` | Distinguish knowledge evidence and standards. |
+| C-67.3, s. 73 | Partially modeled | `treatedAsNonThirdPerson`. Two limited non-third-person categories for mutual communication and use. | `20180713` / `20180713` | `70912` / `70143` | Determine the actors and qualifying information for each branch and link privacy rules. |
+| C-67.3, s. 74 | Repealed | Repeal marker in both editions. | `20190613` / `20190613` | `70913` / `70144` | Verify the former operative text if historical modeling is in scope. |
+| C-67.3, s. 75 | Repealed | Repeal marker in both editions. | `20180713` / `20180713` | `70914` / `70145` | Verify the former operative text if historical modeling is in scope. |
+| C-67.3, s. 76 | Partially modeled | `trustNeedNotBeTakenIntoAccount`. Absence of obligation to account for a trust on a deposit. | `20010701` / `20010701` | `70915` / `70146` | Determine proof of trust and interaction with other obligations. |
+| C-67.3, s. 77 | Partially modeled | `creditIncludes`. Express inclusion of financing and suretyship. | `20010701` / `20010701` | `70916` / `70147` | Resolve other forms of credit, where applicable. |
+| C-67.3, s. 78 | Repealed | Repeal marker in both editions. | `20180713` / `20180713` | `70917` / `70148` | Verify the former operative text if historical modeling is in scope. |
+| C-67.3, s. 79 | Partially modeled | `inNetworkUnionCreditProhibited`. Federation approval for inter-credit-union credit within a network. | `20010701` / `20010701` | `70918` / `70149` | Verify network relationship and authorization timing. |
+| C-67.3, s. 80 | Partially modeled | `shareSecurityProhibited`. Bars extending credit against two categories of shares. | `20010701` / `20010701` | `70919` / `70150` | Verify the issuer and scope of the security. |
+| C-67.3, s. 81 | Partially modeled | `federationMovableSecurityPermitted`. Authority permission route and four live exceptions for a federation’s movable property. | `20190613` / `20190613` | `70920` / `70151` | Model prescribed undertakings, advance conditions and clearing boundaries. Subparagraphs 2, 4, 7 and 8 are repealed in both editions. |
+| C-67.3, s. 81.1 | Partially modeled | `federalFinancingResolutionGrounds`. Ministerial authorization to adopt a financing resolution for a covered federal transaction. | `20180713` / `20180713` | `71592` / `70823` | Model conditions, credit union attribution, deemed acts and statutory counterparty authority. |
+| C-67.3, s. 82 | Partially modeled | `unionSecurityAuthorizationMet`. Federation approval for members and Authority approval for nonmembers. | `20180713` / `20180713` | `70921` / `70152` | Ensure prior authorization and link the section 83 exception. |
+| C-67.3, s. 83 | Partially modeled | `federationMaySecureUnionObligations`. Federation security for credit union obligations despite sections 81–82. | `20010701` / `20010701` | `70922` / `70153` | Determine secured obligations and qualifying party status. |
+| C-67.3, s. 84 | Partially modeled | `allocationDecisionMakerProper`. General meeting and federation board decision routes for surplus allocation. | `20250604` / `20250604` | `70923` / `70154` | Enumerate all allocation purposes, recommendation process, fiscal results and federation standards. |
+| C-67.3, s. 85 | Partially modeled | `generalReserveInterestUseAllowed`. Exception permitting capital share interest from the general reserve. | `20180713` / `20180713` | `70924` / `70155` | Integrate section 62.1 and express bars on dividends and member distributions. |
+| C-67.3, s. 86 | Partially modeled | `generalReserveAllocationMayBePrescribed`. By-laws or federation standards may specify allocation and computation. | `20180713` / `20010701` | `70925` / `70156` | Verify applicable instruments and compute the amount. |
+| C-67.3, s. 87 | Partially modeled | `valueIncreaseAllocationRequired`. Required reservation of investment fund share or qualifying security value increases. | `20180713` / `20180713` | `70926` / `70789` | Model discretionary allocations, permitted drawdowns and accounting rules. |

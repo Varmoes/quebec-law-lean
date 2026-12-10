@@ -1076,4 +1076,11 @@ roots = [
   "QuebecLaw.Insurers.AdministrativePenaltiesAndOffencesExamples",
   "QuebecLaw.Insurers.SegregatedFundFeesExamples",
   "QuebecLaw.Insurers.SegregatedFundStatementsOriginalExamples",
+  "QuebecLaw.FinancialCooperatives.CooperativeScopeAndFormationExamples",
+  "QuebecLaw.FinancialCooperatives.EstablishmentNameAndOrganisationExamples",
+  "QuebecLaw.FinancialCooperatives.ArticlesAndShareCapitalExamples",
+  "QuebecLaw.FinancialCooperatives.CooperativePracticesAndReservesExamples",
+  "QuebecLaw.FinancialCooperatives.ReservesAndOfficerDutiesExamples",
+  "QuebecLaw.FinancialCooperatives.ConflictsComplaintsAndRecordsExamples",
+  "QuebecLaw.FinancialCooperatives.RepealSchedulesExamples",
 ]

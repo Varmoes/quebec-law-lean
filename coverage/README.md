@@ -52,6 +52,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Derivatives Act](derivatives/README.md)
 - [Deposit Institutions and Deposit Protection Act](deposit-protection/README.md)
 - [Insurers Act](insurers/README.md)
+- [Act respecting financial services cooperatives](financial-cooperatives/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -102,7 +103,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Derivatives Act | 274 | 10 | 216 |
 | Deposit Institutions and Deposit Protection Act | 360 | 58 | 300 |
 | Insurers Act | 577 | 5 | 571 |
-| **Total** | **16,866** | **1,427** | **13,810** |
+| Act respecting financial services cooperatives | 955 | 83 | 159 |
+| **Total** | **17,821** | **1,510** | **13,969** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -190,6 +192,8 @@ The deposit protection regulation register includes 96 checked partial models ac
 
 The insurers regulation register has 13 checked partial models across three original regulations on segregated fund fees, fund statements and supervisory information. [Regulation coverage](insurers/regulations.md)
 
-The project has **17,631** partial models in total.
+The financial services cooperatives register accounts for 315 of 955 numbered entries and includes a separate checked partial model for the [Repeal Schedules](financial-cooperatives/repeal-schedules.md).
+
+The project has **17,791** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -69,6 +69,7 @@
 | Derivatives Act | Partial Lean models | The [derivatives wiki](derivatives/README.md) accounts for all 274 numbered entries and the repeal schedule. [Regulation inventory](derivatives/regulations.md) |
 | Deposit Institutions and Deposit Protection Act | Partial Lean models | The [deposit protection wiki](deposit-protection/README.md) accounts for all 360 numbered entries and the repeal schedule. Its [regulation inventory](deposit-protection/regulations.md) tracks five related regulations. Applicable versions remain open. |
 | Insurers Act | Partial Lean models | The [insurers wiki](insurers/README.md) accounts for all 577 numbered entries. The [regulation inventory](insurers/regulations.md) tracks related instruments. Applicable versions remain open. |
+| Act respecting financial services cooperatives | Partial Lean models | The [cooperatives wiki](financial-cooperatives/README.md) records 315 of 955 numbered entries and a separate repeal schedule model. Related instruments and applicable versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
