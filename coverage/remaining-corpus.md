@@ -225,7 +225,7 @@
 | Engineers Act | Partial Lean models | The [coverage wiki](engineers/README.md) accounts for all 38 numbered sections. Applicable versions remain open. |
 | Act respecting land survey | Partial Lean models | The [coverage wiki](land-survey/README.md) accounts for all 22 numbered sections. Applicable versions remain open. |
 | Land Surveyors Act | Partial Lean models | The [coverage wiki](land-surveyors/README.md) accounts for all 69 numbered sections. Applicable versions remain open. |
-| Act respecting workforce vocational training and qualification | Indexed | The [coverage wiki](workforce-qualifications/README.md) links the bilingual inventory of 59 numbered entries. Modeling and applicability remain open. |
+| Act respecting workforce vocational training and qualification | Partial Lean models | The [coverage wiki](workforce-qualifications/README.md) accounts for all 59 numbered sections. Applicable versions remain open. |
 | Act to promote workforce skills development and recognition | Indexed | The [coverage wiki](workforce-skills/README.md) links the bilingual inventory of 91 numbered entries. Modeling and applicability remain open. |
 | Act respecting complementary social benefits plans in the construction industry | Indexed | The [coverage wiki](construction-complementary-benefits/README.md) links the bilingual inventory of 6 numbered entries. Modeling and applicability remain open. |
 | Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada | Indexed | The [coverage wiki](interprovincial-trade-and-mobility/README.md) links the bilingual inventory of 15 numbered entries. Modeling and applicability remain open. |

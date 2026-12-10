@@ -437,12 +437,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Engineers Act | 38 | 8 | 29 |
 | Act respecting land survey | 22 | 0 | 21 |
 | Land Surveyors Act | 69 | 22 | 46 |
-| Act respecting workforce vocational training and qualification | 59 | 0 | 0 |
+| Act respecting workforce vocational training and qualification | 59 | 40 | 18 |
 | Act to promote workforce skills development and recognition | 91 | 0 | 0 |
 | Act respecting complementary social benefits plans in the construction industry | 6 | 0 | 0 |
 | Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada | 15 | 0 | 0 |
 | Act to promote housing construction | 30 | 0 | 0 |
-| **Total** | **44,104** | **6,206** | **32,572** |
+| **Total** | **44,104** | **6,246** | **32,590** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -954,6 +954,8 @@ The [historical workforce fund investment regulation](workforce-skills/fund-inve
 
 The [Act to promote housing construction register](historical-housing-construction/README.md) accounts for all 30 numbered sections.
 
-The project has **39,320** partial models in total.
+The [Act respecting workforce vocational training and qualification register](workforce-qualifications/README.md) accounts for all 59 numbered sections.
+
+The project has **39,338** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1925,4 +1925,5 @@ roots = [
   "QuebecLaw.LandSurveyors.PracticeOfficeExamples",
   "QuebecLaw.WorkforceArchive.SchedulesExamples",
   "QuebecLaw.WorkforceSkills.FundInvestmentRegulationExamples",
+  "QuebecLaw.WorkforceQualifications.Provisions001To059Examples",
 ]
