@@ -1766,3 +1766,4 @@ import QuebecLaw.SustainableForestDevelopment.HistoricalForestRoyaltiesSchedules
 import QuebecLaw.SustainableForestDevelopment.ForestProtectionOriginal2013
 import QuebecLaw.HistoricalForestAct.Schedules
 import QuebecLaw.NorthernPlanFund.Provisions001To028
+import QuebecLaw.HistoricalForestryFund.Provisions001To010
