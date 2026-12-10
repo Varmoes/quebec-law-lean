@@ -772,6 +772,6 @@ The [Act respecting indemnities for victims of asbestosis and silicosis in mines
 
 The [Act respecting mineral exploration partnerships register](historical-mineral-exploration-partnerships/README.md) accounts for all 26 numbered sections.
 
-The project has **36,098** partial models in total.
+The project has **36,104** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
