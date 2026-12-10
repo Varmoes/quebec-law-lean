@@ -1516,3 +1516,8 @@ import QuebecLaw.MunicipalAgglomerations.Provisions111To165
 import QuebecLaw.MunicipalAgglomerations.Provisions166To220
 import QuebecLaw.MunicipalAgglomerations.Provisions221To275
 import QuebecLaw.MunicipalAgglomerations.Provisions276To330
+import QuebecLaw.LongueuilCharter.Provisions001To041
+import QuebecLaw.LongueuilCharter.Provisions042To082
+import QuebecLaw.LongueuilCharter.Provisions083To123
+import QuebecLaw.LongueuilCharter.Provisions124To164
+import QuebecLaw.LongueuilCharter.Provisions165To205

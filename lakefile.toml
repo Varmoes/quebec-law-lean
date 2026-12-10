@@ -1501,4 +1501,9 @@ roots = [
   "QuebecLaw.MunicipalAgglomerations.Provisions166To220Examples",
   "QuebecLaw.MunicipalAgglomerations.Provisions221To275Examples",
   "QuebecLaw.MunicipalAgglomerations.Provisions276To330Examples",
+  "QuebecLaw.LongueuilCharter.Provisions001To041Examples",
+  "QuebecLaw.LongueuilCharter.Provisions042To082Examples",
+  "QuebecLaw.LongueuilCharter.Provisions083To123Examples",
+  "QuebecLaw.LongueuilCharter.Provisions124To164Examples",
+  "QuebecLaw.LongueuilCharter.Provisions165To205Examples",
 ]
