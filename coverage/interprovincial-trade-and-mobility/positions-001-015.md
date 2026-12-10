@@ -1,0 +1,23 @@
+# Interprovincial trade and labour mobility, archive positions 1–15
+
+[Act coverage](README.md) · [Lean model](../../QuebecLaw/InterprovincialTradeAndMobility/Provisions001To015.lean) · [Checked examples](../../QuebecLaw/InterprovincialTradeAndMobility/Provisions001To015Examples.lean)
+
+The paired June 30, 2026 XML editions contain 15 numbered records. This page records 14 partial models and one omission. The archive lists June 30, 2026 for §§2–9 and October 30, 2025 for §§1 and 10–15. Those are publisher dates. Section 15 contains only an omission marker. The precise commencement mechanism of the originally enacted section 15 and any commencement instrument require separate verification. Every Lean rule requires verification of applicable commencement and edition. Actual regulations, protected language requirements and trade-agreement commitments are external inputs. [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-30.1) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-30.1) · [Annual Act citation, 2025, c. 30](https://www.legisquebec.gouv.qc.ca/en/document/sa/2025C30)
+
+| Provision | Status and modeled scope | Publisher date FR / EN | XML ID FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| C-30.1, s. 1 | Partial. French-language protections continue to apply alongside trade and labour mobility facilitation. | `20251030` / `20251030` | `273267` / `273251` | Evaluate underlying language requirements and their application. |
+| C-30.1, s. 2 | Partial. Mutual recognition for covered goods, enumerated requirement types, regulatory exclusions, maintained requirements and online publication. | `20260630` / `20260630` | `273268` / `273252` | Actual regulatory lists, jurisdictions and compliance classification. |
+| C-30.1, s. 3 | Partial. Certified worker and unsupervised authorization criteria, Professional Code exclusion, and adaptation for voluntary recognition. | `20260630` / `20260630` | `273269` / `273253` | Verify regulatory authority, scope of practice and necessary adaptations. |
+| C-30.1, s. 4 | Partial. Application to Québec regulator for same-field recognition and limits on regulatory terms. | `20260630` / `20260630` | `273270` / `273254` | Actual application process and authorized conditions. |
+| C-30.1, s. 5 | Partial. Default recognition without material additional requirements and regulatory material-deficiency exception. | `20260630` / `20260630` | `273271` / `273255` | Applicable exclusions, deficiencies and regulator assessments. |
+| C-30.1, s. 6 | Partial. Public-interest restrictions or refusal and comparative caps on requirements after non-practice. | `20260630` / `20260630` | `273272` / `273256` | Disciplinary/criminal and practice-limit findings, comparator and lookback period. |
+| C-30.1, s. 7 | Partial. Decision deadline after file completion, written notice, online access and additional-cost fee cap. | `20260630` / `20260630` | `273273` / `273257` | Verify time limit made by regulation, file completeness, service and costs. |
+| C-30.1, s. 8 | Partial. Consistency measures on joint ministerial recommendation despite inconsistent law. | `20260630` / `20260630` | `273274` / `273258` | Actual instrument, competent ministers and scope. |
+| C-30.1, s. 9 | Partial. Regulated mobility information, reporting frequency and terms. | `20260630` / `20260630` | `273275` / `273259` | Actual regulation, forms and timelines. |
+| C-30.1, s. 10 | Partial. Professional orders must ensure mobility conforming to Canadian Free Trade Agreement commitments. | `20251030` / `20251030` | `273276` / `273260` | Applicable agreement obligations and professional order rules. |
+| C-30.1, s. 11 | Partial. Office oversight, corrective measures and reporting under the Professional Code. | `20251030` / `20251030` | `273277` / `273261` | Actual directives, necessity and reporting data. |
+| C-30.1, s. 12 | Partial. Government may substitute for professional order board and section 95.0.1 does not apply. | `20251030` / `20251030` | `273278` / `273262` | Actual regulation, intergovernmental commitments and procedural requirements. |
+| C-30.1, s. 13 | Partial. Government may define statutory terms and scope by regulation. | `20251030` / `20251030` | `273279` / `273263` | Actual definitions and instruments. |
+| C-30.1, s. 14 | Partial. Ministerial responsibilities split among general, Division I and Division II administration. | `20251030` / `20251030` | `273280` / `273264` | Current delegations and portfolio changes. |
+| C-30.1, s. 15 | Omitted. Whole-section marker. | `20251030` / `20251030` | `273281` / `273265` | Read the original annual Act commencement clause and verify any applicable order. |

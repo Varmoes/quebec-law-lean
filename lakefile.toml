@@ -1929,4 +1929,5 @@ roots = [
   "QuebecLaw.WorkforceSkills.Provisions001To046Examples",
   "QuebecLaw.WorkforceSkills.Provisions047To091Examples",
   "QuebecLaw.ConstructionComplementaryBenefits.Provisions001To006Examples",
+  "QuebecLaw.InterprovincialTradeAndMobility.Provisions001To015Examples",
 ]
