@@ -1870,4 +1870,5 @@ roots = [
   "QuebecLaw.EnergyBoard.MediationRulesExamples",
   "QuebecLaw.MasterElectricians.Provisions001To070Examples",
   "QuebecLaw.HistoricalElectricityComplaints.Provisions001To034Examples",
+  "QuebecLaw.HistoricalBuildingEnergy.Provisions001To028Examples",
 ]
