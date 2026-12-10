@@ -17,4 +17,4 @@ The September 22, 2024 French and English XML snapshots of P-39.1 each contain 1
 
 The 179 numbered entries include four replacements, 12 integrated amendments and four omissions. The [repeal schedule](final-provisions.md) has one checked partial model.
 
-The bilingual regulations archive contains no regulation chapters filed under P-39.1. Live subordinate instruments and amendments outside this archive remain to be reconciled. Independent legal review remains open.
+The bilingual regulations archive contains no regulation chapters filed under P-39.1. The [related regulation inventory](related-regulations.md) identifies three instruments filed under A-2.1 and missing from the export. Provision-level coverage and amendments outside this archive remain to be reconciled. Independent legal review remains open.
