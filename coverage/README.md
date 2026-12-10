@@ -310,6 +310,8 @@ The [elected municipal officers training regulation](municipal-affairs-ministry/
 
 The [municipal affairs ministry register](municipal-affairs-ministry/README.md) accounts for all 113 numbered sections and all three schedules.
 
-The project has **24,010** partial models in total.
+The [municipal affairs signing regulation](municipal-affairs-ministry/signing-regulation.md) accounts for 33 numbered entries, including 29 checked historical partial models.
+
+The project has **24,039** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

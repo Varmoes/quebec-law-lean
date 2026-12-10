@@ -1360,3 +1360,4 @@ import QuebecLaw.MunicipalAffairsMinistry.Provisions029To056
 import QuebecLaw.MunicipalAffairsMinistry.Provisions057To084
 import QuebecLaw.MunicipalAffairsMinistry.Provisions085To113
 import QuebecLaw.MunicipalAffairsMinistry.Schedules
+import QuebecLaw.MunicipalAffairsMinistry.SigningRegulation
