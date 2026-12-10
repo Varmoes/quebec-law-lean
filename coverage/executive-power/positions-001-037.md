@@ -48,4 +48,4 @@ Both paired E-18 chapter XML editions carry publisher date April 2, 2026. The 37
 
 Both XML editions append editorial designations under O.C. 1167-2025, 1166-2025, 1114-2024, 1162-2025, 653-2020, 1115-2024, 1659-2022, 1644-2022 and 605-2026. The last order is dated April 21, 2026, after the chapter and section date metadata, and designates the public security portfolio under the domestic security title. The numbered appointment model uses the statutory roster. The editorial designations require verification against the orders and applicable dates.
 
-[French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-18) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-18) · [Schedule coverage](schedules.md)
+[French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/E-18) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-18) · [Schedule coverage](../national-assembly/schedules.md)
