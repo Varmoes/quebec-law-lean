@@ -828,3 +828,4 @@ import QuebecLaw.HighwaySafety.VehicleSafetyEquipment
 import QuebecLaw.HighwaySafety.VehicleStandards
 import QuebecLaw.HighwaySafety.TrafficSignsAndWorkZones
 import QuebecLaw.HighwaySafety.VehicleInspection
+import QuebecLaw.HighwaySafety.RecoveryAndLighting
