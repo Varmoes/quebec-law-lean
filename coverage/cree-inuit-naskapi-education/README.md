@@ -10,6 +10,8 @@ The [forms and repeal schedule register](schedules.md) accounts for all 26 XML u
 
 Section 722 of I-13.3 uses I-14 as it read on June 8, 1978 for the Cree and Kativik school boards, and as it read on June 22, 1979 for the Naskapi Education Committee. Later amendments and regulations under I-14 apply to the extent that they expressly cover the relevant body. A government regulation may extend I-13.3 provisions at a body's request. A verified extension takes effect on Gazette publication or a later date specified in the regulation. The [checked Education Act model](../../QuebecLaw/PublicEducation/Provisions1101To1126.lean) covers those rules. [Official section 722](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-13.3#se:722)
 
+The [statutory part index](structure.md) maps the 835 entries to their 13 bilingual archive groups.
+
 | Topic | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [Cree, Inuit and Naskapi education administration and school municipalities](positions-001-050.md) | 1–50 | 50 | 49 | 1 | 0 |
