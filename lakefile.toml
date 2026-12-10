@@ -1892,4 +1892,5 @@ roots = [
   "QuebecLaw.ResidentialGuarantee.Provisions090To118Examples",
   "QuebecLaw.ResidentialGuarantee.Provisions119To147Examples",
   "QuebecLaw.ResidentialGuarantee.Provisions148To176Examples",
+  "QuebecLaw.HistoricalCivilProtection.Provisions001To007Examples",
 ]

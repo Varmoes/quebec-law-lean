@@ -1907,3 +1907,4 @@ import QuebecLaw.ResidentialGuarantee.Provisions061To089
 import QuebecLaw.ResidentialGuarantee.Provisions090To118
 import QuebecLaw.ResidentialGuarantee.Provisions119To147
 import QuebecLaw.ResidentialGuarantee.Provisions148To176
+import QuebecLaw.HistoricalCivilProtection.Provisions001To007
