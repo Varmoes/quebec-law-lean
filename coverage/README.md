@@ -1409,6 +1409,10 @@ The [P-38.001 schedule register](mental-state-protection/schedules.md) records 2
 
 The [R-5 schedule register](health-insurance-board/schedules.md) records 1 checked partial models.
 
-The project has **62,371** partial models in total.
+The [I-8, r. 1 coverage register](nurses-act/regulation-1.md) records 2 checked partial models.
+
+The [I-8, r. 15.2 coverage register](nurses-act/regulation-15-2.md) records 17 checked partial models.
+
+The project has **62,390** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

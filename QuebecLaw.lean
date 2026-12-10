@@ -2445,3 +2445,5 @@ import QuebecLaw.HealthMinistry.Provisions001To042
 import QuebecLaw.MentalStateProtection.Provisions001To061
 import QuebecLaw.HealthInsuranceBoard.Provisions001To090
 import QuebecLaw.NursesAct.Provisions001To052
+import QuebecLaw.NursesAct.Regulation1
+import QuebecLaw.NursesAct.Regulation15_2
