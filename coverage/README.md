@@ -246,6 +246,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting private education](private-education/README.md)
 - [Education Act](public-education/README.md)
 - [Act respecting the National Student Ombudsman](national-student-ombudsman/README.md)
+- [The Education Act for Cree, Inuit and Naskapi Native Persons](cree-inuit-naskapi-education/README.md)
+- [Act respecting public elementary and secondary education](historical-public-elementary-secondary-education/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -511,7 +513,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting private education | 243 | 5 | 216 |
 | Education Act | 1126 | 299 | 659 |
 | Act respecting the National Student Ombudsman | 103 | 0 | 72 |
-| **Total** | **47,410** | **6,741** | **34,790** |
+| The Education Act for Cree, Inuit and Naskapi Native Persons | 835 | 0 | 0 |
+| Act respecting public elementary and secondary education | 661 | 0 | 0 |
+| **Total** | **48,906** | **6,741** | **34,790** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

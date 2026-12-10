@@ -2166,3 +2166,19 @@ The [P-32.01 bilingual index](2026-12-08/p-32.01-articles.csv) records 103 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-32.01 --chapter-only > /tmp/p-32.01-articles.csv
 cmp /tmp/p-32.01-articles.csv inventory/2026-12-08/p-32.01-articles.csv
 ```
+
+## Cree, Inuit and Naskapi education and historical public elementary and secondary education
+
+The [I-14 bilingual index](2026-12-08/i-14-articles.csv) records 835 numbered entries. The [chapter wiki](../coverage/cree-inuit-naskapi-education/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-14 --chapter-only > /tmp/i-14-articles.csv
+cmp /tmp/i-14-articles.csv inventory/2026-12-08/i-14-articles.csv
+```
+
+The [E-8.1 bilingual index](2026-12-08/e-8.1-articles.csv) records 661 numbered entries. The [chapter wiki](../coverage/historical-public-elementary-secondary-education/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-8.1 --chapter-only > /tmp/e-8.1-articles.csv
+cmp /tmp/e-8.1-articles.csv inventory/2026-12-08/e-8.1-articles.csv
+```
