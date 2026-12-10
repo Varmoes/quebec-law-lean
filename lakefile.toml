@@ -2422,4 +2422,8 @@ roots = [
   "QuebecLaw.MedicalAct.TechnologistAuthorizationExamples",
   "QuebecLaw.MedicalAct.ForcesAssistantAuthorizationExamples",
   "QuebecLaw.MedicalAct.NurseAuthorizationExamples",
+  "QuebecLaw.NursesAct.SchedulesExamples",
+  "QuebecLaw.HealthMinistry.SchedulesExamples",
+  "QuebecLaw.MentalStateProtection.SchedulesExamples",
+  "QuebecLaw.HealthInsuranceBoard.SchedulesExamples",
 ]

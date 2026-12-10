@@ -50,6 +50,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting health services and social services for the Inuit and Naskapi (S-4.2)](inuit-naskapi-health-services/README.md)
 - [Act respecting health services and social services for Cree Native persons (S-5)](cree-health-services/README.md)
 - [Health Insurance Act (A-29)](health-insurance/README.md)
+- [Act respecting the Régie de l’assurance maladie du Québec (R-5)](health-insurance-board/README.md)
+- [Act respecting the protection of persons whose mental state presents a danger to themselves or to others (P-38.001)](mental-state-protection/README.md)
+- [Act respecting the Ministère de la Santé et des Services sociaux (M-19.2)](health-ministry/README.md)
+- [Nurses Act (I-8)](nurses-act/README.md)
 - [Pharmacy Act (P-10)](pharmacy-act/README.md)
 - [Medical Act (M-9)](medical-act/README.md)
 - [Act respecting prescription drug insurance (A-29.01)](prescription-drug-insurance/README.md)
@@ -360,6 +364,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting health services and social services for the Inuit and Naskapi (S-4.2) | 1,278 | 185 | 1026 |
 | Act respecting health services and social services for Cree Native persons (S-5) | 302 | 60 | 241 |
 | Health Insurance Act (A-29) | 234 | 37 | 183 |
+| Act respecting the Régie de l’assurance maladie du Québec (R-5) | 174 | 0 | 0 |
+| Act respecting the protection of persons whose mental state presents a danger to themselves or to others (P-38.001) | 61 | 0 | 0 |
+| Act respecting the Ministère de la Santé et des Services sociaux (M-19.2) | 42 | 0 | 0 |
+| Nurses Act (I-8) | 52 | 0 | 0 |
 | Pharmacy Act (P-10) | 43 | 8 | 34 |
 | Medical Act (M-9) | 51 | 8 | 42 |
 | Act respecting prescription drug insurance (A-29.01) | 187 | 24 | 137 |
@@ -619,7 +627,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **72,968** | **10,849** | **53,690** |
+| **Total** | **73,297** | **10,849** | **53,690** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1393,6 +1401,14 @@ The [M-9, r. 5 coverage register](medical-act/forces-assistant-authorization.md)
 
 The [M-9, r. 12.001 coverage register](medical-act/nurse-authorization.md) records 12 checked partial models.
 
-The project has **62,205** partial models in total.
+The [I-8 schedule register](nurses-act/schedules.md) records 1 checked partial models.
+
+The [M-19.2 schedule register](health-ministry/schedules.md) records 1 checked partial models.
+
+The [P-38.001 schedule register](mental-state-protection/schedules.md) records 2 checked partial models.
+
+The [R-5 schedule register](health-insurance-board/schedules.md) records 1 checked partial models.
+
+The project has **62,210** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
