@@ -9,4 +9,8 @@ Lean predicates express scoped rules with verified applicability among their inp
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–72](positions-001-072.md) | 72 | 36 | 35 | 1 |
-| **Reviewed total** | **72 / 427** | **36** | **35** | **1** |
+| [73–144](positions-073-144.md) | 72 | 67 | 5 | 0 |
+| [145–216](positions-145-216.md) | 72 | 53 | 16 | 3 |
+| [217–288](positions-217-288.md) | 72 | 53 | 8 | 11 |
+| [289–360](positions-289-360.md) | 72 | 53 | 16 | 3 |
+| **Reviewed total** | **360 / 427** | **262** | **80** | **18** |

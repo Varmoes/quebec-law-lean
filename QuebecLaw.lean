@@ -2240,3 +2240,7 @@ import QuebecLaw.UniversityPensionRestructuring.Provisions051To100
 import QuebecLaw.ElectedMunicipalPension.PartitionRegulationAdditional
 import QuebecLaw.QuebecPensionPlan.Schedules
 import QuebecLaw.QuebecPensionPlan.Provisions001To072
+import QuebecLaw.QuebecPensionPlan.Provisions073To144
+import QuebecLaw.QuebecPensionPlan.Provisions145To216
+import QuebecLaw.QuebecPensionPlan.Provisions217To288
+import QuebecLaw.QuebecPensionPlan.Provisions289To360
