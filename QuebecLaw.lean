@@ -1538,3 +1538,6 @@ import QuebecLaw.QuebecCityCharter.Provisions201To252
 import QuebecLaw.QuebecCityCharter.Schedules
 import QuebecLaw.GatineauCharter.Schedules
 import QuebecLaw.LevisCharter.Schedules
+import QuebecLaw.GatineauCharter.Provisions001To060
+import QuebecLaw.GatineauCharter.Provisions061To120
+import QuebecLaw.GatineauCharter.Provisions121To177
