@@ -892,3 +892,4 @@ import QuebecLaw.AutomobileInsurance.ClaimsAndInsurerObligations
 import QuebecLaw.AutomobileInsurance.FundAndInformation
 import QuebecLaw.AutomobileInsurance.AdministrationAndRegulation
 import QuebecLaw.AutomobileInsurance.FinalProvisions
+import QuebecLaw.AutomobileInsurance.RegulationAndTransition
