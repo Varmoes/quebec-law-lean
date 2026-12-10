@@ -1602,4 +1602,7 @@ roots = [
   "QuebecLaw.QuebecCityTransitNetwork.Provisions001To031Examples",
   "QuebecLaw.RemStatute.Provisions001To046Examples",
   "QuebecLaw.RemStatute.Provisions047To093Examples",
+  "QuebecLaw.MetropolitanTransportAgency.Provisions001To062Examples",
+  "QuebecLaw.MetropolitanTransportAgency.Provisions063To124Examples",
+  "QuebecLaw.MetropolitanTransportAgency.Provisions125To185Examples",
 ]

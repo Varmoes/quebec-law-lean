@@ -238,11 +238,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act to modify mainly the organization and governance of shared transportation in the Montréal metropolitan area | 142 | 0 | 54 |
 | Act respecting the Réseau électrique métropolitain | 93 | 2 | 61 |
 | Act respecting the Réseau structurant de transport en commun de la Ville de Québec | 31 | 3 | 21 |
-| Act respecting the Agence métropolitaine de transport | 185 | 0 | 0 |
+| Act respecting the Agence métropolitaine de transport | 185 | 3 | 128 |
 | Transport Act | 279 | 0 | 0 |
 | Act to ensure safety in guided land transport | 91 | 0 | 0 |
 | Act respecting the Ministère des Transports | 99 | 0 | 0 |
-| **Total** | **33,614** | **4,635** | **25,151** |
+| **Total** | **33,614** | **4,638** | **25,279** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -512,6 +512,8 @@ The [Act respecting the Réseau structurant de transport en commun de la Ville d
 
 The [Act respecting the Réseau électrique métropolitain register](rem-statute/README.md) accounts for all 93 numbered sections.
 
-The project has **30,391** partial models in total.
+The [Act respecting the Agence métropolitaine de transport register](metropolitan-transport-agency/README.md) accounts for all 185 numbered sections.
+
+The project has **30,519** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
