@@ -2408,3 +2408,4 @@ import QuebecLaw.HealthInsurance.RepealSchedules
 import QuebecLaw.PublicHealth.Provisions001To048
 import QuebecLaw.PublicHealth.Provisions097To144
 import QuebecLaw.PublicHealth.Provisions145To189
+import QuebecLaw.PublicHealth.Provisions049To096

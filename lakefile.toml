@@ -2393,4 +2393,5 @@ roots = [
   "QuebecLaw.PublicHealth.Provisions001To048Examples",
   "QuebecLaw.PublicHealth.Provisions097To144Examples",
   "QuebecLaw.PublicHealth.Provisions145To189Examples",
+  "QuebecLaw.PublicHealth.Provisions049To096Examples",
 ]
