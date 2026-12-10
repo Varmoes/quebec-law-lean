@@ -1670,3 +1670,5 @@ import QuebecLaw.HistoricalOffHighwayVehicles.Provisions057To112
 import QuebecLaw.HistoricalOffHighwayVehicles.Provisions113To166
 import QuebecLaw.RoadsAct.Provisions001To042
 import QuebecLaw.RoadsAct.Provisions043To083
+import QuebecLaw.ColonizationRoads.Schedules
+import QuebecLaw.RoadsideAdvertising.Schedules

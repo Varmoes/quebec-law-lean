@@ -558,6 +558,6 @@ The [Former Act respecting off-highway vehicles register](historical-off-highway
 
 The [Act respecting roads register](roads-act/README.md) accounts for all 83 numbered sections.
 
-The project has **31,949** partial models in total.
+The project has **31,951** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
