@@ -145,6 +145,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Conseil de la conservation et de l’environnement](historical-conservation-council/README.md)
 - [Parks Act](parks-act/README.md)
 - [Wild-life Conservation Act](historical-wildlife-conservation/README.md)
+- [Forest Act](historical-forest-act/README.md)
+- [Act respecting the forestry fund](historical-forestry-fund/README.md)
+- [Act to establish the Northern Plan Fund](northern-plan-fund/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -312,7 +315,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Parks Act | 34 | 0 | 0 |
 | Wild-life Conservation Act | 96 | 0 | 0 |
 | Sustainable Forest Development Act | 411 | 18 | 310 |
-| **Total** | **38,369** | **5,147** | **28,670** |
+| Forest Act | 563 | 0 | 0 |
+| Act respecting the forestry fund | 10 | 0 | 0 |
+| Act to establish the Northern Plan Fund | 28 | 0 | 0 |
+| **Total** | **38,970** | **5,147** | **28,670** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

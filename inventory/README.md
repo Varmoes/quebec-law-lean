@@ -1250,3 +1250,26 @@ cmp /tmp/a-18.1-r.10-articles.csv inventory/2026-12-08/a-18.1-r.10-articles.csv
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-18.1,R.11 --chapter-only > /tmp/a-18.1-r.11-articles.csv
 cmp /tmp/a-18.1-r.11-articles.csv inventory/2026-12-08/a-18.1-r.11-articles.csv
 ```
+
+## Historical forestry and Northern Plan funding
+
+The [F-4.1 bilingual index](2026-12-08/f-4.1-articles.csv) records 563 numbered entries. The [chapter wiki](../coverage/historical-forest-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-4.1 --chapter-only > /tmp/f-4.1-articles.csv
+cmp /tmp/f-4.1-articles.csv inventory/2026-12-08/f-4.1-articles.csv
+```
+
+The [F-3.3 bilingual index](2026-12-08/f-3.3-articles.csv) records 10 numbered entries. The [chapter wiki](../coverage/historical-forestry-fund/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-3.3 --chapter-only > /tmp/f-3.3-articles.csv
+cmp /tmp/f-3.3-articles.csv inventory/2026-12-08/f-3.3-articles.csv
+```
+
+The [F-3.2.1.1.1 bilingual index](2026-12-08/f-3.2.1.1.1-articles.csv) records 28 numbered entries. The [chapter wiki](../coverage/northern-plan-fund/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-3.2.1.1.1 --chapter-only > /tmp/f-3.2.1.1.1-articles.csv
+cmp /tmp/f-3.2.1.1.1-articles.csv inventory/2026-12-08/f-3.2.1.1.1-articles.csv
+```
