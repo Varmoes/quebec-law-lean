@@ -2161,4 +2161,5 @@ roots = [
   "QuebecLaw.NationalAssembly.Provisions094To186Examples",
   "QuebecLaw.AssemblyEthics.Provisions001To066Examples",
   "QuebecLaw.AssemblyEthics.Provisions067To133Examples",
+  "QuebecLaw.ExecutivePower.Provisions001To037Examples",
 ]

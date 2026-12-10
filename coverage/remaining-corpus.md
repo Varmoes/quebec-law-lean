@@ -292,7 +292,7 @@
 | National Assembly Act (A-23.1) | Partial Lean models | The [coverage wiki](national-assembly/README.md) accounts for all 186 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National Assembly ethics code (C-23.1) | Partial Lean models | The [coverage wiki](assembly-ethics/README.md) accounts for all 133 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National Assembly employment and pension Act (C-52.1) | Numbered entries indexed | The [coverage wiki](assembly-employment/README.md) indexes 92 numbered entries and links the scheduled records. |
-| Executive Power Act (E-18) | Numbered entries indexed | The [coverage wiki](executive-power/README.md) indexes 37 numbered entries and links the scheduled records. |
+| Executive Power Act (E-18) | Partial Lean models | The [coverage wiki](executive-power/README.md) accounts for all 37 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical Legislature Act (L-1) | Numbered entries indexed | The [coverage wiki](historical-legislature/README.md) indexes 153 numbered entries and links the scheduled records. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

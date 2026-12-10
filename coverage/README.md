@@ -543,9 +543,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | National Assembly Act (A-23.1) | 186 | 34 | 123 |
 | National Assembly ethics code (C-23.1) | 133 | 0 | 120 |
 | National Assembly employment and pension Act (C-52.1) | 92 | 0 | 0 |
-| Executive Power Act (E-18) | 37 | 0 | 0 |
+| Executive Power Act (E-18) | 37 | 4 | 30 |
 | Historical Legislature Act (L-1) | 153 | 0 | 0 |
-| **Total** | **52,813** | **7,095** | **38,830** |
+| **Total** | **52,813** | **7,099** | **38,860** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1213,6 +1213,6 @@ The [historical political financing schedule and note](historical-political-fina
 
 The [National Assembly and related schedules](national-assembly/schedules.md) have seven checked partial models.
 
-The project has **46,117** partial models in total.
+The project has **46,147** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
