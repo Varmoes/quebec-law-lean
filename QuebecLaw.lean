@@ -804,3 +804,6 @@ import QuebecLaw.LegalAid.HistoricalAdvocateTariffBasics
 import QuebecLaw.LegalAid.HistoricalAdvocateTrialTariff
 import QuebecLaw.LegalAid.HistoricalAdvocateAppealTariff
 import QuebecLaw.LegalAid.HistoricalAdvocateExpensesAndDisputes
+import QuebecLaw.LegalAid.HistoricalNotarialAgreement
+import QuebecLaw.LegalAid.HistoricalNotarialTariff
+import QuebecLaw.LegalAid.HistoricalNotarialFeeSchedule

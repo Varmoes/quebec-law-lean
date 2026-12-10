@@ -789,4 +789,7 @@ roots = [
   "QuebecLaw.LegalAid.HistoricalAdvocateTrialTariffExamples",
   "QuebecLaw.LegalAid.HistoricalAdvocateAppealTariffExamples",
   "QuebecLaw.LegalAid.HistoricalAdvocateExpensesAndDisputesExamples",
+  "QuebecLaw.LegalAid.HistoricalNotarialAgreementExamples",
+  "QuebecLaw.LegalAid.HistoricalNotarialTariffExamples",
+  "QuebecLaw.LegalAid.HistoricalNotarialFeeScheduleExamples",
 ]

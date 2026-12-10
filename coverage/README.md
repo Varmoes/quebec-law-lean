@@ -123,6 +123,8 @@ The public prosecutions and legal aid Acts have four checked partial schedule mo
 
 The former advocate tariff adds 77 checked historical partial models and records one omitted entry. [Historical advocate tariff](legal-aid/historical-advocate-tariff.md)
 
-The project has **12,156** partial models in total.
+The former notarial regulation adds one checked numbered partial model and 46 checked partial models within its annex. Its other numbered entry is omitted. The annex is represented by its component models in the tally. [Historical notarial agreement](legal-aid/historical-notarial-agreement.md)
+
+The project has **12,203** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
