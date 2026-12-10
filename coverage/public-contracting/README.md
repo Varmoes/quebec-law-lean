@@ -7,3 +7,5 @@ The paired October 2, 2026 XML editions of C-65.1 contain 244 numbered entries a
 The regulation archive includes `C-65.1,R.2`, `C-65.1,R.5`, `C-65.1,R.7.01`, `C-65.1,R.8.001`.
 
 The [schedule wiki](schedules.md) records the checked models and remaining schedule work.
+
+The [regulation wiki](regulations.md) indexes 315 numbered entries and eight schedules across the four archived instruments.
