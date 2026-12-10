@@ -12,4 +12,6 @@
 | s. 175(3) | s. 30 and the part of s. 120 enacting P-39.1, s. 27(3) | September 22, 2024 |
 | s. 175(4) | Part of s. 160 enacting P-39.1, s. 91(3) | Commencement of s. 108 of the Credit Assessment Agents Act, 2020, c. 21 |
 
-The model leaves classification of other exceptions in s. 175(2), the date of the linked commencement in s. 175(4), the rest of the amending statute and independent legal review open. The date for the authority to make the confidentiality incidents regulation is distinct from the effective dates of the [resulting regulation](confidentiality-incidents.md).
+The model leaves classification of other exceptions in s. 175(2), the rest of the amending statute and independent legal review open. The date for the authority to make the confidentiality incidents regulation is distinct from the effective dates of the [resulting regulation](confidentiality-incidents.md).
+
+`creditAssessmentOffenceEffectiveOn` uses the date established under O.C. 509-2022. [Order coverage](../credit-assessment/implementation-orders.md)

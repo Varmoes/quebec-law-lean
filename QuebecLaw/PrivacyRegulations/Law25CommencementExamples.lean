@@ -16,4 +16,11 @@ example : effectiveOn (commencement .privateSectorDataPortability) 20240922 Fals
 
 example : ¬ effectiveOn (commencement .creditAssessmentOffence) 20240922 False := id
 
+example : creditAssessmentOffenceEffectiveOn 20230201 := by
+  apply Nat.le_refl
+
+example : ¬ creditAssessmentOffenceEffectiveOn 20230131 := by
+  unfold creditAssessmentOffenceEffectiveOn effectiveOn commencement
+  decide
+
 end QuebecLaw.PrivacyRegulations.Law25Commencement

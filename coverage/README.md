@@ -162,6 +162,8 @@ Three implementation orders have checked partial models. [Health information ord
 
 The original health information application and governance regulations have 39 checked partial models. [Regulation coverage](health-information/regulations.md)
 
-The project has **15,371** partial models in total.
+The credit assessment register also includes two partial cost-distribution provisions, two implementation orders and two initial designations. [Related instruments](credit-assessment/regulations.md)
+
+The project has **15,377** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

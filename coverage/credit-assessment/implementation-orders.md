@@ -1,0 +1,12 @@
+# Commencement and historical administration costs
+
+[Act index](README.md) · [Lean definitions](../../QuebecLaw/CreditAssessment/ImplementationOrders.lean) · [Checked examples](../../QuebecLaw/CreditAssessment/ImplementationOrdersExamples.lean)
+
+The archive marks section 116 omitted. Its enacted wording in 2020, c. 21 fixes February 1, 2021 as the default date and leaves the exceptions to Government orders. The following partial models use the enacted statute and original Gazette orders. [French enacted Act](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2020/2020C21F.PDF) · [English enacted Act](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2020/2020C21A.PDF)
+
+| Instrument | Status | Scope |
+| --- | --- | --- |
+| O.C. 509-2022, March 23, 2022 | Partial | `commencementDate` records February 1, 2023 as the commencement of sections 9, 18 and 108 and the security-freeze portions of sections 8, 13 and 15. Section 111 was repealed in 2021 before commencement. [French Gazette, p. 1581](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2214-F.pdf) · [English Gazette, p. 1005](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2214-A.pdf) |
+| O.C. 1405-2022, July 6, 2022 | Partial | `administrationCostsCAD` records the government’s determination under section 63 of $562,500 for 2022–23 and $750,000 each for 2023–24 and 2024–25. Agent shares and subsequent orders remain open. [French Gazette, pp. 4698–4699](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2229-F.pdf) · [English Gazette, p. 2666](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2229-A.pdf) |
+
+The February 1, 2023 date also resolves the condition in 2021, c. 25, s. 175(4) for the amendment enacting P-39.1, s. 91(3). In contrast, 2021, c. 34, s. 135 amended the wording that A-8.2, s. 108 enacts as P-39.1, s. 8.4. [Law 25 commencement coverage](../privacy-regulations/law-25-commencement.md) · [French 2021 amending Act](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/fr/2021/2021C34F.PDF) · [English 2021 amending Act](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2021/2021C34A.PDF)

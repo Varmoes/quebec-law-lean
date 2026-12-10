@@ -1,3 +1,5 @@
+import QuebecLaw.CreditAssessment.ImplementationOrders
+
 namespace QuebecLaw.PrivacyRegulations.Law25Commencement
 
 inductive AmendmentsWithVerifiedCommencement where
@@ -36,5 +38,10 @@ def effectiveOn (rule : Commencement) (candidateDate : Nat)
   | .date date => date ≤ candidateDate
   | .whenCreditAssessmentAgentsActSection108Commences =>
       creditAssessmentAgentsActSection108Commenced
+
+def creditAssessmentOffenceEffectiveOn (candidateDate : Nat) : Prop :=
+  effectiveOn (commencement .creditAssessmentOffence) candidateDate
+    (QuebecLaw.CreditAssessment.ImplementationOrders.creditAssessmentAgentsActSection108CommencementDate ≤
+      candidateDate)
 
 end QuebecLaw.PrivacyRegulations.Law25Commencement
