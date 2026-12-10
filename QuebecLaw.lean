@@ -2194,3 +2194,5 @@ import QuebecLaw.CivilServiceAct1978.Schedules
 import QuebecLaw.NationalBargainingCoordination.Schedules
 import QuebecLaw.HistoricalPublicBargaining.Schedules
 import QuebecLaw.CivilServiceAct1978.Provisions077To152
+import QuebecLaw.NationalBargainingCoordination.Provisions001To076
+import QuebecLaw.NationalBargainingCoordination.Provisions077To151
