@@ -2428,3 +2428,6 @@ import QuebecLaw.MedicalAct.TrainingOrders
 import QuebecLaw.PharmacyAct.RecordsRegulation
 import QuebecLaw.MedicalAct.PerfusionistAuthorization
 import QuebecLaw.MedicalAct.TrainingSupervision
+import QuebecLaw.PharmacyAct.InsuranceFund
+import QuebecLaw.PharmacyAct.ExternalAuthorizations
+import QuebecLaw.PharmacyAct.LaboratoryAuthorization
