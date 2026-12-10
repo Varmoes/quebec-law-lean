@@ -1963,3 +1963,14 @@ The [I-8.4 bilingual index](2026-12-08/i-8.4-articles.csv) records 42 numbered e
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-8.4 --chapter-only > /tmp/i-8.4-articles.csv
 cmp /tmp/i-8.4-articles.csv inventory/2026-12-08/i-8.4-articles.csv
 ```
+
+## Cybersecurity and digital technology ministry
+
+The English XML inserts a sectionless title group before the first substantive part. The indexer skips the sectionless title when comparing part ordinals. Both editions mark section 5.2, fourth paragraph, as awaiting commencement.
+
+The [M-17.1.1 bilingual index](2026-12-08/m-17.1.1-articles.csv) records 38 numbered entries. The [chapter wiki](../coverage/cybersecurity-and-digital-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-17.1.1 --chapter-only > /tmp/m-17.1.1-articles.csv
+cmp /tmp/m-17.1.1-articles.csv inventory/2026-12-08/m-17.1.1-articles.csv
+```

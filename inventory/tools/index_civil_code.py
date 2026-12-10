@@ -31,8 +31,11 @@ def articles(archive, instrument, language, include_unpaired=False, chapter_only
     book = 0
     for group in body:
         if group.tag == "Group1-Part":
-            book += 1
             sections = group.findall(".//Section")
+            # A standalone publisher title can precede the first numbered part.
+            if not sections and group.get("Code", "").startswith("ga:h_"):
+                continue
+            book += 1
             section_book = book
         elif group.tag == "Section":
             sections = [group]
