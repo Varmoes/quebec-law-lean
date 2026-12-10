@@ -2298,3 +2298,4 @@ import QuebecLaw.TaxationAct.Provisions091To180
 import QuebecLaw.QuebecSalesTax.Provisions001To085
 import QuebecLaw.QuebecSalesTax.Provisions086To170
 import QuebecLaw.TaxationAct.Provisions481To510
+import QuebecLaw.QuebecSalesTax.Provisions171To270
