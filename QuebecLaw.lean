@@ -2160,3 +2160,4 @@ import QuebecLaw.ElectionAct1984.Provisions286To380
 import QuebecLaw.ElectionAct1984.Provisions381To475
 import QuebecLaw.ElectionAct1984.Provisions476To570
 import QuebecLaw.ElectoralLists.Schedules
+import QuebecLaw.ElectoralLists.Provisions001To077
