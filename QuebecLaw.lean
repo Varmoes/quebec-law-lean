@@ -1887,3 +1887,4 @@ import QuebecLaw.MasterElectricians.Provisions001To070
 import QuebecLaw.HistoricalElectricityComplaints.Provisions001To034
 import QuebecLaw.HistoricalBuildingEnergy.Provisions001To028
 import QuebecLaw.HistoricalApplianceEfficiency.Provisions001To022
+import QuebecLaw.HistoricalElectricalInstallations.Provisions001To056
