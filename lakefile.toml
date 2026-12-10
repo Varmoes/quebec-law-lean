@@ -2363,4 +2363,5 @@ roots = [
   "QuebecLaw.HealthSystemGovernance.EmploymentRegulationExamples",
   "QuebecLaw.HealthSystemGovernance.Provisions101To190Examples",
   "QuebecLaw.HealthSystemGovernance.Provisions191To278Examples",
+  "QuebecLaw.HealthSystemGovernance.Provisions1391To1666Examples",
 ]

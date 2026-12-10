@@ -2378,3 +2378,4 @@ import QuebecLaw.HealthSystemGovernance.Provisions557To695
 import QuebecLaw.HealthSystemGovernance.EmploymentRegulation
 import QuebecLaw.HealthSystemGovernance.Provisions101To190
 import QuebecLaw.HealthSystemGovernance.Provisions191To278
+import QuebecLaw.HealthSystemGovernance.Provisions1391To1666
