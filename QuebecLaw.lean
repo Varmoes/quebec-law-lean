@@ -1720,3 +1720,5 @@ import QuebecLaw.PublicContracting.ContractingDefinitions
 import QuebecLaw.PublicContracting.RegulationQualitySchedules
 import QuebecLaw.PublicContracting.SupplyContracts001To052
 import QuebecLaw.PublicContracting.SupplyContracts053To104
+import QuebecLaw.PublicContracting.PromptPayment001To047
+import QuebecLaw.PublicContracting.PromptPayment048To094

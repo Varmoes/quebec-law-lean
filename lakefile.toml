@@ -1705,4 +1705,6 @@ roots = [
   "QuebecLaw.PublicContracting.RegulationQualitySchedulesExamples",
   "QuebecLaw.PublicContracting.SupplyContracts001To052Examples",
   "QuebecLaw.PublicContracting.SupplyContracts053To104Examples",
+  "QuebecLaw.PublicContracting.PromptPayment001To047Examples",
+  "QuebecLaw.PublicContracting.PromptPayment048To094Examples",
 ]
