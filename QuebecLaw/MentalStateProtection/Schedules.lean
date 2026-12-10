@@ -25,4 +25,25 @@ def transferConditionsSatisfied (physicianFindsNoSeriousImmediateRisk receivingI
     Prop :=
   physicianFindsNoSeriousImmediateRisk ∧ receivingInstitutionAble
 
+/-- Information document, para. 3. The institution and physician must respect
+refusal of other care, subject to the stated judicial and care exceptions. -/
+def refusalMustBeRespected
+    (refused recurringRequiredExamination courtOrdered emergencyCare personalHygiene : Prop) :
+    Prop :=
+  refused ∧ ¬ recurringRequiredExamination ∧ ¬ courtOrdered ∧
+    ¬ emergencyCare ∧ ¬ personalHygiene
+
+/-- Information document, para. 5(c). The Tribunal may still hear a late filing
+when the applicant gives reasons and the Tribunal exercises its discretion. -/
+def tribunalFilingMayBeHeard
+    (filedWithin60Days reasonsForDelay tribunalAgreesToHear : Prop) : Prop :=
+  filedWithin60Days ∨ (reasonsForDelay ∧ tribunalAgreesToHear)
+
+/-- Information document, para. 6. Each ground is independently sufficient. -/
+def releaseRequired
+    (physicianCertificate reportDeadlineExpiredWithoutReport judgmentPeriodExpired
+      tribunalOrderedRelease courtOrderedRelease : Prop) : Prop :=
+  physicianCertificate ∨ reportDeadlineExpiredWithoutReport ∨ judgmentPeriodExpired ∨
+    tribunalOrderedRelease ∨ courtOrderedRelease
+
 end QuebecLaw.MentalStateProtection
