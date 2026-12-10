@@ -178,6 +178,8 @@ The Securities Act register accounts for all 645 numbered entries and includes a
 
 The Derivatives Act register accounts for all 274 numbered entries and includes a checked partial repeal schedule model. [Schedule coverage](derivatives/repeal-schedule.md)
 
-The project has **16,591** partial models in total.
+The derivatives regulation register includes 34 checked partial models from the original customer-clearing regulation and two amendments. [Regulation coverage](derivatives/regulations.md)
+
+The project has **16,625** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1046,3 +1046,7 @@ import QuebecLaw.Derivatives.ClientDutiesAndQualification
 import QuebecLaw.Derivatives.AuthorityPowersAndReview
 import QuebecLaw.Derivatives.InvestigationsAndRemedies
 import QuebecLaw.Derivatives.OffencesAndRegulation
+import QuebecLaw.Derivatives.ClearingAgencyCollateral
+import QuebecLaw.Derivatives.OriginalCustomerClearingAppendixAndForms
+import QuebecLaw.Derivatives.CustomerCollateralReportingAmendment
+import QuebecLaw.Derivatives.CustomerClearing2023Amendment

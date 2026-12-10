@@ -1031,4 +1031,8 @@ roots = [
   "QuebecLaw.Derivatives.AuthorityPowersAndReviewExamples",
   "QuebecLaw.Derivatives.InvestigationsAndRemediesExamples",
   "QuebecLaw.Derivatives.OffencesAndRegulationExamples",
+  "QuebecLaw.Derivatives.ClearingAgencyCollateralExamples",
+  "QuebecLaw.Derivatives.OriginalCustomerClearingAppendixAndFormsExamples",
+  "QuebecLaw.Derivatives.CustomerCollateralReportingAmendmentExamples",
+  "QuebecLaw.Derivatives.CustomerClearing2023AmendmentExamples",
 ]
