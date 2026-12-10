@@ -1716,3 +1716,5 @@ import QuebecLaw.PublicService.Provisions139To205
 import QuebecLaw.PublicContracting.Provisions001To082
 import QuebecLaw.PublicContracting.Provisions083To164
 import QuebecLaw.PublicContracting.Provisions165To244
+import QuebecLaw.PublicContracting.ContractingDefinitions
+import QuebecLaw.PublicContracting.RegulationQualitySchedules

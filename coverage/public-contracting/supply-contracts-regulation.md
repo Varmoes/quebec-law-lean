@@ -110,7 +110,9 @@ The C-65.1, r. 2 archive contains 104 numbered entries and 2 schedules in each l
 | `se:46_1` | 3710 / 20120901 | 3633 / 20120901 | Indexed |
 | `se:46_2` | 183244 / 20200901 | 183254 / 20200901 | Indexed |
 | `se:47` | 3711 / 20120901 | 3634 / 20120901 | Indexed |
-| `sc-nb:1` | 3653 / 20120901 | 3576 / 20120901 | Indexed |
-| `sc-nb:2` | 3654 / 20120901 | 3577 / 20120901 | Indexed |
+| `sc-nb:1` | 3653 / 20120901 | 3576 / 20120901 | Partial |
+| `sc-nb:2` | 3654 / 20120901 | 3577 / 20120901 | Partial |
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-65.1,%20r.%202) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cr/C-65.1,%20r.%202)
+
+The [quality schedule models](../../QuebecLaw/PublicContracting/RegulationQualitySchedules.lean) cover disclosed criteria, the three-criterion minimum, and either the all-criteria pass condition or selected adjusted-price grid checks. The adjusted-price formula, other evaluation requirements and applicable historical versions remain open. [Checked examples](../../QuebecLaw/PublicContracting/RegulationQualitySchedulesExamples.lean)
