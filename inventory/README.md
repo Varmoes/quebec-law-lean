@@ -1496,3 +1496,103 @@ The [P-30.01,R.0.1 bilingual index](2026-12-08/p-30.01-r.0.1-articles.csv) recor
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument P-30.01,R.0.1 --chapter-only > /tmp/p-30.01-r.0.1-articles.csv
 cmp /tmp/p-30.01-r.0.1-articles.csv inventory/2026-12-08/p-30.01-r.0.1-articles.csv
 ```
+
+## Energy regulation, utilities and installations
+
+The [R-6.01 bilingual index](2026-12-08/r-6.01-articles.csv) records 275 numbered entries. The [chapter wiki](../coverage/energy-board/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-6.01 --chapter-only > /tmp/r-6.01-articles.csv
+cmp /tmp/r-6.01-articles.csv inventory/2026-12-08/r-6.01-articles.csv
+```
+
+The [H-5 bilingual index](2026-12-08/h-5-articles.csv) records 174 numbered entries. The [chapter wiki](../coverage/hydro-quebec/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument H-5 --chapter-only > /tmp/h-5-articles.csv
+cmp /tmp/h-5-articles.csv inventory/2026-12-08/h-5-articles.csv
+```
+
+The [P-30.1.2 bilingual index](2026-12-08/p-30.1.2-articles.csv) records 6 numbered entries. The [chapter wiki](../coverage/hydro-domestic-assistance/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-30.1.2 --chapter-only > /tmp/p-30.1.2-articles.csv
+cmp /tmp/p-30.1.2-articles.csv inventory/2026-12-08/p-30.1.2-articles.csv
+```
+
+The [E-23 bilingual index](2026-12-08/e-23-articles.csv) records 12 numbered entries. The [chapter wiki](../coverage/electric-power-export/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-23 --chapter-only > /tmp/e-23-articles.csv
+cmp /tmp/e-23-articles.csv inventory/2026-12-08/e-23-articles.csv
+```
+
+The [S-41 bilingual index](2026-12-08/s-41-articles.csv) records 23 numbered entries. The [chapter wiki](../coverage/municipal-electric-power/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-41 --chapter-only > /tmp/s-41-articles.csv
+cmp /tmp/s-41-articles.csv inventory/2026-12-08/s-41-articles.csv
+```
+
+The [N-1.01 bilingual index](2026-12-08/n-1.01-articles.csv) records 73 numbered entries. The [chapter wiki](../coverage/energy-efficiency-products/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument N-1.01 --chapter-only > /tmp/n-1.01-articles.csv
+cmp /tmp/n-1.01-articles.csv inventory/2026-12-08/n-1.01-articles.csv
+```
+
+The [C-44 bilingual index](2026-12-08/c-44-articles.csv) records 102 numbered entries. The [chapter wiki](../coverage/utility-companies/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-44 --chapter-only > /tmp/c-44-articles.csv
+cmp /tmp/c-44-articles.csv inventory/2026-12-08/c-44-articles.csv
+```
+
+The [M-37 bilingual index](2026-12-08/m-37-articles.csv) records 27 numbered entries. The [chapter wiki](../coverage/electric-and-gas-payment/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-37 --chapter-only > /tmp/m-37-articles.csv
+cmp /tmp/m-37-articles.csv inventory/2026-12-08/m-37-articles.csv
+```
+
+The [E-1.2 bilingual index](2026-12-08/e-1.2-articles.csv) records 22 numbered entries. The [chapter wiki](../coverage/historical-appliance-efficiency/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-1.2 --chapter-only > /tmp/e-1.2-articles.csv
+cmp /tmp/e-1.2-articles.csv inventory/2026-12-08/e-1.2-articles.csv
+```
+
+The [E-17.1 bilingual index](2026-12-08/e-17.1-articles.csv) records 34 numbered entries. The [chapter wiki](../coverage/historical-electricity-complaints/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-17.1 --chapter-only > /tmp/e-17.1-articles.csv
+cmp /tmp/e-17.1-articles.csv inventory/2026-12-08/e-17.1-articles.csv
+```
+
+The [I-13.01 bilingual index](2026-12-08/i-13.01-articles.csv) records 56 numbered entries. The [chapter wiki](../coverage/historical-electrical-installations/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-13.01 --chapter-only > /tmp/i-13.01-articles.csv
+cmp /tmp/i-13.01-articles.csv inventory/2026-12-08/i-13.01-articles.csv
+```
+
+The [E-1.1 bilingual index](2026-12-08/e-1.1-articles.csv) records 28 numbered entries. The [chapter wiki](../coverage/historical-building-energy/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-1.1 --chapter-only > /tmp/e-1.1-articles.csv
+cmp /tmp/e-1.1-articles.csv inventory/2026-12-08/e-1.1-articles.csv
+```
+
+The [M-14.1 bilingual index](2026-12-08/m-14.1-articles.csv) records 82 numbered entries. The [chapter wiki](../coverage/economy-innovation-energy-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-14.1 --chapter-only > /tmp/m-14.1-articles.csv
+cmp /tmp/m-14.1-articles.csv inventory/2026-12-08/m-14.1-articles.csv
+```
+
+The [M-3 bilingual index](2026-12-08/m-3-articles.csv) records 70 numbered entries. The [chapter wiki](../coverage/master-electricians/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-3 --chapter-only > /tmp/m-3-articles.csv
+cmp /tmp/m-3-articles.csv inventory/2026-12-08/m-3-articles.csv
+```

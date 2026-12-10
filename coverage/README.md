@@ -177,6 +177,20 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine](petroleum-exploration-cessation/README.md)
 - [Petroleum Products Act](petroleum-products/README.md)
 - [Petroleum Products Trade Act](historical-petroleum-products-trade/README.md)
+- [Act respecting the Régie de l’énergie](energy-board/README.md)
+- [Hydro-Québec Act](hydro-quebec/README.md)
+- [Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec](hydro-domestic-assistance/README.md)
+- [Act respecting the exportation of electric power](electric-power-export/README.md)
+- [Act respecting municipal electric power systems](municipal-electric-power/README.md)
+- [Act respecting energy efficiency and energy conservation standards for certain products](energy-efficiency-products/README.md)
+- [Gas, Water and Electricity Companies Act](utility-companies/README.md)
+- [Act respecting the mode of payment for electric and gas service in certain buildings](electric-and-gas-payment/README.md)
+- [Act respecting the energy efficiency of electrical or hydrocarbon-fuelled appliances](historical-appliance-efficiency/README.md)
+- [Act respecting the examination of complaints from customers of electricity distributors](historical-electricity-complaints/README.md)
+- [Act respecting electrical installations](historical-electrical-installations/README.md)
+- [Act respecting the conservation of energy in buildings](historical-building-energy/README.md)
+- [Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie](economy-innovation-energy-ministry/README.md)
+- [Master Electricians Act](master-electricians/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -374,7 +388,21 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | 78 | 0 | 78 |
 | Petroleum Products Act | 118 | 76 | 42 |
 | Petroleum Products Trade Act | 45 | 2 | 42 |
-| **Total** | **41,406** | **5,701** | **30,783** |
+| Act respecting the Régie de l’énergie | 275 | 0 | 0 |
+| Hydro-Québec Act | 174 | 0 | 0 |
+| Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec | 6 | 0 | 0 |
+| Act respecting the exportation of electric power | 12 | 0 | 0 |
+| Act respecting municipal electric power systems | 23 | 0 | 0 |
+| Act respecting energy efficiency and energy conservation standards for certain products | 73 | 0 | 0 |
+| Gas, Water and Electricity Companies Act | 102 | 0 | 0 |
+| Act respecting the mode of payment for electric and gas service in certain buildings | 27 | 0 | 0 |
+| Act respecting the energy efficiency of electrical or hydrocarbon-fuelled appliances | 22 | 0 | 0 |
+| Act respecting the examination of complaints from customers of electricity distributors | 34 | 0 | 0 |
+| Act respecting electrical installations | 56 | 0 | 0 |
+| Act respecting the conservation of energy in buildings | 28 | 0 | 0 |
+| Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 0 |
+| Master Electricians Act | 70 | 0 | 0 |
+| **Total** | **42,390** | **5,701** | **30,783** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
