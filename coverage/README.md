@@ -204,9 +204,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal bribery and corruption | 30 | 0 | 29 |
 | Act respecting municipal debts and loans | 68 | 0 | 0 |
 | Act respecting municipal regulation of public buildings | 8 | 0 | 7 |
-| Act respecting municipal organization of certain territories | 22 | 0 | 0 |
+| Act respecting municipal organization of certain territories | 22 | 1 | 17 |
 | Act to promote the regrouping of municipalities | 29 | 0 | 0 |
-| **Total** | **31,676** | **4,510** | **24,120** |
+| **Total** | **31,676** | **4,511** | **24,137** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -442,6 +442,8 @@ The [Act respecting municipal bribery and corruption register](municipal-bribery
 
 The [Act respecting municipal regulation of public buildings register](municipal-public-buildings/README.md) accounts for all 8 numbered sections.
 
-The project has **29,324** partial models in total.
+The [Act respecting municipal organization of certain territories register](municipal-territory-special/README.md) accounts for all 22 numbered sections.
+
+The project has **29,342** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

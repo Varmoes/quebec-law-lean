@@ -1570,3 +1570,5 @@ import QuebecLaw.MunicipalBribery.Provisions001To030
 import QuebecLaw.MunicipalBribery.Schedules
 import QuebecLaw.MunicipalPublicBuildings.Provisions001To008
 import QuebecLaw.MunicipalPublicBuildings.Schedules
+import QuebecLaw.MunicipalTerritorySpecial.Provisions001To022
+import QuebecLaw.MunicipalTerritorySpecial.Schedules

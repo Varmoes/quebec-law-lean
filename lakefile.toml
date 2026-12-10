@@ -1555,4 +1555,6 @@ roots = [
   "QuebecLaw.MunicipalBribery.SchedulesExamples",
   "QuebecLaw.MunicipalPublicBuildings.Provisions001To008Examples",
   "QuebecLaw.MunicipalPublicBuildings.SchedulesExamples",
+  "QuebecLaw.MunicipalTerritorySpecial.Provisions001To022Examples",
+  "QuebecLaw.MunicipalTerritorySpecial.SchedulesExamples",
 ]
