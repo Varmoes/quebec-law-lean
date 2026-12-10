@@ -390,7 +390,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Petroleum Products Trade Act | 45 | 2 | 42 |
 | Act respecting the Régie de l’énergie | 275 | 29 | 209 |
 | Hydro-Québec Act | 174 | 30 | 137 |
-| Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec | 6 | 0 | 0 |
+| Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec | 6 | 0 | 6 |
 | Act respecting the exportation of electric power | 12 | 3 | 8 |
 | Act respecting municipal electric power systems | 23 | 7 | 15 |
 | Act respecting energy efficiency and energy conservation standards for certain products | 73 | 0 | 0 |
@@ -402,7 +402,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the conservation of energy in buildings | 28 | 0 | 0 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 0 |
 | Master Electricians Act | 70 | 0 | 0 |
-| **Total** | **42,390** | **5,770** | **31,152** |
+| **Total** | **42,390** | **5,770** | **31,158** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -838,6 +838,8 @@ The [Hydro-Québec Act register](hydro-quebec/README.md) accounts for all 174 nu
 
 The [Act respecting the exportation of electric power register](electric-power-export/README.md) accounts for all 12 numbered sections.
 
-The project has **37,518** partial models in total.
+The [Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec register](hydro-domestic-assistance/README.md) accounts for all 6 numbered sections.
+
+The project has **37,524** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
