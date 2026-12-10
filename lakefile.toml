@@ -1067,4 +1067,5 @@ roots = [
   "QuebecLaw.Insurers.CorporateGovernanceAndMembershipExamples",
   "QuebecLaw.Insurers.ArticlesAndContinuanceExamples",
   "QuebecLaw.Insurers.ContinuanceAmalgamationAndLiquidationExamples",
+  "QuebecLaw.Insurers.OriginalSupervisoryInformationExamples",
 ]

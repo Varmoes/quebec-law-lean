@@ -188,6 +188,8 @@ The Deposit Institutions and Deposit Protection Act register accounts for all 36
 
 The deposit protection regulation register includes 96 checked partial models across the 2020 application regulation amendment and four original Gazette regulations. [Regulation coverage](deposit-protection/regulations.md)
 
-The project has **17,441** partial models in total.
+The insurers regulation register has three checked partial models for the original supervisory information regulation. [Regulation coverage](insurers/regulations.md)
+
+The project has **17,444** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

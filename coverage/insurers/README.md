@@ -23,4 +23,4 @@ The April 2, 2026 French and English XML archives of A-32.1 each contain 577 num
 
 Section 72.1 is marked as awaiting commencement in both archived editions. The register preserves the marker and the date placeholders.
 
-No regulations filed under A-32.1 appear in the local bilingual XML export. Verification of related instruments remains open.
+No regulations filed under A-32.1 appear in the local bilingual XML export. The [regulation inventory](regulations.md) links verified AMF entries and available Gazette coverage.

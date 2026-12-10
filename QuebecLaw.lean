@@ -1082,3 +1082,4 @@ import QuebecLaw.Insurers.CorporateFinanceAndMutualShares
 import QuebecLaw.Insurers.CorporateGovernanceAndMembership
 import QuebecLaw.Insurers.ArticlesAndContinuance
 import QuebecLaw.Insurers.ContinuanceAmalgamationAndLiquidation
+import QuebecLaw.Insurers.OriginalSupervisoryInformation
