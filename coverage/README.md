@@ -270,6 +270,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Historical Standing Commission on Reform of the Electoral Districts](historical-electoral-districts/commission.md)
 - [Historical Act respecting electoral representation](historical-electoral-districts/README.md)
 - [Historical political financing](historical-political-financing/README.md)
+- [National Assembly Act (A-23.1)](national-assembly/README.md)
+- [National Assembly ethics code (C-23.1)](assembly-ethics/README.md)
+- [National Assembly employment and pension Act (C-52.1)](assembly-employment/README.md)
+- [Executive Power Act (E-18)](executive-power/README.md)
+- [Historical Legislature Act (L-1)](historical-legislature/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -535,7 +540,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical Electoral Districts Commission (C-36) | 12 | 4 | 8 |
 | Historical Political Financing (F-2) | 146 | 37 | 107 |
 | Historical Electoral Representation (R-24.1) | 70 | 11 | 54 |
-| **Total** | **52,212** | **7,061** | **38,587** |
+| National Assembly Act (A-23.1) | 186 | 0 | 0 |
+| National Assembly ethics code (C-23.1) | 133 | 0 | 0 |
+| National Assembly employment and pension Act (C-52.1) | 92 | 0 | 0 |
+| Executive Power Act (E-18) | 37 | 0 | 0 |
+| Historical Legislature Act (L-1) | 153 | 0 | 0 |
+| **Total** | **52,813** | **7,061** | **38,587** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1201,6 +1211,8 @@ The [electoral lists numbered register](electoral-lists/README.md) accounts for 
 
 The [historical political financing schedule and note](historical-political-financing/schedules.md) and the [electoral representation schedules](historical-electoral-districts/schedules.md) account for five checked partial models.
 
-The project has **45,867** partial models in total.
+The [National Assembly and related schedules](national-assembly/schedules.md) have seven checked partial models.
+
+The project has **45,874** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
