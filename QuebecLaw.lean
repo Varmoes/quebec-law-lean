@@ -2152,3 +2152,4 @@ import QuebecLaw.HistoricalProvincialElections.Provisions069To136
 import QuebecLaw.HistoricalProvincialElections.Provisions137To204
 import QuebecLaw.HistoricalProvincialElections.Provisions205To272
 import QuebecLaw.HistoricalProvincialElections.Provisions273To338
+import QuebecLaw.ElectionAct1984.Schedules

@@ -1189,6 +1189,8 @@ The [historical provincial elections register](historical-provincial-elections/R
 
 The [historical E-3.1 schedule and replacement notes](historical-provincial-elections/schedules.md) have two checked partial models.
 
-The project has **45,056** partial models in total.
+The [E-3.2 numbered register](election-act-1984/README.md) indexes 570 numbered entries. The [schedule register](election-act-1984/schedules.md) records nine checked partial models.
+
+The project has **45,065** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
