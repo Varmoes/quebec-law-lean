@@ -1329,6 +1329,8 @@ The [Cree health services repeal schedule](cree-health-services/repeal-schedule.
 
 The [S-4.2, r. 10 coverage register](inuit-naskapi-health-services/admission-screening.md) records 1 checked partial models.
 
-The project has **60,970** partial models in total.
+The [S-4.2, r. 3 coverage register](inuit-naskapi-health-services/intermediate-resource-classification.md) records 1 checked partial models.
+
+The project has **60,971** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -2395,3 +2395,4 @@ import QuebecLaw.InuitNaskapiHealthServices.TerritorialApplication
 import QuebecLaw.InuitNaskapiHealthServices.Provisions316To420
 import QuebecLaw.CreeHealthServices.RepealSchedule
 import QuebecLaw.InuitNaskapiHealthServices.AdmissionScreening
+import QuebecLaw.InuitNaskapiHealthServices.IntermediateResourceClassification
