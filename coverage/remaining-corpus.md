@@ -74,7 +74,7 @@
 | Real Estate Brokerage Act | Partial Lean models | The [brokerage wiki](real-estate-brokerage/README.md) accounts for all 207 numbered entries and links the [regulation inventory](real-estate-brokerage/regulations.md). Applicable versions remain open. |
 | Cooperatives Act | Partial Lean models | The [cooperatives wiki](cooperatives/README.md) accounts for all 557 numbered entries and links the repeal schedule and regulation inventory. Applicable versions remain open. |
 | Act respecting the distribution of financial products and services | Partial Lean models | The [financial distribution wiki](financial-distribution/README.md) accounts for all 689 numbered entries, the repeal schedule and six archived regulation records. |
-| Act respecting the conservation and development of wildlife | Partial Lean models | The [wildlife conservation wiki](wildlife-conservation/README.md) accounts for all 340 numbered entries and links the repeal schedule model and 18 archived regulation records. |
+| Act respecting the conservation and development of wildlife | Partial Lean models | The [wildlife conservation wiki](wildlife-conservation/README.md) accounts for all 340 numbered entries and links the repeal schedule model and the coverage of all 18 archived regulations. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

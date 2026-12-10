@@ -224,8 +224,8 @@ The representatives’ certificates register also includes ten historical transi
 
 The [wildlife conservation register](wildlife-conservation/README.md) accounts for all 340 numbered entries and includes a checked partial repeal schedule model. The [historical Papineau-Labelle order](wildlife-conservation/historical-papineau-labelle-sanctuary.md) has two additional checked partial models.
 
-The [wildlife regulation register](wildlife-conservation/regulations.md) has 40 further partial models for numbered provisions and six for schedules across the fishing licence, Mauricie Reserve, wildlife preserve and historical controlled zone instruments.
+The [wildlife regulation register](wildlife-conservation/regulations.md) accounts for all 230 numbered entries and 17 schedules retained in the archive. It includes 147 checked partial models for numbered provisions and seven for schedules.
 
-The project has **20,341** partial models in total.
+The project has **20,447** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

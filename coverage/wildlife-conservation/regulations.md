@@ -2,7 +2,7 @@
 
 [Act index](README.md) · [Archive and catalog sources](../../inventory/README.md#sources-and-remaining-inventory)
 
-The bilingual export contains 18 instruments under C-61.1. This table counts retained XML entries, including those under historical citations. Values shown as pairs give French first and English second. Edition dates and catalog labels need independent verification against applicable notices and commencement rules.
+The register accounts for all 230 numbered entries and 17 schedules retained across the 18 archived instruments under C-61.1. It includes 147 checked partial models for numbered provisions and seven for schedules. The deferred lease section has a guarded model recorded separately. This table counts retained XML entries, including those under historical citations. Values shown as pairs give French first and English second. Edition dates and catalog labels need independent verification against applicable notices and commencement rules.
 
 | Citation | Instrument | XML date | Numbered entries | Schedules | Catalog label | XML instrument disposition |
 | --- | --- | --- | ---: | ---: | --- | --- |
@@ -31,3 +31,10 @@ The [historical Papineau-Labelle order](historical-papineau-labelle-sanctuary.md
 - The [wildlife preserves topic](preserve-access-and-designation.md) accounts for 11 numbered entries across rr. 42, 47 and 49, with eight partial models, three omissions and two partial plan-identity models.
 - The [historical controlled zone topic](historical-controlled-zone-designations.md) accounts for 14 numbered entries across rr. 80, 82, 87, 94, 104 and 130. It has nine numbered partial models, five omissions, two partial schedule models and four indexed schedules with outstanding map retrieval.
 - The [fishing licences regulation](fishing-licences.md) accounts for 11 numbered entries, with nine partial models and two revocations. The whole-instrument status remains open.
+
+- The [exclusive rights lease topics](exclusive-rights-lease-administration.md) and [termination and municipal leases](exclusive-rights-lease-termination.md) account for all 47 numbered entries in r. 8.01. They record 45 checked partial models, a guarded model for deferred §30 and one omission. The [salmon river rent schedule](salmon-river-lease-rent.md) has a separate partial model.
+- The [historical trapping licences](historical-trapping-fur-trade-licences.md) and [fur trade and lease transfers](fur-trade-and-lease-transfers.md) topics account for all 45 numbered entries in r. 3. They record 25 checked partial models and 20 dispositions. The [revoked schedule](salmon-river-lease-rent.md) is recorded separately.
+- The [historical aquaculture licence classes](historical-aquaculture-licence-classes.md) topic accounts for all 19 entries of r. 9, with 16 partial models and three dispositions.
+- The [tracking dog pilot](tracking-dog-pilot.md) topic accounts for all 18 entries in r. 25.1, with 17 historical partial models and one omission.
+- The [historical Laurentides Sanctuary](historical-laurentides-sanctuary.md) and [revoked sections 23–45](historical-laurentides-revoked-sections-23-45.md) topics account for all 46 numbered entries in r. 60, with one historical partial model and 45 revocations.
+- The [historical Matapédia–Patapédia and Laurentides plans](historical-matapedia-patapedia-and-laurentides-plans.md) topic accounts for both numbered entries in r. 71.1, with a historical partial model and an omission, and records four schedule references across rr. 60 and 71.1. The plan files remain to be obtained.

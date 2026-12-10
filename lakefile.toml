@@ -1196,4 +1196,13 @@ roots = [
   "QuebecLaw.WildlifeConservation.PreserveAccessAndDesignationExamples",
   "QuebecLaw.WildlifeConservation.HistoricalControlledZoneDesignationsExamples",
   "QuebecLaw.WildlifeConservation.FishingLicencesExamples",
+  "QuebecLaw.WildlifeConservation.ExclusiveRightsLeaseAdministrationExamples",
+  "QuebecLaw.WildlifeConservation.ExclusiveRightsLeaseTerminationExamples",
+  "QuebecLaw.WildlifeConservation.FurTradeAndLeaseTransfersExamples",
+  "QuebecLaw.WildlifeConservation.HistoricalAquacultureLicenceClassesExamples",
+  "QuebecLaw.WildlifeConservation.HistoricalLaurentidesSanctuaryExamples",
+  "QuebecLaw.WildlifeConservation.HistoricalMatapediaPatapediaSanctuaryExamples",
+  "QuebecLaw.WildlifeConservation.HistoricalTrappingFurTradeLicencesExamples",
+  "QuebecLaw.WildlifeConservation.SalmonRiverLeaseRentExamples",
+  "QuebecLaw.WildlifeConservation.TrackingDogPilotExamples",
 ]
