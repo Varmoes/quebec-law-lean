@@ -18,12 +18,18 @@ The June 11, 2026 French and English XML archives of V-1.1 each contain 645 numb
 | [Offences, fines and civil actions](offences-fines-and-civil-actions.md), positions 337–363 | 24 | 24 | 0 |
 | [Misrepresentation and civil actions](misrepresentation-and-civil-actions.md), positions 364–388 | 24 | 24 | 0 |
 | [Disclosure defences and damages](disclosure-defences-and-damages.md), positions 389–412 | 24 | 24 | 0 |
+| [Holder remedies and investigations](holder-remedies-and-investigations.md), positions 413–436 | 24 | 24 | 0 |
+| [Securities orders and remedies](securities-orders-and-remedies.md), positions 437–470 | 24 | 24 | 0 |
+| [Sanctions, recovery and authority](sanctions-recovery-and-authority.md), positions 471–511 | 24 | 24 | 0 |
+| [Document access and extra-provincial delegation](access-and-extra-provincial-delegation.md), positions 512–547 | 24 | 24 | 0 |
+| [Recognition and decision procedure](recognition-and-decision-procedure.md), positions 548–578 | 24 | 24 | 0 |
+| [Review, rulemaking and final provisions](review-and-final-rules.md), positions 579–640 | 20 | 20 | 0 |
 | [Archived dispositions](dispositions-169-280.md), positions 169–280 | 71 | 0 | 17 |
 | [Archived dispositions](dispositions-281-392.md), positions 281–392 | 29 | 0 | 7 |
 | [Archived dispositions](dispositions-393-504.md), positions 393–504 | 23 | 0 | 22 |
 | [Archived dispositions](dispositions-505-645.md), positions 505–645 | 70 | 0 | 56 |
-| **Total** | **505 / 645** | **229** | **172** |
+| **Total** | **645 / 645** | **369** | **172** |
 
-The 505 numbered entries also include 87 replacements, eight integrated amendments, four entries displaying repeals awaiting commencement, three omissions, one inoperative section, and one section that ceased to have effect. The [repeal schedule](repeal-schedule.md) has one checked partial model.
+The 645 numbered entries also include 87 replacements, eight integrated amendments, four entries displaying repeals awaiting commencement, three omissions, one inoperative section, and one section that ceased to have effect. The [repeal schedule](repeal-schedule.md) has one checked partial model.
 
 The [related instrument inventory](regulations.md) records six reference-only entries in the bilingual regulations export. Their source texts and the full related instrument list remain to be reconciled.

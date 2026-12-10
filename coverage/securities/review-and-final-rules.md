@@ -1,0 +1,28 @@
+# Review, rulemaking and final provisions
+
+[Act index](README.md) · [Lean definitions](../../QuebecLaw/Securities/ReviewAndFinalRules.lean) · [Checked examples](../../QuebecLaw/Securities/ReviewAndFinalRulesExamples.lean)
+
+This page contains the operative entries in archive positions 579–640. Other entries in this range are recorded in the [archive disposition register](dispositions-505-645.md). These are partial models based on both June 11, 2026 editions. Verify applicable dates and complete independent legal review before use.
+
+| Provision | Status | FR / EN XML identifiers | FR / EN publisher dates | Scope and gaps |
+| --- | --- | --- | --- | --- |
+| V-1.1, s. 320.2 | Partial | 252487 / 251849 | 20041217 / 20041217 | `mayRectifyOnRecord` distinguishes clerical, calculation and form errors and requires a participating decision-maker. Record correction procedure remains open. |
+| V-1.1, s. 321 | Partial | 252422 / 251784 | 20091204 / 20091204 | `delegatedDecisionMayBeReviewed` models the original delegated decision-maker and a new fact that justifies review. Application of the new-fact standard remains open. |
+| V-1.1, s. 321.1 | Partial | 252500 / 251862 | 20180713 / 20180713 | `deemedDelegatedDecisionMaker` uses the four listed cross-reference groups and a valid subdelegation under E-6.1, s. 62. Verify each link and scope. |
+| V-1.1, s. 322 | Partial | 252423 / 251785 | 20250704 / 20250704 | `tribunalReviewAvailable` captures direct effect, eligible decision-maker, 30-day limit and prior imposition for penalty decisions. Verify time computation and the scope of §§169–171. |
+| V-1.1, s. 323.8.1 | Partial | 252601 / 251963 | 20180713 / 20180713 | `tribunalMayRelyOnPriorFactWithoutRehearing`, `urgentDecisionInAbsenceAuthorized` and `postDecisionHearingOpportunityTimely` record the prior-fact gate, urgent exception and 15-day opportunity. The specific powers and facts are supplied as inputs. |
+| V-1.1, s. 330.2 | Partial | 252434 / 251796 | 20041217 / 20041217 | `authorityBearsAdministrationCost` models liability for the government’s annually determined costs incurred to administer the Act. Verify amounts and assessment evidence. |
+| V-1.1, s. 330.9 | Partial | 252441 / 251803 | 20180713 / 20180713 | `recognizedOrganizationCost` computes the minimum contribution plus actual costs above the minimum. Eligibility, the tariff basis and certification remain open. |
+| V-1.1, s. 330.10 | Partial | 252442 / 251804 | 20240601 / 20240601 | `namedFundBearsCost` links each named legal person to its underlying statutory sections and qualifying cost actors. Annual actual-cost calculation and certificate effect remain open. |
+| V-1.1, s. 331 | Partial | 252443 / 251805 | 20170111 / 20180713 | `authoritySection331RegulationApproved` and `governmentMayActUnder331` capture enumerated live subjects, government approval and government intervention. Repealed items 2–5, 7 and 8 are excluded. Existing regulations require separate coverage. |
+| V-1.1, s. 331.1 | Partial | 252444 / 251806 | 20240509 / 20240509 | `section331_1RegulatoryHeadNumber` maps the initial regulatory heads through item 6.2, including document, filing and prospectus topics. The remaining heads, enabling conditions and their regulatory instruments remain open. |
+| V-1.1, s. 331.2 | Partial | 252488 / 251850 | 20061214 / 20061214 | `draftUnder331_1MayAdvance`, `regulationUnder331_1EffectiveDate` and `ministerMayMakeRegulationUnder331_1` capture the 30-day window, special notice, commencement and ministerial intervention. Verify ministerial approval, both publication duties and the disapplied Regulations Act provisions. |
+| V-1.1, s. 332 | Partial | 252445 / 251807 | 20190613 / 20190613 | `governmentHeadUnder332` distinguishes additional investment forms from remunerated business. Repealed item 3 remains a historical source gap. |
+| V-1.1, s. 333 | Partial | 252446 / 251808 | 20041217 / 20041217 | `mayPrescribeClassRules` captures authority to regulate classes of persons, securities and transactions. Particular classes and applicable regulatory grants remain open. |
+| V-1.1, s. 334 | Partial | 252447 / 251809 | 20041217 / 20041217 | `mayConferDiscretionOnAuthority` represents the power to confer discretion through a regulation under the Act. The scope of the individual discretion remains open. |
+| V-1.1, s. 335 | Partial | 252448 / 251810 | 20041217 / 20041217 | `bulletinPublicationRequired` covers draft and enacted regulations under s. 331. Verify the actual Bulletin record. |
+| V-1.1, s. 337 | Partial | 252450 / 251812 | 19990401 / 19990401 | `priorDecisionPreserved` and `priorOffenceProceedingUsesFormerAct` distinguish preservation of permissions, registrations and decisions from continuing or bringing former-law proceedings. Verify the historical instruments. |
+| V-1.1, s. 338 | Partial | 252451 / 251813 | 20111130 / 20111130 | `historicalPublicDistributionDeemed` captures the two statutory event and date windows. Evidence of the prospectus authorization or circular and the link to s. 68 remain open. |
+| V-1.1, s. 338.1 | Partial | 252452 / 251814 | 20041217 / 20041217 | `authorityMayRegularizeDistribution` records the cutoff and the counterfactual receipt or exemption condition. Verify former formalities and the Authority’s findings. |
+| V-1.1, s. 348 | Partial | 252462 / 251824 | 20040201 / 20040201 | `responsibleMinister` identifies the Minister of Finance. Verify any historically applicable changes. |
+| V-1.1, s. 349 | Partial | 252463 / 251825 | 19990401 / 19990401 | `fundingSource` distinguishes prior appropriations, supplementary 1982–83 appropriations and later fiscal periods. Actual appropriations remain open. |

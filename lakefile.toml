@@ -1018,4 +1018,10 @@ roots = [
   "QuebecLaw.Securities.OffencesFinesAndCivilActionsExamples",
   "QuebecLaw.Securities.MisrepresentationAndCivilActionsExamples",
   "QuebecLaw.Securities.DisclosureDefencesAndDamagesExamples",
+  "QuebecLaw.Securities.HolderRemediesAndInvestigationsExamples",
+  "QuebecLaw.Securities.SecuritiesOrdersAndRemediesExamples",
+  "QuebecLaw.Securities.SanctionsRecoveryAndAuthorityExamples",
+  "QuebecLaw.Securities.AccessAndExtraProvincialDelegationExamples",
+  "QuebecLaw.Securities.RecognitionAndDecisionProcedureExamples",
+  "QuebecLaw.Securities.ReviewAndFinalRulesExamples",
 ]
