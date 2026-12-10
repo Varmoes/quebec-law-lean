@@ -1564,3 +1564,5 @@ import QuebecLaw.MunicipalWorks.Provisions001To008
 import QuebecLaw.MunicipalWorks.Schedules
 import QuebecLaw.MunicipalFranchises.Provisions001To005
 import QuebecLaw.MunicipalFranchises.Schedules
+import QuebecLaw.MunicipalOfficerDismissal.Provisions001To013
+import QuebecLaw.MunicipalOfficerDismissal.Schedules
