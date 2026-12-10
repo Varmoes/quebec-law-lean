@@ -19,4 +19,31 @@ example : commencementMonth 10 11 = 14 := rfl
 example : ¬ reimbursementMustBePaid True True True :=
   fun h => h.2.2 trivial
 
+example : nationalUnderUnderstanding True .quebec False True False True :=
+  ⟨trivial, trivial, Or.inr trivial⟩
+
+example : ¬ materialScopeExtensionApplies True True True True := fun h => h.2.2.2 trivial
+
+example : crossBorderGovernmentAssignmentLaw True True True True .austria .austria :=
+  ⟨trivial, trivial, trivial, trivial, rfl⟩
+
+example : ¬ thirdStatePeriodsTotalisable True True False True := fun h => h.2.2.1
+
+example : aggravationSupplementEqualsDifference True True 150 100 50 :=
+  ⟨trivial, trivial, by decide⟩
+
+example : ¬ personalInformationUsePermitted True True False True True False False False :=
+  fun h => h.2.2.1
+
+example : emergencyDeviceRetroactivelyAuthorized True True True True True :=
+  ⟨trivial, trivial, trivial, trivial, trivial⟩
+
+example : ¬ additionalExaminationMayBeRefused True True True False := fun h => h.2.2.2
+
+example : personalInformationDeletionRequired True True False False False True :=
+  ⟨trivial, Or.inl trivial⟩
+
+example : ¬ personalInformationDeletionRequired True False False False True True := by
+  simp [personalInformationDeletionRequired]
+
 end QuebecLaw.QuebecPensionPlan.AustriaSchedules

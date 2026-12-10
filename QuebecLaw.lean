@@ -2260,3 +2260,6 @@ import QuebecLaw.QuebecPensionPlan.IrelandSchedules
 import QuebecLaw.QuebecPensionPlan.PhilippinesSchedules
 import QuebecLaw.QuebecPensionPlan.GermanyAgreement
 import QuebecLaw.QuebecPensionPlan.GermanyProtocolArrangement
+import QuebecLaw.QuebecPensionPlan.SwitzerlandAgreement
+import QuebecLaw.QuebecPensionPlan.SwitzerlandProtocolArrangement
+import QuebecLaw.QuebecPensionPlan.FinlandSchedules

@@ -30,9 +30,9 @@ Paired XML source records. The linked coverage pages record the article-level re
 
 ## Article-level coverage
 
-| Partner | Indexed articles or paragraphs | Partial Lean models |
+| Partner | Indexed articles, paragraphs or clauses | Partial Lean models |
 | --- | ---: | ---: |
-| [Austria](austria-schedules.md) | 43 | 17 |
+| [Austria](austria-schedules.md) | 43 | 43 |
 | [Barbados](barbados-schedules.md) | 38 | 38 |
 | [Jamaica](jamaica-schedules.md) | 35 | 35 |
 | [Croatia](croatia-schedules.md) | 37 | 37 |
@@ -40,6 +40,8 @@ Paired XML source records. The linked coverage pages record the article-level re
 | [Ireland](ireland-schedules.md) | 35 | 35 |
 | [Philippines](philippines-schedules.md) | 36 | 36 |
 | Germany ([agreement](germany-agreement.md), [protocol and arrangement](germany-protocol-arrangement.md)) | 59 | 59 |
-| **Total** | **310** | **284** |
+| Switzerland ([agreement](switzerland-agreement.md), [protocol and arrangement](switzerland-protocol-arrangement.md)) | 53 | 53 |
+| [Finland protocols](finland-schedules.md) | 26 | 26 |
+| **Total** | **389** | **389** |
 
-The three Switzerland schedules still need article-level indexing and models. Finland’s implementing regulation refers to the schedule under S-2.1, r. 21. The contributions schedule points to Gazette tables which require separate retrieval.
+The Swiss protocol and arrangement account for 27 modeled clauses across 18 top-level points and articles. Finland’s protocols are sourced from the original bilingual Gazette publication of O.C. 991-98, referenced in O.C. 992-98. The current consolidation and treaty commencement remain open. The contributions schedule points to Gazette tables which require separate retrieval.
