@@ -12,6 +12,8 @@ The [statutory part index](structure.md) maps the 661 numbered entries to their 
 | --- | ---: | ---: | ---: | ---: | ---: |
 | [Historical pupil rights, educational services and teaching permits](positions-001-050.md) | 1–50 | 50 | 50 | 0 | 0 |
 | [Historical public school councils and principals](positions-051-100.md) | 51–100 | 50 | 50 | 0 | 0 |
-| **Reviewed total** | **1–100** | **100 / 661** | **100** | **0** | **0** |
+| [Historical school committees, board administration and elections](positions-101-150.md) | 101–150 | 50 | 50 | 0 | 0 |
+| [Act respecting public elementary and secondary education archive positions 151–200](positions-151-200.md) | 151–200 | 50 | 50 | 0 | 0 |
+| **Reviewed total** | **1–200** | **200 / 661** | **200** | **0** | **0** |
 
-Positions 101–661 are indexed and await provision review.
+Positions 201–661 are indexed and await provision review.
