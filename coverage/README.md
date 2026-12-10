@@ -1371,6 +1371,10 @@ The [M-9, r. 27.1 coverage register](medical-act/training-orders.md) records 3 c
 
 The [P-10, r. 23 coverage register](pharmacy-act/records-regulation.md) records 8 checked partial models.
 
-The project has **61,948** partial models in total.
+The [M-9, r. 3 coverage register](medical-act/perfusionist-authorization.md) records 5 checked partial models.
+
+The [M-9, r. 24.1 coverage register](medical-act/training-supervision.md) records 10 checked partial models.
+
+The project has **61,963** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
