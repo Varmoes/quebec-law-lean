@@ -669,8 +669,8 @@ The [Act to establish the Northern Plan Fund register](northern-plan-fund/README
 
 The [Act respecting the forestry fund register](historical-forestry-fund/README.md) accounts for all 10 numbered sections.
 
-The [original 2017 forestry standards](forest-standards-2017/README.md) have 167 checked partial section models and four checked partial schedule models.
+The [original 2017 forestry standards](forest-standards-2017/README.md) have 167 checked partial section models and nine checked partial schedule models.
 
-The project has **35,062** partial models in total.
+The project has **35,067** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

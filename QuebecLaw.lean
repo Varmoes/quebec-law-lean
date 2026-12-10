@@ -1783,3 +1783,6 @@ import QuebecLaw.ForestStandards2017.Provisions085To112
 import QuebecLaw.ForestStandards2017.Provisions113To140
 import QuebecLaw.ForestStandards2017.Provisions141To167
 import QuebecLaw.ForestStandards2017.PeakFlowSchedules
+import QuebecLaw.ForestStandards2017.RoundConduitSchedules
+import QuebecLaw.ForestStandards2017.OutletCulvertSchedule
+import QuebecLaw.ForestStandards2017.WoodenCulvertAndBridgeSchedules
