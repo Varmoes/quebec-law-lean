@@ -1188,3 +1188,26 @@ The [R-13 bilingual index](2026-12-08/r-13-articles.csv) records 128 numbered en
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-13 --chapter-only > /tmp/r-13-articles.csv
 cmp /tmp/r-13-articles.csv inventory/2026-12-08/r-13-articles.csv
 ```
+
+## Natural heritage, threatened species and historical water preservation
+
+The [C-61.01 bilingual index](2026-12-08/c-61.01-articles.csv) records 161 numbered entries. The [chapter wiki](../coverage/natural-heritage/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-61.01 --chapter-only > /tmp/c-61.01-articles.csv
+cmp /tmp/c-61.01-articles.csv inventory/2026-12-08/c-61.01-articles.csv
+```
+
+The [P-18.1 bilingual index](2026-12-08/p-18.1-articles.csv) records 6 numbered entries. The [chapter wiki](../coverage/water-resources-preservation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-18.1 --chapter-only > /tmp/p-18.1-articles.csv
+cmp /tmp/p-18.1-articles.csv inventory/2026-12-08/p-18.1-articles.csv
+```
+
+The [E-12.01 bilingual index](2026-12-08/e-12.01-articles.csv) records 71 numbered entries. The [chapter wiki](../coverage/threatened-species/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-12.01 --chapter-only > /tmp/e-12.01-articles.csv
+cmp /tmp/e-12.01-articles.csv inventory/2026-12-08/e-12.01-articles.csv
+```
