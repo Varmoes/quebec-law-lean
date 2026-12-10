@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Financial sector regulation](../financial-sector/README.md) · [Deposit institutions and deposit protection](../deposit-protection/README.md)
 
-The April 2, 2026 French and English XML archives of C-67.3 each contain 955 numbered entries and one repeal schedule. Positions in this register follow the XML order, including decimal insertions. The local chapter lists append a repeal label, while the chapter XML lacks a repeal marker and the October 15, 2026 status files report code J. The applicable versions and the discrepancy remain open. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-67.3)
+The April 2, 2026 French and English XML archives of C-67.3 each contain 955 numbered entries and one repeal schedule. Positions in this register follow the XML order, including decimal insertions. The [bilingual section inventory](../../inventory/2026-12-08/c-67.3-articles.csv) lists every numbered entry. The local chapter lists append a repeal label, while the chapter XML lacks a repeal marker and the October 15, 2026 status files report code J. The applicable versions and the discrepancy remain open. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-67.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-67.3)
 
 | Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
@@ -28,6 +28,10 @@ The April 2, 2026 French and English XML archives of C-67.3 each contain 955 num
 | [Investment limits and security funds](investment-limits-and-security-funds.md), positions 571–600 | 29 | 29 | 0 | 0 |
 | [Security fund governance](security-fund-governance.md), positions 601–630 | 30 | 30 | 0 | 0 |
 | [Security fund reporting and group by-laws](security-fund-reporting-and-group-by-laws.md), positions 631–660 | 13 | 13 | 0 | 0 |
+| [Desjardins Group governance and recovery](desjardins-group-governance-and-recovery.md), positions 661–690 | 30 | 30 | 0 | 0 |
+| [Group intervention and winding-up](group-intervention-and-winding-up.md), positions 691–720 | 30 | 30 | 0 | 0 |
+| [Winding-up and supervisory powers](winding-up-and-supervisory-powers.md), positions 721–750 | 30 | 30 | 0 | 0 |
+| [Authority orders and evidence](authority-orders-and-evidence.md), positions 751–780 | 18 | 18 | 0 | 0 |
 | [Desjardins transition and final provisions](desjardins-transition-and-final-provisions.md), positions 926–955 | 27 | 27 | 0 | 0 |
 | [Dispositions, positions 181–360](dispositions-181-360.md) | 4 | 0 | 4 | 0 |
 | [Dispositions, positions 361–540](dispositions-361-540.md) | 20 | 0 | 20 | 0 |
@@ -35,8 +39,8 @@ The April 2, 2026 French and English XML archives of C-67.3 each contain 955 num
 | [Dispositions, positions 721–840](dispositions-721-840.md) | 19 | 0 | 15 | 4 |
 | [Dispositions, positions 841–925](dispositions-841-925.md) | 66 | 0 | 0 | 66 |
 | [Dispositions, positions 926–955](dispositions-926-955.md) | 3 | 0 | 1 | 2 |
-| **Total** | **775 / 955** | **619** | **83** | **73** |
+| **Total** | **883 / 955** | **727** | **83** | **73** |
 
 Other dispositions include 67 integrated amendments, three inoperative provisions, two omissions and one conflicting bilingual notice. Section 472 is labelled repealed in French and replaced in English. The [Repeal Schedules](repeal-schedules.md) have a separate checked partial model.
 
-The remaining 180 numbered entries, applicability by date and independent legal review remain open. The [regulation inventory](regulations.md) tracks the four instruments listed by the AMF.
+The remaining 72 numbered entries, applicability by date and independent legal review remain open. The [regulation inventory](regulations.md) tracks the four instruments listed by the AMF.

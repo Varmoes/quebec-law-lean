@@ -380,3 +380,18 @@ cmp /tmp/t-16-articles.csv inventory/2026-12-08/t-16-articles.csv
 
 See the [Courts of Justice Act coverage wiki](../coverage/courts-of-justice/README.md)
 for modeled provisions, schedule metadata and remaining work.
+
+## Act respecting financial services cooperatives section inventory
+
+The [bilingual section index](2026-12-08/c-67.3-articles.csv) lists all 955
+numbered entries in XML order. Each row records publisher IDs, dates and links
+for both language editions. The chapter register tracks the unnumbered repeal
+schedule separately.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-67.3 > /tmp/c-67.3-articles.csv
+cmp /tmp/c-67.3-articles.csv inventory/2026-12-08/c-67.3-articles.csv
+```
+
+See the [financial services cooperatives coverage wiki](../coverage/financial-cooperatives/README.md)
+for modeled scope, archive dispositions and related regulations.
