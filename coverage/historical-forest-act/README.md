@@ -4,6 +4,16 @@
 
 The paired April 1, 2013 XML editions contain 563 numbered entries and two schedules. The publisher status lists and chapter notice record replacement by A-18.1 on April 1, 2013. [A-18.1 s. 371](../sustainable-forest-development/positions-346-411.md) preserves specified former provisions pending a regulatory replacement. Applicability and the prescribed replacement require separate verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/F-4.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/F-4.1)
 
-The entries are indexed. Lean modeling and legal review are pending.
+Independent legal review and verification of the applicable historical version remain open.
 
 The [schedule register](schedules.md) records two checked partial models.
+
+## Numbered entries
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Historical forest permits, protected areas and compliance](positions-001-070.md), positions 1–70 | 70 | 66 | 4 | 0 |
+| [Historical management units, agreements and plans](positions-071-140.md), positions 71–140 | 70 | 58 | 7 | 5 |
+| [Historical forest management agreements, dues and permits](positions-141-210.md), positions 141–210 | 70 | 57 | 13 | 0 |
+| [Historical forest permits, Cree–Québec governance and reserves](positions-211-280.md), positions 211–280 | 70 | 60 | 10 | 0 |
+| **Total** | **280 / 563** | **241** | **34** | **5** |
