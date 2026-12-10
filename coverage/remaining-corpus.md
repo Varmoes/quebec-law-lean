@@ -136,7 +136,7 @@
 | Former Act respecting off-highway vehicles | Partial Lean models | The [coverage wiki](historical-off-highway-vehicles/README.md) accounts for all 166 numbered sections. Applicable versions remain open. |
 | Act respecting off-highway vehicles | Partial Lean models | The [coverage wiki](off-highway-vehicles/README.md) accounts for all 152 numbered sections. Applicable versions remain open. |
 | Act respecting roads | Partial Lean models | The [coverage wiki](roads-act/README.md) accounts for all 83 numbered sections. Applicable versions remain open. |
-| Roads Act (historical) | Indexed | The [coverage wiki](historical-roads/README.md) links the bilingual inventory of 119 numbered entries. Modeling and applicability remain open. |
+| Roads Act (historical) | Partial Lean models | The [coverage wiki](historical-roads/README.md) accounts for all 119 numbered sections. Applicable versions remain open. |
 | Colonization Roads Act | Partial Lean models | The [coverage wiki](colonization-roads/README.md) accounts for all 17 numbered sections. Applicable versions remain open. |
 | Roadside Advertising Act | Partial Lean models | The [coverage wiki](roadside-advertising/README.md) accounts for all 39 numbered sections. Applicable versions remain open. |
 | Expropriation Act | Indexed | The [coverage wiki](historical-expropriation/README.md) links the bilingual inventory of 145 numbered entries. Modeling and applicability remain open. |
