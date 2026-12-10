@@ -136,6 +136,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs](environment-ministry/README.md)
 - [Act respecting certain measures enabling the enforcement of environmental and dam safety legislation](environmental-enforcement/README.md)
 - [Act respecting the environmental performance of buildings](buildings-environmental-performance/README.md)
+- [Act to affirm the collective nature of water resources and to promote better governance of water and associated environments](water-governance/README.md)
+- [Dam Safety Act](dam-safety/README.md)
+- [Watercourses Act](watercourses/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -292,7 +295,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère du Développement durable, de l’Environnement et des Parcs | 171 | 12 | 65 |
 | Act respecting certain measures enabling the enforcement of environmental and dam safety legislation | 98 | 0 | 98 |
 | Act respecting the environmental performance of buildings | 32 | 0 | 0 |
-| **Total** | **37,297** | **5,060** | **27,963** |
+| Act to affirm the collective nature of water resources and to promote better governance of water and associated environments | 64 | 0 | 0 |
+| Dam Safety Act | 72 | 0 | 0 |
+| Watercourses Act | 128 | 0 | 0 |
+| **Total** | **37,561** | **5,060** | **27,963** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

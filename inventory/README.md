@@ -1165,3 +1165,26 @@ The [P-9.02 bilingual index](2026-12-08/p-9.02-articles.csv) records 32 numbered
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-9.02 --chapter-only > /tmp/p-9.02-articles.csv
 cmp /tmp/p-9.02-articles.csv inventory/2026-12-08/p-9.02-articles.csv
 ```
+
+## Water governance, dam safety and watercourses
+
+The [C-6.2 bilingual index](2026-12-08/c-6.2-articles.csv) records 64 numbered entries. The [chapter wiki](../coverage/water-governance/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-6.2 --chapter-only > /tmp/c-6.2-articles.csv
+cmp /tmp/c-6.2-articles.csv inventory/2026-12-08/c-6.2-articles.csv
+```
+
+The [S-3.1.01 bilingual index](2026-12-08/s-3.1.01-articles.csv) records 72 numbered entries. The [chapter wiki](../coverage/dam-safety/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-3.1.01 --chapter-only > /tmp/s-3.1.01-articles.csv
+cmp /tmp/s-3.1.01-articles.csv inventory/2026-12-08/s-3.1.01-articles.csv
+```
+
+The [R-13 bilingual index](2026-12-08/r-13-articles.csv) records 128 numbered entries. The [chapter wiki](../coverage/watercourses/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-13 --chapter-only > /tmp/r-13-articles.csv
+cmp /tmp/r-13-articles.csv inventory/2026-12-08/r-13-articles.csv
+```
