@@ -388,7 +388,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act ending exploration for petroleum and underground reservoirs and production of petroleum and brine | 78 | 0 | 78 |
 | Petroleum Products Act | 118 | 76 | 42 |
 | Petroleum Products Trade Act | 45 | 2 | 42 |
-| Act respecting the Régie de l’énergie | 275 | 0 | 0 |
+| Act respecting the Régie de l’énergie | 275 | 29 | 209 |
 | Hydro-Québec Act | 174 | 0 | 0 |
 | Act respecting a financial assistance program to limit the impact of Hydro-Québec electric power distribution rate increases on the domestic clientele and establishing the Fonds d’aide à la clientèle domestique d’Hydro-Québec | 6 | 0 | 0 |
 | Act respecting the exportation of electric power | 12 | 0 | 0 |
@@ -402,7 +402,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the conservation of energy in buildings | 28 | 0 | 0 |
 | Act respecting the Ministère de l’Économie, de l’Innovation et de l’Énergie | 82 | 0 | 0 |
 | Master Electricians Act | 70 | 0 | 0 |
-| **Total** | **42,390** | **5,701** | **30,783** |
+| **Total** | **42,390** | **5,730** | **30,992** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -826,6 +826,10 @@ The [Petroleum Products Act register](petroleum-products/README.md) accounts for
 
 The [low-carbon fuel content regulation register](petroleum-products/low-carbon-content-regulation.md) records 15 checked partial section models.
 
-The project has **37,143** partial models in total.
+The [Régie de l’énergie Act schedule register](energy-board/schedules.md) records two checked partial models.
+
+The [Act respecting the Régie de l’énergie register](energy-board/README.md) accounts for all 275 numbered sections.
+
+The project has **37,354** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

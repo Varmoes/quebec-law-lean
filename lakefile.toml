@@ -1844,4 +1844,11 @@ roots = [
   "QuebecLaw.PetroleumLandRegulation.Provisions169To224Examples",
   "QuebecLaw.PetroleumLandRegulation.Provisions225To280Examples",
   "QuebecLaw.PetroleumLandRegulation.Provisions281To336Examples",
+  "QuebecLaw.EnergyBoard.Provisions001To046Examples",
+  "QuebecLaw.EnergyBoard.Provisions047To092Examples",
+  "QuebecLaw.EnergyBoard.Provisions093To138Examples",
+  "QuebecLaw.EnergyBoard.Provisions139To184Examples",
+  "QuebecLaw.EnergyBoard.Provisions185To230Examples",
+  "QuebecLaw.EnergyBoard.Provisions231To275Examples",
+  "QuebecLaw.EnergyBoard.SchedulesExamples",
 ]

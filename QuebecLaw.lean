@@ -1859,3 +1859,10 @@ import QuebecLaw.PetroleumLandRegulation.Provisions113To168
 import QuebecLaw.PetroleumLandRegulation.Provisions169To224
 import QuebecLaw.PetroleumLandRegulation.Provisions225To280
 import QuebecLaw.PetroleumLandRegulation.Provisions281To336
+import QuebecLaw.EnergyBoard.Provisions001To046
+import QuebecLaw.EnergyBoard.Provisions047To092
+import QuebecLaw.EnergyBoard.Provisions093To138
+import QuebecLaw.EnergyBoard.Provisions139To184
+import QuebecLaw.EnergyBoard.Provisions185To230
+import QuebecLaw.EnergyBoard.Provisions231To275
+import QuebecLaw.EnergyBoard.Schedules
