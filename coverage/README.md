@@ -281,10 +281,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Railway Act | 60 | 0 | 45 |
 | Public Administration Act | 274 | 15 | 110 |
 | Financial Administration Act | 206 | 0 | 0 |
-| Financial Administration Act (historical) | 160 | 0 | 0 |
+| Financial Administration Act (historical) | 160 | 53 | 0 |
 | Public Service Act | 205 | 0 | 0 |
 | Act respecting contracting by public bodies | 244 | 0 | 0 |
-| **Total** | **36,958** | **4,895** | **27,376** |
+| **Total** | **36,958** | **4,948** | **27,376** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -595,6 +595,8 @@ The [Railway Act register](railways/README.md) accounts for all 60 numbered sect
 The [Public Infrastructure Act register](public-infrastructure/README.md) accounts for all 179 numbered sections.
 
 The [Public Administration Act register](public-administration/README.md) accounts for all 274 numbered sections.
+
+The [Financial Administration Act (historical) register](historical-financial-administration/README.md) accounts for all 160 numbered sections.
 
 The project has **32,697** partial models in total.
 

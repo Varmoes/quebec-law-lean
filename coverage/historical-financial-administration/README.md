@@ -9,3 +9,9 @@ See also the [successor Financial Administration Act](../financial-administratio
 The regulation archive contains no entries filed under this chapter code.
 
 Both XML editions in this archive show disposition notices for every numbered entry. Earlier editions are needed to model the underlying numbered rules. The [repeal schedule](schedules.md) has a checked partial historical model.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Former financial administration provisions and dispositions](positions-001-080.md), positions 1–80 | 80 | 0 | 36 | 44 |
+| [Historical replacement and repeal markers](positions-081-160.md), positions 81–160 | 80 | 0 | 17 | 63 |
+| **Total** | **160 / 160** | **0** | **53** | **107** |
