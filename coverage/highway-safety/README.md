@@ -18,8 +18,13 @@ The September 30, 2026 bilingual XML snapshot contains 1,251 numbered entries an
 - [Licence suspension and registration restrictions](seizure-and-impoundment.md), positions 284–310. 23 checked partial models, three repeals and one provision marked not in force.
 - [Immediate suspension and vehicle seizure](impoundment-and-recovery.md), positions 311–337. 19 checked partial models, seven repeals and one provision marked not in force.
 - [Impoundment notice and custody](impoundment-notice-and-custody.md), positions 338–349. 12 checked partial models.
+- [Seizure review and release](seizure-review-and-release.md), positions 350–376. 25 checked partial models and two repeals.
+- [Vehicle lights, signals and braking](lights-and-signals.md), positions 404–430. 27 checked partial models.
+- [Vehicle safety equipment](vehicle-safety-equipment.md), positions 431–457. 26 checked partial models and one repeal.
+- [Vehicle standards](vehicle-standards.md), positions 458–484. 25 checked partial models, one repeal and one provision marked not in force.
+- [Traffic signs and work zones](traffic-signs-and-work-zones.md), positions 512–523. 12 checked partial models.
 - [Repeal schedules](repeal-schedules.md). One checked partial schedule model.
 
-The topic pages account for the first 349 numbered entries, including 278 checked partial models, 69 repeals and two provisions marked not in force. Prospective models for the two provisions require verified commencement and are outside the tally. Independent legal review remains open.
+The topic pages account for 469 numbered entries, including 393 checked partial models, 73 repeals and three provisions marked not in force. Prospective models for the three provisions require verified commencement and are outside the tally. Independent legal review remains open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-24.2) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-24.2)
