@@ -300,7 +300,7 @@
 | Historical public accountability (I-4.1) | Partial Lean models | The [coverage wiki](historical-public-accountability/README.md) accounts for all 10 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Public administration digital transformation (T-11.003) | Partial Lean models | The [coverage wiki](public-digital-transformation/README.md) accounts for all 13 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical Civil Service Act (F-3) | Partial Lean models | The [coverage wiki](historical-civil-service/README.md) accounts for all 79 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| Civil Service Act (F-3.1) | Numbered entries indexed | The [coverage wiki](civil-service-act-1978/README.md) indexes 152 numbered entries and links the schedules. |
+| Civil Service Act (F-3.1) | Partial Lean models | The [coverage wiki](civil-service-act-1978/README.md) accounts for all 152 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National coordination of public-sector bargaining (N-0.1) | Numbered entries indexed | The [coverage wiki](national-bargaining-coordination/README.md) indexes 151 numbered entries and links the schedules. |
 | Historical public-sector bargaining (R-8.2) | Numbered entries indexed | The [coverage wiki](historical-public-bargaining/README.md) indexes 102 numbered entries and links the schedules. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
