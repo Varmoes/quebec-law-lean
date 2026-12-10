@@ -1099,6 +1099,8 @@ The [Act respecting educational institutions at the university level register](u
 
 The [Act respecting the Université du Québec register](universite-du-quebec/README.md) accounts for all 76 numbered sections.
 
-The project has **40,358** partial models in total.
+The [college repeal schedule](general-and-vocational-colleges/schedules.md) and [education financial assistance repeal schedule](student-financial-assistance/schedules.md) each have a checked partial model. The [Québec residence regulation](general-and-vocational-colleges/c-29-r.1.md) and the [immovable alienation regulation](general-and-vocational-colleges/c-29-r.3.md) together have nine checked partial models.
+
+The project has **40,369** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

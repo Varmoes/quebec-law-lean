@@ -2003,4 +2003,7 @@ roots = [
   "QuebecLaw.UniversityLevelInstitutions.Provisions001To018Examples",
   "QuebecLaw.UniversiteDuQuebec.Provisions001To038Examples",
   "QuebecLaw.UniversiteDuQuebec.Provisions039To076Examples",
+  "QuebecLaw.GeneralAndVocationalColleges.RegulationsExamples",
+  "QuebecLaw.GeneralAndVocationalColleges.SchedulesExamples",
+  "QuebecLaw.StudentFinancialAssistance.SchedulesExamples",
 ]

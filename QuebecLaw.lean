@@ -2018,3 +2018,6 @@ import QuebecLaw.UniversiteDuQuebec.Schedules
 import QuebecLaw.UniversityLevelInstitutions.Provisions001To018
 import QuebecLaw.UniversiteDuQuebec.Provisions001To038
 import QuebecLaw.UniversiteDuQuebec.Provisions039To076
+import QuebecLaw.GeneralAndVocationalColleges.Regulations
+import QuebecLaw.GeneralAndVocationalColleges.Schedules
+import QuebecLaw.StudentFinancialAssistance.Schedules

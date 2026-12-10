@@ -2105,3 +2105,13 @@ The [A-13.3 bilingual index](2026-12-08/a-13.3-articles.csv) records 77 numbered
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-13.3 --chapter-only > /tmp/a-13.3-articles.csv
 cmp /tmp/a-13.3-articles.csv inventory/2026-12-08/a-13.3-articles.csv
 ```
+
+## College and education financial assistance regulations
+
+The bilingual indices for [C-29, r. 1](2026-12-08/c-29-r.1-articles.csv), [C-29, r. 3](2026-12-08/c-29-r.3-articles.csv), and [A-13.3, r. 1](2026-12-08/a-13.3-r.1-articles.csv) record 3, 9 and 123 numbered entries respectively.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument C-29,R.1 --regulation --chapter-only > /tmp/c-29-r.1-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument C-29,R.3 --regulation --chapter-only > /tmp/c-29-r.3-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --instrument A-13.3,R.1 --regulation --chapter-only > /tmp/a-13.3-r.1-articles.csv
+```
