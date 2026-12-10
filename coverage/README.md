@@ -570,6 +570,6 @@ The [Roadside Advertising Act register](roadside-advertising/README.md) accounts
 
 The [Roads Act (historical) register](historical-roads/README.md) accounts for all 119 numbered sections.
 
-The project has **32,115** partial models in total.
+The project has **32,118** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

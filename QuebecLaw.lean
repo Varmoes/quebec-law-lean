@@ -1678,3 +1678,4 @@ import QuebecLaw.HistoricalRoads.Provisions001To040
 import QuebecLaw.HistoricalRoads.Provisions041To080
 import QuebecLaw.HistoricalRoads.Provisions081To119
 import QuebecLaw.HistoricalRoads.Schedules
+import QuebecLaw.HistoricalExpropriation.Schedules
