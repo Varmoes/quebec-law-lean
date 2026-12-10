@@ -8,4 +8,7 @@ Both June 12, 2026 XML editions of C-11.5 contain 252 numbered entries and 4 sch
 | --- | ---: | ---: | ---: | ---: |
 | [Constitution, executive committee and ward councils](positions-001-050.md), positions 1–50 | 50 | 48 | 2 | 0 |
 | [Québec City ward councils, consultation and arts](positions-051-100.md), positions 51–100 | 50 | 32 | 18 | 0 |
-| **Total** | **100 / 252** | **80** | **20** | **0** |
+| [Planning, urban services and wastewater oversight](positions-101-150.md), positions 101–150 | 50 | 40 | 10 | 0 |
+| [Borough powers, finance and tax transitions](positions-151-200.md), positions 151–200 | 50 | 38 | 12 | 0 |
+| [Transition committee and first city administration](positions-201-252.md), positions 201–252 | 52 | 48 | 4 | 0 |
+| **Total** | **252 / 252** | **206** | **46** | **0** |

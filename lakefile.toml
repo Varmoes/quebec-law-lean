@@ -1517,4 +1517,7 @@ roots = [
   "QuebecLaw.MontrealCharter.SchedulesExamples",
   "QuebecLaw.QuebecCityCharter.Provisions001To050Examples",
   "QuebecLaw.QuebecCityCharter.Provisions051To100Examples",
+  "QuebecLaw.QuebecCityCharter.Provisions101To150Examples",
+  "QuebecLaw.QuebecCityCharter.Provisions151To200Examples",
+  "QuebecLaw.QuebecCityCharter.Provisions201To252Examples",
 ]

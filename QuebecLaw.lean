@@ -1532,3 +1532,6 @@ import QuebecLaw.MontrealCharter.Provisions301To349
 import QuebecLaw.MontrealCharter.Schedules
 import QuebecLaw.QuebecCityCharter.Provisions001To050
 import QuebecLaw.QuebecCityCharter.Provisions051To100
+import QuebecLaw.QuebecCityCharter.Provisions101To150
+import QuebecLaw.QuebecCityCharter.Provisions151To200
+import QuebecLaw.QuebecCityCharter.Provisions201To252
