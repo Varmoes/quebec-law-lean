@@ -156,7 +156,7 @@
 | Act to affirm the collective nature of water resources and to promote better governance of water and associated environments | Partial Lean models | The [coverage wiki](water-governance/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
 | Dam Safety Act | Partial Lean models | The [coverage wiki](dam-safety/README.md) accounts for all 72 numbered sections. Applicable versions remain open. |
 | Watercourses Act | Partial Lean models | The [coverage wiki](watercourses/README.md) accounts for all 128 numbered sections. Applicable versions remain open. |
-| Natural Heritage Conservation Act | Indexed | The [coverage wiki](natural-heritage/README.md) links the bilingual inventory of 161 numbered entries. Modeling and applicability remain open. |
+| Natural Heritage Conservation Act | Partial Lean models | The [coverage wiki](natural-heritage/README.md) accounts for all 161 numbered sections. Applicable versions remain open. |
 | Water Resources Preservation Act | Partial Lean models | The [coverage wiki](water-resources-preservation/README.md) accounts for all 6 numbered sections. Applicable versions remain open. |
 | Act respecting threatened or vulnerable species | Partial Lean models | The [coverage wiki](threatened-species/README.md) accounts for all 71 numbered sections. Applicable versions remain open. |
 | Act respecting the Conseil de la conservation et de l’environnement | Indexed | The [coverage wiki](historical-conservation-council/README.md) links the bilingual inventory of 29 numbered entries. Modeling and applicability remain open. |

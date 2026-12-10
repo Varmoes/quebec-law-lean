@@ -7,3 +7,10 @@ The paired June 11, 2026 XML editions of C-61.01 contain 161 numbered entries an
 The [schedule wiki](schedules.md) records the archived schedules and the checked predecessor repeal model.
 
 The [regulation wiki](regulations.md) records the 9 archived instruments filed under this chapter.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Natural heritage scope, designation and authorization](positions-001-054.md), positions 1–54 | 54 | 49 | 5 | 0 |
+| [Natural heritage designations, reserves and landscape protection](positions-055-108.md), positions 55–108 | 54 | 49 | 5 | 0 |
+| [Natural heritage orders, penalties and recovery](positions-109-161.md), positions 109–161 | 53 | 15 | 14 | 24 |
+| **Total** | **161 / 161** | **113** | **24** | **24** |

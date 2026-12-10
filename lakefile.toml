@@ -1735,4 +1735,7 @@ roots = [
   "QuebecLaw.ThreatenedSpecies.Provisions037To071Examples",
   "QuebecLaw.WaterResourcesPreservation.Provisions001To006Examples",
   "QuebecLaw.WaterResourcesPreservation.SchedulesExamples",
+  "QuebecLaw.NaturalHeritage.Provisions001To054Examples",
+  "QuebecLaw.NaturalHeritage.Provisions055To108Examples",
+  "QuebecLaw.NaturalHeritage.Provisions109To161Examples",
 ]
