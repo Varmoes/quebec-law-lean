@@ -2165,4 +2165,6 @@ roots = [
   "QuebecLaw.AssemblyEmployment.Provisions001To092Examples",
   "QuebecLaw.PublicInquiryCommissions.SchedulesExamples",
   "QuebecLaw.PublicInquiryCommissions.Provisions001To020Examples",
+  "QuebecLaw.HistoricalLegislature.Provisions052To102Examples",
+  "QuebecLaw.HistoricalLegislature.Provisions103To153Examples",
 ]
