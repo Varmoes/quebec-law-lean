@@ -1452,3 +1452,4 @@ import QuebecLaw.MunicipalCode.Provisions1396To1440
 import QuebecLaw.MunicipalCode.Provisions1441To1485
 import QuebecLaw.MunicipalCode.Provisions1486To1530
 import QuebecLaw.MunicipalCode.Provisions1531To1575
+import QuebecLaw.MunicipalElections.Schedules

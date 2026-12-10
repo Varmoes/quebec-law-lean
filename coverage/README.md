@@ -340,6 +340,8 @@ The [Municipal Code of Québec register](municipal-code/README.md) accounts for 
 
 The Municipal Code has an additional commencement-guarded model for deferred article 178.1. [Article coverage](municipal-code/positions-226-270.md)
 
-The project has **26,089** partial models in total.
+The [municipal elections schedule register](municipal-elections/schedules.md) has three checked partial schedule models.
+
+The project has **26,092** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1437,4 +1437,5 @@ roots = [
   "QuebecLaw.MunicipalCode.Provisions1441To1485Examples",
   "QuebecLaw.MunicipalCode.Provisions1486To1530Examples",
   "QuebecLaw.MunicipalCode.Provisions1531To1575Examples",
+  "QuebecLaw.MunicipalElections.SchedulesExamples",
 ]
