@@ -235,6 +235,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Ministère des Régions](historical-regions-ministry/README.md)
 - [Act to ensure the occupancy and vitality of territories](territorial-vitality/README.md)
 - [Act respecting the Ministère de la Métropole](historical-greater-montreal-ministry/README.md)
+- [Act respecting the Ministère du Développement économique, de l’Innovation et de l’Exportation](historical-economic-development-ministry/README.md)
+- [Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie](higher-education-ministry/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -489,7 +491,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère des Régions | 76 | 0 | 63 |
 | Act to ensure the occupancy and vitality of territories | 26 | 1 | 21 |
 | Act respecting the Ministère de la Métropole | 31 | 0 | 20 |
-| **Total** | **45,078** | **6,318** | **33,373** |
+| Act respecting the Ministère du Développement économique, de l’Innovation et de l’Exportation | 200 | 0 | 0 |
+| Act respecting the Ministère de l’Enseignement supérieur, de la Recherche, de la Science et de la Technologie | 221 | 0 | 0 |
+| **Total** | **45,499** | **6,318** | **33,373** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

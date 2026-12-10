@@ -2043,3 +2043,19 @@ The [M-19.1.1 bilingual index](2026-12-08/m-19.1.1-articles.csv) records 31 numb
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-19.1.1 --chapter-only > /tmp/m-19.1.1-articles.csv
 cmp /tmp/m-19.1.1-articles.csv inventory/2026-12-08/m-19.1.1-articles.csv
 ```
+
+## Economic development and higher education ministry statutes
+
+The [M-30.01 bilingual index](2026-12-08/m-30.01-articles.csv) records 200 numbered entries. The [chapter wiki](../coverage/historical-economic-development-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-30.01 --chapter-only > /tmp/m-30.01-articles.csv
+cmp /tmp/m-30.01-articles.csv inventory/2026-12-08/m-30.01-articles.csv
+```
+
+The [M-15.1.0.1 bilingual index](2026-12-08/m-15.1.0.1-articles.csv) records 221 numbered entries. The [chapter wiki](../coverage/higher-education-ministry/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-15.1.0.1 --chapter-only > /tmp/m-15.1.0.1-articles.csv
+cmp /tmp/m-15.1.0.1-articles.csv inventory/2026-12-08/m-15.1.0.1-articles.csv
+```
