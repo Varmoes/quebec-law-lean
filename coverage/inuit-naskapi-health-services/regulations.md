@@ -2,7 +2,7 @@
 
 [Chapter coverage](README.md) · [Provincial inventory](../../inventory/README.md)
 
-All eight catalogue entries under S-4.2 have paired regulation XML in the December 8, 2026 export. Dates and entry counts below describe those files, including editorial entries. The catalogue annotations and the XML commencement metadata can refer to different scopes or dates. The catalogue marks r. 16.1 as replaced, while its archived XML root has `in-force="true"` in both languages. Applicable versions and provision-level modeling remain open.
+All eight catalogue entries under S-4.2 have paired regulation XML in the December 8, 2026 export. Dates and entry counts below describe those files, including editorial entries. The catalogue annotations and the XML commencement metadata can refer to different scopes or dates. The catalogue marks r. 16.1 as replaced, while its archived XML root has `in-force="true"` in both languages. Applicable versions remain open. The table links any regulation with provision-level coverage.
 
 | Instrument | Catalogue title and annotation | XML date FR and EN | Numbered entries | Schedules |
 | --- | --- | --- | ---: | ---: |
@@ -13,4 +13,4 @@ All eight catalogue entries under S-4.2 have paired regulation XML in the Decemb
 | S-4.2, r. 11 | Regulation respecting the election by the public of certain members of the board of directors of a public institution repealed | 2015-10-21 | 36 | 10 |
 | S-4.2, r. 16.1 | Regulation respecting the terms governing the use of monitoring mechanisms by a user sheltered in a facility maintained by an institution operating a residential and long-term care centre replaced | 2026-04-23 | 24 | 0 |
 | S-4.2, r. 18 | Regulation respecting the procedure to be observed for immovable construction projects of health and social services agencies and public and private institutions under agreement | 2012-09-01 | 6 | 0 |
-| S-4.2, r. 24 | Regulation respecting certain rates of compensation applicable to services provided by intermediate resources | 2026-01-01 | 5 | 0 |
+| [S-4.2, r. 24](intermediate-resource-compensation.md) | Regulation respecting certain rates of compensation applicable to services provided by intermediate resources | 2026-01-01 | 5 | 0 |

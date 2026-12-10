@@ -1319,6 +1319,8 @@ The [Santé Québec employment regulation](health-system-governance/employment-r
 
 The [Inuit and Naskapi health services schedules](inuit-naskapi-health-services/schedules.md) record three checked partial models.
 
-The project has **59,990** partial models in total.
+The [intermediate resource compensation register](inuit-naskapi-health-services/intermediate-resource-compensation.md) records four checked partial models.
+
+The project has **59,994** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
