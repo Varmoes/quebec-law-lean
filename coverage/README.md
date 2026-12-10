@@ -62,6 +62,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting land use planning and development](land-use-planning/README.md)
 - [Act respecting the preservation of agricultural land and agricultural activities](agricultural-land/README.md)
 - [Act respecting the acquisition of farm land by non-residents](farm-land-acquisition/README.md)
+- [Act respecting the Cree Nation Government](cree-nation-government/README.md)
 - [Act respecting Cree, Inuit and Naskapi Native persons](james-bay-beneficiaries/README.md)
 - [Act respecting the land regime in the James Bay and New Québec territories](james-bay-land-regime/README.md)
 - [Remaining corpus](remaining-corpus.md)
@@ -126,7 +127,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the acquisition of farm land by non-residents | 46 | 1 | 43 |
 | Act respecting the land regime in the James Bay and New Québec territories | 279 | 0 | 277 |
 | Act respecting Cree, Inuit and Naskapi Native persons | 67 | 4 | 61 |
-| **Total** | **22,154** | **2,315** | **17,863** |
+| Act respecting the Cree Nation Government | 145 | 0 | 0 |
+| **Total** | **22,299** | **2,315** | **17,863** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

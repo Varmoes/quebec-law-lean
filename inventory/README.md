@@ -531,3 +531,14 @@ cmp /tmp/a-33.1-articles.csv inventory/2026-12-08/a-33.1-articles.csv
 ```
 
 See the [beneficiary coverage wiki](../coverage/james-bay-beneficiaries/README.md) for modeled scope and the repeal schedule.
+
+## Cree Nation Government section inventory
+
+The [bilingual section index](2026-12-08/g-1.031-articles.csv) lists all 145 numbered
+entries in XML order with publisher IDs, dates and links. The [coverage wiki](../coverage/cree-nation-government/README.md)
+tracks the schedules and the A-6.1 predecessor notice.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument G-1.031 > /tmp/g-1.031-articles.csv
+cmp /tmp/g-1.031-articles.csv inventory/2026-12-08/g-1.031-articles.csv
+```
