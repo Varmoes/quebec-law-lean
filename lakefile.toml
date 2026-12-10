@@ -1596,4 +1596,6 @@ roots = [
   "QuebecLaw.MobiliteInfraQuebec.Provisions001To035Examples",
   "QuebecLaw.MobiliteInfraQuebec.Provisions036To070Examples",
   "QuebecLaw.MobiliteInfraQuebec.Provisions071To104Examples",
+  "QuebecLaw.MontrealTransportReorganization.Provisions001To047Examples",
+  "QuebecLaw.MontrealTransportReorganization.Provisions095To142Examples",
 ]
