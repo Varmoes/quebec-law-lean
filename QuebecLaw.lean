@@ -2077,3 +2077,4 @@ import QuebecLaw.NationalStudentOmbudsman.Provisions079To103
 import QuebecLaw.NationalStudentOmbudsman.Commencement2023
 import QuebecLaw.NationalStudentOmbudsman.Commencement2022
 import QuebecLaw.NationalStudentOmbudsman.RecruitmentAndSelectionRegulation
+import QuebecLaw.HistoricalPublicElementarySecondaryEducation.Schedules

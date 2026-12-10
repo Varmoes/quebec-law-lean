@@ -1145,6 +1145,8 @@ The [Ombudsman Act commencement register](national-student-ombudsman/commencemen
 
 The [regional student ombudsman recruitment and selection regulation](national-student-ombudsman/recruitment-and-selection-regulation.md) has 31 French-led partial models with corresponding English provisions and source discrepancies recorded.
 
-The project has **41,830** partial models in total.
+The [historical public elementary and secondary education repeal schedule](historical-public-elementary-secondary-education/schedules.md) has one checked partial model covering two consolidation clauses.
+
+The project has **41,831** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
