@@ -636,3 +636,12 @@ The [O-9 bilingual index](2026-12-08/o-9-articles.csv) lists all 484 numbered en
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument O-9 --chapter-only > /tmp/o-9-articles.csv
 cmp /tmp/o-9-articles.csv inventory/2026-12-08/o-9-articles.csv
 ```
+
+## Municipal Code of Québec section inventory
+
+The [C-27.1 bilingual index](2026-12-08/c-27.1-articles.csv) lists all 1,575 numbered entries with paired publisher IDs and dates. The [Municipal Code wiki](../coverage/municipal-code/README.md) tracks formalization and schedules.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-27.1 --chapter-only > /tmp/c-27.1-articles.csv
+cmp /tmp/c-27.1-articles.csv inventory/2026-12-08/c-27.1-articles.csv
+```
