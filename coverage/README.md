@@ -39,6 +39,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Code of Penal Procedure](penal-procedure/README.md)
 - [Director of Criminal and Penal Prosecutions](public-prosecutions/README.md)
 - [Legal aid and other legal services](legal-aid/README.md)
+- [Highway Safety Code](highway-safety/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -125,6 +126,8 @@ The former advocate tariff adds 77 checked historical partial models and records
 
 The former notarial regulation adds one checked numbered partial model and 46 checked partial models within its annex. Its other numbered entry is omitted. The annex is represented by its component models in the tally. [Historical notarial agreement](legal-aid/historical-notarial-agreement.md)
 
-The project has **12,203** partial models in total.
+The Highway Safety Code has one checked partial repeal schedule model.
+
+The project has **12,204** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

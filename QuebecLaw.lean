@@ -807,3 +807,4 @@ import QuebecLaw.LegalAid.HistoricalAdvocateExpensesAndDisputes
 import QuebecLaw.LegalAid.HistoricalNotarialAgreement
 import QuebecLaw.LegalAid.HistoricalNotarialTariff
 import QuebecLaw.LegalAid.HistoricalNotarialFeeSchedule
+import QuebecLaw.HighwaySafety.RepealSchedules
