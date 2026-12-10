@@ -1112,3 +1112,26 @@ The [A-6.001 bilingual index](2026-12-08/a-6.001-articles.csv) records 206 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-6.001 --chapter-only > /tmp/a-6.001-articles.csv
 cmp /tmp/a-6.001-articles.csv inventory/2026-12-08/a-6.001-articles.csv
 ```
+
+## Historical financial administration, public service and public contracting
+
+The [A-6 bilingual index](2026-12-08/a-6-articles.csv) records 160 numbered entries. The [chapter wiki](../coverage/historical-financial-administration/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-6 --chapter-only > /tmp/a-6-articles.csv
+cmp /tmp/a-6-articles.csv inventory/2026-12-08/a-6-articles.csv
+```
+
+The [F-3.1.1 bilingual index](2026-12-08/f-3.1.1-articles.csv) records 205 numbered entries. The [chapter wiki](../coverage/public-service/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-3.1.1 --chapter-only > /tmp/f-3.1.1-articles.csv
+cmp /tmp/f-3.1.1-articles.csv inventory/2026-12-08/f-3.1.1-articles.csv
+```
+
+The [C-65.1 bilingual index](2026-12-08/c-65.1-articles.csv) records 244 numbered entries. The [chapter wiki](../coverage/public-contracting/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-65.1 --chapter-only > /tmp/c-65.1-articles.csv
+cmp /tmp/c-65.1-articles.csv inventory/2026-12-08/c-65.1-articles.csv
+```

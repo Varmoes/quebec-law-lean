@@ -129,6 +129,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Railway Act](railways/README.md)
 - [Public Administration Act](public-administration/README.md)
 - [Financial Administration Act](financial-administration/README.md)
+- [Financial Administration Act (historical)](historical-financial-administration/README.md)
+- [Public Service Act](public-service/README.md)
+- [Act respecting contracting by public bodies](public-contracting/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -278,7 +281,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Railway Act | 60 | 0 | 45 |
 | Public Administration Act | 274 | 15 | 110 |
 | Financial Administration Act | 206 | 0 | 0 |
-| **Total** | **36,349** | **4,895** | **27,376** |
+| Financial Administration Act (historical) | 160 | 0 | 0 |
+| Public Service Act | 205 | 0 | 0 |
+| Act respecting contracting by public bodies | 244 | 0 | 0 |
+| **Total** | **36,958** | **4,895** | **27,376** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

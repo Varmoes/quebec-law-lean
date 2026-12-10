@@ -1,0 +1,7 @@
+# Act respecting contracting by public bodies
+
+[Coverage home](../README.md) · [Bilingual section inventory](../../inventory/2026-12-08/c-65.1-articles.csv)
+
+The paired October 2, 2026 XML editions of C-65.1 contain 244 numbered entries and three schedules. Both October 15, 2026 status lists show code J, while both December title catalogs append a repeal label. Applicable versions and the publisher metadata discrepancy require verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/C-65.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/C-65.1)
+
+The regulation archive includes `C-65.1,R.2`, `C-65.1,R.5`, `C-65.1,R.7.01`, `C-65.1,R.8.001`.
