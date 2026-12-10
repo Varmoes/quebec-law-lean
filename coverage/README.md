@@ -264,6 +264,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the land regime in the James Bay and New Québec territories](james-bay-land-regime/README.md)
 - [Québec Election Act](provincial-elections/README.md)
 - [Québec Referendum Act](referendum/README.md)
+- [Historical Québec Election Act (E-3.1)](historical-provincial-elections/README.md)
+- [Historical Québec Election Act (E-3.2)](election-act-1984/README.md)
+- [Historical Act respecting electoral lists](electoral-lists/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -523,7 +526,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting elections in certain municipalities | 191 | 7 | 181 |
 | Québec Election Act | 939 | 42 | 806 |
 | Québec Referendum Act | 54 | 15 | 34 |
-| **Total** | **50,615** | **6,999** | **37,526** |
+| Historical Québec Election Act (E-3.1) | 338 | 0 | 0 |
+| Historical Québec Election Act (E-3.2) | 570 | 0 | 0 |
+| Historical Act respecting electoral lists (L-4.1) | 461 | 0 | 0 |
+| **Total** | **51,984** | **6,999** | **37,526** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1178,6 +1184,8 @@ The [referendum register](referendum/README.md) accounts for 54 of 54 numbered e
 The [referendum schedules register](referendum/schedules.md) records one checked partial repeal schedule model.
 
 The [referendum Appendix 2 register](referendum/appendix-2.md) indexes 265 adaptation-table rows and records 168 checked partial models separately from the numbered Act entries.
+
+The [historical provincial elections register](historical-provincial-elections/README.md) indexes 338 numbered entries. The [successor E-3.2 inventory](election-act-1984/README.md) and [electoral lists inventory](electoral-lists/README.md) index another 1,031.
 
 The project has **44,789** partial models in total.
 
