@@ -386,6 +386,6 @@ The [Montréal Charter schedule register](montreal-charter/schedules.md) adds si
 
 The [Charter of Ville de Québec, national capital of Québec register](quebec-city-charter/README.md) accounts for 252 of 252 numbered sections. The [schedule wiki](quebec-city-charter/schedules.md) records four partial historical models and indexes all 222 numbered Schedule C entries.
 
-The project has **28,645** partial models in total.
+The project has **28,652** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
