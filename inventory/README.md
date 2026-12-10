@@ -627,3 +627,12 @@ The [C-19 bilingual index](2026-12-08/c-19-articles.csv) lists all 1,291 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-19 --chapter-only > /tmp/c-19-articles.csv
 cmp /tmp/c-19-articles.csv inventory/2026-12-08/c-19-articles.csv
 ```
+
+## Municipal territorial organization section inventory
+
+The [O-9 bilingual index](2026-12-08/o-9-articles.csv) lists all 484 numbered entries with paired publisher IDs and dates. The [municipal territorial organization wiki](../coverage/municipal-territory/README.md) tracks the chapter and its two schedules.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument O-9 --chapter-only > /tmp/o-9-articles.csv
+cmp /tmp/o-9-articles.csv inventory/2026-12-08/o-9-articles.csv
+```
