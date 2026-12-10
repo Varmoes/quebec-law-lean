@@ -2391,3 +2391,4 @@ import QuebecLaw.InuitNaskapiHealthServices.Provisions421To630
 import QuebecLaw.InuitNaskapiHealthServices.Provisions631To840
 import QuebecLaw.InuitNaskapiHealthServices.Provisions1061To1278
 import QuebecLaw.InuitNaskapiHealthServices.Provisions951To1060
+import QuebecLaw.InuitNaskapiHealthServices.TerritorialApplication
