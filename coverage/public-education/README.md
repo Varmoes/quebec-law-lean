@@ -22,6 +22,13 @@ The [schedule register](schedules.md) records the repeal of Schedule I and a che
 | [School taxes, enforcement and sale](positions-551-600.md) | 551–600 | 50 | 35 | 15 | 0 |
 | [Public education by-laws, public notices and Montréal school tax committee](positions-601-650.md) | 601–650 | 50 | 9 | 41 | 0 |
 | [Montréal school tax management committee](positions-651-700.md) | 651–700 | 50 | 21 | 29 | 0 |
-| **Reviewed total** | **1–700** | **700 / 1,126** | **533** | **158** | **9** |
+| [Government regulations and ministerial powers](positions-701-750.md) | 701–750 | 50 | 46 | 4 | 0 |
+| [Education Act archive positions 751–800](positions-751-800.md) | 751–800 | 50 | 30 | 20 | 0 |
+| [Public education inspections, corrective action and offences](positions-801-850.md) | 801–850 | 50 | 19 | 31 | 0 |
+| [Repealed school organization provisions](positions-851-900.md) | 851–900 | 50 | 0 | 50 | 0 |
+| [Education Act historical dispositions, positions 901–950](positions-901-950.md) | 901–950 | 50 | 0 | 29 | 21 |
+| [Education Act historical dispositions, positions 951–1,000](positions-951-1000.md) | 951–1000 | 50 | 0 | 0 | 50 |
+| [Education Act historical dispositions, positions 1,001–1,050](positions-1001-1050.md) | 1001–1050 | 50 | 0 | 0 | 50 |
+| **Reviewed total** | **1–1,050** | **1,050 / 1,126** | **628** | **292** | **130** |
 
-Other dispositions recorded in the reviewed range include 9 replaced. Positions 701–1,126 are indexed and await provision review.
+Other dispositions recorded in the reviewed range include 115 integrated amendments, 6 omissions, 9 replacements. Positions 1,051–1,126 are indexed and await provision review.
