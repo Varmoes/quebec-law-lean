@@ -245,6 +245,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting private education (former chapter E-9)](historical-private-education/README.md)
 - [Act respecting private education](private-education/README.md)
 - [Education Act](public-education/README.md)
+- [Act respecting the National Student Ombudsman](national-student-ombudsman/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -509,7 +510,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting private education (former chapter E-9) | 89 | 1 | 87 |
 | Act respecting private education | 243 | 5 | 216 |
 | Education Act | 1126 | 299 | 659 |
-| **Total** | **47,307** | **6,741** | **34,718** |
+| Act respecting the National Student Ombudsman | 103 | 0 | 0 |
+| **Total** | **47,410** | **6,741** | **34,718** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

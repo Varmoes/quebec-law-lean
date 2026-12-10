@@ -2157,3 +2157,12 @@ for regulation in 2.4 3 7 7.1 12; do
   cmp "/tmp/i-13.3-r.${regulation}-articles.csv" "inventory/2026-12-08/i-13.3-r.${regulation}-articles.csv"
 done
 ```
+
+## National Student Ombudsman
+
+The [P-32.01 bilingual index](2026-12-08/p-32.01-articles.csv) records 103 numbered entries. The [chapter wiki](../coverage/national-student-ombudsman/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-32.01 --chapter-only > /tmp/p-32.01-articles.csv
+cmp /tmp/p-32.01-articles.csv inventory/2026-12-08/p-32.01-articles.csv
+```
