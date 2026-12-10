@@ -1,0 +1,27 @@
+# Individual information requests
+
+This page covers archive positions 48–68 inclusive. Both LégisQuébec editions are dated September 22, 2024. Eighteen provisions have partial models in `QuebecLaw.PrivateSectorPrivacy.IndividualInformationRequests` and three have replacement markers. Neither archive shows a separate deferred commencement or nested repeal marker in this range.
+
+| Provision | Status | Modeled scope or archival disposition | Publisher dates FR / EN | XML IDs FR / EN | Remaining work |
+| --- | --- | --- | --- | --- | --- |
+| P-39.1, s. 24 | Replaced | Replaced by 2021, c. 25, s. 119, in both editions. | `20230922` / `20230922` | `102278` / `102147` (`se:24`) | Recover pre-replacement text for historical analysis. |
+| P-39.1, s. 25 | Replaced | Replaced by 2021, c. 25, s. 119, in both editions. | `20230922` / `20230922` | `102279` / `102148` (`se:25`) | Recover pre-replacement text for historical analysis. |
+| P-39.1, s. 26 | Replaced | Replaced by 2021, c. 25, s. 119, in both editions. | `20230922` / `20230922` | `102280` / `102149` (`se:26`) | Recover pre-replacement text for historical analysis. |
+| P-39.1, s. 27 | Partial | Access, transcripts, structured release and reasonable accommodation triggers. | `20240922` / `20240922` | `102281` / `102150` (`se:27`) | Model the recipient authorization branch and evaluate practical difficulties and accommodations. |
+| P-39.1, s. 28 | Partial | Rectification grounds supplemental to the Civil Code. | `20230922` / `20230922` | `102282` / `102151` (`se:28`) | Integrate article 40 and criteria for accuracy and lawful handling. |
+| P-39.1, s. 28.1 | Partial | Cessation, de-indexation and re-indexation branches. | `20230922` / `20230922` | `260644` / `260672` (`se:28_1`) | Evaluate each balancing factor and model adjusted procedure and written attestation. |
+| P-39.1, s. 29 | Partial | Obligation to communicate where and how to access information. | `20230922` / `20230922` | `102283` / `102152` (`se:29`) | Model remaining measures necessary to ensure Civil Code and statutory rights. |
+| P-39.1, s. 30 | Partial | Formal request eligibility and assistance identifying information. | `20230922` / `20230922` | `102284` / `102153` (`se:30`) | Verify identity and role particulars and integrate the service-related savings clause. |
+| P-39.1, s. 31 | Partial | Separate grounds for access to cause-of-death and genetic or family-disease information. | `19990401` / `19990401` | `102285` / `102154` (`se:31`) | Verify relationships, written refusal and necessity without modeling medical methods. |
+| P-39.1, s. 32 | Partial | Prompt written response, thirty-day deadline and deemed refusal. | `20230922` / `20230922` | `102286` / `102155` (`se:32`) | Resolve date computation, circumstances of promptness and the effect of defective responses. |
+| P-39.1, s. 33 | Partial | Reasonable fee for specified services and prior notice. | `20230922` / `20230922` | `102287` / `102156` (`se:33`) | Evaluate cost reasonableness and advance disclosure. |
+| P-39.1, s. 34 | Partial | Refusal reasons, provision, remedies, deadline and assistance. | `20230922` / `20230922` | `102288` / `102157` (`se:34`) | Evaluate substance and applicable remedies. |
+| P-39.1, s. 35 | Partial | Free selected correction output after approval. | `20230922` / `20230922` | `102289` / `102158` (`se:35`) | Integrate Civil Code art. 40 para. 2 and compose outputs for mixed changes. |
+| P-39.1, s. 36 | Partial | Retention through potential recourses after a request is not granted. | `19990401` / `19990401` | `102290` / `102159` (`se:36`) | Calculate period and partial refusals. |
+| P-39.1, s. 37 | Partial | Health-related refusal gates for health and other enterprises. | `20060614` / `20060614` | `102291` / `102160` (`se:37`) | Resolve professional qualifications, notice of permitted consultation and the English reference to physician versus French reference to chosen professional. |
+| P-39.1, s. 38 | Partial | Restriction on personal demands by persons under 14 and exception through attorney in judicial proceedings. | `19990401` / `19990401` | `102292` / `102161` (`se:38`) | Model parental authority and ordinary patient communications savings. |
+| P-39.1, s. 39 | Partial | Discretionary withholding on inquiry or proceedings grounds. | `20100303` / `20100303` | `102293` / `102162` (`se:39`) | Verify investigation type, qualifying service and interested parties. |
+| P-39.1, s. 40 | Partial | Required refusal where disclosure could seriously harm a third party, with consent and emergency exceptions. | `20230922` / `20230922` | `102294` / `102163` (`se:40`) | Determine consent, seriousness and emergency. |
+| P-39.1, s. 40.1 | Partial | Discretionary bereavement disclosure to spouses or close relatives. | `20230922` / `20230922` | `260645` / `260673` (`se:40_1`) | Verify relationship, written refusal and grieving benefit. |
+| P-39.1, s. 41 | Partial | Refusal for succession or benefit roles subject to bereavement and role-interest exceptions. | `20230922` / `20230922` | `102295` / `102164` (`se:41`) | Resolve both editions' wording. French uses interests and rights; English uses interests or rights. |
+| P-39.1, s. 41.1 | Partial | Chair and members assigned to the adjudicative division exercise its functions and powers. | `20060614` / `20060614` | `102374` / `102243` (`se:41_1`) | Verify assignments and any procedural overlays. |

@@ -6,9 +6,13 @@ The September 22, 2024 French and English XML snapshots of P-39.1 each contain 1
 
 | Topic | Numbered entries recorded | Partial models | Repeals |
 | --- | ---: | ---: | ---: |
+| [Scope and collection](scope-and-collection.md), positions 1–24 | 24 | 24 | 0 |
+| [Individual information requests](individual-information-requests.md), positions 48–68 | 21 | 18 | 0 |
+| [Disagreement and court review](disagreement-and-court-review.md), positions 69–100 | 32 | 30 | 1 |
+| [Information agents and oversight](information-agents-and-oversight.md), positions 101–127 | 27 | 24 | 3 |
 | [Final provisions](final-provisions.md), positions 158–179 | 22 | 6 | 0 |
-| **Total** | **22 / 179** | **6** | **0** |
+| **Total** | **126 / 179** | **102** | **4** |
 
-The 22 numbered entries include 12 integrated amendments and four omissions. The [repeal schedule](final-provisions.md) has one checked partial model.
+The 126 numbered entries include 4 replacements, 12 integrated amendments and four omissions. The [repeal schedule](final-provisions.md) has one checked partial model.
 
 The bilingual regulations archive contains no regulation chapters filed under P-39.1. Live subordinate instruments and amendments outside this archive remain to be reconciled. Independent legal review remains open.
