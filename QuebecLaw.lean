@@ -2264,3 +2264,6 @@ import QuebecLaw.QuebecPensionPlan.SwitzerlandAgreement
 import QuebecLaw.QuebecPensionPlan.SwitzerlandProtocolArrangement
 import QuebecLaw.QuebecPensionPlan.FinlandSchedules
 import QuebecLaw.QuebecPensionPlan.ContributionTables2009
+import QuebecLaw.PensionStatutes.Schedules
+import QuebecLaw.ChildcarePensions.Provisions001To010
+import QuebecLaw.TeacherPensionCoverage.Provisions001To036

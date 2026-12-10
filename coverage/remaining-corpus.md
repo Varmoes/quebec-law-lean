@@ -309,6 +309,12 @@
 | Pension Plan of Management Personnel (R-12.1) | Partial Lean models | The [coverage wiki](management-personnel-pension/README.md) accounts for 552 of 552 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Pension Plan of Certain Teachers (R-9.1) | Partial Lean models | The [coverage wiki](certain-teachers-pension/README.md) accounts for 165 of 165 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | Partial Lean models | The [coverage wiki](correctional-peace-officers-pension/README.md) accounts for 438 of 438 numbered entries and links the archived schedules. Applicable historical versions remain open. |
+| Childcare pensions (E-12.011) | Partial Lean models | The [coverage wiki](childcare-pensions/README.md) accounts for 10 of 10 numbered entries. Applicable historical versions remain open. |
+| Pension coverage for certain teachers (P-32.1) | Partial Lean models | The [coverage wiki](teacher-pension-coverage/README.md) accounts for 36 of 36 numbered entries. Applicable historical versions remain open. |
+| Historical municipal retirement plans (R-16) | Indexed | The [coverage wiki](historical-municipal-retirement/README.md) links all 65 paired numbered entries. |
+| Historical supplemental pension plans (R-17) | Indexed | The [coverage wiki](historical-supplemental-pensions/README.md) links all 97 paired numbered entries. |
+| Voluntary retirement savings plans (R-17.0.1) | Indexed | The [coverage wiki](voluntary-retirement-savings/README.md) links all 176 paired numbered entries. |
+| Supplemental Pension Plans Act (R-15.1) | Indexed | The [coverage wiki](supplemental-pensions/README.md) links all 687 paired numbered entries. |
 | Québec Pension Plan (R-9) | Partial Lean models | The [coverage wiki](quebec-pension-plan/README.md) accounts for 427 of 427 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Pension Plan of Elected Municipal Officers (R-9.3) | Partial Lean models | The [coverage wiki](elected-municipal-pension/README.md) accounts for 164 of 164 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Municipal defined benefit pension sustainability (S-2.1.1) | Partial Lean models | The [coverage wiki](municipal-pension-sustainability/README.md) accounts for 74 of 74 numbered entries and links the archived schedules. Applicable historical versions remain open. |

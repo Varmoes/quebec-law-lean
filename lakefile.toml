@@ -2249,4 +2249,7 @@ roots = [
   "QuebecLaw.QuebecPensionPlan.SwitzerlandProtocolArrangementExamples",
   "QuebecLaw.QuebecPensionPlan.FinlandSchedulesExamples",
   "QuebecLaw.QuebecPensionPlan.ContributionTables2009Examples",
+  "QuebecLaw.PensionStatutes.SchedulesExamples",
+  "QuebecLaw.ChildcarePensions.Provisions001To010Examples",
+  "QuebecLaw.TeacherPensionCoverage.Provisions001To036Examples",
 ]
