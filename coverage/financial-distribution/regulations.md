@@ -1,0 +1,16 @@
+# Financial products and services distribution regulations
+
+[Act index](README.md)
+
+The December 8, 2026 bilingual archive contains the six records below. The dates are XML edition fields. Catalog labels and dates require verification against the applicable texts and instruments bringing changes into force.
+
+| Citation | Subject | XML edition | Numbered entries | Schedules | Catalog status label |
+| --- | --- | --- | ---: | ---: | --- |
+| D-9.2, r. 7 | Issuance and renewal of representatives’ certificates | 2026-06-04 | 91 | 1 | Revoked |
+| D-9.2, r. 7.1 | Rules of ethics in the securities sector | 2012-09-01 | 21 | 0 | Revoked |
+| D-9.2, r. 11 | Minimum experience for independent representatives and partners in claims adjustment | 2012-09-01 | 3 | 0 | |
+| D-9.2, r. 12 | Compulsory professional development of the Chambre de l’assurance de dommages | 2014-02-19 | 17 | 0 | Replaced |
+| D-9.2, r. 16.1 | Alternative distribution methods | 2020-06-13 | 40 | 5 | |
+| D-9.2, r. 19 | Keeping and preservation of books and registers | 2023-12-02 | 19 | 0 | Revoked |
+
+[Archive and catalog sources](../../inventory/README.md#sources-and-remaining-inventory)

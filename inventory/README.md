@@ -434,3 +434,16 @@ cmp /tmp/c-67.2-articles.csv inventory/2026-12-08/c-67.2-articles.csv
 
 See the [cooperatives coverage wiki](../coverage/cooperatives/README.md) for
 modeled scope, the repeal schedule and the regulation inventory.
+
+## Distribution of financial products and services section inventory
+
+The [bilingual section index](2026-12-08/d-9.2-articles.csv) records all 689
+numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-9.2 > /tmp/d-9.2-articles.csv
+cmp /tmp/d-9.2-articles.csv inventory/2026-12-08/d-9.2-articles.csv
+```
+
+See the [financial distribution coverage wiki](../coverage/financial-distribution/README.md)
+for modeled scope and the regulation inventory.
