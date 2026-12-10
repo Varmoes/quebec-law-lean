@@ -502,8 +502,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère de l’Éducation, du Loisir et du Sport | 55 | 11 | 40 |
 | Act respecting the Université du Québec | 76 | 1 | 74 |
 | General and Vocational Colleges Act | 124 | 0 | 0 |
-| Act respecting financial assistance for education expenses | 77 | 0 | 0 |
-| **Total** | **45,849** | **6,425** | **33,571** |
+| Act respecting financial assistance for education expenses | 77 | 7 | 65 |
+| **Total** | **45,849** | **6,432** | **33,636** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1101,6 +1101,8 @@ The [Act respecting the Université du Québec register](universite-du-quebec/RE
 
 The [college repeal schedule](general-and-vocational-colleges/schedules.md) and [education financial assistance repeal schedule](student-financial-assistance/schedules.md) each have a checked partial model. The [Québec residence regulation](general-and-vocational-colleges/c-29-r.1.md) and the [immovable alienation regulation](general-and-vocational-colleges/c-29-r.3.md) together have nine checked partial models.
 
-The project has **40,369** partial models in total.
+The [Act respecting financial assistance for education expenses register](student-financial-assistance/README.md) accounts for all 77 numbered sections.
+
+The project has **40,434** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

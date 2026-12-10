@@ -2021,3 +2021,5 @@ import QuebecLaw.UniversiteDuQuebec.Provisions039To076
 import QuebecLaw.GeneralAndVocationalColleges.Regulations
 import QuebecLaw.GeneralAndVocationalColleges.Schedules
 import QuebecLaw.StudentFinancialAssistance.Schedules
+import QuebecLaw.StudentFinancialAssistance.Provisions001To039
+import QuebecLaw.StudentFinancialAssistance.Provisions040To077

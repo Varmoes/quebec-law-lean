@@ -7,3 +7,9 @@ The paired June 8, 2022 XML editions of A-13.3 contain 77 numbered entries and o
 The [education financial assistance regulation inventory](../../inventory/2026-12-08/a-13.3-r.1-articles.csv) records 123 numbered entries. Three schedules are present in the paired June 25, 2026 XML editions. The publisher's December catalog appends a revocation label, while neither XML shows an instrument-wide revocation notice. Date-specific status, all three schedule tables and provision-level modeling remain open.
 
 The [repeal schedule register](schedules.md) records a checked partial model.
+
+| Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
+| --- | ---: | ---: | ---: | ---: |
+| [Student financial assistance programs and eligibility](positions-001-039.md), positions 1–39 | 39 | 33 | 6 | 0 |
+| [Student financial assistance archive positions 040–077](positions-040-077.md), positions 40–77 | 38 | 32 | 1 | 5 |
+| **Total** | **77 / 77** | **65** | **7** | **5** |
