@@ -1944,4 +1944,7 @@ roots = [
   "QuebecLaw.HistoricalQuebecFlag.Provisions001To003Examples",
   "QuebecLaw.HistoricalStatutesConsolidation.Provisions001To037Examples",
   "QuebecLaw.HistoricalGovernmentAirService.SchedulesExamples",
+  "QuebecLaw.HistoricalGovernmentAirService.Provisions001To020Examples",
+  "QuebecLaw.HistoricalGovernmentAirService.Provisions021To040Examples",
+  "QuebecLaw.HistoricalGovernmentAirService.Provisions041To060Examples",
 ]

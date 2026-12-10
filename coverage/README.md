@@ -460,8 +460,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Compilation of Québec Laws and Regulations | 18 | 1 | 14 |
 | Act respecting the official flag | 3 | 0 | 2 |
 | Act respecting the consolidation of the statutes and regulations | 37 | 4 | 20 |
-| Act respecting the government air service fund | 60 | 0 | 0 |
-| **Total** | **44,277** | **6,263** | **32,749** |
+| Act respecting the government air service fund | 60 | 18 | 20 |
+| **Total** | **44,277** | **6,281** | **32,769** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1003,6 +1003,8 @@ The [Act respecting the consolidation of the statutes and regulations register](
 
 The [government air service fund repeal schedule](historical-government-air-service/schedules.md) has a checked partial model.
 
-The project has **39,503** partial models in total.
+The [Act respecting the government air service fund register](historical-government-air-service/README.md) accounts for all 60 numbered sections.
+
+The project has **39,523** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
