@@ -783,3 +783,8 @@ import QuebecLaw.PenalProcedure.SeizedProperty
 import QuebecLaw.PenalProcedure.StatementService
 import QuebecLaw.PenalProcedure.PreliminaryApplications
 import QuebecLaw.PenalProcedure.TrialAndJudgment
+import QuebecLaw.PenalProcedure.JudgmentAndSentence
+import QuebecLaw.PenalProcedure.RectificationAndReview
+import QuebecLaw.PenalProcedure.SuperiorCourtAppeal
+import QuebecLaw.PenalProcedure.FurtherAppealAndPayment
+import QuebecLaw.PenalProcedure.CollectionAndCompensatoryWork

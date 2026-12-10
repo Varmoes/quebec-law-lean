@@ -768,4 +768,9 @@ roots = [
   "QuebecLaw.PenalProcedure.StatementServiceExamples",
   "QuebecLaw.PenalProcedure.PreliminaryApplicationsExamples",
   "QuebecLaw.PenalProcedure.TrialAndJudgmentExamples",
+  "QuebecLaw.PenalProcedure.JudgmentAndSentenceExamples",
+  "QuebecLaw.PenalProcedure.RectificationAndReviewExamples",
+  "QuebecLaw.PenalProcedure.SuperiorCourtAppealExamples",
+  "QuebecLaw.PenalProcedure.FurtherAppealAndPaymentExamples",
+  "QuebecLaw.PenalProcedure.CollectionAndCompensatoryWorkExamples",
 ]

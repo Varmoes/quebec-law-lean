@@ -15,9 +15,14 @@ The December 2026 archive contains 496 numbered entries and two schedule entries
 - [Preliminary applications](preliminary-applications.md), positions 221–245. 24 checked partial models and one provision marked not in force.
 - [Trial and judgment](trial-and-judgment.md), positions 246–270. 25 checked partial models.
 - [Trial evidence, jurisdiction and fitness](trial-evidence-and-fitness.md), positions 271–285. 15 checked partial models.
+- [Judgment and sentence](judgment-and-sentence.md), positions 286–315. 28 checked partial models and two repeals.
+- [Rectification and review](rectification-and-review.md), positions 316–345. 30 checked partial models.
+- [Superior Court appeal](superior-court-appeal.md), positions 346–375. 30 checked partial models.
+- [Further appeal and payment](further-appeal-and-payment.md), positions 376–405. 30 checked partial models.
+- [Collection and compensatory work](collection-and-compensatory-work.md), positions 406–435. 30 checked partial models.
 - [Compensatory work and repeal schedules](schedules.md). Two checked partial schedule models.
 
-The Code pages account for 285 of 496 numbered entries, with 283 checked partial models, one repealed entry and one provision marked not in force. Article 184.1 has a guarded prospective model outside the tally.
+The Code pages account for 435 of 496 numbered entries, with 431 checked partial models, three repealed entries and one provision marked not in force. Article 184.1 has a guarded prospective model outside the tally.
 
 The [appeal initiation and briefs](penal-appeal-initiation.md) and [appeal applications and hearings](penal-appeal-hearings.md) pages account for all 82 numbered entries in C-25.1, r. 0.2. Each entry has a checked partial model. Section 82 omits part of the commencement language and preserves the replacement provision.
 
