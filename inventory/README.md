@@ -1082,3 +1082,33 @@ The [I-8.3 bilingual index](2026-12-08/i-8.3-articles.csv) records 179 numbered 
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-8.3 --chapter-only > /tmp/i-8.3-articles.csv
 cmp /tmp/i-8.3-articles.csv inventory/2026-12-08/i-8.3-articles.csv
 ```
+
+## Infrastructure maintenance, railways and public administration
+
+The [M-1.2 bilingual index](2026-12-08/m-1.2-articles.csv) records 9 numbered entries. The [chapter wiki](../coverage/historical-public-infrastructure/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-1.2 --chapter-only > /tmp/m-1.2-articles.csv
+cmp /tmp/m-1.2-articles.csv inventory/2026-12-08/m-1.2-articles.csv
+```
+
+The [C-14.1 bilingual index](2026-12-08/c-14.1-articles.csv) records 60 numbered entries. The [chapter wiki](../coverage/railways/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-14.1 --chapter-only > /tmp/c-14.1-articles.csv
+cmp /tmp/c-14.1-articles.csv inventory/2026-12-08/c-14.1-articles.csv
+```
+
+The [A-6.01 bilingual index](2026-12-08/a-6.01-articles.csv) records 274 numbered entries. The [chapter wiki](../coverage/public-administration/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-6.01 --chapter-only > /tmp/a-6.01-articles.csv
+cmp /tmp/a-6.01-articles.csv inventory/2026-12-08/a-6.01-articles.csv
+```
+
+The [A-6.001 bilingual index](2026-12-08/a-6.001-articles.csv) records 206 numbered entries. The [chapter wiki](../coverage/financial-administration/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-6.001 --chapter-only > /tmp/a-6.001-articles.csv
+cmp /tmp/a-6.001-articles.csv inventory/2026-12-08/a-6.001-articles.csv
+```

@@ -142,6 +142,10 @@
 | Expropriation Act | Partial Lean models | The [coverage wiki](historical-expropriation/README.md) accounts for all 145 numbered sections. Applicable versions remain open. |
 | Act respecting expropriation | Partial Lean models | The [coverage wiki](expropriation/README.md) accounts for all 249 numbered sections. Applicable versions remain open. |
 | Public Infrastructure Act | Indexed | The [coverage wiki](public-infrastructure/README.md) links the bilingual inventory of 179 numbered entries. Modeling and applicability remain open. |
+| Act to promote the maintenance and renewal of public infrastructures | Indexed | The [coverage wiki](historical-public-infrastructure/README.md) links the bilingual inventory of 9 numbered entries. Modeling and applicability remain open. |
+| Railway Act | Indexed | The [coverage wiki](railways/README.md) links the bilingual inventory of 60 numbered entries. Modeling and applicability remain open. |
+| Public Administration Act | Indexed | The [coverage wiki](public-administration/README.md) links the bilingual inventory of 274 numbered entries. Modeling and applicability remain open. |
+| Financial Administration Act | Indexed | The [coverage wiki](financial-administration/README.md) links the bilingual inventory of 206 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
 | James Bay Region Development Act | Partial Lean models | The [regional development wiki](james-bay-development/README.md) accounts for 83 numbered sections and two schedules. Historical applicability remains open. |

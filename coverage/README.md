@@ -125,6 +125,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Expropriation Act](historical-expropriation/README.md)
 - [Act respecting expropriation](expropriation/README.md)
 - [Public Infrastructure Act](public-infrastructure/README.md)
+- [Act to promote the maintenance and renewal of public infrastructures](historical-public-infrastructure/README.md)
+- [Railway Act](railways/README.md)
+- [Public Administration Act](public-administration/README.md)
+- [Financial Administration Act](financial-administration/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -270,7 +274,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Expropriation Act | 145 | 39 | 87 |
 | Act respecting expropriation | 249 | 0 | 184 |
 | Public Infrastructure Act | 179 | 0 | 0 |
-| **Total** | **35,800** | **4,878** | **27,086** |
+| Act to promote the maintenance and renewal of public infrastructures | 9 | 0 | 0 |
+| Railway Act | 60 | 0 | 0 |
+| Public Administration Act | 274 | 0 | 0 |
+| Financial Administration Act | 206 | 0 | 0 |
+| **Total** | **36,349** | **4,878** | **27,086** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
