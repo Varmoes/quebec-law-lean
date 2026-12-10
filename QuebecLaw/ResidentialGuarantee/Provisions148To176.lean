@@ -32,9 +32,10 @@ def arbitratorFileTransmissionComplies (c : Context) (managerDecisionFile sentPa
 def administrativeSupportComplies (c : Context) (supportProvided respectsAutonomy respectsIndependence : Prop) : Prop :=
   c.applicableEditionVerified ∧ (supportProvided ∧ respectsAutonomy ∧ respectsIndependence)
 
-/-- Section 131. Publish full award online within thirty days. -/
-def arbitrationAwardPublicationTimely (c : Context) (integralTextOnArbitrationBodyWebsite : Prop) (daysElapsed : Nat) : Prop :=
-  c.applicableEditionVerified ∧ (integralTextOnArbitrationBodyWebsite ∧ daysElapsed ≤ 30)
+/-- Section 131. Publish the full award online within thirty days.
+The elapsed time is measured from the independently verified start date. -/
+def arbitrationAwardPublicationTimely (c : Context) (integralTextOnArbitrationBodyWebsite : Prop) (daysFromApplicableStart : Nat) : Prop :=
+  c.applicableEditionVerified ∧ (integralTextOnArbitrationBodyWebsite ∧ daysFromApplicableStart ≤ 30)
 
 /-- Section 132. Required guarantee text and six contract content categories. -/
 def guaranteeContractContentComplies (c : Context) (prescribedGuaranteeText partyDetails contractDetails buildingDescription managerDetails contractorNumbersAndLicenceStatement compulsoryNature : Prop) : Prop :=

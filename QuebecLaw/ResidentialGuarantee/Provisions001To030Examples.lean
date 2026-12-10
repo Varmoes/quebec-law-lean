@@ -7,6 +7,12 @@ example : ¬ qualifyingBuildingClass .condominiumMultifamily 5 := by
 
 example : ¬ earlyAcceptanceNoticeTimely True 3 := by simp [earlyAcceptanceNoticeTimely]
 
+example : commonPortionCompletionNoticeTimely True True True True := by
+  simp [commonPortionCompletionNoticeTimely]
+
+example : ¬ commonPortionCompletionNoticeTimely True True True False := by
+  simp [commonPortionCompletionNoticeTimely]
+
 example : nonApparentTimingMatchesText .section10English True False := by
   simp [nonApparentTimingMatchesText]
 

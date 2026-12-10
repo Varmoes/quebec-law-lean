@@ -6,14 +6,14 @@ Chapter positions 148–176 cover sections 124–144 with decimal entries in bot
 
 | Provision | Status and modeled scope | Publisher date FR / EN | XML ID FR / EN | Remaining work |
 | --- | --- | --- | --- | --- |
-| B-1.1, r. 8, s. 124 | Partial Lean model. Arbitrator determines applicable reasonable expert fees for a successful claimant outside membership disputes. | `20150101` / `20150101` | `44418` / `44239` | Joint reimbursement determination for beneficiary and fee amount. |
+| B-1.1, r. 8, s. 124 | Partial Lean model. Arbitrator determines applicable reasonable expert fees for a successful claimant outside membership disputes. | `20150101` / `20150101` | `44418` / `44239` | Beneficiary reimbursement where the beneficiary need not be plaintiff and fee amount remain open. French says “solidairement” and English says “jointly”. |
 | B-1.1, r. 8, s. 125 | Partial Lean model. Each interested party and manager bears own arbitration expenses. | `20120901` / `20120901` | `44419` / `44240` | Classification and allocation of particular expenses. |
 | B-1.1, r. 8, s. 126 | Partial Lean model. Two-year file retention from filing, or until final court decision when challenged. | `20120901` / `20120901` | `44420` / `44241` | Filing and finality evidence. |
 | B-1.1, r. 8, s. 127 | Partial Lean model. Eligible body must be devoted to dispute arbitration. | `20150101` / `20150101` | `44421` / `44242` | Other grant conditions. |
 | B-1.1, r. 8, s. 128 | Partial Lean model. Six additional qualifications for authorization by the Board. | `20120901` / `20120901` | `44422` / `44243` | Detailed content and region-specific presence of arbitrators. |
 | B-1.1, r. 8, s. 129 | Partial Lean model. Transmission of manager's decision file and supporting party documents to arbitrator. | `20120901` / `20120901` | `44423` / `44244` | Document evidence and completeness. |
 | B-1.1, r. 8, s. 130 | Partial Lean model. Support arbitrators' activities while preserving autonomy and independence. | `20120901` / `20120901` | `44424` / `44245` | Case-specific compliance. |
-| B-1.1, r. 8, s. 131 | Partial Lean model. Publish full award online within thirty days. | `20150101` / `20150101` | `44425` / `44246` | Date calculation and publication evidence. |
+| B-1.1, r. 8, s. 131 | Partial Lean model. Publish full award online within thirty days. | `20150101` / `20150101` | `44425` / `44246` | Determine the applicable start date and verify publication evidence. |
 | B-1.1, r. 8, s. 132 | Partial Lean model. Required guarantee text and six contract content categories. | `20120901` / `20120901` | `44426` / `44247` | Item-specific fields and applicable guarantee text. |
 | B-1.1, r. 8, s. 133 | Partial Lean model. Contract must disclose approval, decision number and date. | `20120901` / `20120901` | `44427` / `44248` | Document and decision verification. |
 | B-1.1, r. 8, s. 134 | Partial Lean model. Clear, legible typed or printed contract at least in duplicate. | `20120901` / `20120901` | `44428` / `44249` | Document evidence. |

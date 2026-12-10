@@ -65,10 +65,17 @@ def preAcceptanceRelocationCovered (edition qualifyingPreAcceptanceFailure
   edition ∧ qualifyingPreAcceptanceFailure ∧ unableToAcceptOnAgreedDate ∧
     (¬ partialPaymentsReimbursed ∨ enablesManagerCompletion)
 
-/-- Sections 10 and 27. Acceptance-day notice or up to day three before moving in. -/
+/-- Sections 10(1)–(2), 27(1)(a) and 27(2). Acceptance-day notice or up to day
+three before moving in. -/
 def earlyAcceptanceNoticeTimely (beneficiaryHasMovedIn : Prop) (daysAfterAcceptance : Nat) :
     Prop :=
   daysAfterAcceptance = 0 ∨ (¬ beneficiaryHasMovedIn ∧ daysAfterAcceptance ≤ 3)
+
+/-- Section 27(1)(b). The building professional gives written notice about
+completion work at acceptance of the common portions. -/
+def commonPortionCompletionNoticeTimely
+    (edition writtenNotice givenByBuildingProfessional atAcceptanceOfCommonPortions : Prop) : Prop :=
+  edition ∧ writtenNotice ∧ givenByBuildingProfessional ∧ atAcceptanceOfCommonPortions
 
 inductive NonApparentWording where
   | section10French | section10English | section27Both

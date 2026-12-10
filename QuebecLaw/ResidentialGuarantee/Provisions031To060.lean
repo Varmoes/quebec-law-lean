@@ -35,9 +35,9 @@ def section26InitialExpenseClaimTimely
 
 /-- B-1.1, r. 8, s. 34. -/
 def section27EscalationStageCompliant
-    (verifiedEditionApplicability : Prop) (unsatisfactoryOrNoContractorIntervention writtenEscalationToManager : Prop) (daysFromInitialNotice feeDollars : Nat) : Prop :=
+    (verifiedEditionApplicability : Prop) (unsatisfactoryOrNoContractorIntervention writtenEscalationToManager : Prop) (daysFromSendingInitialNotice feeDollars : Nat) : Prop :=
   verifiedEditionApplicability ∧ (unsatisfactoryOrNoContractorIntervention ∧
-    writtenEscalationToManager ∧ 15 ≤ daysFromInitialNotice ∧ feeDollars = 100)
+    writtenEscalationToManager ∧ 15 ≤ daysFromSendingInitialNotice ∧ feeDollars = 100)
 
 /-- B-1.1, r. 8, s. 35. -/
 def guaranteeArbitrationReferralTimely
