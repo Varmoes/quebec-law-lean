@@ -2433,3 +2433,4 @@ import QuebecLaw.PharmacyAct.ExternalAuthorizations
 import QuebecLaw.PharmacyAct.LaboratoryAuthorization
 import QuebecLaw.MedicalAct.PrescriptionStandards
 import QuebecLaw.MedicalAct.BoardOrganization
+import QuebecLaw.PharmacyAct.CodeOfEthics
