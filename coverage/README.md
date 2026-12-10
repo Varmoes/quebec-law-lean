@@ -296,6 +296,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Historical supplemental pension plans (R-17)](historical-supplemental-pensions/README.md)
 - [Voluntary retirement savings plans (R-17.0.1)](voluntary-retirement-savings/README.md)
 - [Supplemental Pension Plans Act (R-15.1)](supplemental-pensions/README.md)
+- [Tax Administration Act (A-6.002)](tax-administration/README.md)
+- [Taxation Act (I-3)](taxation-act/README.md)
+- [Act respecting the application of the Taxation Act (I-4)](taxation-application/README.md)
+- [Act respecting the Québec sales tax (T-0.1)](quebec-sales-tax/README.md)
 - [Québec Pension Plan (R-9)](quebec-pension-plan/README.md)
 - [Pension Plan of Elected Municipal Officers (R-9.3)](elected-municipal-pension/README.md)
 - [Municipal defined benefit pension sustainability (S-2.1.1)](municipal-pension-sustainability/README.md)
@@ -591,11 +595,15 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical supplemental pension plans (R-17) | 97 | 5 | 91 |
 | Voluntary retirement savings plans (R-17.0.1) | 176 | 2 | 163 |
 | Supplemental Pension Plans Act (R-15.1) | 687 | 82 | 566 |
+| Tax Administration Act (A-6.002) | 519 | 0 | 0 |
+| Taxation Act (I-3) | 8,778 | 0 | 0 |
+| Act respecting the application of the Taxation Act (I-4) | 134 | 0 | 0 |
+| Act respecting the Québec sales tax (T-0.1) | 2,080 | 0 | 0 |
 | Québec Pension Plan (R-9) | 427 | 88 | 320 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **57,507** | **7,598** | **42,385** |
+| **Total** | **69,018** | **7,598** | **42,385** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1293,6 +1301,8 @@ The [pension statute schedule register](pension-statutory-schedules.md) records 
 
 The [supplemental pension exemption regulation](supplemental-pensions/regulations.md) records 125 checked partial models.
 
-The project has **50,352** partial models in total.
+The [tax statute schedule register](tax-statutory-schedules.md) records four checked partial repeal schedule models.
+
+The project has **50,356** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

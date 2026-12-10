@@ -2281,3 +2281,4 @@ import QuebecLaw.SupplementalPensions.Provisions346To460
 import QuebecLaw.SupplementalPensions.Provisions461To575
 import QuebecLaw.SupplementalPensions.Provisions576To687
 import QuebecLaw.SupplementalPensions.Exemptions119To170
+import QuebecLaw.TaxAdministration.ConsolidationSchedules
