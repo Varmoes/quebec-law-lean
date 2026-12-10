@@ -893,4 +893,9 @@ roots = [
   "QuebecLaw.ConsumerProtection.CreditContractsExamples",
   "QuebecLaw.ConsumerProtection.CreditDisclosuresAndRemediesExamples",
   "QuebecLaw.ConsumerProtection.CreditInsuranceAndLoanTermsExamples",
+  "QuebecLaw.ConsumerProtection.OpenCreditExamples",
+  "QuebecLaw.ConsumerProtection.LongTermLeasesExamples",
+  "QuebecLaw.ConsumerProtection.LeaseRemediesAndAutomobilesExamples",
+  "QuebecLaw.ConsumerProtection.AutomobileRepairsAndServicesExamples",
+  "QuebecLaw.ConsumerProtection.ServiceCancellationAndRelatedSalesExamples",
 ]

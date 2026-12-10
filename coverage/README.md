@@ -82,8 +82,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting legal aid and the provision of certain other legal services | 166 | 12 | 153 |
 | Highway Safety Code | 1,251 | 166 | 1,058 |
 | Automobile Insurance Act | 348 | 55 | 278 |
-| Consumer Protection Act | 647 | 6 | 169 |
-| **Total** | **13,225** | **1,040** | **10,907** |
+| Consumer Protection Act | 647 | 6 | 289 |
+| **Total** | **13,225** | **1,040** | **11,027** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -141,6 +141,6 @@ The three archived automobile insurance regulations account for 110 numbered ent
 
 The Consumer Protection Act has one checked partial repeal schedule model and 15 repealed schedules.
 
-The project has **14,135** partial models in total.
+The project has **14,255** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

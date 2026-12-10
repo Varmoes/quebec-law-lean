@@ -11,8 +11,13 @@ The October 5, 2026 French and English XML snapshots each contain 647 numbered e
 - [Credit contracts](credit-contracts.md), positions 109–135. 26 checked partial models and one repeal.
 - [Credit disclosures and remedies](credit-disclosures-and-remedies.md), positions 136–162. 27 checked partial models.
 - [Credit insurance and loan terms](credit-insurance-and-loan-terms.md), positions 163–175. 11 checked partial models and two repeals.
+- [Open credit](open-credit.md), positions 176–202. 27 checked partial models.
+- [Long-term leases](long-term-leases.md), positions 230–256. 27 checked partial models.
+- [Lease remedies and automobiles](lease-remedies-and-automobiles.md), positions 257–283. 27 checked partial models.
+- [Repairs, prepaid cards, loyalty and timeshare](automobile-repairs-and-services.md), positions 284–310. 27 checked partial models.
+- [Service cancellation and related sales](service-cancellation-and-related-sales.md), positions 338–349. 12 checked partial models.
 - [Statutory schedules](schedules.md). Fifteen repealed schedules and one checked partial repeal schedule model.
 
-The topic pages account for the first 175 numbered entries, including 169 checked partial models and six repeals. Independent legal review and contract-specific applicability remain open.
+The topic pages account for 295 numbered entries, including 289 checked partial models and six repeals. Independent legal review and contract-specific applicability remain open.
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1)
