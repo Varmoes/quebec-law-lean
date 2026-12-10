@@ -20,4 +20,11 @@ example : wellRiskClassification True True True False .moderate := by
 example : ¬ wellRiskClassification False True True True .high := by
   simp [wellRiskClassification]
 
+example : annualInspectionWorksheetComplete True ⟨True, True, True, True, True, True, True⟩ := by
+  simp [annualInspectionWorksheetComplete]
+
+example : ¬ annualInspectionWorksheetComplete True
+    ⟨True, True, True, True, True, True, False⟩ := by
+  simp [annualInspectionWorksheetComplete]
+
 end QuebecLaw.NaturalGasStorageAndPipelines
