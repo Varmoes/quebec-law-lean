@@ -206,6 +206,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Engineers Act](engineers/README.md)
 - [Act respecting land survey](land-survey/README.md)
 - [Land Surveyors Act](land-surveyors/README.md)
+- [Act respecting workforce vocational training and qualification](workforce-qualifications/README.md)
+- [Act to promote workforce skills development and recognition](workforce-skills/README.md)
+- [Act respecting complementary social benefits plans in the construction industry](construction-complementary-benefits/README.md)
+- [Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada](interprovincial-trade-and-mobility/README.md)
+- [Act to promote housing construction](historical-housing-construction/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -432,7 +437,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Engineers Act | 38 | 8 | 29 |
 | Act respecting land survey | 22 | 0 | 21 |
 | Land Surveyors Act | 69 | 22 | 46 |
-| **Total** | **43,903** | **6,206** | **32,572** |
+| Act respecting workforce vocational training and qualification | 59 | 0 | 0 |
+| Act to promote workforce skills development and recognition | 91 | 0 | 0 |
+| Act respecting complementary social benefits plans in the construction industry | 6 | 0 | 0 |
+| Act to facilitate the trade of goods and the mobility of labour from the other provinces and the territories of Canada | 15 | 0 | 0 |
+| Act to promote housing construction | 30 | 0 | 0 |
+| **Total** | **44,104** | **6,206** | **32,572** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

@@ -1816,3 +1816,40 @@ The [A-23,R.17 archive index](2026-12-08/a-23-r.17-articles.csv) records 14 numb
 python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-23,R.17 --chapter-only > /tmp/a-23-r.17-articles.csv
 cmp /tmp/a-23-r.17-articles.csv inventory/2026-12-08/a-23-r.17-articles.csv
 ```
+
+## Workforce qualifications, benefits and labour mobility
+
+The [F-5 bilingual index](2026-12-08/f-5-articles.csv) records 59 numbered entries. The [chapter wiki](../coverage/workforce-qualifications/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-5 --chapter-only > /tmp/f-5-articles.csv
+cmp /tmp/f-5-articles.csv inventory/2026-12-08/f-5-articles.csv
+```
+
+The [D-8.3 bilingual index](2026-12-08/d-8.3-articles.csv) records 91 numbered entries. The [chapter wiki](../coverage/workforce-skills/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument D-8.3 --chapter-only > /tmp/d-8.3-articles.csv
+cmp /tmp/d-8.3-articles.csv inventory/2026-12-08/d-8.3-articles.csv
+```
+
+The [R-15 bilingual index](2026-12-08/r-15-articles.csv) records 6 numbered entries. The [chapter wiki](../coverage/construction-complementary-benefits/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-15 --chapter-only > /tmp/r-15-articles.csv
+cmp /tmp/r-15-articles.csv inventory/2026-12-08/r-15-articles.csv
+```
+
+The [C-30.1 bilingual index](2026-12-08/c-30.1-articles.csv) records 15 numbered entries. The [chapter wiki](../coverage/interprovincial-trade-and-mobility/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-30.1 --chapter-only > /tmp/c-30.1-articles.csv
+cmp /tmp/c-30.1-articles.csv inventory/2026-12-08/c-30.1-articles.csv
+```
+
+The [C-64.01 bilingual index](2026-12-08/c-64.01-articles.csv) records 30 numbered entries. The [chapter wiki](../coverage/historical-housing-construction/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-64.01 --chapter-only > /tmp/c-64.01-articles.csv
+cmp /tmp/c-64.01-articles.csv inventory/2026-12-08/c-64.01-articles.csv
+```
