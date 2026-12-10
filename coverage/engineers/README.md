@@ -10,3 +10,5 @@ The [professional repeal schedule register](../professional-archive/schedules.md
 | --- | ---: | ---: | ---: | ---: |
 | [Engineers Act, archive positions 1–38](positions-001-038.md), positions 1–38 | 38 | 29 | 8 | 1 |
 | **Total** | **38 / 38** | **29** | **8** | **1** |
+
+The [regulation archive register](regulations.md) records the publisher editions and available numbered text.

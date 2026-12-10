@@ -10,3 +10,5 @@ The [professional repeal schedule register](../professional-archive/schedules.md
 | --- | ---: | ---: | ---: | ---: |
 | [Land surveying qualifications, duties and records](positions-001-069.md), positions 1–69 | 69 | 46 | 22 | 1 |
 | **Total** | **69 / 69** | **46** | **22** | **1** |
+
+The [regulation archive register](regulations.md) records the publisher editions and available numbered text.

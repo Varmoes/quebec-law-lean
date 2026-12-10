@@ -1765,3 +1765,54 @@ The [A-23 bilingual index](2026-12-08/a-23-articles.csv) records 69 numbered ent
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-23 --chapter-only > /tmp/a-23-articles.csv
 cmp /tmp/a-23-articles.csv inventory/2026-12-08/a-23-articles.csv
 ```
+
+## Engineering and land survey regulations
+
+The [I-9,R.5 archive index](2026-12-08/i-9-r.5-articles.csv) records 19 numbered entries. The [regulation register](../coverage/engineers/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument I-9,R.5 --chapter-only > /tmp/i-9-r.5-articles.csv
+cmp /tmp/i-9-r.5-articles.csv inventory/2026-12-08/i-9-r.5-articles.csv
+```
+
+The [I-9,R.11 archive index](2026-12-08/i-9-r.11-articles.csv) records 32 numbered entries. The [regulation register](../coverage/engineers/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument I-9,R.11 --chapter-only > /tmp/i-9-r.11-articles.csv
+cmp /tmp/i-9-r.11-articles.csv inventory/2026-12-08/i-9-r.11-articles.csv
+```
+
+The [I-9,R.12.1 archive index](2026-12-08/i-9-r.12.1-articles.csv) records 4 numbered entries. The [regulation register](../coverage/engineers/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument I-9,R.12.1 --chapter-only --include-unpaired > /tmp/i-9-r.12.1-articles.csv
+cmp /tmp/i-9-r.12.1-articles.csv inventory/2026-12-08/i-9-r.12.1-articles.csv
+```
+
+The [A-23,R.2.1 archive index](2026-12-08/a-23-r.2.1-articles.csv) records 4 numbered entries. The [regulation register](../coverage/land-surveyors/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-23,R.2.1 --chapter-only > /tmp/a-23-r.2.1-articles.csv
+cmp /tmp/a-23-r.2.1-articles.csv inventory/2026-12-08/a-23-r.2.1-articles.csv
+```
+
+The [A-23,R.8 archive index](2026-12-08/a-23-r.8-articles.csv) records 19 numbered entries. The [regulation register](../coverage/land-surveyors/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-23,R.8 --chapter-only > /tmp/a-23-r.8-articles.csv
+cmp /tmp/a-23-r.8-articles.csv inventory/2026-12-08/a-23-r.8-articles.csv
+```
+
+The [A-23,R.14 archive index](2026-12-08/a-23-r.14-articles.csv) records 9 numbered entries. The [regulation register](../coverage/land-surveyors/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-23,R.14 --chapter-only > /tmp/a-23-r.14-articles.csv
+cmp /tmp/a-23-r.14-articles.csv inventory/2026-12-08/a-23-r.14-articles.csv
+```
+
+The [A-23,R.17 archive index](2026-12-08/a-23-r.17-articles.csv) records 14 numbered entries. The [regulation register](../coverage/land-surveyors/regulations.md) records the edition scope.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument A-23,R.17 --chapter-only > /tmp/a-23-r.17-articles.csv
+cmp /tmp/a-23-r.17-articles.csv inventory/2026-12-08/a-23-r.17-articles.csv
+```

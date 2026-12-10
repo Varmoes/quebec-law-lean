@@ -49,10 +49,11 @@ def articles(archive, instrument, language, include_unpaired=False, chapter_only
             )
             section_count += 1
 
-    if section_count != sum(included(section) for section in body.iter("Section")) or not result:
+    if section_count != sum(included(section) for section in body.iter("Section")):
         raise ValueError(f"Some articles were skipped in {member}")
+    if not result and not include_unpaired:
+        raise ValueError(f"No articles in {member}")
     return result
-
 
 
 def paired_articles(french, english):
@@ -86,6 +87,8 @@ def main():
             for language in LANGUAGES
         ]
 
+    if not french and not english:
+        raise ValueError("Neither edition contains numbered articles")
     if not args.include_unpaired and french.keys() != english.keys():
         raise ValueError("The French and English article codes differ")
 
