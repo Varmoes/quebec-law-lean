@@ -69,6 +69,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Land Transfer Duties Act](historical-land-transfer/README.md)
 - [Municipal Tax Exemption Act](municipal-tax-exemptions/README.md)
 - [Act respecting the exercise of certain municipal powers in certain urban agglomerations](municipal-agglomerations/README.md)
+- [Charter of Ville de Longueuil](longueuil-charter/README.md)
+- [Charter of Ville de Montréal, metropolis of Québec](montreal-charter/README.md)
 - [Act respecting municipal taxation](municipal-taxation/README.md)
 - [Act respecting elections and referendums in municipalities](municipal-elections/README.md)
 - [Municipal Code of Québec](municipal-code/README.md)
@@ -166,7 +168,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Land Transfer Duties Act | 59 | 1 | 57 |
 | Municipal Tax Exemption Act | 6 | 0 | 6 |
 | Act respecting the exercise of certain municipal powers in certain urban agglomerations | 314 | 9 | 289 |
-| **Total** | **29,951** | **4,265** | **22,802** |
+| Charter of Ville de Longueuil | 205 | 0 | 0 |
+| Charter of Ville de Montréal, metropolis of Québec | 349 | 0 | 0 |
+| **Total** | **30,505** | **4,265** | **22,802** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

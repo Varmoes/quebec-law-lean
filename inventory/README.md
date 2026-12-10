@@ -685,3 +685,14 @@ The [E-20.001 bilingual index](2026-12-08/e-20.001-articles.csv) lists 314 numbe
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-20.001 --chapter-only > /tmp/e-20.001-articles.csv
 cmp /tmp/e-20.001-articles.csv inventory/2026-12-08/e-20.001-articles.csv
 ```
+
+## Longueuil and Montréal charters
+
+The bilingual indexes preserve paired publisher IDs and dates for the [Longueuil charter](2026-12-08/c-11.3-articles.csv) (205 entries) and the [Montréal charter](2026-12-08/c-11.4-articles.csv) (349 entries). The [Longueuil wiki](../coverage/longueuil-charter/README.md) and [Montréal wiki](../coverage/montreal-charter/README.md) track section and schedule coverage.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.3 --chapter-only > /tmp/c-11.3-articles.csv
+cmp /tmp/c-11.3-articles.csv inventory/2026-12-08/c-11.3-articles.csv
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.4 --chapter-only > /tmp/c-11.4-articles.csv
+cmp /tmp/c-11.4-articles.csv inventory/2026-12-08/c-11.4-articles.csv
+```
