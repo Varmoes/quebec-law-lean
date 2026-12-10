@@ -1169,6 +1169,8 @@ The [provincial elections register](provincial-elections/README.md) indexes 939 
 
 The [provincial election regulation register](provincial-elections/regulations.md) indexes 34 numbered entries across three instruments and records five checked partial models.
 
-The project has **43,751** partial models in total.
+The [provincial election schedules](provincial-elections/schedules.md) have five checked partial models and one integrated amendment disposition.
+
+The project has **43,756** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
