@@ -8,3 +8,5 @@ The paired June 11, 2026 XML editions of R-2.2.0.0.2 contain 18 numbered entries
 | --- | ---: | ---: | ---: | ---: |
 | [Official compilation and consolidation of Québec legislation](positions-001-018.md), positions 1–18 | 18 | 14 | 1 | 3 |
 | **Total** | **18 / 18** | **14** | **1** | **3** |
+
+The [historical consolidation Act](../historical-statutes-consolidation/README.md) tracks predecessor chapter R-3. The repeal schedules under D-12.1 and R-18.1 cite R-3, s. 9 as their authority.

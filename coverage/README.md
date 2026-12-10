@@ -992,6 +992,8 @@ The [Act respecting the Compilation of Québec Laws and Regulations register](qu
 
 The [Act respecting the flag and emblems of Québec register](quebec-flag-and-emblems/README.md) accounts for all 16 numbered sections.
 
-The project has **39,478** partial models in total.
+The [historical official flag repeal schedule](historical-quebec-flag/schedules.md) and [historical consolidation repeal schedule](historical-statutes-consolidation/schedules.md) each have a checked partial model.
+
+The project has **39,480** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -10,3 +10,5 @@ This Act replaced the [Act respecting the floral emblem](../floral-emblem/README
 | --- | ---: | ---: | ---: | ---: |
 | [Flag and emblems of Québec, archive positions 1–16](positions-001-016.md), positions 1–16 | 16 | 13 | 0 | 3 |
 | **Total** | **16 / 16** | **13** | **0** | **3** |
+
+The [historical official flag Act](../historical-quebec-flag/README.md) tracks the predecessor chapter D-13. Section 14 of D-12.1 names three former D-13 orders. Their text and later status require verification from the original orders or the Gazette officielle du Québec.

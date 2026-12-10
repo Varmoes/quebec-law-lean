@@ -1954,3 +1954,5 @@ import QuebecLaw.RegulationsAct.Schedules
 import QuebecLaw.RegulationsAct.Provisions001To033
 import QuebecLaw.OfficialLegalCompilation.Provisions001To018
 import QuebecLaw.QuebecFlagAndEmblems.Provisions001To016
+import QuebecLaw.HistoricalQuebecFlag.Schedules
+import QuebecLaw.HistoricalStatutesConsolidation.Schedules
