@@ -21,6 +21,7 @@ The [statutory part index](structure.md) links the [40 embedded amendment sectio
 | [Historical Montréal school finance, regulations and oversight](positions-421-480.md) | 421–480 | 60 | 60 | 0 | 0 |
 | [Act respecting public elementary and secondary education archive positions 481–540](positions-481-540.md) | 481–540 | 60 | 60 | 0 | 0 |
 | [Historical school-board transition and consequential amendments](positions-541-600.md) | 541–600 | 60 | 24 | 2 | 34 |
-| **Reviewed total** | **1–600** | **600 / 661** | **564** | **2** | **34** |
+| [Historical education amendments and transitional provisions](positions-601-661.md) | 601–661 | 61 | 43 | 1 | 17 |
+| **Reviewed total** | **1–661** | **661 / 661** | **607** | **3** | **51** |
 
-Other dispositions in the reviewed range include 31 historical amendment instructions, 3 integrated amendments. Positions 601–661 are indexed and await provision review.
+Other dispositions in the reviewed range include 34 historical amendment instructions, 2 inoperative entries, 6 integrated amendments, 7 omissions, 2 repeals of destination text.
