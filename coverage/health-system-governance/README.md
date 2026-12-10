@@ -1,6 +1,6 @@
 # Act respecting the governance of the health and social services system (G-1.021)
 
-[Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/g-1.021-articles.csv) · [Schedules](schedules.md)
+[Coverage home](../README.md) · [Paired numbered inventory](../../inventory/2026-12-08/g-1.021-articles.csv) · [Schedules](schedules.md) · [Commencement markers](commencement.md)
 
 The paired French and English chapter XML editions carry a publisher date of October 1, 2026. Both status lists give code J and an update date of October 15, 2026. The paired inventory records 1,666 numbered entries in archive order, including inserted and editorial entries. Archive positions refer to the order in the CSV.
 
