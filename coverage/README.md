@@ -882,6 +882,8 @@ The [Act respecting electrical installations register](historical-electrical-ins
 
 The [Building Act repeal schedule register](building-act/schedules.md) records one checked partial model.
 
-The project has **37,935** partial models in total.
+The [residential guarantee schedule register](building-act/regulations.md) records one checked partial model.
+
+The project has **37,936** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

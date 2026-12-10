@@ -1668,3 +1668,17 @@ The [M-6 bilingual index](2026-12-08/m-6-articles.csv) records 26 numbered entri
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-6 --chapter-only > /tmp/m-6-articles.csv
 cmp /tmp/m-6-articles.csv inventory/2026-12-08/m-6-articles.csv
 ```
+
+The [B-1.1, r. 1 bilingual index](2026-12-08/b-1.1-r.1-articles.csv) records 26 numbered entries. The [regulation archive register](../coverage/building-act/regulations.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument B-1.1,R.1 --chapter-only > /tmp/b-1.1-r.1-articles.csv
+cmp /tmp/b-1.1-r.1-articles.csv inventory/2026-12-08/b-1.1-r.1-articles.csv
+```
+
+The [B-1.1, r. 8 bilingual index](2026-12-08/b-1.1-r.8-articles.csv) records 176 numbered entries. The [regulation archive register](../coverage/building-act/regulations.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument B-1.1,R.8 --chapter-only > /tmp/b-1.1-r.8-articles.csv
+cmp /tmp/b-1.1-r.8-articles.csv inventory/2026-12-08/b-1.1-r.8-articles.csv
+```

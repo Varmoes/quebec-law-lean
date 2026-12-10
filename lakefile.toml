@@ -1874,4 +1874,5 @@ roots = [
   "QuebecLaw.HistoricalApplianceEfficiency.Provisions001To022Examples",
   "QuebecLaw.HistoricalElectricalInstallations.Provisions001To056Examples",
   "QuebecLaw.BuildingAct.SchedulesExamples",
+  "QuebecLaw.BuildingAct.ResidentialGuaranteeScheduleExamples",
 ]
