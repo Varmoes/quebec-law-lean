@@ -184,6 +184,8 @@ The derivatives regulation register includes 59 checked partial models from the 
 
 The Deposit Institutions and Deposit Protection Act register accounts for all 360 numbered entries and includes a checked partial repeal schedule model. [Schedule coverage](deposit-protection/repeal-schedule.md)
 
-The project has **16,951** partial models in total.
+The deposit protection regulation register includes 96 checked partial models across the 2020 application regulation amendment and four original Gazette regulations. [Regulation coverage](deposit-protection/regulations.md)
+
+The project has **17,047** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

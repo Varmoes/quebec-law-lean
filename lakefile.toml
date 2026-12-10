@@ -1048,4 +1048,10 @@ roots = [
   "QuebecLaw.DepositProtection.CooperativeResolutionTransactionsExamples",
   "QuebecLaw.DepositProtection.ReportingAndEnforcementExamples",
   "QuebecLaw.DepositProtection.RulemakingAndPenaltyRecoveryExamples",
+  "QuebecLaw.DepositProtection.DepositProtection2020EarlyAmendmentsExamples",
+  "QuebecLaw.DepositProtection.ImplementationAmendments2020LaterClausesExamples",
+  "QuebecLaw.DepositProtection.ProtectedFinancialContractsOriginalExamples",
+  "QuebecLaw.DepositProtection.UnsecuredDebtsAndSharesExamples",
+  "QuebecLaw.DepositProtection.ResolutionIndemnityRegulationExamples",
+  "QuebecLaw.DepositProtection.OriginalSupervisoryInformationExamples",
 ]

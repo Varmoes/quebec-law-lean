@@ -22,4 +22,4 @@ Both June 4, 2025 XML editions of I-13.2.2 contain 360 numbered entries and one 
 
 The numbered register also records section 20’s conflicting French replacement and English repeal notices and one section that ceased to have effect. The [repeal schedule](repeal-schedule.md) has a checked partial model.
 
-No regulation chapter under I-13.2.2 appears in the local bilingual XML export. The [regulation inventory](regulations.md) records five AMF-listed regulations and their original Gazette source leads.
+No regulation chapter under I-13.2.2 appears in the local bilingual XML export. The [regulation inventory](regulations.md) tracks five AMF-listed regulations, with 48 partial models of the 2020 application regulation amendment and 48 partial models from four original regulations.
