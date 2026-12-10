@@ -1817,3 +1817,4 @@ import QuebecLaw.MiningAct.Provisions436To520
 import QuebecLaw.MiningArchive.Schedules
 import QuebecLaw.Geologists.Provisions001To025
 import QuebecLaw.MiningCompanies.Provisions001To025
+import QuebecLaw.MiningInstitute.Provisions001To037
