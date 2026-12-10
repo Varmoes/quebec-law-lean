@@ -1278,3 +1278,7 @@ import QuebecLaw.LandUsePlanning.Provisions496To540
 import QuebecLaw.LandUsePlanning.Provisions541To585
 import QuebecLaw.LandUsePlanning.Provisions586To630
 import QuebecLaw.LandUsePlanning.Provisions631To675
+import QuebecLaw.LandUsePlanning.Provisions676To720
+import QuebecLaw.LandUsePlanning.Provisions721To765
+import QuebecLaw.LandUsePlanning.RevitalizationEnactment
+import QuebecLaw.LandUsePlanning.FormerRevitalizationPrograms

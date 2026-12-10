@@ -1263,4 +1263,8 @@ roots = [
   "QuebecLaw.LandUsePlanning.Provisions541To585Examples",
   "QuebecLaw.LandUsePlanning.Provisions586To630Examples",
   "QuebecLaw.LandUsePlanning.Provisions631To675Examples",
+  "QuebecLaw.LandUsePlanning.Provisions676To720Examples",
+  "QuebecLaw.LandUsePlanning.Provisions721To765Examples",
+  "QuebecLaw.LandUsePlanning.RevitalizationEnactmentExamples",
+  "QuebecLaw.LandUsePlanning.FormerRevitalizationProgramsExamples",
 ]

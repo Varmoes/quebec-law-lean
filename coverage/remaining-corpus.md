@@ -76,7 +76,7 @@
 | Act respecting the distribution of financial products and services | Partial Lean models | The [financial distribution wiki](financial-distribution/README.md) accounts for all 689 numbered entries, the repeal schedule and six archived regulation records. |
 | Act respecting the conservation and development of wildlife | Partial Lean models | The [wildlife conservation wiki](wildlife-conservation/README.md) accounts for all 340 numbered entries and links the repeal schedule model and the coverage of all 18 archived regulations. |
 | Environment Quality Act | Partial Lean models | The [environment quality wiki](environment-quality/README.md) accounts for all 781 numbered records and links the statute schedules and coverage of all 12 archived regulation records. |
-| Act respecting land use planning and development | Partial Lean models | The [land use planning wiki](land-use-planning/README.md) accounts for 675 of 765 numbered entries and links the checked partial repeal schedule model. Applicable versions remain open. |
+| Act respecting land use planning and development | Partial Lean models | The [land use planning wiki](land-use-planning/README.md) accounts for all 765 numbered entries and links the checked partial repeal schedule model. Applicable versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |
