@@ -1105,6 +1105,10 @@ The [Act respecting financial assistance for education expenses register](studen
 
 The [General and Vocational Colleges Act register](general-and-vocational-colleges/README.md) accounts for all 124 numbered sections.
 
-The project has **40,554** partial models in total.
+The [education financial assistance regulation schedules](student-financial-assistance/regulation-schedules.md) and [2026 Gazette commencement and allocation-year rules](student-financial-assistance/regulation-status.md) have five checked partial models.
+
+The [education financial assistance regulation](student-financial-assistance/regulation.md) records 123 numbered entries and 113 checked partial models.
+
+The project has **40,672** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

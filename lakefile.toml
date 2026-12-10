@@ -2011,4 +2011,11 @@ roots = [
   "QuebecLaw.GeneralAndVocationalColleges.Provisions001To042Examples",
   "QuebecLaw.GeneralAndVocationalColleges.Provisions043To083Examples",
   "QuebecLaw.GeneralAndVocationalColleges.Provisions084To124Examples",
+  "QuebecLaw.StudentFinancialAssistance.RegulationAmendment2026Examples",
+  "QuebecLaw.StudentFinancialAssistance.RegulationSchedulesExamples",
+  "QuebecLaw.StudentFinancialAssistance.Regulation001To025Examples",
+  "QuebecLaw.StudentFinancialAssistance.Regulation026To050Examples",
+  "QuebecLaw.StudentFinancialAssistance.Regulation051To075Examples",
+  "QuebecLaw.StudentFinancialAssistance.Regulation076To099Examples",
+  "QuebecLaw.StudentFinancialAssistance.Regulation100To123Examples",
 ]

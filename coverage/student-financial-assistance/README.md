@@ -4,7 +4,7 @@
 
 The paired June 8, 2022 XML editions of A-13.3 contain 77 numbered entries and one schedule. Both October 2026 publisher status lists report that the chapter was updated to October 15, 2026. The applicable version and any later changes require separate verification. [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-13.3) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-13.3)
 
-The [education financial assistance regulation inventory](../../inventory/2026-12-08/a-13.3-r.1-articles.csv) records 123 numbered entries. Three schedules are present in the paired June 25, 2026 XML editions. The publisher's December catalog appends a revocation label, while neither XML shows an instrument-wide revocation notice. Date-specific status, all three schedule tables and provision-level modeling remain open.
+The [education financial assistance regulation register](regulation.md) accounts for 123 numbered entries. Three schedules are present in the paired June 25, 2026 XML editions. The publisher's December catalog appends a revocation label, while neither XML shows an instrument-wide revocation notice. The [status register](regulation-status.md) verifies the 2026 amendment against the Gazette. The [schedule register](regulation-schedules.md) documents the three partial schedule models.
 
 The [repeal schedule register](schedules.md) records a checked partial model.
 
