@@ -556,8 +556,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Public workforce management (G-1.011) | 40 | 0 | 31 |
 | Historical public accountability (I-4.1) | 10 | 7 | 2 |
 | Public administration digital transformation (T-11.003) | 13 | 0 | 12 |
-| Historical Civil Service Act (F-3) | 79 | 0 | 0 |
-| **Total** | **53,011** | **7,126** | **39,069** |
+| Historical Civil Service Act (F-3) | 79 | 0 | 79 |
+| **Total** | **53,011** | **7,126** | **39,148** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1231,6 +1231,6 @@ The [Ethics Commissioner’s contracts regulation](assembly-ethics/commissioner-
 
 The [equal access repeal schedule](equal-access-public-employment/schedules.md) and the [historical accountability repeal schedule](historical-public-accountability/schedules.md) each have one checked partial model.
 
-The project has **46,391** partial models in total.
+The project has **46,470** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

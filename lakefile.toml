@@ -2174,4 +2174,5 @@ roots = [
   "QuebecLaw.PublicWorkforceManagement.Provisions001To040Examples",
   "QuebecLaw.HistoricalPublicAccountability.Provisions001To010Examples",
   "QuebecLaw.PublicDigitalTransformation.Provisions001To013Examples",
+  "QuebecLaw.HistoricalCivilService.Provisions001To079Examples",
 ]

@@ -299,7 +299,7 @@
 | Public workforce management (G-1.011) | Partial Lean models | The [coverage wiki](public-workforce-management/README.md) accounts for all 40 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical public accountability (I-4.1) | Partial Lean models | The [coverage wiki](historical-public-accountability/README.md) accounts for all 10 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Public administration digital transformation (T-11.003) | Partial Lean models | The [coverage wiki](public-digital-transformation/README.md) accounts for all 13 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| Historical Civil Service Act (F-3) | Numbered entries indexed | The [coverage wiki](historical-civil-service/README.md) indexes 79 numbered entries. |
+| Historical Civil Service Act (F-3) | Partial Lean models | The [coverage wiki](historical-civil-service/README.md) accounts for all 79 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

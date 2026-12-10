@@ -2189,3 +2189,4 @@ import QuebecLaw.EqualAccessPublicEmployment.Provisions001To036
 import QuebecLaw.PublicWorkforceManagement.Provisions001To040
 import QuebecLaw.HistoricalPublicAccountability.Provisions001To010
 import QuebecLaw.PublicDigitalTransformation.Provisions001To013
+import QuebecLaw.HistoricalCivilService.Provisions001To079
