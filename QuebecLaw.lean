@@ -1653,3 +1653,6 @@ import QuebecLaw.RemuneratedPassengerTransport.Provisions271To323
 import QuebecLaw.HistoricalTaxiServices.Schedules
 import QuebecLaw.HistoricalTaxiTransport.Schedules
 import QuebecLaw.HistoricalTaxiServices.PrivateTaxiTariffs
+import QuebecLaw.HistoricalTaxiTransport.Provisions001To066
+import QuebecLaw.HistoricalTaxiTransport.Provisions067To132
+import QuebecLaw.HistoricalTaxiTransport.Provisions133To197
