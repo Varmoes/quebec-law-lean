@@ -1191,6 +1191,8 @@ The [historical E-3.1 schedule and replacement notes](historical-provincial-elec
 
 The [E-3.2 numbered register](election-act-1984/README.md) accounts for 570 of 570 numbered entries. The [schedule register](election-act-1984/schedules.md) records nine checked partial models.
 
-The project has **45,596** partial models in total.
+The [electoral lists numbered register](electoral-lists/README.md) indexes 461 numbered entries. The [repeal schedule](electoral-lists/schedules.md) has one checked partial model.
+
+The project has **45,597** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
