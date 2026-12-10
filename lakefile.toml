@@ -2356,4 +2356,7 @@ roots = [
   "QuebecLaw.TaxationAct.Provisions8291To8440Examples",
   "QuebecLaw.TaxationAct.Provisions8441To8640Examples",
   "QuebecLaw.HealthSystemGovernance.SchedulesExamples",
+  "QuebecLaw.HealthSystemGovernance.TransitionRegulationExamples",
+  "QuebecLaw.HealthSystemGovernance.Provisions001To100Examples",
+  "QuebecLaw.HealthSystemGovernance.Provisions835To1112Examples",
 ]

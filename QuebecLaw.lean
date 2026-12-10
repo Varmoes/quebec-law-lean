@@ -2371,3 +2371,6 @@ import QuebecLaw.TaxationAct.Provisions8688To8705
 import QuebecLaw.TaxationAct.Provisions8291To8440
 import QuebecLaw.TaxationAct.Provisions8441To8640
 import QuebecLaw.HealthSystemGovernance.Schedules
+import QuebecLaw.HealthSystemGovernance.TransitionRegulation
+import QuebecLaw.HealthSystemGovernance.Provisions001To100
+import QuebecLaw.HealthSystemGovernance.Provisions835To1112
