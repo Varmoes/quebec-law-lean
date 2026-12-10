@@ -422,9 +422,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Fire Safety Act | 200 | 6 | 176 |
 | Act respecting building contractors vocational qualifications | 96 | 0 | 0 |
 | Stationary Enginemen Act | 26 | 2 | 23 |
-| Act respecting the protection of persons and property in the event of disaster | 64 | 0 | 0 |
+| Act respecting the protection of persons and property in the event of disaster | 64 | 5 | 44 |
 | Act respecting emergency communication centres | 219 | 171 | 28 |
-| **Total** | **43,740** | **6,135** | **32,274** |
+| **Total** | **43,740** | **6,140** | **32,318** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -912,6 +912,8 @@ The [Fire Safety Act register](fire-safety/README.md) accounts for all 200 numbe
 
 The [fire safety regulation register](fire-safety/regulations.md) records 70 checked partial section models across municipal functions, tuition fees and the training plan, plus one partial fire safety policy appendix model.
 
-The project has **38,919** partial models in total.
+The [Act respecting the protection of persons and property in the event of disaster register](historical-disaster-protection/README.md) accounts for all 64 numbered sections.
+
+The project has **38,963** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

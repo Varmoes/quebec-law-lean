@@ -1921,3 +1921,4 @@ import QuebecLaw.FireSafety.MunicipalFunctions
 import QuebecLaw.FireSafety.TuitionFees
 import QuebecLaw.FireSafety.PolicyPlanAppendix
 import QuebecLaw.FireSafety.TrainingPlanRegulation
+import QuebecLaw.HistoricalDisasterProtection.Provisions001To064
