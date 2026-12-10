@@ -1636,3 +1636,5 @@ import QuebecLaw.TransportMinistry.Provisions051To099
 import QuebecLaw.GuidedLandTransportSafety.Provisions001To046
 import QuebecLaw.GuidedLandTransportSafety.Provisions047To091
 import QuebecLaw.GuidedLandTransportSafety.RailSafetyRegulation
+import QuebecLaw.HeavyVehicles.Schedules
+import QuebecLaw.HistoricalTruckTransport.Schedules
