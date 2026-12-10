@@ -1059,3 +1059,26 @@ The [P-44 bilingual index](2026-12-08/p-44-articles.csv) records 39 numbered ent
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-44 --chapter-only > /tmp/p-44-articles.csv
 cmp /tmp/p-44-articles.csv inventory/2026-12-08/p-44-articles.csv
 ```
+
+## Expropriation and public infrastructure
+
+The [E-24 bilingual index](2026-12-08/e-24-articles.csv) records 145 numbered entries. The [chapter wiki](../coverage/historical-expropriation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-24 --chapter-only > /tmp/e-24-articles.csv
+cmp /tmp/e-24-articles.csv inventory/2026-12-08/e-24-articles.csv
+```
+
+The [E-25 bilingual index](2026-12-08/e-25-articles.csv) records 249 numbered entries. The [chapter wiki](../coverage/expropriation/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-25 --chapter-only > /tmp/e-25-articles.csv
+cmp /tmp/e-25-articles.csv inventory/2026-12-08/e-25-articles.csv
+```
+
+The [I-8.3 bilingual index](2026-12-08/i-8.3-articles.csv) records 179 numbered entries. The [chapter wiki](../coverage/public-infrastructure/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-8.3 --chapter-only > /tmp/i-8.3-articles.csv
+cmp /tmp/i-8.3-articles.csv inventory/2026-12-08/i-8.3-articles.csv
+```

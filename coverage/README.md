@@ -122,6 +122,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Roads Act (historical)](historical-roads/README.md)
 - [Colonization Roads Act](colonization-roads/README.md)
 - [Roadside Advertising Act](roadside-advertising/README.md)
+- [Expropriation Act](historical-expropriation/README.md)
+- [Act respecting expropriation](expropriation/README.md)
+- [Public Infrastructure Act](public-infrastructure/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -264,7 +267,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Roads Act (historical) | 119 | 0 | 0 |
 | Colonization Roads Act | 17 | 0 | 0 |
 | Roadside Advertising Act | 39 | 0 | 0 |
-| **Total** | **35,227** | **4,833** | **26,652** |
+| Expropriation Act | 145 | 0 | 0 |
+| Act respecting expropriation | 249 | 0 | 0 |
+| Public Infrastructure Act | 179 | 0 | 0 |
+| **Total** | **35,800** | **4,833** | **26,652** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

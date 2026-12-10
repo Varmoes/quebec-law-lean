@@ -139,6 +139,9 @@
 | Roads Act (historical) | Indexed | The [coverage wiki](historical-roads/README.md) links the bilingual inventory of 119 numbered entries. Modeling and applicability remain open. |
 | Colonization Roads Act | Indexed | The [coverage wiki](colonization-roads/README.md) links the bilingual inventory of 17 numbered entries. Modeling and applicability remain open. |
 | Roadside Advertising Act | Indexed | The [coverage wiki](roadside-advertising/README.md) links the bilingual inventory of 39 numbered entries. Modeling and applicability remain open. |
+| Expropriation Act | Indexed | The [coverage wiki](historical-expropriation/README.md) links the bilingual inventory of 145 numbered entries. Modeling and applicability remain open. |
+| Act respecting expropriation | Indexed | The [coverage wiki](expropriation/README.md) links the bilingual inventory of 249 numbered entries. Modeling and applicability remain open. |
+| Public Infrastructure Act | Indexed | The [coverage wiki](public-infrastructure/README.md) links the bilingual inventory of 179 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
 | James Bay Region Development Act | Partial Lean models | The [regional development wiki](james-bay-development/README.md) accounts for 83 numbered sections and two schedules. Historical applicability remains open. |
