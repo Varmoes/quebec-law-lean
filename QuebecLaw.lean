@@ -1958,3 +1958,4 @@ import QuebecLaw.HistoricalQuebecFlag.Schedules
 import QuebecLaw.HistoricalStatutesConsolidation.Schedules
 import QuebecLaw.HistoricalQuebecFlag.Provisions001To003
 import QuebecLaw.HistoricalStatutesConsolidation.Provisions001To037
+import QuebecLaw.HistoricalGovernmentAirService.Schedules

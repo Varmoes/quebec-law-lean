@@ -1001,6 +1001,8 @@ The [Act respecting the official flag register](historical-quebec-flag/README.md
 
 The [Act respecting the consolidation of the statutes and regulations register](historical-statutes-consolidation/README.md) accounts for all 37 numbered sections.
 
-The project has **39,502** partial models in total.
+The [government air service fund repeal schedule](historical-government-air-service/schedules.md) has a checked partial model.
+
+The project has **39,503** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
