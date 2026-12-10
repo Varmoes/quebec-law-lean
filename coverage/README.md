@@ -82,6 +82,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Municipal Ethics and Good Conduct Act](municipal-ethics/README.md)
 - [Act respecting the remuneration of elected municipal officers](municipal-remuneration/README.md)
 - [Act respecting municipal industrial immovables](municipal-industrial-immovables/README.md)
+- [Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions](municipal-officer-protection/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -184,7 +185,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Municipal Ethics and Good Conduct Act | 71 | 1 | 61 |
 | Act respecting the remuneration of elected municipal officers | 108 | 0 | 0 |
 | Act respecting municipal industrial immovables | 32 | 0 | 0 |
-| **Total** | **31,470** | **4,476** | **23,960** |
+| Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions | 9 | 0 | 9 |
+| **Total** | **31,479** | **4,476** | **23,969** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -402,6 +404,6 @@ The [Act respecting the Commission municipale register](municipal-commission/REA
 
 The [Municipal Ethics and Good Conduct Act register](municipal-ethics/README.md) accounts for all 71 numbered sections.
 
-The project has **29,156** partial models in total.
+The project has **29,167** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1535,4 +1535,7 @@ roots = [
   "QuebecLaw.MunicipalCommission.Provisions101To147Examples",
   "QuebecLaw.MunicipalEthics.Provisions001To036Examples",
   "QuebecLaw.MunicipalEthics.Provisions037To071Examples",
+  "QuebecLaw.MunicipalOfficerProtection.Provisions001To009Examples",
+  "QuebecLaw.MunicipalRemuneration.SchedulesExamples",
+  "QuebecLaw.MunicipalIndustrialImmovables.SchedulesExamples",
 ]

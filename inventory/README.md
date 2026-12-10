@@ -753,3 +753,12 @@ The [I-0.1 bilingual index](2026-12-08/i-0.1-articles.csv) records 32 numbered e
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-0.1 --chapter-only > /tmp/i-0.1-articles.csv
 cmp /tmp/i-0.1-articles.csv inventory/2026-12-08/i-0.1-articles.csv
 ```
+
+## Elected municipal officer protection
+
+The [P-42.1.1 bilingual index](2026-12-08/p-42.1.1-articles.csv) records nine numbered sections.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-42.1.1 --chapter-only > /tmp/p-42.1.1-articles.csv
+cmp /tmp/p-42.1.1-articles.csv inventory/2026-12-08/p-42.1.1-articles.csv
+```
