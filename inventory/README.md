@@ -495,3 +495,14 @@ cmp /tmp/p-41.1-articles.csv inventory/2026-12-08/p-41.1-articles.csv
 
 See the [agricultural land wiki](../coverage/agricultural-land/README.md)
 for modeled scope and the schedules.
+
+## Non-resident farm land acquisition section inventory
+
+The [bilingual section index](2026-12-08/a-4.1-articles.csv) lists all 46 numbered entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-4.1 > /tmp/a-4.1-articles.csv
+cmp /tmp/a-4.1-articles.csv inventory/2026-12-08/a-4.1-articles.csv
+```
+
+See the [farm land acquisition wiki](../coverage/farm-land-acquisition/README.md) for modeled scope, dispositions and related instruments.
