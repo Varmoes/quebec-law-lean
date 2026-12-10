@@ -1027,3 +1027,9 @@ import QuebecLaw.Securities.ReportingIssuerDisclosure
 import QuebecLaw.Securities.InsiderStatusAndReporting
 import QuebecLaw.Securities.InvestmentFundsAndBids
 import QuebecLaw.Securities.RepealSchedule
+import QuebecLaw.Securities.RegistrationAndSupervision
+import QuebecLaw.Securities.IntermediaryDutiesAndRecognition
+import QuebecLaw.Securities.MarketIntegrityAndDesignatedOrganizations
+import QuebecLaw.Securities.OffencesFinesAndCivilActions
+import QuebecLaw.Securities.MisrepresentationAndCivilActions
+import QuebecLaw.Securities.DisclosureDefencesAndDamages

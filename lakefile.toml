@@ -1012,4 +1012,10 @@ roots = [
   "QuebecLaw.Securities.InsiderStatusAndReportingExamples",
   "QuebecLaw.Securities.InvestmentFundsAndBidsExamples",
   "QuebecLaw.Securities.RepealScheduleExamples",
+  "QuebecLaw.Securities.RegistrationAndSupervisionExamples",
+  "QuebecLaw.Securities.IntermediaryDutiesAndRecognitionExamples",
+  "QuebecLaw.Securities.MarketIntegrityAndDesignatedOrganizationsExamples",
+  "QuebecLaw.Securities.OffencesFinesAndCivilActionsExamples",
+  "QuebecLaw.Securities.MisrepresentationAndCivilActionsExamples",
+  "QuebecLaw.Securities.DisclosureDefencesAndDamagesExamples",
 ]
