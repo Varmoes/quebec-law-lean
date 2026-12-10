@@ -1529,3 +1529,4 @@ import QuebecLaw.MontrealCharter.Provisions151To200
 import QuebecLaw.MontrealCharter.Provisions201To250
 import QuebecLaw.MontrealCharter.Provisions251To300
 import QuebecLaw.MontrealCharter.Provisions301To349
+import QuebecLaw.MontrealCharter.Schedules

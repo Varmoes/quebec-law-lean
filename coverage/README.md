@@ -376,6 +376,8 @@ The [Longueuil Charter schedule register](longueuil-charter/schedules.md) adds f
 
 The [Charter of Ville de Montréal, metropolis of Québec register](montreal-charter/README.md) accounts for 349 of 349 numbered sections.
 
-The project has **28,429** partial models in total.
+The [Montréal Charter schedule register](montreal-charter/schedules.md) adds six checked partial schedule models.
+
+The project has **28,435** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
