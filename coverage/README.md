@@ -205,8 +205,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal debts and loans | 68 | 0 | 0 |
 | Act respecting municipal regulation of public buildings | 8 | 0 | 7 |
 | Act respecting municipal organization of certain territories | 22 | 1 | 17 |
-| Act to promote the regrouping of municipalities | 29 | 0 | 0 |
-| **Total** | **31,676** | **4,511** | **24,137** |
+| Act to promote the regrouping of municipalities | 29 | 2 | 26 |
+| **Total** | **31,676** | **4,513** | **24,163** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -444,6 +444,8 @@ The [Act respecting municipal regulation of public buildings register](municipal
 
 The [Act respecting municipal organization of certain territories register](municipal-territory-special/README.md) accounts for all 22 numbered sections.
 
-The project has **29,342** partial models in total.
+The [Act to promote the regrouping of municipalities register](municipal-regrouping/README.md) accounts for all 29 numbered sections.
+
+The project has **29,369** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

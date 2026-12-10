@@ -1557,4 +1557,6 @@ roots = [
   "QuebecLaw.MunicipalPublicBuildings.SchedulesExamples",
   "QuebecLaw.MunicipalTerritorySpecial.Provisions001To022Examples",
   "QuebecLaw.MunicipalTerritorySpecial.SchedulesExamples",
+  "QuebecLaw.MunicipalRegrouping.Provisions001To029Examples",
+  "QuebecLaw.MunicipalRegrouping.SchedulesExamples",
 ]

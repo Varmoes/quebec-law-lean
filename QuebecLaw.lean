@@ -1572,3 +1572,5 @@ import QuebecLaw.MunicipalPublicBuildings.Provisions001To008
 import QuebecLaw.MunicipalPublicBuildings.Schedules
 import QuebecLaw.MunicipalTerritorySpecial.Provisions001To022
 import QuebecLaw.MunicipalTerritorySpecial.Schedules
+import QuebecLaw.MunicipalRegrouping.Provisions001To029
+import QuebecLaw.MunicipalRegrouping.Schedules
