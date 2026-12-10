@@ -2349,3 +2349,5 @@ import QuebecLaw.TaxationAct.Provisions4381To4530
 import QuebecLaw.TaxationAct.Provisions5791To5840
 import QuebecLaw.TaxationAct.Provisions4531To4740
 import QuebecLaw.TaxationAct.Provisions4741To4950
+import QuebecLaw.TaxationAct.Provisions5161To5370
+import QuebecLaw.TaxationAct.Provisions5581To5790
