@@ -1776,3 +1776,9 @@ import QuebecLaw.HistoricalForestAct.Provisions351To420
 import QuebecLaw.HistoricalForestAct.Provisions421To490
 import QuebecLaw.HistoricalForestAct.Provisions491To563
 import QuebecLaw.ForestStandards2017.Schedules
+import QuebecLaw.ForestStandards2017.Provisions001To028
+import QuebecLaw.ForestStandards2017.Provisions029To056
+import QuebecLaw.ForestStandards2017.Provisions057To084
+import QuebecLaw.ForestStandards2017.Provisions085To112
+import QuebecLaw.ForestStandards2017.Provisions113To140
+import QuebecLaw.ForestStandards2017.Provisions141To167
