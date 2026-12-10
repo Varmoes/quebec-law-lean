@@ -13,4 +13,5 @@ Lean predicates express scoped rules with verified applicability among their inp
 | [145–216](positions-145-216.md) | 72 | 53 | 16 | 3 |
 | [217–288](positions-217-288.md) | 72 | 53 | 8 | 11 |
 | [289–360](positions-289-360.md) | 72 | 53 | 16 | 3 |
-| **Reviewed total** | **360 / 427** | **262** | **80** | **18** |
+| [361–427](positions-361-427.md) | 67 | 58 | 8 | 1 |
+| **Reviewed total** | **427 / 427** | **320** | **88** | **19** |

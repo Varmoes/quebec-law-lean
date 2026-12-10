@@ -7,7 +7,7 @@ The paired archive contains twelve regulations under chapter R-9. Counts describ
 | Code | Subject | XML edition | Numbered entries | Schedules | Coverage |
 | --- | --- | --- | ---: | ---: | --- |
 | [R-9, r. 2](../../inventory/2026-12-08/r-9-r.2-articles.csv) | Contributions | 2025-01-01 | 24 | 1 | Identified |
-| [R-9, r. 3](../../inventory/2026-12-08/r-9-r.3-articles.csv) | Phased retirement | 2012-09-01 | 5 | 0 | Identified |
+| [R-9, r. 3](../../inventory/2026-12-08/r-9-r.3-articles.csv) | Phased retirement | 2012-09-01 | 5 | 0 | [4 partial, 1 omitted](phased-retirement.md) |
 | [R-9, r. 7.1](../../inventory/2026-12-08/r-9-r.7.1-articles.csv) | Germany | 2016-01-01 | 4 | 3 | Identified |
 | [R-9, r. 8.1](../../inventory/2026-12-08/r-9-r.8.1-articles.csv) | Austria | 2024-02-01 | 4 | 2 | Identified |
 | [R-9, r. 10](../../inventory/2026-12-08/r-9-r.10-articles.csv) | Barbados | 2012-09-01 | 3 | 2 | Identified |

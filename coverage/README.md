@@ -579,11 +579,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Management Personnel (R-12.1) | 552 | 18 | 351 |
 | Pension Plan of Certain Teachers (R-9.1) | 165 | 1 | 121 |
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 13 | 286 |
-| Québec Pension Plan (R-9) | 427 | 80 | 262 |
+| Québec Pension Plan (R-9) | 427 | 88 | 320 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **56,436** | **7,460** | **41,442** |
+| **Total** | **56,436** | **7,468** | **41,500** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1269,8 +1269,8 @@ The [certain teachers pension schedules](certain-teachers-pension/schedules.md) 
 
 The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for 25 checked partial models.
 
-The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) has one checked partial model.
+The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) and the [phased retirement regulation](quebec-pension-plan/phased-retirement.md) account for five checked partial models.
 
-The project has **48,840** partial models in total.
+The project has **48,902** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
