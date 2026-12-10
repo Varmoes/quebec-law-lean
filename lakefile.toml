@@ -1398,4 +1398,6 @@ roots = [
   "QuebecLaw.MunicipalTerritory.SchedulesExamples",
   "QuebecLaw.MunicipalTerritory.Provisions001To040Examples",
   "QuebecLaw.MunicipalTerritory.Provisions041To080Examples",
+  "QuebecLaw.MunicipalTerritory.Provisions081To120Examples",
+  "QuebecLaw.MunicipalTerritory.Provisions121To160Examples",
 ]

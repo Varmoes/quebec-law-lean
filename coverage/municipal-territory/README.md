@@ -10,4 +10,6 @@ The [schedule register](schedules.md) records partial Lean models for the warden
 | --- | ---: | ---: | ---: | ---: |
 | [Municipal territorial classes, names and constitution](positions-001-040.md), positions 1–40 | 40 | 37 | 3 | 0 |
 | [Constitution of a municipality from unorganized territory](positions-041-080.md), positions 41–80 | 40 | 39 | 1 | 0 |
-| **Total** | **80 / 484** | **76** | **4** | **0** |
+| [Constitution and amalgamation of municipalities](positions-081-120.md), positions 81–120 | 40 | 39 | 1 | 0 |
+| [Amalgamation succession, assessment and transition](positions-121-160.md), positions 121–160 | 40 | 14 | 26 | 0 |
+| **Total** | **160 / 484** | **129** | **31** | **0** |
