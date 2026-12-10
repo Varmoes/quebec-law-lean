@@ -7,7 +7,7 @@ The Commission d’accès à l’information lists these regulations alongside t
 | Chapter | Instrument | Coverage |
 | --- | --- | --- |
 | A-2.1, r. 0.1 | Regulation respecting the anonymization of personal information | Ten partial models from both Gazette editions. Later consolidation review remains open. [Coverage](../privacy-regulations/README.md) |
-| A-2.1, r. 3.1 | Regulation respecting confidentiality incidents | Identified. Acquire both texts and check links to confidentiality incident duties under P-39.1 and A-2.1. |
+| A-2.1, r. 3.1 | Regulation respecting confidentiality incidents | Nine partial models from both Gazette editions. Later consolidation review remains open. [Coverage](../privacy-regulations/confidentiality-incidents.md) |
 | A-2.1, r. 6 | Rules of evidence and procedure of the Commission d’accès à l’information | Identified. Acquire both texts and verify the proceedings governed by the rules. |
 
 The archived [fees regulation](../access-and-privacy/access-fees-regulation.md), A-2.1, r. 3, already has its own provision register. The list above tracks three related instruments absent from the archive. Completeness and current applicability of related instruments remain open.

@@ -150,8 +150,8 @@ The access and privacy register has three checked partial statutory schedule mod
 
 The archived access fees regulation accounts for all 17 numbered entries and three schedules, with 15 checked partial numbered models and three checked partial schedule models. [Fees regulation](access-and-privacy/access-fees-regulation.md)
 
-The original bilingual Gazette text of the anonymization regulation has ten checked partial models. [Privacy regulations](privacy-regulations/README.md)
+The original bilingual Gazette texts of the anonymization and confidentiality incidents regulations have 19 checked partial models. One partial model covers commencement under the 2021 amending Act. [Privacy regulations](privacy-regulations/README.md)
 
-The project has **14,997** partial models in total.
+The project has **15,007** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

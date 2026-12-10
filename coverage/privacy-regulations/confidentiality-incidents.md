@@ -1,0 +1,15 @@
+# Regulation respecting confidentiality incidents
+
+All nine numbered provisions of Order in Council 1761-2022, made November 30, 2022, have partial Lean models in `QuebecLaw.PrivacyRegulations.ConfidentialityIncidents`. The sources are the original December 14, 2022 Gazette issue, volume 154, number 50, Part 2. The table uses the printed Gazette pages and section numbers as provenance. The regulation is absent from the bulk bilingual regulations XML export. The original texts establish the modeled version. Later amendments and current consolidation remain to be checked. [French Gazette](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2250-F.pdf) · [English Gazette](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/2250-A.pdf)
+
+| Provision | Status | Modeled scope | Gazette pages FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| A-2.1, r. 3.1, s. 1 | Partial | Organization categories and applicable enabling-law coverage. | 6820 / 4004 | Resolve the statutory definitions and sector-specific extent under A-2.1 s. 3, P-39.1, C-26 and E-3.3 s. 127.22. |
+| A-2.1, r. 3.1, s. 2 | Partial | Definition of an organization by reference to the scope of the regulation. | 6820 / 4004 | Verify category and legal coverage in individual cases. |
+| A-2.1, r. 3.1, s. 3 | Partial | Written Commission notice and the eleven content requirements, including alternatives for unknown information. | 6820–6821 / 4004 | Integrate serious-injury determination and notification triggers under A-2.1 s. 63.8 and P-39.1 s. 3.5. Verify substantive entries, measures and estimates. |
+| A-2.1, r. 3.1, s. 4 | Partial | Prompt supplemental transmission of information learned after the initial notice. | 6821 / 4004 | Verify all newly acquired items reached the Commission and assess diligence from time of discovery. |
+| A-2.1, r. 3.1, s. 5 | Partial | The six content requirements for notices to affected persons. | 6821 / 4005 | Verify descriptions, recommendations, estimates and contact details. |
+| A-2.1, r. 3.1, s. 6 | Partial | Direct notice, substitution by public notice and urgent public notice with diligent direct follow-up when required. | 6821 / 4005 | Evaluate increased injury, excessive difficulty, absence of contact information, urgency and whether the medium can reasonably reach the affected person. |
+| A-2.1, r. 3.1, s. 7 | Partial | The eight register requirements with additional notice information when serious injury is a risk. | 6821–6822 / 4005 | Validate actual entries and integrate register obligations under A-2.1 s. 63.11 and P-39.1 s. 3.8. |
+| A-2.1, r. 3.1, s. 8 | Partial | Updating duty and minimum five-year retention measured from awareness. | 6822 / 4005 | Compute the endpoint for an awareness date or period and verify continued retention. |
+| A-2.1, r. 3.1, s. 9 | Partial | December 29, 2022 general commencement and September 22, 2023 commencement for political parties, independent Members and independent candidates. | 6822 / 4006 | Integrate temporal applicability with enabling provisions and validated civil dates. |

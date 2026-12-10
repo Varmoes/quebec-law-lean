@@ -963,3 +963,5 @@ import QuebecLaw.PrivateSectorPrivacy.InformationUseAndDisclosure
 import QuebecLaw.PrivateSectorPrivacy.AdministrativeAndPenalEnforcement
 import QuebecLaw.PrivacyRegulations.AnonymizationPrerequisites
 import QuebecLaw.PrivacyRegulations.AnonymizationProcess
+import QuebecLaw.PrivacyRegulations.ConfidentialityIncidents
+import QuebecLaw.PrivacyRegulations.Law25Commencement

@@ -948,4 +948,6 @@ roots = [
   "QuebecLaw.PrivateSectorPrivacy.AdministrativeAndPenalEnforcementExamples",
   "QuebecLaw.PrivacyRegulations.AnonymizationPrerequisitesExamples",
   "QuebecLaw.PrivacyRegulations.AnonymizationProcessExamples",
+  "QuebecLaw.PrivacyRegulations.ConfidentialityIncidentsExamples",
+  "QuebecLaw.PrivacyRegulations.Law25CommencementExamples",
 ]
