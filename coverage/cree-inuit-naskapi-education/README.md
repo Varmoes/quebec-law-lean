@@ -26,6 +26,8 @@ The [statutory part index](structure.md) maps the 835 entries to their 13 biling
 | [Cree, Inuit and Naskapi education archive positions 451–500](positions-451-500.md) | 451–500 | 50 | 27 | 23 | 0 |
 | [Regional boards, education recourse and agricultural instruction](positions-501-550.md) | 501–550 | 50 | 46 | 3 | 1 |
 | [Special educational services and archived school governance](positions-551-600.md) | 551–600 | 50 | 47 | 1 | 2 |
-| **Reviewed total** | **1–600** | **600 / 835** | **448** | **149** | **3** |
+| [Cree, Inuit and Naskapi education Montréal Council, school boards and school taxation](positions-601-650.md) | 601–650 | 50 | 36 | 14 | 0 |
+| [Montréal school taxation and Cree School Board governance](positions-651-700.md) | 651–700 | 50 | 50 | 0 | 0 |
+| **Reviewed total** | **1–700** | **700 / 835** | **534** | **163** | **3** |
 
-Other dispositions in the reviewed range include 3 replacements. Positions 601–835 are indexed and await provision review.
+Other dispositions in the reviewed range include 3 replacements. Positions 701–835 are indexed and await provision review.
