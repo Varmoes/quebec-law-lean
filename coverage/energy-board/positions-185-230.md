@@ -40,8 +40,8 @@ The paired October 1, 2026 XML editions and bilingual inventory supply 46 entrie
 | R-6.01, s. 116 | Partial. Base and repeat-offence fine ranges. | `20260813` / `20260813` | `181956` / `181714` | Prove exact offence, actor and recidivism. |
 | R-6.01, s. 117 | Partial. Base and repeat-offence fine ranges. | `20250607` / `20250607` | `181957` / `181715` | Prove exact offence, actor and recidivism. |
 | R-6.01, s. 118 | Omitted. Whole-section marker. | `19990401` / `19990401` | `181958` / `181716` | Original enactment and reason for omission. |
-| R-6.01, s. 119 | Amendment integrated into [E-23, s. 6).](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-23). | `19990401` / `19990401` | `181959` / `181717` | Historical destination edition and original amendment text. |
-| R-6.01, s. 120 | Amendment integrated into [E-23, s. 6.1).](https://www.legisquebec.gouv.qc.ca/en/document/cs/E-23). | `19990401` / `19990401` | `181960` / `181718` | Historical destination edition and original amendment text. |
+| R-6.01, s. 119 | Amendment integrated into [E-23, s. 6](../electric-power-export/positions-001-012.md). | `19990401` / `19990401` | `181959` / `181717` | Historical destination edition and original amendment text. |
+| R-6.01, s. 120 | Amendment integrated into [E-23, s. 6.1](../electric-power-export/positions-001-012.md). | `19990401` / `19990401` | `181960` / `181718` | Historical destination edition and original amendment text. |
 | R-6.01, s. 121 | Amendment integrated into [H-5, s. 1).](../hydro-quebec/README.md). | `19990401` / `19990401` | `181961` / `181719` | Historical destination edition and original amendment text. |
 | R-6.01, s. 122 | Amendment integrated into [H-5, s. 21.3).](../hydro-quebec/README.md). | `19990401` / `19990401` | `181962` / `181720` | Historical destination edition and original amendment text. |
 | R-6.01, s. 123 | Amendment integrated into [H-5, s. 22.0.1).](../hydro-quebec/README.md). | `19990401` / `19990401` | `181963` / `181721` | Historical destination edition and original amendment text. |

@@ -13,3 +13,5 @@ The [electric power schedule register](../electric-power-archive/schedules.md) r
 | [Hydro-Québec reporting, supply, financing and statutory powers](positions-089-132.md), positions 89–132 | 44 | 32 | 9 | 3 |
 | [Hydro-Québec Act archive positions 133–174](positions-133-174.md), positions 133–174 | 42 | 28 | 13 | 1 |
 | **Total** | **174 / 174** | **137** | **30** | **7** |
+
+Related coverage includes the [Régie de l’énergie Act](../energy-board/README.md), [electric power export](../electric-power-export/README.md), and [domestic electricity rate assistance](../hydro-domestic-assistance/README.md).
