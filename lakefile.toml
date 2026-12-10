@@ -1278,4 +1278,5 @@ roots = [
   "QuebecLaw.FarmLandAcquisition.Provisions024To046Examples",
   "QuebecLaw.FarmLandAcquisition.RegistrationAndSchedulesExamples",
   "QuebecLaw.AgriculturalLand.AgriculturalLand2025TransitionsExamples",
+  "QuebecLaw.JamesBayLandRegime.RepealScheduleExamples",
 ]

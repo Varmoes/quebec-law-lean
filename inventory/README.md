@@ -506,3 +506,16 @@ cmp /tmp/a-4.1-articles.csv inventory/2026-12-08/a-4.1-articles.csv
 ```
 
 See the [farm land acquisition wiki](../coverage/farm-land-acquisition/README.md) for modeled scope, dispositions and related instruments.
+
+## James Bay and New Québec land regime section inventory
+
+The [bilingual section index](2026-12-08/r-13.1-articles.csv) lists all 279 indexed
+entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-13.1 > /tmp/r-13.1-articles.csv
+cmp /tmp/r-13.1-articles.csv inventory/2026-12-08/r-13.1-articles.csv
+```
+
+See the [James Bay land regime wiki](../coverage/james-bay-land-regime/README.md)
+for modeled scope and the repeal schedule.
