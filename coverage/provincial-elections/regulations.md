@@ -6,9 +6,26 @@ The regulations archive contains three instruments under E-3.3, with 34 numbered
 
 | Instrument | Paired XML document dates FR / EN | Numbered entries | Coverage |
 | --- | --- | ---: | --- |
-| Election officer remuneration and expenses, r. 14 | 2026-01-01 / 2026-01-01 | 10 | Indexed. Both catalogs mark it replaced. [Bilingual inventory](../../inventory/2026-12-08/e-3.3-r.14-articles.csv) |
+| Election officer remuneration and expenses, r. 14 | 2026-01-01 / 2026-01-01 | 10 | Eight checked partial models, one replacement of predecessor text, and one omission. Both catalogs mark this instrument replaced. [Bilingual inventory](../../inventory/2026-12-08/e-3.3-r.14-articles.csv) |
 | Permanent elector list transmission fees, r. 15.1 | 2016-05-12 / 2012-09-01 | 6 | Five checked partial historical models and one omission. Both XML notices record end of effect in fiscal year 2015–2016. The EN archive XML preserves French body text. [Paired archive inventory](../../inventory/2026-12-08/e-3.3-r.15.1-articles.csv) |
 | Recount costs, r. 16 | 2016-01-01 / 2016-01-01 | 18 | Sixteen checked partial models and two omissions. The definition of a proceeding in s. 1 requires bilingual reconciliation. [Bilingual inventory](../../inventory/2026-12-08/e-3.3-r.16-articles.csv) |
+
+## Election officer remuneration and expenses
+
+The [historical model](../../QuebecLaw/ProvincialElections/ElectionOfficerRemuneration.lean) and [checked examples](../../QuebecLaw/ProvincialElections/ElectionOfficerRemunerationExamples.lean) use an independently verified historical version. The replacement instrument, applicable dates and directive remain open.
+
+| Section | XML ID FR / EN | XML date FR / EN | Status and scope |
+| --- | --- | --- | --- |
+| 1 | 98524 / 98513 | 20120901 / 20120901 | Partial. `tariffApplies` checks the listed function and officer status. |
+| 2 | 98525 / 98514 | 20260101 / 20260101 | Partial. `returningOfficerBaseRate` models the benchmark only. Full function tariffs, adjustments and management-difficulty calculation remain open. |
+| 3 | 98526 / 98515 | 20120901 / 20120901 | Partial. `highestListedRemuneration` selects the highest amount when several functions are performed. |
+| 4 | 98527 / 98516 | 20120901 / 20120901 | Partial. `trainingRemuneration` requires attendance at authorized training and on required duty days. Verify the position’s hourly rate. |
+| 5 | 98528 / 98517 | 20120901 / 20120901 | Partial. `boxReturnRemuneration` checks authorization and relevant poll. Verify the position’s hourly rate. |
+| 6 | 98529 / 98518 | 20120901 / 20120901 | Partial. `countRemuneration` checks authorization and the relevant kinds of ballots. Verify the position’s hourly rate. |
+| 7 | 98530 / 98519 | 20120901 / 20120901 | Partial. `reimbursableTravel` models entitlement by expense class. The directive supplies eligible expenditure and rates. |
+| 8 | 98531 / 98520 | 20120901 / 20120901 | Partial. `permittedTariffIncrease` models election-period authority and the $2 million ceiling. Checked at the ceiling and immediately above it. |
+| 9 | 98532 / 98521 | 20120901 / 20120901 | Replaces the predecessor tariff regulation under O.C. 499-2001. Verify the historical transition. |
+| 10 | 98533 / 98522 | 20120901 / 20120901 | Omitted in both editions. |
 
 ## Historical transmission fees
 
