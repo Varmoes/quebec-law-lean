@@ -1,0 +1,55 @@
+# Mining duties, valuation and initial depreciation rules
+
+[Chapter coverage](README.md) · [Lean models](../../QuebecLaw/MiningTax/Provisions001To045.lean) · [Checked examples](../../QuebecLaw/MiningTax/Provisions001To045Examples.lean)
+
+Both archived October 28, 2025 consolidations pair these 45 numbered entries from section 1 through section 10.2. Thirty-eight entries have partial models and seven are repealed. Section 1 contains two nested repeals. No deferred commencement markers were found in this range. Verify the version, fiscal period and classified inputs independently before applying the formulas. The Lean calculations use exact rational arithmetic. Tax-specific rounding and legal review remain open.
+
+| Provision | Status | Modeled scope | Publisher date FR / EN | XML identifiers FR / EN | Remaining work |
+|---|---|---|---|---|---|---|
+| I-0.4, s. 1 | Partial | Merger and replacement limb of the statutory amalgamation definition. | `20251028` / `20251028` | `202710` / `202455` | Other amalgamation tests and definitions remain open. Both editions show repeals in mining operation paragraph 2 and processing asset paragraph 4. |
+| I-0.4, s. 2 | Partial | Fiscal year maximum of 53 weeks and written approval before changes. | `19990401` / `19990401` | `202711` / `202456` | Fiscal period selection, week counting and historical authorization remain open. |
+| I-0.4, s. 2.1 | Partial | Deemed year-end immediately before indefinite cessation of all mining activities. | `19990401` / `19990401` | `202712` / `202457` | Restart fiscal-year treatment and facts remain open. |
+| I-0.4, s. 3 | Repealed | Both archives mark the whole provision repealed. | `20110606` / `20110606` | `202713` / `202458` | Check predecessor wording for historical matters. |
+| I-0.4, s. 4 | Repealed | Both archives mark the whole provision repealed. | `20110606` / `20110606` | `202714` / `202459` | Check predecessor wording for historical matters. |
+| I-0.4, s. 4.1 | Partial | Legal person association at any time in fiscal year under Taxation Act criteria. | `20110606` / `20110606` | `202903` / `202648` | Individual, partnership and trust ownership deeming rules remain open. |
+| I-0.4, s. 4.2 | Partial | Two or more entities deemed associated if obtaining eligible operator status is reasonably a main reason for separate existence. | `20110606` / `20110606` | `202904` / `202649` | Verify relevant eligibility reason and fiscal period. |
+| I-0.4, s. 4.2.1 | Partial | Related-party expense cap and minimum deemed proceeds based on fair market value. | `20151021` / `20151021` | `202935` / `202680` | Assess related-party status and sections 35.3–35.5 exclusion before applying arithmetic. |
+| I-0.4, s. 4.2.2 | Partial | Deduction limited to the verified reasonable portion of otherwise deductible expense. | `20151021` / `20151021` | `202936` / `202681` | Actual expense reasonableness remains an input. |
+| I-0.4, s. 4.2.3 | Partial | Repeated deduction barred unless expressly or necessarily authorized. | `20151021` / `20151021` | `202937` / `202682` | Repeated inclusion and indirect attribution require separate evaluation. |
+| I-0.4, s. 4.3 | Partial | Default zero floor for negative formula results. | `20110606` / `20110606` | `202905` / `202650` | Specific overriding formulas are handled separately. |
+| I-0.4, s. 4.4 | Partial | Standard, functional and reversionary currency year classification. | `20210602` / `20210602` | `202906` / `202651` | Other definitions and spot-rate hierarchy remain open. |
+| I-0.4, s. 4.5 | Partial | Ordinary conversion uses the relevant rate for the day the amount arose. | `20110606` / `20110606` | `202907` / `202652` | Actual rate and default Canadian reporting currency applicability are supplied. |
+| I-0.4, s. 4.6 | Partial | Functional currency route requires a legal person and corresponding Taxation Act year qualification. | `20110606` / `20110606` | `202908` / `202653` | Verify Taxation Act section 21.4.19 and corresponding period. |
+| I-0.4, s. 4.7 | Partial | Rate date differs between Canadian-dollar statutory reference and actual foreign amount. | `20110606` / `20110606` | `202909` / `202654` | Source-rate eligibility and context exceptions remain open. |
+| I-0.4, s. 4.8 | Partial | Start-of-regime conversion for covered prior Canadian amounts at prior year-end. | `20211210` / `20211210` | `202910` / `202655` | Identify covered capital costs, pool items and historical adjustments. |
+| I-0.4, s. 4.9 | Partial | Estimated instalments converted at the payment due date. | `20110606` / `20110606` | `202911` / `202656` | First and second provisional accounts, balances and special rates remain open. |
+| I-0.4, s. 4.10 | Partial | Reversionary year switching functional currency back to Canadian currency. | `20110606` / `20110606` | `202912` / `202657` | Specific section 4.8 textual adaptations need separate application. |
+| I-0.4, s. 4.11 | Partial | Qualifying winding-up and mismatched reporting currencies activate special rules. | `20110606` / `20110606` | `202913` / `202658` | Deemed year-end, restart and detailed election effects remain open. |
+| I-0.4, s. 4.12 | Partial | Amalgamation trigger where predecessor and successor reporting currencies differ. | `20110606` / `20110606` | `202914` / `202659` | Detailed adapted section 4.11 rules and last fiscal year evidence remain open. |
+| I-0.4, s. 4.13 | Partial | Matching mining reporting currency with Taxation Act override. | `20110606` / `20110606` | `202915` / `202660` | Verify relevant taxation year and ministerial currency determination. |
+| I-0.4, s. 5 | Partial | Greater of annual-profit tax and minimum tax for fiscal years starting from January 1, 2014; prior-year branch. | `20170208` / `20170208` | `202715` / `202460` | Underlying tax amounts come from the applicable separate provisions. |
+| I-0.4, s. 6 | Partial | Priority of market-at-use valuation when output is used by operator. | `20110606` / `20110606` | `202716` / `202461` | Alternative-method eligibility, anti-hedging rule and exceptions need separate evidence. |
+| I-0.4, s. 6.1 | Partial | Changed valuation or accounting method triggers approval, with genuine first year exception. | `20011220` / `20011220` | `202901` / `202646` | Compliance with conditions, previous methods and section 2.1 deemed-year classification remain open. |
+| I-0.4, s. 6.2 | Partial | Same-year arm’s-length sale override, agreed value and maximum open-market fallback. | `20170208` / `20170208` | `202916` / `202661` | Verify unmixed status, appraisal procedure, location and sorting. |
+| I-0.4, s. 7 | Partial | Ministerial valuation for doubt or lack of market correspondence. | `20011220` / `20011220` | `202717` / `202462` | Actual market determination is supplied. |
+| I-0.4, s. 8 | Partial | Signed aggregate A minus B and ordinary nonnegative annual profit. | `20211210` / `20211210` | `202718` / `202463` | Per-mine earnings, trust income, allowances and deductions are input classifications. |
+| I-0.4, s. 8.0.0.1 | Partial | Four contribution components less two reduction components with statutory default floor. | `20110606` / `20110606` | `202719` / `202464` | Verify attribution, timing, trust beneficiary interest and transition balances. |
+| I-0.4, s. 8.0.1 | Partial | Selected direct-expense, assistance, financing, royalty and hedging exclusions. | `20210101` / `20210101` | `202720` / `202465` | Other enumerated exclusions and detailed exceptions remain open. |
+| I-0.4, s. 8.0.2 | Partial | Exclude previously counted amounts from listed allowance and deduction routes. | `20200924` / `20200924` | `202938` / `202683` | Determine the exact cross-referenced amount and route. |
+| I-0.4, s. 8.1 | Partial | Positive magnitude of negative section 8 result. | `20110606` / `20110606` | `202721` / `202466` | Supply verified aggregates and period. |
+| I-0.4, s. 8.1.1 | Partial | Mine-mouth A minus B with 10% alternative-base floor. | `20171207` / `20171207` | `202939` / `202684` | Verify A/B components and recompute the alternative base without the enumerated additions and deductions. |
+| I-0.4, s. 8.2 | Repealed | Both archives mark the whole provision repealed. | `20151021` / `20151021` | `202722` / `202467` | Check predecessor wording for historical matters. |
+| I-0.4, s. 8.3 | Repealed | Both archives mark the whole provision repealed. | `20151021` / `20151021` | `202723` / `202468` | Check predecessor wording for historical matters. |
+| I-0.4, s. 8.4 | Repealed | Both archives mark the whole provision repealed. | `20151021` / `20151021` | `202724` / `202469` | Check predecessor wording for historical matters. |
+| I-0.4, s. 8.5 | Repealed | Both archives mark the whole provision repealed. | `20151021` / `20151021` | `202725` / `202470` | Check predecessor wording for historical matters. |
+| I-0.4, s. 8.6 | Repealed | Both archives mark the whole provision repealed. | `20110606` / `20110606` | `202726` / `202471` | Check predecessor wording for historical matters. |
+| I-0.4, s. 9 | Partial | Class 1 property used in mining and purchased before April 1, 1975. | `20211210` / `20211210` | `202727` / `202472` | Other property classes, alienation, pool definitions and specific application remain open. |
+| I-0.4, s. 9.1 | Partial | Base capital cost plus qualifying repayments, less assistance received or receivable. | `20211210` / `20211210` | `202728` / `202473` | Verify timing relative to alienation, acquisition and legal repayment requirement. |
+| I-0.4, s. 9.1.1 | Partial | Days divided by 365 proration of specified depreciation maxima. | `20151021` / `20151021` | `202940` / `202685` | Confirm fiscal year is less than 12 months before applying. |
+| I-0.4, s. 9.2 | Partial | Applicable acquisition window and non-mining use share deduction from capital cost. | `20211210` / `20211210` | `202729` / `202474` | Verify first regular use, total use, section 21 exception and adjusted capital cost. |
+| I-0.4, s. 10 | Partial | Lesser of year portion and undepreciated cost attributable to operation of mine; zero if no property of class held at year-end. | `20151021` / `20210630` | `202730` / `202475` | Supply mine-attribution proportion and apply short-year cap separately. |
+| I-0.4, s. 10.1 | Partial | Class 1, 2 and 3 rates of 15%, 30% and 100% respectively. | `20110606` / `20110606` | `202731` / `202476` | Compute eligible capital costs and exclusions of fully allowed property. |
+| I-0.4, s. 10.1.1 | Partial | Class 4 at 30% of eligible undepreciated capital cost attributable to mine, with ownership and maximum other class deduction gates. | `20151021` / `20151021` | `202917` / `202662` | Verify prior classes’ maxima, applicable short-year cap and depreciation pool. |
+| I-0.4, s. 10.2 | Partial | Excess of specified reductions over additions, multiplied by mine’s share of use. | `20151021` / `20151021` | `202732` / `202477` | Verify section 9 pool and attribution inputs. |
+
+[French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/I-0.4) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/I-0.4)

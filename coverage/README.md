@@ -357,7 +357,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 6 | 37 |
 | Mining Act (M-13.1) | 520 | 197 | 294 |
 | Mining Act (M-13) | 356 | 0 | 0 |
-| Mining Tax Act | 269 | 0 | 0 |
+| Mining Tax Act | 269 | 115 | 153 |
 | Act respecting the Institut national des mines | 37 | 0 | 32 |
 | Act respecting transparency measures in the mining, oil and gas industries | 55 | 0 | 49 |
 | Mining Companies Act | 25 | 11 | 13 |
@@ -366,7 +366,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Mining Towns Act | 16 | 0 | 0 |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 0 |
 | Act respecting mineral exploration partnerships | 26 | 0 | 0 |
-| **Total** | **40,864** | **5,437** | **29,884** |
+| **Total** | **40,864** | **5,552** | **30,037** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -762,6 +762,8 @@ The [Act respecting transparency measures in the mining, oil and gas industries 
 
 The [mining tax schedule and historical allowance register](mining-tax/schedule-and-historical-allowance.md) records six checked partial models.
 
-The project has **35,880** partial models in total.
+The [Mining Tax Act register](mining-tax/README.md) accounts for all 269 numbered sections.
+
+The project has **36,033** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

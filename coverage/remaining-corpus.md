@@ -181,7 +181,7 @@
 | Act respecting farm-loan insurance and forestry-loan insurance | Partial Lean models | The [coverage wiki](historical-farm-forestry-loan-insurance/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
 | Mining Act (M-13.1) | Partial Lean models | The [coverage wiki](mining-act/README.md) accounts for all 520 numbered sections. Applicable versions remain open. |
 | Mining Act (M-13) | Indexed | The [coverage wiki](historical-mining-act/README.md) links the bilingual inventory of 356 numbered entries. Modeling and applicability remain open. |
-| Mining Tax Act | Indexed | The [coverage wiki](mining-tax/README.md) links the bilingual inventory of 269 numbered entries. Modeling and applicability remain open. |
+| Mining Tax Act | Partial Lean models | The [coverage wiki](mining-tax/README.md) accounts for all 269 numbered sections. Applicable versions remain open. |
 | Act respecting the Institut national des mines | Partial Lean models | The [coverage wiki](mining-institute/README.md) accounts for all 37 numbered sections. Applicable versions remain open. |
 | Act respecting transparency measures in the mining, oil and gas industries | Partial Lean models | The [coverage wiki](extractive-transparency/README.md) accounts for all 55 numbered sections. Applicable versions remain open. |
 | Mining Companies Act | Partial Lean models | The [coverage wiki](mining-companies/README.md) accounts for all 25 numbered sections. Applicable versions remain open. |

@@ -1805,4 +1805,10 @@ roots = [
   "QuebecLaw.MiningInstitute.Provisions001To037Examples",
   "QuebecLaw.ExtractiveTransparency.Provisions001To055Examples",
   "QuebecLaw.MiningTax.ScheduleAndHistoricalAllowanceExamples",
+  "QuebecLaw.MiningTax.Provisions001To045Examples",
+  "QuebecLaw.MiningTax.Provisions046To090Examples",
+  "QuebecLaw.MiningTax.Provisions091To135Examples",
+  "QuebecLaw.MiningTax.Provisions136To180Examples",
+  "QuebecLaw.MiningTax.Provisions181To225Examples",
+  "QuebecLaw.MiningTax.Provisions226To269Examples",
 ]

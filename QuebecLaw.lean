@@ -1820,3 +1820,9 @@ import QuebecLaw.MiningCompanies.Provisions001To025
 import QuebecLaw.MiningInstitute.Provisions001To037
 import QuebecLaw.ExtractiveTransparency.Provisions001To055
 import QuebecLaw.MiningTax.ScheduleAndHistoricalAllowance
+import QuebecLaw.MiningTax.Provisions001To045
+import QuebecLaw.MiningTax.Provisions046To090
+import QuebecLaw.MiningTax.Provisions091To135
+import QuebecLaw.MiningTax.Provisions136To180
+import QuebecLaw.MiningTax.Provisions181To225
+import QuebecLaw.MiningTax.Provisions226To269
