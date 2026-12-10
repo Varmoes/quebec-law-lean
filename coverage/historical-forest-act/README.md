@@ -18,4 +18,6 @@ The [schedule register](schedules.md) records two checked partial models.
 | [Historical forest permits, Cree–Québec governance and reserves](positions-211-280.md), positions 211–280 | 70 | 60 | 10 | 0 |
 | [Historical forest management contracts and regional agencies](positions-281-350.md), positions 281–350 | 70 | 61 | 8 | 1 |
 | [Historical forest agency funding, protection and plant oversight](positions-351-420.md), positions 351–420 | 70 | 70 | 0 | 0 |
-| **Total** | **420 / 563** | **372** | **42** | **6** |
+| [Historical wood processing permits, penalties and timber seizure](positions-421-490.md), positions 421–490 | 70 | 51 | 12 | 7 |
+| [Historical enforcement and forestry transition](positions-491-563.md), positions 491–563 | 73 | 49 | 4 | 20 |
+| **Total** | **563 / 563** | **472** | **58** | **33** |

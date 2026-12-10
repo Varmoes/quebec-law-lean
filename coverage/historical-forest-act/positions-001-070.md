@@ -2,7 +2,7 @@
 
 [Coverage home](../README.md) · [Lean models](../../QuebecLaw/HistoricalForestAct/Provisions001To070.lean) · [Checked examples](../../QuebecLaw/HistoricalForestAct/Provisions001To070Examples.lean)
 
-Numbered archive positions 1–70 in the April 1, 2013 French and English editions. The Act was replaced April 1, 2013 under S.Q. 2010, c. 3, s. 371. Every model requires verified applicability of the historical provision and version. Dates are section-level XML metadata. Independent legal review remains open. [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/F-4.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/F-4.1)
+Numbered archive positions 1–70 in the April 1, 2013 French and English editions. The Act was replaced April 1, 2013 under S.Q. 2010, c. 3, s. 371. That section continued former sections 27 and 28 until April 1, 2018. [Replacement evidence](../sustainable-forest-development/positions-346-411.md) Every model requires verified applicability of the historical provision and version. Dates are section-level XML metadata. Independent legal review remains open. [French statute](https://www.legisquebec.gouv.qc.ca/fr/document/lc/F-4.1) · [English statute](https://www.legisquebec.gouv.qc.ca/en/document/cs/F-4.1)
 
 | Provision | Status | XML dates FR / EN | XML IDs FR / EN | Modeled scope and remaining work |
 | --- | --- | --- | --- | --- |
