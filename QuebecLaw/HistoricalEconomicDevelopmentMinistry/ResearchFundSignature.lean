@@ -35,6 +35,14 @@ def travelClaimSignature (applies qualifyingSignerAndClaimant : Prop) (amountInC
 def accountOpeningSignature (applies boardResolutionAuthorizesOpening : Prop) : Prop :=
   applies ∧ boardResolutionAuthorizesOpening
 
+/-- Section 3(d). The administration director's authority covers banking instruments
+    and term-deposit documents within the statutory term limit. -/
+def administrationDirectorBankingSignature (applies : Prop)
+    (billOfExchangeOrOtherBankingInstrument : Prop)
+    (termDepositDocument termDoesNotExceedOneYear : Prop) : Prop :=
+  applies ∧ (billOfExchangeOrOtherBankingInstrument ∨
+    (termDepositDocument ∧ termDoesNotExceedOneYear))
+
 /-- Section 4(b). -/
 def financialAssistanceDecisionSignature (applies bothSeniorOfficialsUnavailable
     boardDecisionUnderFundProgram jointSignatureOfProgramsAndAdministrationDirectors : Prop) :

@@ -8,7 +8,7 @@ Both archive roots carry publisher date 2016-01-30. The French XML contains 14 n
 | --- | --- | --- | --- |
 | 1 | Partial historical model | `112975`, `20120901` | Chief scientist, scientific director and verified staff delegation. |
 | 2 | Partial historical model | `112976`, `20120901` | Budget and legal conditions for expenditure signatures. |
-| 3 | Partial historical model | `112977`, `20120901` | Purchase threshold, travel cap and opening a bank account. Banking instruments and the one-year term-deposit limit remain open. |
+| 3 | Partial historical model | `112977`, `20120901` | Purchase threshold, travel cap, account opening, banking instruments and the one-year term-deposit limit. |
 | 4 | Partial historical model | `112978`, `20120901` | Travel cap and joint notification of financial assistance decisions. |
 | 5 | Partial historical model | `112979`, `20120901` | Travel cap with the direct-supervision finding supplied. |
 | 6 | Partial historical model | `112980`, `20120901` | Travel cap with role and substitution findings supplied. |
