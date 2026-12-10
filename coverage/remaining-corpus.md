@@ -284,7 +284,7 @@
 | Québec Election Act | Partial Lean models | The [coverage wiki](provincial-elections/README.md) accounts for 939 of 939 numbered E-3.3 entries. Applicable versions and independent legal review remain open. |
 | Québec Referendum Act | Partial Lean models | The [coverage wiki](referendum/README.md) accounts for 54 of 54 numbered C-64.1 entries. The [Appendix 2 register](referendum/appendix-2.md) records 265 table rows and 168 checked partial models. Applicable versions and independent legal review remain open. |
 | Historical Québec Election Act (E-3.1) | Partial Lean models | The [coverage wiki](historical-provincial-elections/README.md) accounts for 338 of 338 numbered E-3.1 entries. Applicable versions and independent legal review remain open. |
-| Historical Québec Election Act (E-3.2) | Partial Lean models | The [coverage wiki](election-act-1984/README.md) accounts for 190 of 570 numbered E-3.2 entries. Applicable versions and independent legal review remain open. |
+| Historical Québec Election Act (E-3.2) | Partial Lean models | The [coverage wiki](election-act-1984/README.md) accounts for 475 of 570 numbered E-3.2 entries. Applicable versions and independent legal review remain open. |
 | Historical Act respecting electoral lists (L-4.1) | Numbered entries indexed | The [coverage wiki](electoral-lists/README.md) indexes 461 numbered entries and records the title and chapter change from E-3. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |

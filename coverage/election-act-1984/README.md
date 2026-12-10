@@ -8,6 +8,9 @@ The paired April 1, 1999 XML editions contain 570 numbered entries and nine sche
 | --- | ---: | ---: | ---: | ---: |
 | [1–95](positions-001-095.md) | 95 | 95 | 0 | 0 |
 | [96–190](positions-096-190.md) | 95 | 95 | 0 | 0 |
-| **Reviewed total** | **190 / 570** | **190** | **0** | **0** |
+| [191–285](positions-191-285.md) | 95 | 95 | 0 | 0 |
+| [286–380](positions-286-380.md) | 95 | 95 | 0 | 0 |
+| [381–475](positions-381-475.md) | 95 | 95 | 0 | 0 |
+| **Reviewed total** | **475 / 570** | **475** | **0** | **0** |
 
-Applicable versions and legal review remain open. 380 numbered entries await review.
+Applicable versions and legal review remain open. 95 numbered entries await review.

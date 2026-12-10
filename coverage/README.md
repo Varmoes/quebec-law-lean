@@ -527,9 +527,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Québec Election Act | 939 | 42 | 806 |
 | Québec Referendum Act | 54 | 15 | 34 |
 | Historical Québec Election Act (E-3.1) | 338 | 4 | 265 |
-| Historical Québec Election Act (E-3.2) | 570 | 0 | 190 |
+| Historical Québec Election Act (E-3.2) | 570 | 0 | 475 |
 | Historical Act respecting electoral lists (L-4.1) | 461 | 0 | 0 |
-| **Total** | **51,984** | **7,003** | **37,981** |
+| **Total** | **51,984** | **7,003** | **38,266** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1189,8 +1189,8 @@ The [historical provincial elections register](historical-provincial-elections/R
 
 The [historical E-3.1 schedule and replacement notes](historical-provincial-elections/schedules.md) have two checked partial models.
 
-The [E-3.2 numbered register](election-act-1984/README.md) accounts for 190 of 570 numbered entries. The [schedule register](election-act-1984/schedules.md) records nine checked partial models.
+The [E-3.2 numbered register](election-act-1984/README.md) accounts for 475 of 570 numbered entries. The [schedule register](election-act-1984/schedules.md) records nine checked partial models.
 
-The project has **45,255** partial models in total.
+The project has **45,540** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
