@@ -2307,3 +2307,5 @@ import QuebecLaw.QuebecSalesTax.Provisions371To470
 import QuebecLaw.QuebecSalesTax.Provisions471To570
 import QuebecLaw.TaxationAct.Provisions511To610
 import QuebecLaw.QuebecSalesTax.Provisions931To960
+import QuebecLaw.TaxationAct.Provisions611To730
+import QuebecLaw.QuebecSalesTax.Provisions571To690

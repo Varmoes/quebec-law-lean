@@ -2292,4 +2292,6 @@ roots = [
   "QuebecLaw.QuebecSalesTax.Provisions471To570Examples",
   "QuebecLaw.TaxationAct.Provisions511To610Examples",
   "QuebecLaw.QuebecSalesTax.Provisions931To960Examples",
+  "QuebecLaw.TaxationAct.Provisions611To730Examples",
+  "QuebecLaw.QuebecSalesTax.Provisions571To690Examples",
 ]
