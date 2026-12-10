@@ -2384,3 +2384,4 @@ import QuebecLaw.HealthSystemGovernance.Provisions279To556
 import QuebecLaw.InuitNaskapiHealthServices.Schedules
 import QuebecLaw.InuitNaskapiHealthServices.Provisions841To950
 import QuebecLaw.InuitNaskapiHealthServices.IntermediateResourceCompensation
+import QuebecLaw.InuitNaskapiHealthServices.Provisions211To315

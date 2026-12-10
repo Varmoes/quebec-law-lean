@@ -6,5 +6,6 @@ The paired chapter XML editions carry the publisher date October 1, 2026. The Fr
 
 | Archive positions | Entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
+| [211–315](positions-211-315.md) | 105 | 95 | 10 | 0 |
 | [841–950](positions-841-950.md) | 110 | 57 | 53 | 0 |
-| **Reviewed total** | **110 / 1,278** | **57** | **53** | **0** |
+| **Reviewed total** | **215 / 1,278** | **152** | **63** | **0** |
