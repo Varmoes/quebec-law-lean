@@ -15,4 +15,7 @@ The [schedule register](schedules.md) records partial Lean models for the warden
 | [Municipal annexation procedure and apportionment](positions-161-200.md), positions 161–200 | 40 | 27 | 13 | 0 |
 | [Annexation effects and amalgamation labour transition](positions-201-240.md), positions 201–240 | 40 | 39 | 1 | 0 |
 | [Labour transitions, boundary rectification and act validation](positions-241-280.md), positions 241–280 | 40 | 40 | 0 | 0 |
-| **Total** | **280 / 484** | **235** | **45** | **0** |
+| [Territorial boundaries, legislative authority and regional names](positions-281-320.md), positions 281–320 | 40 | 40 | 0 | 0 |
+| [Regional county municipality governance and amalgamation](positions-321-360.md), positions 321–360 | 40 | 39 | 1 | 0 |
+| [Regional county division and territorial transfer](positions-361-400.md), positions 361–400 | 40 | 38 | 2 | 0 |
+| **Total** | **400 / 484** | **352** | **48** | **0** |
