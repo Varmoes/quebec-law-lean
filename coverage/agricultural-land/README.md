@@ -13,3 +13,5 @@ The paired chapter XML entries dated June 11, 2026 contain 273 numbered entries 
 | [Agricultural use, mediation and land restoration](positions-181-225.md), positions 181–225 | 45 | 40 | 2 | 3 |
 | [Offences, prior-use rights and final provisions](positions-226-273.md), positions 226–273 | 48 | 34 | 4 | 10 |
 | **Total** | **273 / 273** | **214** | **29** | **30** |
+
+The [original 2025 annual Act](agricultural-land-2025-transitions.md) has 12 checked partial transition and commencement models. It supplies separate effective dates for §§105.4–105.5 and Schedule B. The first decrees that end the transitional regimes remain to be verified.

@@ -9,3 +9,5 @@
 | P-41.1, Repeal Schedule | Partial | 179800 / 179569 | 19990401 | Repeal of 1978, c. 10 as in force on June 1, 1979 on commencement of the revised chapter, except §113. |
 
 Independent legal review remains open.
+
+The [2025 annual Act source note](agricultural-land-2025-transitions.md) records the retroactive effect of Schedule B from December 5, 2024 and the separate commencement of §105.4.

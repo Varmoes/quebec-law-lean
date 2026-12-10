@@ -254,6 +254,8 @@ The [agricultural land register](agricultural-land/README.md) accounts for all 2
 
 The [non-resident farm land acquisition register](farm-land-acquisition/README.md) accounts for all 46 numbered entries and records four additional partial models across the two archived regulations and the repeal schedule.
 
-The project has **22,409** partial models in total.
+Twelve checked partial models cover the original [2025 agricultural land transition and commencement clauses](agricultural-land/agricultural-land-2025-transitions.md).
+
+The project has **22,421** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

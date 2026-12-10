@@ -1292,3 +1292,4 @@ import QuebecLaw.AgriculturalLand.Provisions226To273
 import QuebecLaw.FarmLandAcquisition.Provisions001To023
 import QuebecLaw.FarmLandAcquisition.Provisions024To046
 import QuebecLaw.FarmLandAcquisition.RegistrationAndSchedules
+import QuebecLaw.AgriculturalLand.AgriculturalLand2025Transitions
