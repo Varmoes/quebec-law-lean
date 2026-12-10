@@ -104,7 +104,7 @@
 | Municipal Works Act | Partial Lean models | The [coverage wiki](municipal-works/README.md) accounts for all 8 numbered sections. Applicable versions remain open. |
 | Act respecting monetary administrative penalties in municipal matters | Partial Lean models | The [coverage wiki](municipal-administrative-penalties/README.md) accounts for all 11 numbered sections. Applicable versions remain open. |
 | Municipal Officers Dismissal Act | Indexed | The [coverage wiki](municipal-officer-dismissal/README.md) links the bilingual inventory of 13 numbered entries. Modeling and applicability remain open. |
-| Municipal Franchises Act | Indexed | The [coverage wiki](municipal-franchises/README.md) links the bilingual inventory of 5 numbered entries. Modeling and applicability remain open. |
+| Municipal Franchises Act | Partial Lean models | The [coverage wiki](municipal-franchises/README.md) accounts for all 5 numbered sections. Applicable versions remain open. |
 | Act respecting municipal bribery and corruption | Indexed | The [coverage wiki](municipal-bribery/README.md) links the bilingual inventory of 30 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |

@@ -1562,3 +1562,5 @@ import QuebecLaw.MunicipalAidProhibition.Schedules
 import QuebecLaw.MunicipalAdministrativePenalties.Provisions001To011
 import QuebecLaw.MunicipalWorks.Provisions001To008
 import QuebecLaw.MunicipalWorks.Schedules
+import QuebecLaw.MunicipalFranchises.Provisions001To005
+import QuebecLaw.MunicipalFranchises.Schedules
