@@ -1,6 +1,6 @@
 # Low-carbon-intensity fuel regulation
 
-Both archived editions bear 11 December 2025 as their XML chapter date and identify 30 December 2021 as the regulation’s initial commencement. The register records 15 partial models and one omitted provision. All modeled rules require verified applicability of the archived edition. Sections 2 and 3 use one compliance period from 1 January 2025 to 31 December 2026. The 2025 report under section 13 is modeled separately. Schedule I remains open and zone membership is an input supplied from verified evidence.
+Both archived editions bear 11 December 2025 as their XML chapter date and identify 30 December 2021 as the regulation’s initial commencement. The register records 15 partial models and one omitted provision. All modeled rules require verified applicability of the archived edition. Sections 2 and 3 use one compliance period from 1 January 2025 to 31 December 2026. The 2025 report under section 13 is modeled separately. The [Schedule I source record](low-carbon-content-regulation.md) links both original Gazette maps. Zone membership remains an input supplied from verified evidence.
 
 - [Lean model](../../QuebecLaw/PetroleumProducts/LowCarbonRegulation.lean)
 - [Checked examples](../../QuebecLaw/PetroleumProducts/LowCarbonRegulationExamples.lean)
