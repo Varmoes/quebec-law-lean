@@ -194,8 +194,8 @@ The insurers regulation register has 13 checked partial models across three orig
 
 The financial services cooperatives register accounts for all 955 numbered entries and includes a separate checked partial model for the [Repeal Schedules](financial-cooperatives/repeal-schedules.md).
 
-The [financial services cooperatives regulation register](financial-cooperatives/regulations.md) includes three checked partial models for the original supervisory information regulation.
+The [financial services cooperatives regulation register](financial-cooperatives/regulations.md) includes 17 checked partial models for the original share acquisition, security fund investment and supervisory information regulations, plus two for the 2001 commencement order.
 
-The project has **18,434** partial models in total.
+The project has **18,450** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

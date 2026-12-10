@@ -1108,4 +1108,7 @@ roots = [
   "QuebecLaw.FinancialCooperatives.AdministrationCostsAndPenaltiesExamples",
   "QuebecLaw.FinancialCooperatives.PenaltyRecoveryAndProsecutionExamples",
   "QuebecLaw.FinancialCooperatives.DesjardinsFormationAndCarryoverExamples",
+  "QuebecLaw.FinancialCooperatives.OriginalCommencementOrderExamples",
+  "QuebecLaw.FinancialCooperatives.OriginalShareAcquisitionExamples",
+  "QuebecLaw.FinancialCooperatives.OriginalSecurityFundInvestmentsExamples",
 ]

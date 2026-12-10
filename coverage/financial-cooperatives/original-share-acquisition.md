@@ -1,0 +1,18 @@
+# Original regulation on share acquisitions
+
+[Financial Services Cooperatives Act](README.md) · [Coverage home](../README.md)
+
+This page models the original eight sections of the *Regulation respecting the acquisition of shares by certain financial services cooperatives*, made by O.C. 691-2001 on 6 June 2001 and published on 13 June 2001. Section 8 ties commencement to the original parent Act provisions. The model requires verified commencement and applicability of the original version to the transaction. Order in Council 690-2001 brought the required provisions into force on July 1, 2001. Later amendments, repeal and present applicability remain to be verified. [Commencement order](2001-commencement-order.md) [Gazette française, Part 2, pp. 3574–3576](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/0124-F.pdf) · [English Gazette, Part 2, pp. 2654–2656](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/0124-A.pdf)
+
+| Provision | Status | Modeled scope | Gazette publication date | FR / EN printed page | Remaining work |
+|---|---|---|---|---|---|
+| C-67.3, r. 1, s. 1 | Partial | Shares in trust companies and insurers, including controlled company or partnership routes. Federation and Caisse centrale Desjardins du Québec qualify under the definition used here and in sections 3, 5 and 6. | 2001-06-13 | 3575 / 2655 | Classification and control facts supplied. |
+| C-67.3, r. 1, s. 2 | Partial | Federation acquisition of a Québec sole-purpose holding company with qualifying real-property, commercial or industrial targets or a qualifying second tier. | 2001-06-13 | 3575 / 2655 | Holding tiers and sole-purpose status supplied. French expressly refers to shares or partnership interests in the acquisition route, while English uses shares. |
+| C-67.3, r. 1, s. 3 | Partial | Foreign holding company for similar-activity targets or a further holding company linked to the targets in section 1 or 3(1). | 2001-06-13 | 3575–3576 / 2655 | Examples in both editions inform the similarity fact. Explicit shares or interests in French, shares in English. |
+| C-67.3, r. 1, s. 4 | Partial | 30–50% of equity or votes for specified Québec holding companies under same-group control. More than one-third of directors may be electable. | 2001-06-13 | 3576 / 2655 | Actual ownership and voting rights are supplied. French describes equity with « avoir » and English with “assets”. |
+| C-67.3, r. 1, s. 5 | Partial | 30–50% stake in partner-controlled joint venture in enumerated sectors, through direct or qualifying controlled acquisition. More than one-third of directors may be electable. | 2001-06-13 | 3576 / 2655 | Principal-activity classification and control supplied. French describes equity with « avoir » and English with “assets”. |
+| C-67.3, r. 1, s. 6 | Partial | One-year routes for 30–50% of shares, or all or part of the shares of an exclusively commercial or industrial legal person. More than one-third of directors may be electable. | 2001-06-13 | 3576 / 2655–2656 | Calendar computation and classification supplied. |
+| C-67.3, r. 1, s. 7 | Partial | Four exceptions to the original first paragraph of Act section 475. | 2001-06-13 | 3576 / 2656 | Applicability of original parent Act text and acquisition facts supplied. |
+| C-67.3, r. 1, s. 8 | Partial | Commencement requires sections 468–475, first paragraph of 599(13) and (14), and section 689 to be in force. | 2001-06-13 | 3576 / 2656 | Commencement on July 1, 2001 is recorded. Subsequent versions and independent legal review remain open. |
+
+Lean model `QuebecLaw.FinancialCooperatives.OriginalShareAcquisition` and checked examples `QuebecLaw.FinancialCooperatives.OriginalShareAcquisitionExamples`.
