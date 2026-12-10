@@ -1388,3 +1388,6 @@ import QuebecLaw.CitiesAndTowns.Provisions071To105
 import QuebecLaw.CitiesAndTowns.Provisions106To140
 import QuebecLaw.CitiesAndTowns.Provisions141To175
 import QuebecLaw.CitiesAndTowns.Provisions176To210
+import QuebecLaw.CitiesAndTowns.Provisions211To245
+import QuebecLaw.CitiesAndTowns.Provisions246To280
+import QuebecLaw.CitiesAndTowns.Provisions456To490

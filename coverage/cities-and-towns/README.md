@@ -14,4 +14,12 @@ The December 2026 regulations archive contains C-19, r. 3, documented in the [le
 | [Mayoral duties, historical pensions and committees](positions-106-140.md), positions 106–140 | 35 | 11 | 24 | 0 |
 | [Executive committee and municipal officers and employees](positions-141-175.md), positions 141–175 | 35 | 29 | 5 | 1 |
 | [City clerks, treasurers and chief auditors](positions-176-210.md), positions 176–210 | 35 | 31 | 3 | 1 |
-| **Total** | **210 / 1291** | **117** | **88** | **5** |
+| [Municipal auditing, administration and archive access](positions-211-245.md), positions 211–245 | 35 | 30 | 4 | 1 |
+| [Office staff, municipal employment and appointment powers](positions-246-280.md), positions 246–280 | 35 | 12 | 23 | 0 |
+| [Repealed municipal election provisions](positions-281-315.md), positions 281–315 | 35 | 0 | 35 | 0 |
+| [Repealed municipal election provisions](positions-316-350.md), positions 316–350 | 35 | 0 | 35 | 0 |
+| [Repealed municipal election provisions](positions-351-385.md), positions 351–385 | 35 | 0 | 35 | 0 |
+| [Repealed provisions of Part VII](positions-386-420.md), positions 386–420 | 35 | 0 | 35 | 0 |
+| [Repealed municipal election provisions](positions-421-455.md), positions 421–455 | 35 | 0 | 35 | 0 |
+| [Council sittings and repealed provisions](positions-456-490.md), positions 456–490 | 35 | 8 | 27 | 0 |
+| **Total** | **490 / 1291** | **167** | **317** | **6** |
