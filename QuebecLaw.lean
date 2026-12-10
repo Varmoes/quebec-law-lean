@@ -965,3 +965,6 @@ import QuebecLaw.PrivacyRegulations.AnonymizationPrerequisites
 import QuebecLaw.PrivacyRegulations.AnonymizationProcess
 import QuebecLaw.PrivacyRegulations.ConfidentialityIncidents
 import QuebecLaw.PrivacyRegulations.Law25Commencement
+import QuebecLaw.PrivacyRegulations.CommissionReviewApplications
+import QuebecLaw.PrivacyRegulations.CommissionReviewHearings
+import QuebecLaw.PrivacyRegulations.CommissionEvidenceAndDecisions

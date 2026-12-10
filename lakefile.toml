@@ -950,4 +950,7 @@ roots = [
   "QuebecLaw.PrivacyRegulations.AnonymizationProcessExamples",
   "QuebecLaw.PrivacyRegulations.ConfidentialityIncidentsExamples",
   "QuebecLaw.PrivacyRegulations.Law25CommencementExamples",
+  "QuebecLaw.PrivacyRegulations.CommissionReviewApplicationsExamples",
+  "QuebecLaw.PrivacyRegulations.CommissionReviewHearingsExamples",
+  "QuebecLaw.PrivacyRegulations.CommissionEvidenceAndDecisionsExamples",
 ]
