@@ -1321,6 +1321,8 @@ The [Inuit and Naskapi health services schedules](inuit-naskapi-health-services/
 
 The [intermediate resource compensation register](inuit-naskapi-health-services/intermediate-resource-compensation.md) records four checked partial models.
 
-The project has **60,089** partial models in total.
+The [health services construction regulation](inuit-naskapi-health-services/construction-regulation.md) records five checked partial models.
+
+The project has **60,094** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
