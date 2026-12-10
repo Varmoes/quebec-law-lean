@@ -501,9 +501,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting educational institutions at the university level | 18 | 0 | 13 |
 | Act respecting the Ministère de l’Éducation, du Loisir et du Sport | 55 | 11 | 40 |
 | Act respecting the Université du Québec | 76 | 1 | 74 |
-| General and Vocational Colleges Act | 124 | 0 | 0 |
+| General and Vocational Colleges Act | 124 | 4 | 120 |
 | Act respecting financial assistance for education expenses | 77 | 7 | 65 |
-| **Total** | **45,849** | **6,432** | **33,636** |
+| **Total** | **45,849** | **6,436** | **33,756** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1103,6 +1103,8 @@ The [college repeal schedule](general-and-vocational-colleges/schedules.md) and 
 
 The [Act respecting financial assistance for education expenses register](student-financial-assistance/README.md) accounts for all 77 numbered sections.
 
-The project has **40,434** partial models in total.
+The [General and Vocational Colleges Act register](general-and-vocational-colleges/README.md) accounts for all 124 numbered sections.
+
+The project has **40,554** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
