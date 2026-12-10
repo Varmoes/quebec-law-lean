@@ -7,3 +7,5 @@ The paired May 1, 2026 XML editions of M-28 contain 99 numbered entries and one 
 The December 2026 title catalogs list `M-28,R.6`, Regulation respecting the signing of certain deeds, documents or writings of the Ministère des Transports. Both XML editions are present in the regulation archive.
 
 The [repeal schedule](schedules.md) has a checked partial historical model.
+
+The [signing regulation wiki](signing-regulation.md) records all fourteen numbered entries, including thirteen partial Lean models and one omission.

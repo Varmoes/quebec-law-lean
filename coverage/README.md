@@ -522,6 +522,6 @@ The [Act respecting the Agence métropolitaine de transport register](metropolit
 
 The [Transport Act register](transport-act/README.md) accounts for all 279 numbered sections.
 
-The project has **30,712** partial models in total.
+The project has **30,725** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

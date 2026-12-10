@@ -1615,4 +1615,5 @@ roots = [
   "QuebecLaw.TransportAct.Provisions236To279Examples",
   "QuebecLaw.GuidedLandTransportSafety.SchedulesExamples",
   "QuebecLaw.TransportMinistry.SchedulesExamples",
+  "QuebecLaw.TransportMinistry.SigningRegulationExamples",
 ]
