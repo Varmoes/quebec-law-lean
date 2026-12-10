@@ -1614,3 +1614,4 @@ import QuebecLaw.MobiliteInfraQuebec.Provisions071To104
 import QuebecLaw.MontrealTransportReorganization.Provisions001To047
 import QuebecLaw.MontrealTransportReorganization.Provisions095To142
 import QuebecLaw.MetropolitanTransportAgency.Schedules
+import QuebecLaw.QuebecCityTransitNetwork.Provisions001To031
