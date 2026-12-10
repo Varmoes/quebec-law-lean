@@ -1065,6 +1065,8 @@ The [Act to ensure the occupancy and vitality of territories register](territori
 
 The [Act respecting the Ministère de la Métropole register](historical-greater-montreal-ministry/README.md) accounts for all 31 numbered sections.
 
-The project has **40,073** partial models in total.
+The [historical Regions ministry schedules](historical-regions-ministry/schedules.md) and [historical Greater Montréal ministry schedules](historical-greater-montreal-ministry/schedules.md) contain four checked partial models.
+
+The project has **40,077** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

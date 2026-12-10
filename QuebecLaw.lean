@@ -1994,3 +1994,5 @@ import QuebecLaw.InternationalRelations.Provisions044To086
 import QuebecLaw.InternationalRelations.Provisions087To128
 import QuebecLaw.TerritorialVitality.Provisions001To026
 import QuebecLaw.HistoricalGreaterMontrealMinistry.Provisions001To031
+import QuebecLaw.HistoricalRegionsMinistry.Schedules
+import QuebecLaw.HistoricalGreaterMontrealMinistry.Schedules
