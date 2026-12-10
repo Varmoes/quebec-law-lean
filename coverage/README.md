@@ -162,6 +162,17 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec](historical-forestry-corporation/README.md)
 - [Act respecting the sales price of pulpwood sold by farmers](historical-pulpwood-price/README.md)
 - [Act respecting farm-loan insurance and forestry-loan insurance](historical-farm-forestry-loan-insurance/README.md)
+- [Mining Act (M-13.1)](mining-act/README.md)
+- [Mining Act (M-13)](historical-mining-act/README.md)
+- [Mining Tax Act](mining-tax/README.md)
+- [Act respecting the Institut national des mines](mining-institute/README.md)
+- [Act respecting transparency measures in the mining, oil and gas industries](extractive-transparency/README.md)
+- [Mining Companies Act](mining-companies/README.md)
+- [Geologists Act](geologists/README.md)
+- [Mining Villages Act](historical-mining-villages/README.md)
+- [Mining Towns Act](historical-mining-towns/README.md)
+- [Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries](historical-mine-disease-indemnities/README.md)
+- [Act respecting mineral exploration partnerships](historical-mineral-exploration-partnerships/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
@@ -344,7 +355,18 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 5 | 35 |
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 4 |
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 6 | 37 |
-| **Total** | **39,508** | **5,229** | **29,478** |
+| Mining Act (M-13.1) | 520 | 0 | 0 |
+| Mining Act (M-13) | 356 | 0 | 0 |
+| Mining Tax Act | 269 | 0 | 0 |
+| Act respecting the Institut national des mines | 37 | 0 | 0 |
+| Act respecting transparency measures in the mining, oil and gas industries | 55 | 0 | 0 |
+| Mining Companies Act | 25 | 0 | 0 |
+| Geologists Act | 25 | 0 | 0 |
+| Mining Villages Act | 11 | 0 | 0 |
+| Mining Towns Act | 16 | 0 | 0 |
+| Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 0 |
+| Act respecting mineral exploration partnerships | 26 | 0 | 0 |
+| **Total** | **40,864** | **5,229** | **29,478** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

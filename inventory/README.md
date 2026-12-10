@@ -1359,3 +1359,82 @@ The [A-29.1 bilingual index](2026-12-08/a-29.1-articles.csv) records 64 numbered
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-29.1 --chapter-only > /tmp/a-29.1-articles.csv
 cmp /tmp/a-29.1-articles.csv inventory/2026-12-08/a-29.1-articles.csv
 ```
+
+## Mining, taxation and professions
+
+The [M-13.1 bilingual index](2026-12-08/m-13.1-articles.csv) records 520 numbered entries. The [chapter wiki](../coverage/mining-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-13.1 --chapter-only > /tmp/m-13.1-articles.csv
+cmp /tmp/m-13.1-articles.csv inventory/2026-12-08/m-13.1-articles.csv
+```
+
+The [M-13 bilingual index](2026-12-08/m-13-articles.csv) records 356 numbered entries. The [chapter wiki](../coverage/historical-mining-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-13 --chapter-only > /tmp/m-13-articles.csv
+cmp /tmp/m-13-articles.csv inventory/2026-12-08/m-13-articles.csv
+```
+
+The [I-0.4 bilingual index](2026-12-08/i-0.4-articles.csv) records 269 numbered entries. The [chapter wiki](../coverage/mining-tax/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-0.4 --chapter-only > /tmp/i-0.4-articles.csv
+cmp /tmp/i-0.4-articles.csv inventory/2026-12-08/i-0.4-articles.csv
+```
+
+The [I-13.1.2 bilingual index](2026-12-08/i-13.1.2-articles.csv) records 37 numbered entries. The [chapter wiki](../coverage/mining-institute/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-13.1.2 --chapter-only > /tmp/i-13.1.2-articles.csv
+cmp /tmp/i-13.1.2-articles.csv inventory/2026-12-08/i-13.1.2-articles.csv
+```
+
+The [M-11.5 bilingual index](2026-12-08/m-11.5-articles.csv) records 55 numbered entries. The [chapter wiki](../coverage/extractive-transparency/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-11.5 --chapter-only > /tmp/m-11.5-articles.csv
+cmp /tmp/m-11.5-articles.csv inventory/2026-12-08/m-11.5-articles.csv
+```
+
+The [C-47 bilingual index](2026-12-08/c-47-articles.csv) records 25 numbered entries. The [chapter wiki](../coverage/mining-companies/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-47 --chapter-only > /tmp/c-47-articles.csv
+cmp /tmp/c-47-articles.csv inventory/2026-12-08/c-47-articles.csv
+```
+
+The [G-1.01 bilingual index](2026-12-08/g-1.01-articles.csv) records 25 numbered entries. The [chapter wiki](../coverage/geologists/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument G-1.01 --chapter-only > /tmp/g-1.01-articles.csv
+cmp /tmp/g-1.01-articles.csv inventory/2026-12-08/g-1.01-articles.csv
+```
+
+The [V-6 bilingual index](2026-12-08/v-6-articles.csv) records 11 numbered entries. The [chapter wiki](../coverage/historical-mining-villages/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-6 --chapter-only > /tmp/v-6-articles.csv
+cmp /tmp/v-6-articles.csv inventory/2026-12-08/v-6-articles.csv
+```
+
+The [V-7 bilingual index](2026-12-08/v-7-articles.csv) records 16 numbered entries. The [chapter wiki](../coverage/historical-mining-towns/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-7 --chapter-only > /tmp/v-7-articles.csv
+cmp /tmp/v-7-articles.csv inventory/2026-12-08/v-7-articles.csv
+```
+
+The [I-7 bilingual index](2026-12-08/i-7-articles.csv) records 16 numbered entries. The [chapter wiki](../coverage/historical-mine-disease-indemnities/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-7 --chapter-only > /tmp/i-7-articles.csv
+cmp /tmp/i-7-articles.csv inventory/2026-12-08/i-7-articles.csv
+```
+
+The [S-26 bilingual index](2026-12-08/s-26-articles.csv) records 26 numbered entries. The [chapter wiki](../coverage/historical-mineral-exploration-partnerships/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-26 --chapter-only > /tmp/s-26-articles.csv
+cmp /tmp/s-26-articles.csv inventory/2026-12-08/s-26-articles.csv
+```
