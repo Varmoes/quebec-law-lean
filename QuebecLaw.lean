@@ -1729,3 +1729,6 @@ import QuebecLaw.SustainableDevelopment.Schedules
 import QuebecLaw.EnvironmentMinistry.Schedules
 import QuebecLaw.EnvironmentalEnforcement.BuildingReporting
 import QuebecLaw.SustainableDevelopment.Provisions001To038
+import QuebecLaw.EnvironmentMinistry.Provisions001To057
+import QuebecLaw.EnvironmentMinistry.Provisions058To114
+import QuebecLaw.EnvironmentMinistry.Provisions115To171
