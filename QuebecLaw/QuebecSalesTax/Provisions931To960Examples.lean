@@ -10,6 +10,9 @@ example : ¬ reportingInstitution verified False True True 200000000 365 :=
 example : reducedCouponConsideration verified True False 75 5 70 :=
   ⟨trivial, trivial, id, by decide⟩
 
+example : recipientRebateTaxDeemedCollected verified True True True 4 8 109975 (9975 / 2) :=
+  ⟨trivial, trivial, trivial, trivial, by decide, by decide⟩
+
 example : designatedBarterUnitConsiderationNil verified True True True 0 :=
   ⟨trivial, trivial, trivial, trivial, rfl⟩
 

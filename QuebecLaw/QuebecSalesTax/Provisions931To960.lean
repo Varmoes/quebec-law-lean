@@ -68,6 +68,14 @@ def supplierRebateRefund (c : Context)
   c.sectionApplies "350.6" ∧ qualifyingSupplyAndAcquisition ∧ rebatePaidWithWrittenTaxIndication ∧
     ¬ section449Applies ∧ refund = couponTaxFraction * rebate
 
+/-- Section 350.6(2), for a recipient entitled to a refund or rebate on acquisition. -/
+def recipientRebateTaxDeemedCollected (c : Context)
+    (qualifyingRebateUnderSection350Point6 recipientRegistrant entitledToAcquisitionRefundOrRebate : Prop)
+    (entitledAmount acquisitionTax rebatePaid deemedTax : Rat) : Prop :=
+  c.sectionApplies "350.6" ∧ qualifyingRebateUnderSection350Point6 ∧ recipientRegistrant ∧
+    entitledToAcquisitionRefundOrRebate ∧ 0 < acquisitionTax ∧
+    deemedTax = couponTaxFraction * (entitledAmount / acquisitionTax) * rebatePaid
+
 def giftCertificateIssueDeemedNotSupply (c : Context)
     (isGiftCertificate issuedOrSoldForConsideration : Prop) : Prop :=
   c.sectionApplies "350.7" ∧ isGiftCertificate ∧ issuedOrSoldForConsideration
