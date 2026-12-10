@@ -2221,3 +2221,5 @@ import QuebecLaw.ManagementPersonnelPension.Provisions093To184
 import QuebecLaw.ManagementPersonnelPension.Provisions185To276
 import QuebecLaw.ManagementPersonnelPension.Provisions277To368
 import QuebecLaw.ManagementPersonnelPension.Provisions461To552
+import QuebecLaw.CertainTeachersPension.Schedules
+import QuebecLaw.CorrectionalPeaceOfficersPension.Schedules

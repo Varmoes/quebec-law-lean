@@ -288,6 +288,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Teachers Pension Plan (R-11)](teachers-pension/README.md)
 - [Government and Public Employees Retirement Plan](government-employees-retirement/README.md)
 - [Pension Plan of Management Personnel](management-personnel-pension/README.md)
+- [Pension Plan of Certain Teachers (R-9.1)](certain-teachers-pension/README.md)
+- [Pension Plan of Peace Officers in Correctional Services (R-9.2)](correctional-peace-officers-pension/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -571,7 +573,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Teachers Pension Plan (R-11) | 199 | 24 | 162 |
 | Government and Public Employees Retirement Plan (R-10) | 627 | 115 | 463 |
 | Pension Plan of Management Personnel (R-12.1) | 552 | 18 | 351 |
-| **Total** | **55,068** | **7,361** | **40,473** |
+| Pension Plan of Certain Teachers (R-9.1) | 165 | 0 | 0 |
+| Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 0 | 0 |
+| **Total** | **55,671** | **7,361** | **40,473** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1253,6 +1257,8 @@ The [R-10 schedules](government-employees-retirement/schedules.md) and [related 
 
 The [management personnel pension schedules](management-personnel-pension/schedules.md) and [supplementary benefits regulation](management-personnel-pension/regulations.md) record fifteen checked partial models.
 
-The project has **47,838** partial models in total.
+The [certain teachers pension schedules](certain-teachers-pension/schedules.md) and [correctional peace officer pension schedules](correctional-peace-officers-pension/schedules.md) account for seven checked partial models.
+
+The project has **47,845** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
