@@ -302,7 +302,7 @@
 | Historical Civil Service Act (F-3) | Partial Lean models | The [coverage wiki](historical-civil-service/README.md) accounts for all 79 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Civil Service Act (F-3.1) | Partial Lean models | The [coverage wiki](civil-service-act-1978/README.md) accounts for all 152 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National coordination of public-sector bargaining (N-0.1) | Partial Lean models | The [coverage wiki](national-bargaining-coordination/README.md) accounts for all 151 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| Historical public-sector bargaining (R-8.2) | Numbered entries indexed | The [coverage wiki](historical-public-bargaining/README.md) indexes 102 numbered entries and links the schedules. |
+| Historical public-sector bargaining (R-8.2) | Partial Lean models | The [coverage wiki](historical-public-bargaining/README.md) accounts for all 102 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

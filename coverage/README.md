@@ -562,8 +562,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Historical Civil Service Act (F-3) | 79 | 0 | 79 |
 | Civil Service Act (F-3.1) | 152 | 1 | 8 |
 | National coordination of public-sector bargaining (N-0.1) | 151 | 0 | 80 |
-| Historical public-sector bargaining (R-8.2) | 102 | 0 | 0 |
-| **Total** | **53,416** | **7,127** | **39,236** |
+| Historical public-sector bargaining (R-8.2) | 102 | 24 | 62 |
+| **Total** | **53,416** | **7,151** | **39,298** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1239,6 +1239,6 @@ The [equal access repeal schedule](equal-access-public-employment/schedules.md) 
 
 The [Civil Service Act](civil-service-act-1978/schedules.md), [national bargaining coordination](national-bargaining-coordination/schedules.md) and [historical public bargaining](historical-public-bargaining/schedules.md) schedule registers record eight checked partial models and two replacement markers.
 
-The project has **46,566** partial models in total.
+The project has **46,628** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

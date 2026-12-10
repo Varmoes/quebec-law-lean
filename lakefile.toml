@@ -2181,4 +2181,6 @@ roots = [
   "QuebecLaw.CivilServiceAct1978.Provisions077To152Examples",
   "QuebecLaw.NationalBargainingCoordination.Provisions001To076Examples",
   "QuebecLaw.NationalBargainingCoordination.Provisions077To151Examples",
+  "QuebecLaw.HistoricalPublicBargaining.Provisions001To051Examples",
+  "QuebecLaw.HistoricalPublicBargaining.Provisions052To102Examples",
 ]
