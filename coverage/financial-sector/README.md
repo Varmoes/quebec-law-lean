@@ -22,8 +22,10 @@ The September 1, 2026 French and English XML archives of chapter E-6.1 each cont
 | [Archived amendment dispositions](amendments-600-749.md), positions 600–749 | 148 | 0 | 6 |
 | [Archived amendment dispositions](amendments-750-894.md), positions 750–894 | 145 | 0 | 0 |
 | [Inoperative amendment provisions](inoperative-amendment-provisions.md), within positions 304–894 | 14 | 0 | 0 |
-| **Total** | **894 / 938** | **288** | **67** |
+| [Authority succession and employment](authority-succession-and-employment.md), positions 895–916 | 22 | 20 | 2 |
+| [Final transitional provisions](final-transitional-provisions.md), positions 917–938 | 22 | 18 | 3 |
+| **Total** | **938 / 938** | **326** | **72** |
 
-The register also accounts for 464 integrated amendments, 57 omissions, four replacements, and 14 inoperative amendments. Each of the [four schedules](schedules.md) has a checked partial model.
+The register also accounts for 464 integrated amendments, 58 omissions, four replacements, and 14 inoperative amendments. Each of the [four schedules](schedules.md) has a checked partial model.
 
 No regulation chapter under E-6.1 appears in the bilingual regulations export. Related instruments and independent legal review remain open.

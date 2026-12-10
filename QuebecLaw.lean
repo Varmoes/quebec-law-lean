@@ -1006,3 +1006,5 @@ import QuebecLaw.FinancialSector.TribunalHearings
 import QuebecLaw.FinancialSector.TribunalDecisionsAndMemberTerms
 import QuebecLaw.FinancialSector.TribunalAdministrationAndFund
 import QuebecLaw.FinancialSector.TribunalSafeguardsAndAppeals
+import QuebecLaw.FinancialSector.AuthoritySuccessionAndEmployment
+import QuebecLaw.FinancialSector.FinalTransitions
