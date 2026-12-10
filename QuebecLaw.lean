@@ -1800,3 +1800,4 @@ import QuebecLaw.ForestryArchive.Schedules
 import QuebecLaw.TimberDrivingCompanies.Provisions001To070
 import QuebecLaw.PrivateForestryCredit.Provisions001To073
 import QuebecLaw.ForestryCredit.Provisions001To064
+import QuebecLaw.HistoricalForestryMerit.Provisions001To008

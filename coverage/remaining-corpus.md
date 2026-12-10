@@ -172,7 +172,7 @@
 | Forestry Credit Act | Partial Lean models | The [coverage wiki](forestry-credit/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
 | Lands and Forests Act | Bilingual dispositions | The [coverage wiki](historical-lands-and-forests/README.md) accounts for all 169 numbered entries, with a checked replacement classifier. Earlier operative text remains open. |
 | Forest Engineers Act | Partial Lean models | The [coverage wiki](forest-engineers/README.md) accounts for all 15 numbered sections. Applicable versions remain open. |
-| Forestry Merit Act (M-11) | Indexed | The [coverage wiki](historical-forestry-merit/README.md) links the bilingual inventory of 8 numbered entries. Modeling and applicability remain open. |
+| Forestry Merit Act (M-11) | Partial Lean models | The [coverage wiki](historical-forestry-merit/README.md) accounts for all 8 numbered sections. Applicable versions remain open. |
 | Forestry Merit Act (M-11.1) | Indexed | The [coverage wiki](forestry-merit/README.md) links the bilingual inventory of 14 numbered entries. Modeling and applicability remain open. |
 | Forestry Schools and Research Act | Indexed | The [coverage wiki](historical-forestry-schools/README.md) links the bilingual inventory of 6 numbered entries. Modeling and applicability remain open. |
 | Forest Resources Utilization Act | Indexed | The [coverage wiki](historical-forest-resources-use/README.md) links the bilingual inventory of 9 numbered entries. Modeling and applicability remain open. |
