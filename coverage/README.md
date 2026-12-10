@@ -100,6 +100,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting municipal contribution to railway crossing protection](municipal-railway-crossings/README.md)
 - [Act respecting municipal and school tax payment](municipal-school-tax-payment/README.md)
 - [Act respecting municipal and intermunicipal transit authorities](municipal-transit-authorities/README.md)
+- [Act respecting public transit authorities](public-transit-authorities/README.md)
+- [Act respecting the Autorité régionale de transport métropolitain](metropolitan-transport-authority/README.md)
+- [Act respecting the Réseau de transport métropolitain](metropolitan-transit-network/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -220,7 +223,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal contribution to railway crossing protection | 3 | 0 | 2 |
 | Act respecting municipal and school tax payment | 2 | 0 | 2 |
 | Act respecting municipal and intermunicipal transit authorities | 149 | 0 | 0 |
-| **Total** | **31,984** | **4,527** | **24,319** |
+| Act respecting public transit authorities | 344 | 0 | 0 |
+| Act respecting the Autorité régionale de transport métropolitain | 155 | 0 | 0 |
+| Act respecting the Réseau de transport métropolitain | 107 | 0 | 0 |
+| **Total** | **32,590** | **4,527** | **24,319** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

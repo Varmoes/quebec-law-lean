@@ -889,3 +889,26 @@ The [S-30.1 bilingual index](2026-12-08/s-30.1-articles.csv) records 149 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-30.1 --chapter-only > /tmp/s-30.1-articles.csv
 cmp /tmp/s-30.1-articles.csv inventory/2026-12-08/s-30.1-articles.csv
 ```
+
+## Public transit and metropolitan transport authorities
+
+The [S-30.01 bilingual index](2026-12-08/s-30.01-articles.csv) records 344 numbered entries. The [chapter wiki](../coverage/public-transit-authorities/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument S-30.01 --chapter-only > /tmp/s-30.01-articles.csv
+cmp /tmp/s-30.01-articles.csv inventory/2026-12-08/s-30.01-articles.csv
+```
+
+The [A-33.3 bilingual index](2026-12-08/a-33.3-articles.csv) records 155 numbered entries. The [chapter wiki](../coverage/metropolitan-transport-authority/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-33.3 --chapter-only > /tmp/a-33.3-articles.csv
+cmp /tmp/a-33.3-articles.csv inventory/2026-12-08/a-33.3-articles.csv
+```
+
+The [R-25.01 bilingual index](2026-12-08/r-25.01-articles.csv) records 107 numbered entries. The [chapter wiki](../coverage/metropolitan-transit-network/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument R-25.01 --chapter-only > /tmp/r-25.01-articles.csv
+cmp /tmp/r-25.01-articles.csv inventory/2026-12-08/r-25.01-articles.csv
+```
