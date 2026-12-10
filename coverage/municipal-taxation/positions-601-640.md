@@ -1,0 +1,50 @@
+# Tax abatements, graduated rates and government payments
+
+[Act respecting municipal taxation](README.md) · [Coverage home](../README.md)
+
+Archive positions 601–640 cover sections 253.39–261.3. Both editions pair by label. There are 37 partial models and three repeals. Sections 253.52, 253.54 and 261.1 contain nested repeals. Section 261.1 also contains a publisher historical note. Legal review remains pending.
+
+| Provision | Status | Modeled scope or archival disposition | Publisher date FR / EN | XML identifiers FR / EN | Remaining work |
+|---|---|---|---|---|---|
+| F-2.1, s. 253.39 | Partial | Reapply section 253.38 after a relevant opening or prior closing value changes. | `19990401` / `19990401` | `201846` / `200911` | Supplement and refund effects remain external. |
+| F-2.1, s. 253.40 | Partial | First-year replacement abatement amount with statutory zero floor and pre-scaled exact inputs. | `19990401` / `19990401` | `201847` / `200912` | Alteration date, eligibility, reopening and rounding remain external. |
+| F-2.1, s. 253.41 | Partial | Exact signed first-year proration relation. | `19990401` / `19990401` | `201848` / `200913` | Determine days through year-end inclusive and apply refund or supplement separately. |
+| F-2.1, s. 253.42 | Partial | Special rule for a disappearing unit combined whole with another whole unit, subject to qualifying existence. | `19990401` / `19990401` | `201849` / `200914` | Compute constituent values and treatment of successive mergers separately. |
+| F-2.1, s. 253.43 | Partial | Positive difference for second-year abatement using lesser of two January 1 values. | `19990401` / `19990401` | `201850` / `200915` | Second-year increased maximum, merger aggregation and actual amount remain open. |
+| F-2.1, s. 253.44 | Partial | Reapply second-year abatement rules after an alteration affecting a statutory reference-date value. | `19990401` / `19990401` | `201851` / `200916` | Exact date classification and supplement/refund remain external. |
+| F-2.1, s. 253.45 | Partial | Replace second-year abatement from midyear effective date if the amount changes. | `19990401` / `19990401` | `201852` / `200917` | Replacement formula and recalculation following other changes remain open. |
+| F-2.1, s. 253.46 | Partial | Exact signed second-year proration relation. | `19990401` / `19990401` | `201853` / `200918` | Determine days through year-end inclusive and apply refund or supplement separately. |
+| F-2.1, s. 253.47 | Partial | Special treatment of disappearing unit and whole-unit combination subject to reference-date existence. | `19990401` / `19990401` | `201854` / `200919` | Constituent calculations and recursively merged units remain open. |
+| F-2.1, s. 253.48 | Partial | Enumerates special valuation provisions within the abatement rules. | `20121019` / `20121019` | `201855` / `200920` | Separate identification and exclusion of qualifying valuation increases remain open. |
+| F-2.1, s. 253.49 | Partial | Abatement extension to qualifying non-taxable unit subject to qualifying substitute payment. | `20260101` / `20260101` | `201856` / `200921` | Payment classes and statutory adaptations remain open. |
+| F-2.1, s. 253.50 | Partial | Taxability increase alone does not trigger abatement unless section 253.49 case. | `19990401` / `19990401` | `201857` / `200922` | Other independent grounds remain open. |
+| F-2.1, s. 253.51 | Partial | First or qualified second year only and bar where section 253.27 resolution applies. | `20260101` / `20260101` | `201858` / `200923` | By-law contents and surcharge calculation external. |
+| F-2.1, s. 253.52 | Partial | Surcharge by-law identifies eligible tax and fixes a threshold of at least ten percent. Subparagraph 3 is repealed. | `20041101` / `20041101` | `201859` / `200924` | Eligible tax categories and limits on threshold remain external. |
+| F-2.1, s. 253.53 | Partial | Five mandatory categories of rules for surcharge by-law. | `20170616` / `20170616` | `201860` / `200925` | Optional group limitation, split-category attribution and substantive computation remain open. |
+| F-2.1, s. 253.54 | Partial | Gate for local municipality’s three-rate option for eligible designated tax. Subparagraph 3 of the second paragraph is repealed. | `20260101` / `20260101` | `201861` / `200926` | Tax list, exact years and other statutory constraints remain external. |
+| F-2.1, s. 253.54.1 | Partial | Non-residential rate requires absence of industrial rate; basic rate requires absence of forest and agricultural rates. | `20231208` / `20231208` | `202296` / `201361` | Parameter false denotes basic rate; double designation presumption and exclusivity remain open. |
+| F-2.1, s. 253.55 | Partial | When applicable, second year reuses first-year percentage levels. | `19990401` / `19990401` | `201862` / `200927` | Prescribed ordering and actual boundaries need further modeling. |
+| F-2.1, s. 253.56 | Partial | Comparison input detects an increase across adjacent roll reference dates. | `19990401` / `19990401` | `201863` / `200928` | Excluded alterations, mergers, and percentage treatment remain external. |
+| F-2.1, s. 253.57 | Partial | Median-level variations and newly appearing units other than specified whole combinations. | `19990401` / `19990401` | `201864` / `200929` | Lower/higher classifications and threshold edges remain open. |
+| F-2.1, s. 253.58 | Partial | New combined unit enters common class of its whole constituent units. | `19990619` / `19990619` | `201865` / `200930` | Other changes of class and retroactive reapplication remain open. |
+| F-2.1, s. 253.59 | Partial | Lower class pays higher rate and higher class pays lower rate than median. | `20260101` / `20260101` | `201866` / `200931` | Special category revenue bounds, tax rebates and rates remain external. |
+| F-2.1, s. 253.60 | Partial | Enumerated valuation units in three-rate framework. | `20121019` / `20121019` | `201867` / `200932` | Exclude specified increases or decreases separately. |
+| F-2.1, s. 253.61 | Partial | Three-rate framework extends to qualifying non-taxable cases. | `20260101` / `20260101` | `201868` / `200933` | Second/third paragraph extent and adaptations remain external. |
+| F-2.1, s. 253.62 | Partial | Exclusion when unit becomes non-taxable at roll commencement, subject to section 253.61. | `19990401` / `19990401` | `201869` / `200934` | Temporal and qualification facts remain external. |
+| F-2.1, s. 254 | Partial | Location and section 255 coverage conditions on payment. | `20260101` / `20260101` | `201870` / `200935` | Apply §§254.1, 255.1–255.2, 258 and calculation separately. |
+| F-2.1, s. 254.1 | Partial | Separate statement and timely demand prerequisites. | `20260101` / `20260101` | `201871` / `200936` | Classify owner and property; special amendment and regulatory deadlines remain external. |
+| F-2.1, s. 255 | Partial | Base route equates payment with municipal property taxes for qualifying owners subject to statutory exceptions. | `20260101` / `20260101` | `201872` / `200937` | Remaining owner categories, percentage rules and detailed exceptions remain open. |
+| F-2.1, s. 255.1 | Partial | Mixed assessment unit requires apportioned calculation information on roll. | `20260101` / `20260101` | `202318` / `201383` | Section 61 data and calculation details need further modeling. |
+| F-2.1, s. 255.2 | Partial | Treat eligible ownership part under section 255.1 subject to same-computation-group exception. | `20260101` / `20260101` | `202319` / `201384` | Grouping multiple covered shares and legal ownership proportions remain external. |
+| F-2.1, s. 256 | Partial | Regulatory power to list immovables in or excluded from section 255 categories. | `20260101` / `20260101` | `201873` / `200938` | Regulatory variation of compensation percentages remains open. |
+| F-2.1, s. 257 | Partial | First paragraph section 255 payment substitutes for municipal property tax. | `20260101` / `20260101` | `201874` / `200939` | Other levies paid on behalf of owners and broader later paragraph substitutions remain open. |
+| F-2.1, s. 258 | Partial | Two excluded lessee or occupant routes for ordinary section 254–257 payment. | `20020614` / `20020614` | `201875` / `200940` | Residual §257 payment remains separately assessable. |
+| F-2.1, s. 259 | Repealed | FR (Abrogé). / EN (Repealed). | `19990401` / `19990401` | `201876` / `200941` | Earlier versions require a separate source and applicability review. |
+| F-2.1, s. 260 | Repealed | FR (Abrogé). / EN (Repealed). | `19990401` / `19990401` | `201877` / `200942` | Earlier versions require a separate source and applicability review. |
+| F-2.1, s. 260.1 | Repealed | FR (Abrogé). / EN (Repealed). | `19990401` / `19990401` | `201878` / `200943` | Earlier versions require a separate source and applicability review. |
+| F-2.1, s. 261 | Partial | Below-threshold eligibility condition for regulated equalization measure. | `20080612` / `20080612` | `201879` / `200944` | Choice of measure, participating municipalities and statutory scheme details remain external. |
+| F-2.1, s. 261.1 | Partial | Total across eight operative statutory components, with paragraph 6 repealed in both archives. | `20220101` / `20220101` | `201880` / `200945` | Component amounts need verification. The attached 2021 Gazette note records 2023–2025 multiplier substitutions of 100% for 80% and 82% for 25%. Its paragraph references need independent source reconciliation before implementation. |
+| F-2.1, s. 261.2 | Partial | Exact value times roll factor relation. | `19990401` / `19991022` | `201881` / `200946` | Section 264 factor determination and rounding remain external. |
+| F-2.1, s. 261.3 | Partial | Proration by ratio of in-lieu payment to hypothetical property tax for last fully paid fiscal year. | `19990401` / `19991022` | `201882` / `200947` | Identify payment year and calculate underlying values separately. |
+
+Lean model `QuebecLaw.MunicipalTaxation.Provisions601To640` and checked examples `QuebecLaw.MunicipalTaxation.Provisions601To640Examples`.

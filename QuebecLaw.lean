@@ -1496,3 +1496,8 @@ import QuebecLaw.MunicipalTaxation.Provisions481To520
 import QuebecLaw.MunicipalTaxation.Provisions521To560
 import QuebecLaw.MunicipalTaxation.Provisions561To600
 import QuebecLaw.MunicipalTaxation.AssessmentAmendments2026
+import QuebecLaw.MunicipalTaxation.Provisions601To640
+import QuebecLaw.MunicipalTaxation.Provisions641To680
+import QuebecLaw.MunicipalTaxation.Provisions881To920
+import QuebecLaw.MunicipalTaxation.Provisions921To960
+import QuebecLaw.MunicipalTaxation.Provisions961To1007

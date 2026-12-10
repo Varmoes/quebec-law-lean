@@ -25,6 +25,14 @@ The [schedule register](schedules.md) records two checked partial schedule model
 | [Municipal property tax rates, abatements and sectors](positions-481-520.md), positions 481–520 | 40 | 40 | 0 | 0 |
 | [Sectoral rates, special taxes and assessment adjustments](positions-521-560.md), positions 521–560 | 40 | 39 | 0 | 1 |
 | [Tax credits, assessment averaging and abatements](positions-561-600.md), positions 561–600 | 40 | 18 | 22 | 0 |
-| **Total** | **600 / 1007** | **385** | **198** | **17** |
-
-The [2026 assessment amendments register](assessment-amendments-2026.md) records nine partial models of Gazette clauses amending r. 6.1 and r. 13. Both base regulations are absent from the December XML export and require separate source reconciliation.
+| [Tax abatements, graduated rates and government payments](positions-601-640.md), positions 601–640 | 40 | 37 | 3 | 0 |
+| [Aggregate taxation rates and administration](positions-641-680.md), positions 641–680 | 40 | 30 | 4 | 6 |
+| [Amendment dispositions, archive positions 681–720](positions-681-720.md), positions 681–720 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 721–760](positions-721-760.md), positions 721–760 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 761–800](positions-761-800.md), positions 761–800 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 801–840](positions-801-840.md), positions 801–840 | 40 | 0 | 0 | 40 |
+| [Amendment dispositions, archive positions 841–880](positions-841-880.md), positions 841–880 | 40 | 0 | 0 | 40 |
+| [Repeals, interpretation and transitional municipal assessment](positions-881-920.md), positions 881–920 | 40 | 23 | 3 | 14 |
+| [Historical assessment transition and 1980 municipal accounts](positions-921-960.md), positions 921–960 | 40 | 37 | 3 | 0 |
+| [Historical transition and final provisions](positions-961-1007.md), positions 961–1007 | 47 | 41 | 4 | 2 |
+| **Total** | **1007 / 1007** | **553** | **215** | **239** |
