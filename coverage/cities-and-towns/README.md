@@ -22,4 +22,11 @@ The December 2026 regulations archive contains C-19, r. 3, documented in the [le
 | [Repealed provisions of Part VII](positions-386-420.md), positions 386–420 | 35 | 0 | 35 | 0 |
 | [Repealed municipal election provisions](positions-421-455.md), positions 421–455 | 35 | 0 | 35 | 0 |
 | [Council sittings and repealed provisions](positions-456-490.md), positions 456–490 | 35 | 8 | 27 | 0 |
-| **Total** | **490 / 1291** | **167** | **317** | **6** |
+| [Council meetings, municipal notices and public access orders](positions-491-525.md), positions 491–525 | 35 | 34 | 1 | 0 |
+| [Permit enforcement and municipal by-law procedure](positions-526-560.md), positions 526–560 | 35 | 27 | 8 | 0 |
+| [Bylaw review and repealed provisions](positions-561-595.md), positions 561–595 | 35 | 11 | 24 | 0 |
+| [Municipal inspections and repealed by-law provisions](positions-596-630.md), positions 596–630 | 35 | 1 | 34 | 0 |
+| [Repealed municipal by-law provisions](positions-631-665.md), positions 631–665 | 35 | 0 | 35 | 0 |
+| [Commercial district associations, registration and dissolution](positions-666-700.md), positions 666–700 | 35 | 21 | 14 | 0 |
+| [Business associations and municipal property and benefits](positions-701-735.md), positions 701–735 | 35 | 26 | 8 | 1 |
+| **Total** | **735 / 1291** | **287** | **441** | **7** |
