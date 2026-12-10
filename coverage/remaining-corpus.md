@@ -179,7 +179,7 @@
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | Partial Lean models | The [coverage wiki](historical-forestry-corporation/README.md) accounts for all 41 numbered sections. Applicable versions remain open. |
 | Act respecting the sales price of pulpwood sold by farmers | Partial Lean models | The [coverage wiki](historical-pulpwood-price/README.md) accounts for all 5 numbered sections. Applicable versions remain open. |
 | Act respecting farm-loan insurance and forestry-loan insurance | Partial Lean models | The [coverage wiki](historical-farm-forestry-loan-insurance/README.md) accounts for all 64 numbered sections. Applicable versions remain open. |
-| Mining Act (M-13.1) | Indexed | The [coverage wiki](mining-act/README.md) links the bilingual inventory of 520 numbered entries. Modeling and applicability remain open. |
+| Mining Act (M-13.1) | Partial Lean models | The [coverage wiki](mining-act/README.md) accounts for all 520 numbered sections. Applicable versions remain open. |
 | Mining Act (M-13) | Indexed | The [coverage wiki](historical-mining-act/README.md) links the bilingual inventory of 356 numbered entries. Modeling and applicability remain open. |
 | Mining Tax Act | Indexed | The [coverage wiki](mining-tax/README.md) links the bilingual inventory of 269 numbered entries. Modeling and applicability remain open. |
 | Act respecting the Institut national des mines | Indexed | The [coverage wiki](mining-institute/README.md) links the bilingual inventory of 37 numbered entries. Modeling and applicability remain open. |

@@ -1793,4 +1793,10 @@ roots = [
   "QuebecLaw.HistoricalForestrySchools.Provisions001To006Examples",
   "QuebecLaw.HistoricalForestResourcesUse.Provisions001To009Examples",
   "QuebecLaw.MiningAct.ScheduleAndDelegationExamples",
+  "QuebecLaw.MiningAct.Provisions001To087Examples",
+  "QuebecLaw.MiningAct.Provisions088To174Examples",
+  "QuebecLaw.MiningAct.Provisions175To261Examples",
+  "QuebecLaw.MiningAct.Provisions262To348Examples",
+  "QuebecLaw.MiningAct.Provisions349To435Examples",
+  "QuebecLaw.MiningAct.Provisions436To520Examples",
 ]

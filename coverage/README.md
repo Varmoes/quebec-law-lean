@@ -355,7 +355,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 5 | 35 |
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 4 |
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 6 | 37 |
-| Mining Act (M-13.1) | 520 | 0 | 0 |
+| Mining Act (M-13.1) | 520 | 197 | 294 |
 | Mining Act (M-13) | 356 | 0 | 0 |
 | Mining Tax Act | 269 | 0 | 0 |
 | Act respecting the Institut national des mines | 37 | 0 | 0 |
@@ -366,7 +366,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Mining Towns Act | 16 | 0 | 0 |
 | Act respecting indemnities for victims of asbestosis and silicosis in mines and quarries | 16 | 0 | 0 |
 | Act respecting mineral exploration partnerships | 26 | 0 | 0 |
-| **Total** | **40,864** | **5,229** | **29,478** |
+| **Total** | **40,864** | **5,426** | **29,772** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -748,6 +748,8 @@ The [Forest Resources Utilization Act register](historical-forest-resources-use/
 
 The [Mining Act schedules and delegation register](mining-act/schedules-and-delegation.md) records three checked partial models.
 
-The project has **35,464** partial models in total.
+The [Mining Act (M-13.1) register](mining-act/README.md) accounts for all 520 numbered sections.
+
+The project has **35,758** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1808,3 +1808,9 @@ import QuebecLaw.HistoricalFarmForestryLoanInsurance.Provisions001To064
 import QuebecLaw.HistoricalForestrySchools.Provisions001To006
 import QuebecLaw.HistoricalForestResourcesUse.Provisions001To009
 import QuebecLaw.MiningAct.ScheduleAndDelegation
+import QuebecLaw.MiningAct.Provisions001To087
+import QuebecLaw.MiningAct.Provisions088To174
+import QuebecLaw.MiningAct.Provisions175To261
+import QuebecLaw.MiningAct.Provisions262To348
+import QuebecLaw.MiningAct.Provisions349To435
+import QuebecLaw.MiningAct.Provisions436To520
