@@ -2334,3 +2334,4 @@ import QuebecLaw.TaxationAct.Provisions1941To2090
 import QuebecLaw.TaxationAct.Provisions2091To2240
 import QuebecLaw.TaxationAct.Provisions2241To2390
 import QuebecLaw.TaxationAct.Provisions2391To2540
+import QuebecLaw.TaxationAct.Provisions2541To2690
