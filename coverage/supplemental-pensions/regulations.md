@@ -9,3 +9,6 @@
 | Archive positions | Entries reviewed | Partial Lean models | Revocations | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [1–12](exemptions-001-012.md) | 12 | 9 | 3 | 0 |
+| [13–65](exemptions-013-065.md) | 53 | 29 | 24 | 0 |
+| [66–118](exemptions-066-118.md) | 53 | 35 | 18 | 0 |
+| **Reviewed total** | **118 / 170** | **73** | **45** | **0** |
