@@ -7,3 +7,5 @@ The paired June 11, 2026 XML editions of T-11.2 contain 323 numbered entries and
 Both XML editions mark the instrument in force. The December 2026 title catalogs list T-11.2, r. 3.
 
 The archived regulation entries under this chapter are T-11.2,R.3.
+
+The [regulation wiki](regulations.md) tracks the archived fare regulation and its renumbering reference.

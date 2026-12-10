@@ -1013,3 +1013,26 @@ The [T-11.1 bilingual index](2026-12-08/t-11.1-articles.csv) records 197 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-11.1 --chapter-only > /tmp/t-11.1-articles.csv
 cmp /tmp/t-11.1-articles.csv inventory/2026-12-08/t-11.1-articles.csv
 ```
+
+## Roads and off-highway vehicle statutes
+
+The [V-1.2 bilingual index](2026-12-08/v-1.2-articles.csv) records 166 numbered entries. The [chapter wiki](../coverage/historical-off-highway-vehicles/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-1.2 --chapter-only > /tmp/v-1.2-articles.csv
+cmp /tmp/v-1.2-articles.csv inventory/2026-12-08/v-1.2-articles.csv
+```
+
+The [V-1.3 bilingual index](2026-12-08/v-1.3-articles.csv) records 152 numbered entries. The [chapter wiki](../coverage/off-highway-vehicles/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-1.3 --chapter-only > /tmp/v-1.3-articles.csv
+cmp /tmp/v-1.3-articles.csv inventory/2026-12-08/v-1.3-articles.csv
+```
+
+The [V-9 bilingual index](2026-12-08/v-9-articles.csv) records 83 numbered entries. The [chapter wiki](../coverage/roads-act/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument V-9 --chapter-only > /tmp/v-9-articles.csv
+cmp /tmp/v-9-articles.csv inventory/2026-12-08/v-9-articles.csv
+```

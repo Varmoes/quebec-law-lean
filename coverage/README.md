@@ -116,6 +116,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting truck transportation](historical-truck-transport/README.md)
 - [Act respecting transportation services by taxi](historical-taxi-services/README.md)
 - [Act respecting transportation by taxi](historical-taxi-transport/README.md)
+- [Former Act respecting off-highway vehicles](historical-off-highway-vehicles/README.md)
+- [Act respecting off-highway vehicles](off-highway-vehicles/README.md)
+- [Act respecting roads](roads-act/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -252,7 +255,10 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting truck transportation | 131 | 8 | 95 |
 | Act respecting transportation services by taxi | 188 | 0 | 0 |
 | Act respecting transportation by taxi | 197 | 0 | 0 |
-| **Total** | **34,651** | **4,772** | **25,774** |
+| Former Act respecting off-highway vehicles | 166 | 0 | 0 |
+| Act respecting off-highway vehicles | 152 | 0 | 0 |
+| Act respecting roads | 83 | 0 | 0 |
+| **Total** | **35,052** | **4,772** | **25,774** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

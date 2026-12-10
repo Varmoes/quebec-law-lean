@@ -133,6 +133,9 @@
 | Act respecting truck transportation | Partial Lean models | The [coverage wiki](historical-truck-transport/README.md) accounts for all 131 numbered sections. Applicable versions remain open. |
 | Act respecting transportation services by taxi | Indexed | The [coverage wiki](historical-taxi-services/README.md) links the bilingual inventory of 188 numbered entries. Modeling and applicability remain open. |
 | Act respecting transportation by taxi | Indexed | The [coverage wiki](historical-taxi-transport/README.md) links the bilingual inventory of 197 numbered entries. Modeling and applicability remain open. |
+| Former Act respecting off-highway vehicles | Indexed | The [coverage wiki](historical-off-highway-vehicles/README.md) links the bilingual inventory of 166 numbered entries. Modeling and applicability remain open. |
+| Act respecting off-highway vehicles | Indexed | The [coverage wiki](off-highway-vehicles/README.md) links the bilingual inventory of 152 numbered entries. Modeling and applicability remain open. |
+| Act respecting roads | Indexed | The [coverage wiki](roads-act/README.md) links the bilingual inventory of 83 numbered entries. Modeling and applicability remain open. |
 | Municipal Powers Act | Partial Lean models | The [municipal powers wiki](municipal-powers/README.md) accounts for 314 of 314 numbered sections and includes a checked partial repeal schedule model. Applicable versions remain open. |
 | Act respecting the lands in the domain of the State | Partial Lean models | The [state domain lands wiki](state-domain-lands/README.md) accounts for 129 numbered sections and three schedules, and tracks separately sourced regulations. Historical applicability remains open. |
 | James Bay Region Development Act | Partial Lean models | The [regional development wiki](james-bay-development/README.md) accounts for 83 numbered sections and two schedules. Historical applicability remains open. |
