@@ -2223,4 +2223,6 @@ roots = [
   "QuebecLaw.UniversityPensionRestructuring.Provisions001To050Examples",
   "QuebecLaw.UniversityPensionRestructuring.Provisions051To100Examples",
   "QuebecLaw.ElectedMunicipalPension.PartitionRegulationAdditionalExamples",
+  "QuebecLaw.QuebecPensionPlan.SchedulesExamples",
+  "QuebecLaw.QuebecPensionPlan.Provisions001To072Examples",
 ]

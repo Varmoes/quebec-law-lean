@@ -290,6 +290,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Pension Plan of Management Personnel](management-personnel-pension/README.md)
 - [Pension Plan of Certain Teachers (R-9.1)](certain-teachers-pension/README.md)
 - [Pension Plan of Peace Officers in Correctional Services (R-9.2)](correctional-peace-officers-pension/README.md)
+- [Québec Pension Plan (R-9)](quebec-pension-plan/README.md)
 - [Pension Plan of Elected Municipal Officers (R-9.3)](elected-municipal-pension/README.md)
 - [Municipal defined benefit pension sustainability (S-2.1.1)](municipal-pension-sustainability/README.md)
 - [University pension restructuring (R-26.2.1)](university-pension-restructuring/README.md)
@@ -578,10 +579,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Pension Plan of Management Personnel (R-12.1) | 552 | 18 | 351 |
 | Pension Plan of Certain Teachers (R-9.1) | 165 | 1 | 121 |
 | Pension Plan of Peace Officers in Correctional Services (R-9.2) | 438 | 13 | 286 |
+| Québec Pension Plan (R-9) | 427 | 35 | 36 |
 | Pension Plan of Elected Municipal Officers (R-9.3) | 164 | 5 | 138 |
 | Municipal defined benefit pension sustainability (S-2.1.1) | 74 | 0 | 73 |
 | University pension restructuring (R-26.2.1) | 100 | 0 | 89 |
-| **Total** | **56,009** | **7,380** | **41,180** |
+| **Total** | **56,436** | **7,415** | **41,216** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1267,6 +1269,8 @@ The [certain teachers pension schedules](certain-teachers-pension/schedules.md) 
 
 The [R-9.3 repeal schedule](elected-municipal-pension/schedules.md) and the [partition regulation](elected-municipal-pension/regulations.md) account for 25 checked partial models.
 
-The project has **48,577** partial models in total.
+The [Québec Pension Plan repeal schedule](quebec-pension-plan/schedules.md) has one checked partial model.
+
+The project has **48,614** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

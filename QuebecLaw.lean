@@ -2238,3 +2238,5 @@ import QuebecLaw.MunicipalPensionSustainability.Provisions038To074
 import QuebecLaw.UniversityPensionRestructuring.Provisions001To050
 import QuebecLaw.UniversityPensionRestructuring.Provisions051To100
 import QuebecLaw.ElectedMunicipalPension.PartitionRegulationAdditional
+import QuebecLaw.QuebecPensionPlan.Schedules
+import QuebecLaw.QuebecPensionPlan.Provisions001To072
