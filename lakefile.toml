@@ -898,4 +898,6 @@ roots = [
   "QuebecLaw.ConsumerProtection.LeaseRemediesAndAutomobilesExamples",
   "QuebecLaw.ConsumerProtection.AutomobileRepairsAndServicesExamples",
   "QuebecLaw.ConsumerProtection.ServiceCancellationAndRelatedSalesExamples",
+  "QuebecLaw.ConsumerProtection.InstalmentSalesExamples",
+  "QuebecLaw.ConsumerProtection.PrepaidAndServiceContractsExamples",
 ]

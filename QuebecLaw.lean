@@ -913,3 +913,5 @@ import QuebecLaw.ConsumerProtection.LongTermLeases
 import QuebecLaw.ConsumerProtection.LeaseRemediesAndAutomobiles
 import QuebecLaw.ConsumerProtection.AutomobileRepairsAndServices
 import QuebecLaw.ConsumerProtection.ServiceCancellationAndRelatedSales
+import QuebecLaw.ConsumerProtection.InstalmentSales
+import QuebecLaw.ConsumerProtection.PrepaidAndServiceContracts
