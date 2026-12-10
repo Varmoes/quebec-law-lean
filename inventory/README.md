@@ -974,3 +974,26 @@ The [M-28 bilingual index](2026-12-08/m-28-articles.csv) records 99 numbered ent
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-28 --chapter-only > /tmp/m-28-articles.csv
 cmp /tmp/m-28-articles.csv inventory/2026-12-08/m-28-articles.csv
 ```
+
+## Heavy vehicles, passenger transportation and historical trucking
+
+The [P-30.3 bilingual index](2026-12-08/p-30.3-articles.csv) records 198 numbered entries. The [chapter wiki](../coverage/heavy-vehicles/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument P-30.3 --chapter-only > /tmp/p-30.3-articles.csv
+cmp /tmp/p-30.3-articles.csv inventory/2026-12-08/p-30.3-articles.csv
+```
+
+The [T-11.2 bilingual index](2026-12-08/t-11.2-articles.csv) records 323 numbered entries. The [chapter wiki](../coverage/remunerated-passenger-transport/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument T-11.2 --chapter-only > /tmp/t-11.2-articles.csv
+cmp /tmp/t-11.2-articles.csv inventory/2026-12-08/t-11.2-articles.csv
+```
+
+The [C-5.1 bilingual index](2026-12-08/c-5.1-articles.csv) records 131 numbered entries. The [chapter wiki](../coverage/historical-truck-transport/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-5.1 --chapter-only > /tmp/c-5.1-articles.csv
+cmp /tmp/c-5.1-articles.csv inventory/2026-12-08/c-5.1-articles.csv
+```
