@@ -582,6 +582,6 @@ The [Act respecting expropriation register](expropriation/README.md) accounts fo
 
 The [Expropriation Act register](historical-expropriation/README.md) accounts for all 145 numbered sections.
 
-The project has **32,389** partial models in total.
+The project has **32,392** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

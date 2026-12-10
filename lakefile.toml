@@ -1670,4 +1670,6 @@ roots = [
   "QuebecLaw.Expropriation.Provisions189To249Examples",
   "QuebecLaw.HistoricalExpropriation.Provisions001To073Examples",
   "QuebecLaw.HistoricalExpropriation.Provisions074To145Examples",
+  "QuebecLaw.PublicInfrastructure.ServicesTariffExamples",
+  "QuebecLaw.Railways.TransportationFeesExamples",
 ]
