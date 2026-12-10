@@ -2191,4 +2191,6 @@ roots = [
   "QuebecLaw.TeachersPension.Provisions068To134Examples",
   "QuebecLaw.CivilServiceSuperannuation.Provisions185To274Examples",
   "QuebecLaw.TeachersPension.Provisions135To199Examples",
+  "QuebecLaw.GovernmentEmployeesRetirement.SchedulesExamples",
+  "QuebecLaw.GovernmentEmployeesRetirement.UnionizableEmployeeRegulationExamples",
 ]

@@ -2206,3 +2206,5 @@ import QuebecLaw.TeachersPension.Provisions001To067
 import QuebecLaw.TeachersPension.Provisions068To134
 import QuebecLaw.CivilServiceSuperannuation.Provisions185To274
 import QuebecLaw.TeachersPension.Provisions135To199
+import QuebecLaw.GovernmentEmployeesRetirement.Schedules
+import QuebecLaw.GovernmentEmployeesRetirement.UnionizableEmployeeRegulation
