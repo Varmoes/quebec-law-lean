@@ -1131,6 +1131,8 @@ The [Education Act register](public-education/README.md) reviews positions 1–1
 
 The [school service centre immovable disposal regulation](public-education/immovable-disposal-regulation.md) has nine checked partial models and one omission.
 
-The project has **41,660** partial models in total.
+The [student transportation regulation](public-education/student-transportation-001-020.md), [transportation amendment](public-education/transport-amendment-2025.md) and [historical school complaint regulation](public-education/school-complaint-regulation.md) have 49 checked partial models.
+
+The project has **41,709** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

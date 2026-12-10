@@ -2063,3 +2063,7 @@ import QuebecLaw.PublicEducation.Provisions751To800
 import QuebecLaw.PublicEducation.Provisions801To850
 import QuebecLaw.PublicEducation.Provisions1051To1100
 import QuebecLaw.PublicEducation.Provisions1101To1126
+import QuebecLaw.PublicEducation.StudentTransportationRegulation001To020
+import QuebecLaw.PublicEducation.StudentTransportationRegulation021To039
+import QuebecLaw.PublicEducation.TransportAmendment2025
+import QuebecLaw.PublicEducation.SchoolComplaintRegulation

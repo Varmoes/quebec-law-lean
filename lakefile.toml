@@ -2048,4 +2048,8 @@ roots = [
   "QuebecLaw.PublicEducation.Provisions801To850Examples",
   "QuebecLaw.PublicEducation.Provisions1051To1100Examples",
   "QuebecLaw.PublicEducation.Provisions1101To1126Examples",
+  "QuebecLaw.PublicEducation.StudentTransportationRegulation001To020Examples",
+  "QuebecLaw.PublicEducation.StudentTransportationRegulation021To039Examples",
+  "QuebecLaw.PublicEducation.TransportAmendment2025Examples",
+  "QuebecLaw.PublicEducation.SchoolComplaintRegulationExamples",
 ]
