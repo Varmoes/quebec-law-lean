@@ -519,3 +519,15 @@ cmp /tmp/r-13.1-articles.csv inventory/2026-12-08/r-13.1-articles.csv
 
 See the [James Bay land regime wiki](../coverage/james-bay-land-regime/README.md)
 for modeled scope and the repeal schedule.
+
+## Cree, Inuit and Naskapi beneficiaries section inventory
+
+The [bilingual section index](2026-12-08/a-33.1-articles.csv) lists all 67 numbered
+entries in XML order with publisher IDs, dates and links.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument A-33.1 > /tmp/a-33.1-articles.csv
+cmp /tmp/a-33.1-articles.csv inventory/2026-12-08/a-33.1-articles.csv
+```
+
+See the [beneficiary coverage wiki](../coverage/james-bay-beneficiaries/README.md) for modeled scope and the repeal schedule.

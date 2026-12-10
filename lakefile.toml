@@ -1285,4 +1285,7 @@ roots = [
   "QuebecLaw.JamesBayLandRegime.Provisions136To180Examples",
   "QuebecLaw.JamesBayLandRegime.Provisions181To225Examples",
   "QuebecLaw.JamesBayLandRegime.Provisions226To279Examples",
+  "QuebecLaw.JamesBayBeneficiaries.RepealScheduleExamples",
+  "QuebecLaw.JamesBayBeneficiaries.Provisions001To034Examples",
+  "QuebecLaw.JamesBayBeneficiaries.Provisions035To067Examples",
 ]

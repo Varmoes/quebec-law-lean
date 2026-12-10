@@ -1300,3 +1300,6 @@ import QuebecLaw.JamesBayLandRegime.Provisions091To135
 import QuebecLaw.JamesBayLandRegime.Provisions136To180
 import QuebecLaw.JamesBayLandRegime.Provisions181To225
 import QuebecLaw.JamesBayLandRegime.Provisions226To279
+import QuebecLaw.JamesBayBeneficiaries.RepealSchedule
+import QuebecLaw.JamesBayBeneficiaries.Provisions001To034
+import QuebecLaw.JamesBayBeneficiaries.Provisions035To067

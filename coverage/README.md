@@ -62,6 +62,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting land use planning and development](land-use-planning/README.md)
 - [Act respecting the preservation of agricultural land and agricultural activities](agricultural-land/README.md)
 - [Act respecting the acquisition of farm land by non-residents](farm-land-acquisition/README.md)
+- [Act respecting Cree, Inuit and Naskapi Native persons](james-bay-beneficiaries/README.md)
 - [Act respecting the land regime in the James Bay and New Québec territories](james-bay-land-regime/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
@@ -124,7 +125,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the preservation of agricultural land and agricultural activities | 273 | 29 | 214 |
 | Act respecting the acquisition of farm land by non-residents | 46 | 1 | 43 |
 | Act respecting the land regime in the James Bay and New Québec territories | 279 | 0 | 277 |
-| **Total** | **22,087** | **2,311** | **17,802** |
+| Act respecting Cree, Inuit and Naskapi Native persons | 67 | 4 | 61 |
+| **Total** | **22,154** | **2,315** | **17,863** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -260,6 +262,8 @@ Twelve checked partial models cover the original [2025 agricultural land transit
 
 The [James Bay and New Québec land regime register](james-bay-land-regime/README.md) accounts for all 279 numbered entries and includes a checked partial repeal schedule model.
 
-The project has **22,699** partial models in total.
+The [beneficiaries register](james-bay-beneficiaries/README.md) accounts for all 67 numbered entries and includes a checked partial repeal schedule model.
+
+The project has **22,761** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
