@@ -14,6 +14,8 @@ The [schedule register](schedules.md) records the repeal of Schedule I and a che
 | [Education Act archive positions 151–200](positions-151-200.md) | 151–200 | 50 | 49 | 1 | 0 |
 | [Centre leadership and school service centre territorial changes](positions-201-250.md) | 201–250 | 50 | 20 | 26 | 4 |
 | [School service centre board designation and meetings](positions-251-300.md) | 251–300 | 50 | 37 | 13 | 0 |
-| **Reviewed total** | **1–300** | **300 / 1,126** | **245** | **46** | **9** |
+| [Public education board vacancies, duties and advisory committees](positions-301-350.md) | 301–350 | 50 | 45 | 5 | 0 |
+| [School service centre administration and service duties](positions-351-400.md) | 351–400 | 50 | 48 | 2 | 0 |
+| **Reviewed total** | **1–400** | **400 / 1,126** | **338** | **53** | **9** |
 
-The other dispositions are nine replacements. Positions 301–1,126 are indexed and await provision review.
+Other dispositions recorded in the reviewed range include 9 replaced. Positions 401–1,126 are indexed and await provision review.
