@@ -290,7 +290,7 @@
 | Historical Political Financing (F-2) | Partial Lean models | The [coverage wiki](historical-political-financing/README.md) accounts for all 146 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical Electoral Representation (R-24.1) | Partial Lean models | The [coverage wiki](historical-electoral-districts/README.md) accounts for all 70 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National Assembly Act (A-23.1) | Partial Lean models | The [coverage wiki](national-assembly/README.md) accounts for all 186 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| National Assembly ethics code (C-23.1) | Numbered entries indexed | The [coverage wiki](assembly-ethics/README.md) indexes 133 numbered entries and links the scheduled records. |
+| National Assembly ethics code (C-23.1) | Partial Lean models | The [coverage wiki](assembly-ethics/README.md) accounts for all 133 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National Assembly employment and pension Act (C-52.1) | Numbered entries indexed | The [coverage wiki](assembly-employment/README.md) indexes 92 numbered entries and links the scheduled records. |
 | Executive Power Act (E-18) | Numbered entries indexed | The [coverage wiki](executive-power/README.md) indexes 37 numbered entries and links the scheduled records. |
 | Historical Legislature Act (L-1) | Numbered entries indexed | The [coverage wiki](historical-legislature/README.md) indexes 153 numbered entries and links the scheduled records. |

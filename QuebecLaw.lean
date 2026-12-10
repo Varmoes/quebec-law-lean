@@ -2174,3 +2174,5 @@ import QuebecLaw.HistoricalElectoralDistricts.Provisions036To070
 import QuebecLaw.NationalAssembly.Schedules
 import QuebecLaw.NationalAssembly.Provisions001To093
 import QuebecLaw.NationalAssembly.Provisions094To186
+import QuebecLaw.AssemblyEthics.Provisions001To066
+import QuebecLaw.AssemblyEthics.Provisions067To133
