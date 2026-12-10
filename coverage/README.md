@@ -275,6 +275,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [National Assembly employment and pension Act (C-52.1)](assembly-employment/README.md)
 - [Executive Power Act (E-18)](executive-power/README.md)
 - [Historical Legislature Act (L-1)](historical-legislature/README.md)
+- [Act respecting public inquiry commissions (C-37)](public-inquiry/README.md)
 - [Remaining corpus](remaining-corpus.md)
 - [Status criteria and maintenance](maintenance.md)
 
@@ -545,7 +546,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | National Assembly employment and pension Act (C-52.1) | 92 | 5 | 72 |
 | Executive Power Act (E-18) | 37 | 4 | 30 |
 | Historical Legislature Act (L-1) | 153 | 0 | 0 |
-| **Total** | **52,813** | **7,104** | **38,932** |
+| Act respecting public inquiry commissions (C-37) | 20 | 0 | 0 |
+| **Total** | **52,833** | **7,104** | **38,932** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -1213,6 +1215,8 @@ The [historical political financing schedule and note](historical-political-fina
 
 The [National Assembly and related schedules](national-assembly/schedules.md) have seven checked partial models.
 
-The project has **46,219** partial models in total.
+The [public inquiry repeal schedule](public-inquiry/schedules.md) has one checked partial model.
+
+The project has **46,220** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

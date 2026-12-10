@@ -294,6 +294,7 @@
 | National Assembly employment and pension Act (C-52.1) | Partial Lean models | The [coverage wiki](assembly-employment/README.md) accounts for all 92 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Executive Power Act (E-18) | Partial Lean models | The [coverage wiki](executive-power/README.md) accounts for all 37 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical Legislature Act (L-1) | Numbered entries indexed | The [coverage wiki](historical-legislature/README.md) indexes 153 numbered entries and links the scheduled records. |
+| Act respecting public inquiry commissions (C-37) | Numbered entries indexed | The [coverage wiki](public-inquiry/README.md) indexes 20 numbered entries and links the repeal schedule. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

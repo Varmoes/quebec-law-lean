@@ -2163,4 +2163,5 @@ roots = [
   "QuebecLaw.AssemblyEthics.Provisions067To133Examples",
   "QuebecLaw.ExecutivePower.Provisions001To037Examples",
   "QuebecLaw.AssemblyEmployment.Provisions001To092Examples",
+  "QuebecLaw.PublicInquiryCommissions.SchedulesExamples",
 ]
