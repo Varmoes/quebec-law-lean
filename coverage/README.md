@@ -247,8 +247,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Ministère des Transports | 99 | 35 | 63 |
 | Act respecting owners, operators and drivers of heavy vehicles | 198 | 0 | 0 |
 | Act respecting remunerated passenger transportation by automobile | 323 | 0 | 0 |
-| Act respecting truck transportation | 131 | 0 | 0 |
-| **Total** | **34,266** | **4,755** | **25,612** |
+| Act respecting truck transportation | 131 | 8 | 95 |
+| **Total** | **34,266** | **4,763** | **25,707** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -526,6 +526,8 @@ The [Act respecting the Ministère des Transports register](transport-ministry/R
 
 The [Act to ensure safety in guided land transport register](guided-land-transport-safety/README.md) accounts for all 91 numbered sections.
 
-The project has **30,886** partial models in total.
+The [Act respecting truck transportation register](historical-truck-transport/README.md) accounts for all 131 numbered sections.
+
+The project has **30,981** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

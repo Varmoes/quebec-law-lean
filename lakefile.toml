@@ -1623,4 +1623,7 @@ roots = [
   "QuebecLaw.GuidedLandTransportSafety.RailSafetyRegulationExamples",
   "QuebecLaw.HeavyVehicles.SchedulesExamples",
   "QuebecLaw.HistoricalTruckTransport.SchedulesExamples",
+  "QuebecLaw.HistoricalTruckTransport.Provisions001To044Examples",
+  "QuebecLaw.HistoricalTruckTransport.Provisions045To088Examples",
+  "QuebecLaw.HistoricalTruckTransport.Provisions089To131Examples",
 ]
