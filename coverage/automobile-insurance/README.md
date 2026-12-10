@@ -11,8 +11,14 @@ The April 2, 2026 French and English XML snapshots of chapter A-25 each contain 
 - [Claims and payments](claims-and-payments.md), positions 109–135. 25 checked partial models and two repeals.
 - [Coordination and review](coordination-and-review.md), positions 136–162. 27 checked partial models.
 - [Subrogation and overlapping benefits](subrogation-and-overlapping-benefits.md), positions 163–175. 13 checked partial models.
+- [Insurance and liability](insurance-and-liability.md), positions 176–201. 22 checked partial models, three repeals and one provision marked not in force.
+- [Liability and claims](liability-and-claims.md), positions 202–227. 16 checked partial models and ten repeals.
+- [Claims and insurer obligations](claims-and-insurer-obligations.md), positions 228–253. 15 checked partial models and 11 repeals.
+- [Fund and information](fund-and-information.md), positions 254–279. 13 checked partial models, 12 repeals and one replacement.
+- [Automobile insurers’ group and direct compensation](administration-and-regulation.md), positions 280–305. 20 checked partial models and six repeals.
+- [Penalties, regulation-making and final provisions](final-provisions.md), positions 332–348. 14 checked partial models, two repeals and one provision that ceased to have effect.
 - [Dependants’ lump sum and repeal schedules](schedules.md). Two checked partial schedule models and two repealed schedules.
 
-The topic pages account for the first 175 numbered entries, including 153 checked partial models, ten repeals and 12 replacements. Historical applicability, date-specific indexation and independent legal review remain open.
+The topic pages account for 322 numbered entries, including 253 checked partial models, 54 repeals, 13 replacements, one provision marked not in force and one provision that ceased to have effect. Historical applicability, date-specific indexation and independent legal review remain open.
 
 [French chapter](https://www.legisquebec.gouv.qc.ca/fr/document/lc/A-25) · [English chapter](https://www.legisquebec.gouv.qc.ca/en/document/cs/A-25)

@@ -871,4 +871,10 @@ roots = [
   "QuebecLaw.AutomobileInsurance.ClaimsAndPaymentsExamples",
   "QuebecLaw.AutomobileInsurance.CoordinationAndReviewExamples",
   "QuebecLaw.AutomobileInsurance.SubrogationAndOverlappingBenefitsExamples",
+  "QuebecLaw.AutomobileInsurance.InsuranceAndLiabilityExamples",
+  "QuebecLaw.AutomobileInsurance.LiabilityAndClaimsExamples",
+  "QuebecLaw.AutomobileInsurance.ClaimsAndInsurerObligationsExamples",
+  "QuebecLaw.AutomobileInsurance.FundAndInformationExamples",
+  "QuebecLaw.AutomobileInsurance.AdministrationAndRegulationExamples",
+  "QuebecLaw.AutomobileInsurance.FinalProvisionsExamples",
 ]
