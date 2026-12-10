@@ -303,8 +303,8 @@
 | Civil Service Act (F-3.1) | Partial Lean models | The [coverage wiki](civil-service-act-1978/README.md) accounts for all 152 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | National coordination of public-sector bargaining (N-0.1) | Partial Lean models | The [coverage wiki](national-bargaining-coordination/README.md) accounts for all 151 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Historical public-sector bargaining (R-8.2) | Partial Lean models | The [coverage wiki](historical-public-bargaining/README.md) accounts for all 102 numbered entries and links the archived schedules. Applicable historical versions remain open. |
-| Civil Service Superannuation Plan (R-12) | Numbered entries indexed | The [coverage wiki](civil-service-superannuation/README.md) indexes 274 numbered entries and links the schedules. |
-| Teachers Pension Plan (R-11) | Numbered entries indexed | The [coverage wiki](teachers-pension/README.md) indexes 199 numbered entries and links the schedules. |
+| Civil Service Superannuation Plan (R-12) | Partial Lean models | The [coverage wiki](civil-service-superannuation/README.md) accounts for 184 of 274 numbered entries and links the archived schedules. Applicable historical versions remain open. |
+| Teachers Pension Plan (R-11) | Partial Lean models | The [coverage wiki](teachers-pension/README.md) accounts for 134 of 199 numbered entries and links the archived schedules. Applicable historical versions remain open. |
 | Other Québec statutes | Export indexed | The export contains 1,004 statutes in total, including the Civil Code. Reconciliation against the full live listings and inventory of uncodified Acts are pending. |
 | Québec regulations | Export indexed | The export contains 492 regulations. Reconciliation against the full live listings is pending. |
 | Municipal bylaws | Pending | No municipalities or instruments recorded. |

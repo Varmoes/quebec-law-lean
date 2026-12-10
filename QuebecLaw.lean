@@ -2200,3 +2200,7 @@ import QuebecLaw.HistoricalPublicBargaining.Provisions001To051
 import QuebecLaw.HistoricalPublicBargaining.Provisions052To102
 import QuebecLaw.CivilServiceSuperannuation.Schedules
 import QuebecLaw.TeachersPension.Schedules
+import QuebecLaw.CivilServiceSuperannuation.Provisions001To092
+import QuebecLaw.CivilServiceSuperannuation.Provisions093To184
+import QuebecLaw.TeachersPension.Provisions001To067
+import QuebecLaw.TeachersPension.Provisions068To134
