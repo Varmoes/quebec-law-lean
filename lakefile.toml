@@ -1545,4 +1545,6 @@ roots = [
   "QuebecLaw.MunicipalAidProhibition.Provisions001To003Examples",
   "QuebecLaw.MunicipalAidProhibition.SchedulesExamples",
   "QuebecLaw.MunicipalAdministrativePenalties.Provisions001To011Examples",
+  "QuebecLaw.MunicipalWorks.Provisions001To008Examples",
+  "QuebecLaw.MunicipalWorks.SchedulesExamples",
 ]

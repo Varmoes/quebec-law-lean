@@ -1560,3 +1560,5 @@ import QuebecLaw.MunicipalIndustrialImmovables.Provisions001To032
 import QuebecLaw.MunicipalAidProhibition.Provisions001To003
 import QuebecLaw.MunicipalAidProhibition.Schedules
 import QuebecLaw.MunicipalAdministrativePenalties.Provisions001To011
+import QuebecLaw.MunicipalWorks.Provisions001To008
+import QuebecLaw.MunicipalWorks.Schedules

@@ -193,12 +193,12 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting municipal industrial immovables | 32 | 6 | 21 |
 | Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions | 9 | 0 | 9 |
 | Municipal Aid Prohibition Act | 3 | 0 | 2 |
-| Municipal Works Act | 8 | 0 | 0 |
+| Municipal Works Act | 8 | 0 | 7 |
 | Act respecting monetary administrative penalties in municipal matters | 11 | 0 | 11 |
 | Municipal Officers Dismissal Act | 13 | 0 | 0 |
 | Municipal Franchises Act | 5 | 0 | 0 |
 | Act respecting municipal bribery and corruption | 30 | 0 | 0 |
-| **Total** | **31,549** | **4,509** | **24,061** |
+| **Total** | **31,549** | **4,509** | **24,068** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -424,6 +424,8 @@ The [Municipal Aid Prohibition Act register](municipal-aid-prohibition/README.md
 
 The [Act respecting monetary administrative penalties in municipal matters register](municipal-administrative-penalties/README.md) accounts for all 11 numbered sections.
 
-The project has **29,260** partial models in total.
+The [Municipal Works Act register](municipal-works/README.md) accounts for all 8 numbered sections.
+
+The project has **29,268** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
