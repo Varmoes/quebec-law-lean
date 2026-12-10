@@ -78,6 +78,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting elections and referendums in municipalities](municipal-elections/README.md)
 - [Municipal Code of Québec](municipal-code/README.md)
 - [Cities and Towns Act](cities-and-towns/README.md)
+- [Act respecting the Commission municipale](municipal-commission/README.md)
+- [Municipal Ethics and Good Conduct Act](municipal-ethics/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
 - [Act respecting the lands in the domain of the State](state-domain-lands/README.md)
 - [James Bay Region Development Act](james-bay-development/README.md)
@@ -176,7 +178,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Charter of Ville de Québec, national capital of Québec | 252 | 46 | 206 |
 | Charter of Ville de Gatineau | 177 | 25 | 152 |
 | Charter of Ville de Lévis | 178 | 16 | 162 |
-| **Total** | **31,112** | **4,457** | **23,771** |
+| Act respecting the Commission municipale | 147 | 0 | 0 |
+| Municipal Ethics and Good Conduct Act | 71 | 0 | 0 |
+| **Total** | **31,330** | **4,457** | **23,771** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

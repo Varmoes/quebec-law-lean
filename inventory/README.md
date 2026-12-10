@@ -721,3 +721,19 @@ The [Lévis bilingual index](2026-12-08/c-11.2-articles.csv) records 178 numbere
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-11.2 --chapter-only > /tmp/c-11.2-articles.csv
 cmp /tmp/c-11.2-articles.csv inventory/2026-12-08/c-11.2-articles.csv
 ```
+
+## Municipal Commission and municipal ethics
+
+The [C-35 bilingual index](2026-12-08/c-35-articles.csv) records 147 numbered entries. The [chapter wiki](../coverage/municipal-commission/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-35 --chapter-only > /tmp/c-35-articles.csv
+cmp /tmp/c-35-articles.csv inventory/2026-12-08/c-35-articles.csv
+```
+
+The [E-15.1.0.1 bilingual index](2026-12-08/e-15.1.0.1-articles.csv) records 71 numbered entries. The [chapter wiki](../coverage/municipal-ethics/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-15.1.0.1 --chapter-only > /tmp/e-15.1.0.1-articles.csv
+cmp /tmp/e-15.1.0.1-articles.csv inventory/2026-12-08/e-15.1.0.1-articles.csv
+```
