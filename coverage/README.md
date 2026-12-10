@@ -184,9 +184,9 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Commission municipale | 147 | 18 | 128 |
 | Municipal Ethics and Good Conduct Act | 71 | 1 | 61 |
 | Act respecting the remuneration of elected municipal officers | 108 | 27 | 58 |
-| Act respecting municipal industrial immovables | 32 | 0 | 0 |
+| Act respecting municipal industrial immovables | 32 | 6 | 21 |
 | Act to protect elected municipal officers and to facilitate the unhindered exercise of their functions | 9 | 0 | 9 |
-| **Total** | **31,479** | **4,503** | **24,027** |
+| **Total** | **31,479** | **4,509** | **24,048** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -406,6 +406,8 @@ The [Municipal Ethics and Good Conduct Act register](municipal-ethics/README.md)
 
 The [Act respecting the remuneration of elected municipal officers register](municipal-remuneration/README.md) accounts for all 108 numbered sections.
 
-The project has **29,225** partial models in total.
+The [Act respecting municipal industrial immovables register](municipal-industrial-immovables/README.md) accounts for all 32 numbered sections.
+
+The project has **29,246** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
