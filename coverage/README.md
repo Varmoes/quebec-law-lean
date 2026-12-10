@@ -145,6 +145,8 @@ The Consumer Protection Act register accounts for all 647 numbered entries, incl
 
 The access and privacy register has three checked partial statutory schedule models. [Schedule coverage](access-and-privacy/schedules.md)
 
-The project has **14,813** partial models in total.
+The archived access fees regulation accounts for all 17 numbered entries and three schedules, with 15 checked partial numbered models and three checked partial schedule models. [Fees regulation](access-and-privacy/access-fees-regulation.md)
+
+The project has **14,831** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

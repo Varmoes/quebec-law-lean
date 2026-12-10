@@ -953,3 +953,4 @@ import QuebecLaw.AccessAndPrivacy.ReviewProcedureAndExecution
 import QuebecLaw.AccessAndPrivacy.AccessAppealsAndRegulations
 import QuebecLaw.AccessAndPrivacy.PenaltiesAndCivilRemedies
 import QuebecLaw.AccessAndPrivacy.FinalProvisionsAndImplementation
+import QuebecLaw.AccessAndPrivacy.AccessFees
