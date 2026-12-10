@@ -12,7 +12,8 @@ The [transition regulation](transition-regulation.md) accounts for all five arch
 | [101–190](positions-101-190.md) | 90 | 90 | 0 | 0 |
 | [191–278](positions-191-278.md) | 88 | 88 | 0 | 0 |
 | [557–695](positions-557-695.md) | 139 | 136 | 0 | 3 |
+| [696–834](positions-696-834.md) | 139 | 139 | 0 | 0 |
 | [835–1112](positions-835-1112.md) | 278 | 27 | 2 | 249 |
 | [1113–1390](positions-1113-1390.md) | 278 | 0 | 1 | 277 |
 | [1391–1666](positions-1391-1666.md) | 276 | 153 | 6 | 117 |
-| **Reviewed total** | **1249 / 1,666** | **585** | **9** | **655** |
+| **Reviewed total** | **1388 / 1,666** | **724** | **9** | **655** |
