@@ -1983,4 +1983,6 @@ roots = [
   "QuebecLaw.HistoricalGreaterMontrealMinistry.SchedulesExamples",
   "QuebecLaw.HistoricalRegionsMinistry.Provisions001To038Examples",
   "QuebecLaw.HistoricalRegionsMinistry.Provisions039To076Examples",
+  "QuebecLaw.HistoricalGreaterMontrealMinistry.PreambleExamples",
+  "QuebecLaw.TerritorialVitality.PreambleExamples",
 ]

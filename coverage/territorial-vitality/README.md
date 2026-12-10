@@ -10,3 +10,5 @@ The [municipal affairs ministry register](../municipal-affairs-ministry/README.m
 | --- | ---: | ---: | ---: | ---: |
 | [Occupancy and vitality of territories](positions-001-026.md), positions 1–26 | 26 | 21 | 1 | 4 |
 | **Total** | **26 / 26** | **21** | **1** | **4** |
+
+The [preamble register](preamble.md) tracks the recitals and distinguishes the enactment formula.

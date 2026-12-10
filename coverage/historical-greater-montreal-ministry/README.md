@@ -12,3 +12,5 @@ The [schedule register](schedules.md) tracks two checked partial historical mode
 | --- | ---: | ---: | ---: | ---: |
 | [Historical Greater Montréal ministry archive positions 001–031](positions-001-031.md), positions 1–31 | 31 | 20 | 0 | 11 |
 | **Total** | **31 / 31** | **20** | **0** | **11** |
+
+The [preamble register](preamble.md) tracks the recitals and distinguishes the enactment formula.

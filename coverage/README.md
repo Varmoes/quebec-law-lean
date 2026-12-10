@@ -1069,6 +1069,8 @@ The [historical Regions ministry schedules](historical-regions-ministry/schedule
 
 The [Act respecting the Ministère des Régions register](historical-regions-ministry/README.md) accounts for all 76 numbered sections.
 
-The project has **40,140** partial models in total.
+The [territorial vitality preamble](territorial-vitality/preamble.md) and [former Greater Montréal ministry preamble](historical-greater-montreal-ministry/preamble.md) each have a checked partial model.
+
+The project has **40,142** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

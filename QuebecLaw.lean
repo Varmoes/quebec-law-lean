@@ -1998,3 +1998,5 @@ import QuebecLaw.HistoricalRegionsMinistry.Schedules
 import QuebecLaw.HistoricalGreaterMontrealMinistry.Schedules
 import QuebecLaw.HistoricalRegionsMinistry.Provisions001To038
 import QuebecLaw.HistoricalRegionsMinistry.Provisions039To076
+import QuebecLaw.HistoricalGreaterMontrealMinistry.Preamble
+import QuebecLaw.TerritorialVitality.Preamble
