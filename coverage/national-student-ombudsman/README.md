@@ -8,10 +8,14 @@ The [school complaint regulation register](../public-education/school-complaint-
 
 The [enacting formula](preamble.md) is transcribed in both languages. The XML preamble contains no recitals.
 
+The [commencement register](commencement-2023.md) records the April 1 and August 28 assignments in O.C. 621-2023, including the separately commenced paragraphs.
+
 | Topic | Numbered entries reviewed | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [National Student Ombudsman appointments and initial complaints](positions-001-026.md), positions 1–26 | 26 | 26 | 0 | 0 |
 | [Regional student complaints, reports and oversight](positions-027-052.md), positions 27–52 | 26 | 26 | 0 | 0 |
-| **Reviewed total** | **52 / 103** | **52** | **0** | **0** |
+| [Immunities, reporting, offences and integrated amendments](positions-053-078.md), positions 53–78 | 26 | 15 | 0 | 11 |
+| [National Student Ombudsman archive positions 079–103](positions-079-103.md), positions 79–103 | 25 | 5 | 0 | 20 |
+| **Reviewed total** | **103 / 103** | **72** | **0** | **31** |
 
-Positions 53–103 are indexed and await provision review.
+All numbered archive entries have been reviewed. Applicable versions and independent legal review remain open.

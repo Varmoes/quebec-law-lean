@@ -2072,3 +2072,6 @@ import QuebecLaw.PublicEducation.SchoolTaxYield2009
 import QuebecLaw.NationalStudentOmbudsman.Provisions001To026
 import QuebecLaw.NationalStudentOmbudsman.Provisions027To052
 import QuebecLaw.NationalStudentOmbudsman.Preamble
+import QuebecLaw.NationalStudentOmbudsman.Provisions053To078
+import QuebecLaw.NationalStudentOmbudsman.Provisions079To103
+import QuebecLaw.NationalStudentOmbudsman.Commencement2023

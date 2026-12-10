@@ -2057,4 +2057,7 @@ roots = [
   "QuebecLaw.NationalStudentOmbudsman.Provisions001To026Examples",
   "QuebecLaw.NationalStudentOmbudsman.Provisions027To052Examples",
   "QuebecLaw.NationalStudentOmbudsman.PreambleExamples",
+  "QuebecLaw.NationalStudentOmbudsman.Provisions053To078Examples",
+  "QuebecLaw.NationalStudentOmbudsman.Provisions079To103Examples",
+  "QuebecLaw.NationalStudentOmbudsman.Commencement2023Examples",
 ]
