@@ -843,3 +843,8 @@ import QuebecLaw.HighwaySafety.HeavyVehicleCircleChecks
 import QuebecLaw.HighwaySafety.TrafficRequirements
 import QuebecLaw.HighwaySafety.TrafficPenalties
 import QuebecLaw.HighwaySafety.TrafficEnforcement
+import QuebecLaw.HighwaySafety.HeavyVehicleDefects
+import QuebecLaw.HighwaySafety.HeavyVehicleCompliance
+import QuebecLaw.HighwaySafety.CarrierEnforcement
+import QuebecLaw.HighwaySafety.ImpoundmentAndCompliance
+import QuebecLaw.HighwaySafety.RebuiltVehicleCompliance
