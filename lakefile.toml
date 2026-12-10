@@ -2027,4 +2027,5 @@ roots = [
   "QuebecLaw.PrivateEducation.Provisions123To183Examples",
   "QuebecLaw.PrivateEducation.Provisions184To243Examples",
   "QuebecLaw.PrivateEducation.RegulationR3Examples",
+  "QuebecLaw.PublicEducation.SchedulesExamples",
 ]

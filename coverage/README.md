@@ -1123,6 +1123,8 @@ The [Act respecting private education register](private-education/README.md) acc
 
 The [private schools regulation register](private-education/regulation-r3.md) records 17 numbered entries and 14 checked partial models, including the accreditation schedule.
 
-The project has **40,991** partial models in total.
+The [Education Act consolidation repeal schedule](public-education/schedules.md) has a checked partial model.
+
+The project has **40,992** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

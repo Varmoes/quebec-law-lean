@@ -2147,3 +2147,13 @@ The [I-13.3 bilingual index](2026-12-08/i-13.3-articles.csv) records 1126 number
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument I-13.3 --chapter-only > /tmp/i-13.3-articles.csv
 cmp /tmp/i-13.3-articles.csv inventory/2026-12-08/i-13.3-articles.csv
 ```
+
+The [Education Act regulation register](../coverage/public-education/regulations.md) links five bilingual indices with 74 numbered entries.
+
+```sh
+for regulation in 2.4 3 7 7.1 12; do
+  python3 inventory/tools/index_civil_code.py 20261208_reglements.zip \
+    --instrument "I-13.3,R.${regulation}" --regulation --chapter-only > "/tmp/i-13.3-r.${regulation}-articles.csv"
+  cmp "/tmp/i-13.3-r.${regulation}-articles.csv" "inventory/2026-12-08/i-13.3-r.${regulation}-articles.csv"
+done
+```
