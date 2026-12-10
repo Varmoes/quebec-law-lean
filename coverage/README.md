@@ -65,6 +65,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Act respecting the Ministère des Affaires municipales, des Régions et de l’Occupation du territoire](municipal-affairs-ministry/README.md)
 - [Act respecting contracting by municipal bodies](municipal-contracts/README.md)
 - [Act respecting municipal territorial organization](municipal-territory/README.md)
+- [Act respecting elections and referendums in municipalities](municipal-elections/README.md)
 - [Municipal Code of Québec](municipal-code/README.md)
 - [Cities and Towns Act](cities-and-towns/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)
@@ -154,7 +155,8 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Cities and Towns Act | 1,291 | 672 | 601 |
 | Act respecting municipal territorial organization | 484 | 48 | 378 |
 | Municipal Code of Québec | 1,575 | 820 | 425 |
-| **Total** | **27,411** | **3,948** | **20,733** |
+| Act respecting elections and referendums in municipalities | 1,093 | 0 | 0 |
+| **Total** | **28,504** | **3,948** | **20,733** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one

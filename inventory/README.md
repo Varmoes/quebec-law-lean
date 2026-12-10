@@ -645,3 +645,12 @@ The [C-27.1 bilingual index](2026-12-08/c-27.1-articles.csv) lists all 1,575 num
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-27.1 --chapter-only > /tmp/c-27.1-articles.csv
 cmp /tmp/c-27.1-articles.csv inventory/2026-12-08/c-27.1-articles.csv
 ```
+
+## Municipal elections and referendums section inventory
+
+The [E-2.2 bilingual index](2026-12-08/e-2.2-articles.csv) lists all 1,093 numbered entries with paired publisher IDs and dates. The [municipal elections wiki](../coverage/municipal-elections/README.md) tracks coverage and the sources for related warden-election adaptations.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument E-2.2 --chapter-only > /tmp/e-2.2-articles.csv
+cmp /tmp/e-2.2-articles.csv inventory/2026-12-08/e-2.2-articles.csv
+```
