@@ -2417,3 +2417,5 @@ import QuebecLaw.PrescriptionDrugInsurance.RepealSchedule
 import QuebecLaw.MedicalAct.RepealSchedule
 import QuebecLaw.PharmacyAct.RepealSchedule
 import QuebecLaw.PrescriptionDrugInsurance.GenericProcurement
+import QuebecLaw.PrescriptionDrugInsurance.Provisions131To187
+import QuebecLaw.MedicalAct.Provisions001To051

@@ -1,0 +1,67 @@
+# Medical Order, licensing and reserved practice
+
+[Medical Act coverage](README.md)
+
+All 51 numbered archive entries are paired between the French and English editions dated December 1, 2024. This page records 42 partial Lean models, eight repeal notices, and one ceased-effect provision.
+
+Models address Order governance, administrative inquiry and disclosure, registration, permits, specialist certificates and reserved-practice restrictions. Exact activities and clinical procedures remain outside scope. Applicability, prescribed regulations and statutory exceptions require independent verification.
+
+Publisher section dates agree across the two editions.
+
+[Lean models](../../QuebecLaw/MedicalAct/Provisions001To051.lean) · [Checked examples](../../QuebecLaw/MedicalAct/Provisions001To051Examples.lean)
+
+| Provision | Status and modeled scope | Publisher date FR / EN | XML ID FR / EN | Remaining work |
+| --- | --- | --- | --- | --- |
+| M-9, s. 1 | Partial Lean model. Statutory meaning of Order under the Act. `section1`. | `20241201` / `20241201` | `146281` / `146229` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 2 | Partial Lean model. Physicians qualified to practise in Québec constitute the professional order. `section2`. | `19990401` / `19990401` | `146282` / `146230` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 3 | Partial Lean model. Professional Code governance subject to this Act. `section3`. | `19990401` / `19990401` | `146283` / `146231` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 4 | Partial Lean model. Montréal default or another Québec location designated by valid regulation. `section4`. | `20081015` / `20081015` | `146284` / `146232` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 5 | Partial Lean model. Proceeding against Order served on secretary or assistant at head office. `section5`. | `19990401` / `19990401` | `146285` / `146233` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 6 | Partial Lean model. Board consists of president and 14 other directors. `section6`. | `20170608` / `20170608` | `146286` / `146234` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 7 | Partial Lean model. Eleven elected and four Office-appointed directors. `section7`. | `20170608` / `20170608` | `146287` / `146235` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 8 | Repealed under S.Q. 1994, c. 40, s. 373. | `19990401` / `19990401` | `146288` / `146236` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 9 | Partial Lean model. President chosen by secret ballot from elected directors. `section9`. | `20170608` / `20170608` | `146289` / `146237` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 10 | Partial Lean model. Biennial elections on first Wednesday in October. `section10`. | `19990401` / `19990401` | `146290` / `146238` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 11 | Partial Lean model. Office’s appointment selection synchronized with elected director elections. `section11`. | `20170608` / `20170608` | `146291` / `146239` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 12 | Partial Lean model. Four-year term for elected and appointed directors. `section12`. | `20170608` / `20170608` | `146292` / `146240` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 13 | Partial Lean model. Biennial vice-presidential designation by secret ballot at first eligible meeting. `section13`. | `20170608` / `20170608` | `146293` / `146241` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 14 | Partial Lean model. Vice-president substitutes when president absent or unable to act. `section14`. | `19991022` / `19991022` | `146294` / `146242` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 14.1 | Partial Lean model. Discretionary disclosure to Minister or Santé Québec on request for necessary information. `section14_1`. | `20241201` / `20241201` | `257943` / `257944` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 15 | Partial Lean model. Board advisory duty to statutory recipient. `section15`. | `20241201` / `20241201` | `146295` / `146243` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 16 | Partial Lean model. Board’s medical care quality inquiry authority under enumerated duties. `section16`. | `20100805` / `20100805` | `146296` / `146244` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 17 | Partial Lean model. Prohibition on obstructing or misleading committee member acting in role. `section17`. | `19990401` / `19990401` | `146297` / `146245` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 18 | Partial Lean model. Three categories of permissible board inquiry. `section18`. | `20241201` / `20241201` | `146298` / `146246` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 18.1 | Partial Lean model. Relevant inquiry, inspection or syndic information sent to the appropriate institution council. `section18_1`. | `20241201` / `20241201` | `146299` / `146247` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 18.2 | Partial Lean model. Board quality oversight for activities conducted under regulatory authorization. `section18_2`. | `20241201` / `20241201` | `146330` / `146278` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 19 | Partial Lean model. Regulation may authorize specified non-physician classes for reserved activities. `section19`. | `20081015` / `20081015` | `146300` / `146248` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 20 | Partial Lean model. Regulatory power over required training for physician acupuncture practice. `section20`. | `20081015` / `20081015` | `146301` / `146249` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 21 | Repealed under S.Q. 1994, c. 37, s. 20. | `19990401` / `19990401` | `146302` / `146250` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 22 | Repealed under S.Q. 1994, c. 40, s. 377. | `19990401` / `19990401` | `146303` / `146251` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 23 | Repealed under S.Q. 1994, c. 40, s. 377. | `19990401` / `19990401` | `146304` / `146252` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 24 | Repealed under S.Q. 1994, c. 40, s. 377. | `19990401` / `19990401` | `146305` / `146253` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 25 | Partial Lean model. Board selects secretary from Order membership. `section25`. | `20081015` / `20081015` | `146306` / `146254` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 26 | Partial Lean model. Secretary is depositary of Order records. `section26`. | `20081015` / `20081015` | `146307` / `146255` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 27 | Partial Lean model. Authenticity of certificate signed by secretary or assistant. `section27`. | `19990401` / `19990401` | `146308` / `146256` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 28 | Partial Lean model. Secretary certificate establishes registration for covered persons. `section28`. | `19990401` / `19990401` | `146309` / `146257` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 29 | Partial Lean model. Student qualification via either education pathway plus registration conditions. `section29`. | `20140105` / `20140105` | `146310` / `146258` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 30 | Partial Lean model. Board may revoke registration certificate in accordance with regulations. `section30`. | `20081015` / `20081015` | `146311` / `146259` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 31 | Partial Lean model. Two parts of the legal definition of medical practice. `section31`. | `20241201` / `20241201` | `146312` / `146260` | Reserved activity and legal authority analysis remain separate. The restraint-decision paragraph carries paired commencement of June 1, 2003 and is outside this model. |
+| M-9, s. 32 | Repealed under S.Q. 2002, c. 33, s. 18. | `20030130` / `20030130` | `146313` / `146261` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 33 | Partial Lean model. Ordinary permit application, registration or exception, and Professional Code requirements. `section33`. | `20081015` / `20081015` | `146314` / `146262` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 34 | Partial Lean model. Temporary permit for eligible health sciences professor limited to engagement. `section34`. | `20090619` / `20090619` | `146315` / `146263` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 35 | Partial Lean model. Annual restrictive permit on board conditions for applicant outside §33. `section35`. | `20081015` / `20081015` | `146316` / `146264` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 36 | Repealed under S.Q. 1994, c. 40, s. 380. | `19990401` / `19990401` | `146317` / `146265` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 37 | Partial Lean model. Specialist certificate application requires permit, registration or exception, and Code compliance. `section37`. | `20081015` / `20081015` | `146318` / `146266` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 38 | Partial Lean model. Physician authority to issue attestations concerning provision of medication. `section38`. | `19990401` / `19990401` | `146319` / `146267` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 39 | Partial Lean model. Prosthesis sales prohibited except contact lenses. `section39`. | `19990401` / `19990401` | `146320` / `146268` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 40 | Partial Lean model. Prohibition tied to refusal of composition disclosure or submission of sample. `section40`. | `20081015` / `20081015` | `146321` / `146269` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 40.1 | Partial Lean model. Acupuncturist titles limited to physicians with prescribed training. `section40_1`. | `19990401` / `19990401` | `146322` / `146270` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 41 | Partial Lean model. Practice under own name or recognized partnership name. `section41`. | `19990401` / `19990401` | `146323` / `146271` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 42 | Partial Lean model. Protection from compelled disclosure of professionally revealed information. `section42`. | `19990401` / `19990401` | `146324` / `146272` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 42.1 | Partial Lean model. Working physician submits proposed local conditions for authorized activities outside covered institutions. `section42_1`. | `20241201` / `20241201` | `146331` / `146279` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 43 | Partial Lean model. Medical activity reservation subject to rights and statutory exceptions. `section43`. | `20090619` / `20090619` | `146325` / `146273` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 44 | Repealed under S.Q. 1994, c. 37, s. 24. | `19990401` / `19990401` | `146326` / `146274` | Verify prior wording and applicable savings if needed. |
+| M-9, s. 45 | Partial Lean model. Professional Code §188 liability for each contravention of §43. `section45`. | `19990401` / `19990401` | `146327` / `146275` | Verify the remaining statutory branches, cross-references and applicable legal regime. |
+| M-9, s. 46 | Ceased to have effect on April 17, 1987 in both editions. | `19990401` / `19990401` | `146328` / `146276` | Verify the original wording and historical applicability if needed. |
+
+[French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/M-9) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/M-9)
