@@ -2328,3 +2328,4 @@ import QuebecLaw.QuebecSalesTax.Provisions1801To1940
 import QuebecLaw.TaxationAct.Provisions1511To1650
 import QuebecLaw.QuebecSalesTax.Provisions1941To2080
 import QuebecLaw.TaxationAct.Provisions1651To1790
+import QuebecLaw.TaxationAct.Provisions2691To2710
