@@ -6,6 +6,8 @@ The paired October 1, 2026 XML editions of R-6.01 contain 275 numbered entries a
 
 The [schedule register](schedules.md) records two checked partial models and one repealed schedule.
 
+The [regulation archive register](regulations.md) records both paired instruments.
+
 | Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
 | [Régie de l’énergie scope, governance and proceedings](positions-001-046.md), positions 1–46 | 46 | 45 | 0 | 1 |

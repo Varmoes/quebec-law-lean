@@ -1596,3 +1596,10 @@ The [M-3 bilingual index](2026-12-08/m-3-articles.csv) records 70 numbered entri
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-3 --chapter-only > /tmp/m-3-articles.csv
 cmp /tmp/m-3-articles.csv inventory/2026-12-08/m-3-articles.csv
 ```
+
+The [R-6.01, r. 4.2 bilingual index](2026-12-08/r-6.01-r.4.2-articles.csv) records 16 numbered mediation rules. The [regulation register](../coverage/energy-board/regulations.md) tracks formalization and the separate r. 4.3 redirect.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_reglements.zip --regulation --instrument R-6.01,R.4.2 --chapter-only > /tmp/r-6.01-r.4.2-articles.csv
+cmp /tmp/r-6.01-r.4.2-articles.csv inventory/2026-12-08/r-6.01-r.4.2-articles.csv
+```
