@@ -1119,6 +1119,8 @@ The [Act respecting private education (former chapter E-9) register](historical-
 
 The [Act respecting private education register](private-education/README.md) accounts for all 243 numbered sections.
 
-The project has **40,977** partial models in total.
+The [private schools regulation register](private-education/regulation-r3.md) records 17 numbered entries and 14 checked partial models, including the accreditation schedule.
+
+The project has **40,991** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
