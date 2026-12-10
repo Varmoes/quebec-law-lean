@@ -1,0 +1,5 @@
+# Original 2018 Regulation respecting forestry permits
+
+[Coverage home](../README.md) · [Sustainable Forest Development Act regulations](../sustainable-forest-development/regulations.md)
+
+Ministerial Order 2018-006 was published in the August 1, 2018 Gazette officielle du Québec, Part 2, vol. 150, No. 31. The original regulation has 60 numbered sections and two schedules. Section 59 replaces the former sugar bush management regulation (r. 2) and forest royalties regulation (r. 11). Section 60 sets August 16, 2018 as general commencement, with three provision-specific exceptions tied to section 211 of the Petroleum Resources Act. Later amendments and the present consolidation require separate verification. [French Gazette, pp. 5493–5504](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-F.pdf) · [English Gazette, pp. 3599–3609](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-A.pdf)

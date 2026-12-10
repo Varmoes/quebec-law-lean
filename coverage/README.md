@@ -148,6 +148,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 - [Forest Act](historical-forest-act/README.md)
 - [Act respecting the forestry fund](historical-forestry-fund/README.md)
 - [Act to establish the Northern Plan Fund](northern-plan-fund/README.md)
+- [Original 2018 forestry permits regulation](forestry-permits-2018/README.md)
 - [Original 2017 forestry standards](forest-standards-2017/README.md)
 - [Sustainable Forest Development Act](sustainable-forest-development/README.md)
 - [Municipal Powers Act](municipal-powers/README.md)

@@ -34,6 +34,6 @@ The paired XML editions are dated August 16, 2018, the replacement date cited in
 | [Royalty credits and reporting](historical-royalties-late.md) | 13 | 12 | One revocation |
 | [Tariffing maps and eligibility matrix](historical-royalties-schedules.md) | 2 schedules | 2 | |
 
-The original Regulation respecting forestry permits, M.O. 2018-006, §59 expressly replaces both r. 2 and r. 11. Section 60 makes August 16, 2018 the general commencement date and ties three specified provisions to the coming into force of H-4.2 s. 211. [French Gazette, p. 5493](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-F.pdf) · [English Gazette, p. 3599](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-A.pdf)
+The [original Regulation respecting forestry permits](../forestry-permits-2018/README.md), M.O. 2018-006, §59 expressly replaces both r. 2 and r. 11. Section 60 makes August 16, 2018 the general commencement date and ties three specified provisions to the coming into force of H-4.2 s. 211. [French Gazette, p. 5493](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-F.pdf) · [English Gazette, p. 3599](https://www.publicationsduquebec.gouv.qc.ca/fileadmin/gazette/pdf_encrypte/gaz_entiere/1831-A.pdf)
 
 Applicability to historical facts, historical rates and indexing notices, tariffing maps, and independent legal review remain open.
