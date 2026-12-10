@@ -952,6 +952,8 @@ The [workforce and construction schedule register](workforce-archive/schedules.m
 
 The [historical workforce fund investment regulation](workforce-skills/fund-investment-regulation.md) records one checked partial model.
 
+The [Act to promote housing construction register](historical-housing-construction/README.md) accounts for all 30 numbered sections.
+
 The project has **39,320** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
