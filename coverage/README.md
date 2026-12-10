@@ -274,6 +274,8 @@ The [Cree Nation Government register](cree-nation-government/README.md) accounts
 
 The [Eeyou Istchee James Bay Regional Government register](eeyou-istchee-james-bay/README.md) accounts for all 102 entries, including 43 integrated amendments and four omissions.
 
-The project has **22,950** partial models in total.
+The [2025 James Bay hunting and fishing rights renewal](james-bay-harvest-rights/renewal-2025.md) has four checked Gazette clause models.
+
+The project has **22,954** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
