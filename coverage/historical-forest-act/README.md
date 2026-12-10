@@ -6,6 +6,8 @@ The paired April 1, 2013 XML editions contain 563 numbered entries and two sched
 
 Independent legal review and verification of the applicable historical version remain open.
 
+The [regulation archive register](regulations.md) records two publisher redirections from F-4.1 to A-18.1.
+
 The [schedule register](schedules.md) records two checked partial models.
 
 ## Numbered entries
