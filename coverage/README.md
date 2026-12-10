@@ -333,7 +333,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the forestry fund | 10 | 0 | 9 |
 | Act to establish the Northern Plan Fund | 28 | 2 | 12 |
 | Timber-Driving Companies Act | 70 | 5 | 64 |
-| Act to promote forest credit by private institutions | 73 | 0 | 0 |
+| Act to promote forest credit by private institutions | 73 | 1 | 68 |
 | Forestry Credit Act | 64 | 0 | 0 |
 | Lands and Forests Act | 169 | 1 | 0 |
 | Forest Engineers Act | 15 | 4 | 10 |
@@ -344,7 +344,7 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Act respecting the Société de récupération, d’exploitation et de développement forestiers du Québec | 41 | 0 | 0 |
 | Act respecting the sales price of pulpwood sold by farmers | 5 | 0 | 0 |
 | Act respecting farm-loan insurance and forestry-loan insurance | 64 | 0 | 0 |
-| **Total** | **39,508** | **5,217** | **29,237** |
+| **Total** | **39,508** | **5,218** | **29,305** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -706,6 +706,8 @@ The [forestry archive schedule register](forestry-archive/schedules.md) records 
 
 The [Timber-Driving Companies Act register](timber-driving-companies/README.md) accounts for all 70 numbered sections.
 
-The project has **35,220** partial models in total.
+The [Act to promote forest credit by private institutions register](private-forestry-credit/README.md) accounts for all 73 numbered sections.
+
+The project has **35,288** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

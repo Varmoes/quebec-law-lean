@@ -1798,3 +1798,4 @@ import QuebecLaw.ForestEngineers.Provisions001To015
 import QuebecLaw.HistoricalLandsAndForests.Provisions086To169
 import QuebecLaw.ForestryArchive.Schedules
 import QuebecLaw.TimberDrivingCompanies.Provisions001To070
+import QuebecLaw.PrivateForestryCredit.Provisions001To073
