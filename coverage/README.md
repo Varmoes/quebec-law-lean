@@ -274,11 +274,11 @@ Données Québec export. Province-wide completion cannot yet be quantified.
 | Expropriation Act | 145 | 39 | 87 |
 | Act respecting expropriation | 249 | 0 | 184 |
 | Public Infrastructure Act | 179 | 0 | 0 |
-| Act to promote the maintenance and renewal of public infrastructures | 9 | 0 | 0 |
+| Act to promote the maintenance and renewal of public infrastructures | 9 | 0 | 8 |
 | Railway Act | 60 | 0 | 0 |
 | Public Administration Act | 274 | 0 | 0 |
 | Financial Administration Act | 206 | 0 | 0 |
-| **Total** | **36,349** | **4,878** | **27,086** |
+| **Total** | **36,349** | **4,878** | **27,094** |
 
 The Code of Civil Procedure inventory also records 50 integrated amendments and
 two omitted entries. Three Québec Charter sections were replaced and one
@@ -582,6 +582,8 @@ The [Act respecting expropriation register](expropriation/README.md) accounts fo
 
 The [Expropriation Act register](historical-expropriation/README.md) accounts for all 145 numbered sections.
 
-The project has **32,392** partial models in total.
+The [Act to promote the maintenance and renewal of public infrastructures register](historical-public-infrastructure/README.md) accounts for all 9 numbered sections.
+
+The project has **32,401** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.

@@ -1687,3 +1687,5 @@ import QuebecLaw.HistoricalExpropriation.Provisions001To073
 import QuebecLaw.HistoricalExpropriation.Provisions074To145
 import QuebecLaw.PublicInfrastructure.ServicesTariff
 import QuebecLaw.Railways.TransportationFees
+import QuebecLaw.HistoricalPublicInfrastructure.Provisions001To009
+import QuebecLaw.HistoricalPublicInfrastructure.Schedules
