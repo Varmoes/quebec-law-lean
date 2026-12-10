@@ -1931,3 +1931,19 @@ The [F-3.2.2 bilingual index](2026-12-08/f-3.2.2-articles.csv) records 60 number
 python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument F-3.2.2 --chapter-only > /tmp/f-3.2.2-articles.csv
 cmp /tmp/f-3.2.2-articles.csv inventory/2026-12-08/f-3.2.2-articles.csv
 ```
+
+## Historical public supplies and shared services
+
+The [M-23.01 bilingual index](2026-12-08/m-23.01-articles.csv) records 47 numbered entries. The [chapter wiki](../coverage/historical-government-communications/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument M-23.01 --chapter-only > /tmp/m-23.01-articles.csv
+cmp /tmp/m-23.01-articles.csv inventory/2026-12-08/m-23.01-articles.csv
+```
+
+The [C-8.1.1 bilingual index](2026-12-08/c-8.1.1-articles.csv) records 111 numbered entries. The [chapter wiki](../coverage/historical-shared-services/README.md) tracks formalization.
+
+```sh
+python3 inventory/tools/index_civil_code.py 20261208_lois.zip --instrument C-8.1.1 --chapter-only > /tmp/c-8.1.1-articles.csv
+cmp /tmp/c-8.1.1-articles.csv inventory/2026-12-08/c-8.1.1-articles.csv
+```
