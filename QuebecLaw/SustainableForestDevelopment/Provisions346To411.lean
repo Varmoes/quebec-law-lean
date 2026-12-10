@@ -192,4 +192,17 @@ def namedFormerRuleContinues
     (provision : String) (regulationR7RepealedOrReplaced : Prop) : Prop :=
   provision ∈ preservedFormerProvisions ∧ ¬ regulationR7RepealedOrReplaced
 
+/-- Order in Council 473-2017, sections 166 and 167, replaced former r. 7
+    on April 1, 2018. The input date is a validated YYYYMMDD date. -/
+def namedFormerRuleContinuesBeforeReplacement (provision : String) (date : Nat) : Prop :=
+  namedFormerRuleContinues provision (20180401 ≤ date)
+
+/-- Section 371, third paragraph. The former r. 7 standard must apply to the
+    activity and address permit holders without specifying a permit type. -/
+def formerStandardExtendsToAuthorizedPerson
+    (formerStandardApplies standardAddressesPermitHoldersWithoutSpecifyingType
+      personHoldsPermit personOtherwiseAuthorized : Prop) : Prop :=
+  formerStandardApplies ∧ standardAddressesPermitHoldersWithoutSpecifyingType ∧
+    ¬ personHoldsPermit ∧ personOtherwiseAuthorized
+
 end QuebecLaw.SustainableForestDevelopment.Provisions346To411
