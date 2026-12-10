@@ -750,6 +750,8 @@ The [Mining Act schedules and delegation register](mining-act/schedules-and-dele
 
 The [Mining Act (M-13.1) register](mining-act/README.md) accounts for all 520 numbered sections.
 
-The project has **35,758** partial models in total.
+The [geologists and mining companies schedule register](mining-archive/schedules.md) records two checked partial models.
+
+The project has **35,760** partial models in total.
 
 No provisions have all the evidence required for version pinning, recorded legal review, or completion for declared scope.
