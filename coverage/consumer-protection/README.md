@@ -18,8 +18,12 @@ The October 5, 2026 French and English XML snapshots each contain 647 numbered e
 - [Repairs, prepaid cards, loyalty and timeshare](automobile-repairs-and-services.md), positions 284–310. 27 checked partial models.
 - [Timeshare and sequential services](prepaid-and-service-contracts.md), positions 311–337. 27 checked partial models.
 - [Service cancellation and related sales](service-cancellation-and-related-sales.md), positions 338–349. 12 checked partial models.
+- [Service and debt contracts](service-and-debt-contracts.md), positions 350–376. 27 checked partial models.
+- [Advertising and prohibited practices](advertising-and-prohibited-practices.md), positions 431–457. 27 checked partial models.
+- [Prohibited practices, trust accounts and warranty reserves](oversight-and-permits.md), positions 458–484. 22 checked partial models and five repeals.
+- [Remedies and administrative penalties](remedies-and-administrative-penalties.md), positions 512–523. Nine checked partial models and three repeals.
 - [Statutory schedules](schedules.md). Fifteen repealed schedules and one checked partial repeal schedule model.
 
-The topic pages account for the first 349 numbered entries, including 343 checked partial models and six repeals. Independent legal review and contract-specific applicability remain open.
+The topic pages account for 442 numbered entries, including 428 checked partial models and 14 repeals. Independent legal review and contract-specific applicability remain open.
 
 [French consolidation](https://www.legisquebec.gouv.qc.ca/fr/document/lc/P-40.1) · [English consolidation](https://www.legisquebec.gouv.qc.ca/en/document/cs/P-40.1)
