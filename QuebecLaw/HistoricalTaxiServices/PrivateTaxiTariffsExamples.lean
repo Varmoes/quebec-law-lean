@@ -13,3 +13,17 @@ example : generalRate .odometer = ⟨0, 170, 3805⟩ := rfl
 example : montrealAirportMinimumCents 1699 = 1700 := by decide
 example : montrealAirportMinimumCents 1701 = 1701 := by decide
 example : replacesDecision "MPTC11-00085" := rfl
+
+example : montrealAirportDowntownFlatFareApplies True 1 1 := by
+  simp [montrealAirportDowntownFlatFareApplies]
+example : airportTripTaximeterRequired .french False True := by
+  simp [airportTripTaximeterRequired]
+example : ¬ airportTripTaximeterRequired .englishConjunctive False True := by
+  simp [airportTripTaximeterRequired]
+example : quebecAirportDowntownPublishedQst = ⟨297, 997⟩ := rfl
+example : quebecAirportDowntownFlatFareCents = 3425 := rfl
+example : ¬ sainteFoyAirportFlatFareApplies True 1 2 := by
+  simp [sainteFoyAirportFlatFareApplies]
+example : fermontRadissonOdometerRate = ⟨0, 235, 3805⟩ := rfl
+example : fermontRadissonMinimumCents 639 = 640 := by decide
+example : saintAugustinFareCents 3 = 2400 := rfl
