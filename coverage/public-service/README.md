@@ -8,7 +8,7 @@ The regulation archive includes `F-3.1.1,R.3`.
 
 The [schedule wiki](schedules.md) records the checked models and remaining schedule work.
 
-The [ethics regulation wiki](ethics-regulation.md) records all 22 numbered entries and the schedule, with six partial models.
+The [ethics regulation wiki](ethics-regulation.md) records all 22 numbered entries and the schedule, with twenty-one partial numbered models and a partial schedule model.
 
 | Topic | Numbered entries recorded | Partial models | Repeals | Other dispositions |
 | --- | ---: | ---: | ---: | ---: |
